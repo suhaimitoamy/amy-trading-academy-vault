@@ -10,7 +10,7 @@ Bagi trader ritel, fenomena ini dikenal dengan nama *Breakout* yang sukses. Bagi
 
 ## [[Apa Itu Liquidity]] Run?
 
-**[[Liquidity Run]]** terjadi ketika algoritma penggerak harga (IPDA) menargetkan sebuah [[Liquidity Pool]] (kolam likuiditas) dan menembusnya dengan momentum atau dorongan energi yang sangat besar (Displacement). Alih-alih berbalik arah meninggalkan ekor (wick) seperti pada kasus Sweep, harga terus "berlari" (Run) menembus batas tersebut.
+**[[Liquidity Run]]** terjadi ketika algoritma penggerak harga ([[IPDA]]) menargetkan sebuah [[Liquidity Pool]] (kolam likuiditas) dan menembusnya dengan momentum atau dorongan energi yang sangat besar (Displacement). Alih-alih berbalik arah meninggalkan ekor (wick) seperti pada kasus Sweep, harga terus "berlari" (Run) menembus batas tersebut.
 
 Yang paling membedakan [[Liquidity Run]] dari Sweep adalah **penutupan candle (Candle Close)**. Pada [[Liquidity Run]], badan candle (body) ditutup secara meyakinkan *di luar* level likuiditas (di atas Old High atau di bawah Old Low). Penutupan body ini memberi tahu kita bahwa Smart Money tidak sekadar mengambil Stop Loss untuk berbalik arah, tetapi mereka memang berniat memindahkan harga ke level harga yang baru.
 

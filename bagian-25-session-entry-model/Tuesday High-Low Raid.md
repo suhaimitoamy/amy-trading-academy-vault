@@ -1,35 +1,30 @@
----
-tags:
-  - advanced-concept
-  - draft
-aliases: ["Tuesday High-Low Raid"]
----
-
 # Tuesday High-Low Raid
 
 > [!info] Ikhtisar
-> Penjelasan singkat tentang apa itu **Tuesday High-Low Raid** dalam ekosistem ICT.
-> *(Ketik definisi dasar di sini...)*
+> **Tuesday High-Low Raid** adalah setup manipulasi di mana hari Selasa menyapu (raid) titik Tertinggi (High) atau Terendah (Low) hari Senin. Tujuannya untuk menjebak *retail traders* sebelum algoritma berbalik dan melaju ke arah tren mingguan yang sebenarnya (True Weekly Direction).
 
-## 🧠 Konsep Utama
-- **Apa itu?** *(Jelaskan fungsinya)*
-- **Mengapa penting?** *(Alasan institusi menggunakan algoritma ini)*
-- **Kapan terjadinya?** *(Sesi atau waktu spesifik)*
+### 🧐 Apa itu Tuesday High-Low Raid?
+Dalam profil mingguan klasik ICT (Classic Tuesday Profile), hari Selasa sering kali membentuk *High of the Week* (HOTW) pada tren turun, atau *Low of the Week* (LOTW) pada tren naik. Manipulasi ini terjadi dengan menjadikan level High/Low hari Senin sebagai jebakan likuiditas (*Inducement*).
 
-## 📊 Anatomi & Karakteristik
-- Karakteristik 1: ...
-- Karakteristik 2: ...
+### ❓ Mengapa ini terjadi?
+*Retail traders* sering menggunakan *breakout* dari *range* hari Senin sebagai sinyal trading mereka. *Smart Money* menggunakan *buy stops* (di atas Monday High) atau *sell stops* (di bawah Monday Low) untuk mengisi pesanan besar mereka pada harga *Premium* (untuk jual) atau *Discount* (untuk beli) sebelum tren utama dimulai.
 
-## 🔎 Langkah Identifikasi di Chart
-1. Langkah pertama...
-2. Langkah kedua...
-3. Konfirmasi (BOS/MSS/Displacement)...
+### ⏰ Kapan menggunakannya?
+- **Hari:** Selasa.
+- **Waktu:** London Session (02:00-05:00 EST) atau New York AM Session (07:00-10:00 EST).
 
-## 📉 Setup & Eksekusi
-- **Kriteria Entry:** ...
-- **Kondisi Invalidasi (Stop Loss):** *(Kapan skenario ini dianggap gagal/salah analisa?)*
-- **Target Likuiditas (DOL):** *(Ke mana harga ditarik selanjutnya?)*
+### 🔍 Bagaimana Identifikasinya?
+1. **Bias Mingguan (Daily Bias):** Tentukan dulu arah yang benar! Jika bias harian/mingguan kita *Bullish*, kita ingin Selasa menyapu *Monday Low*. Jika bias *Bearish*, kita ingin Selasa menyapu *Monday High*.
+2. **The Sweep:** Tunggu harga menembus level High/Low Senin. Idealnya penembusan ini bertepatan dengan HTF PD Array (misal: H4 OB atau Daily FVG).
+3. **The Trap:** Setelah menembus, harga tidak boleh terus melaju. Harus terjadi penolakan agresif (displacement) kembali ke dalam *range* hari Senin.
 
 ---
-> [!tip] Referensi & Jurnal
-> *Tautkan contoh tangkapan layar (screenshot) backtest Anda di sini menggunakan format `![[nama_file.png]]`.*
+
+### 📋 Kriteria Eksekusi
+
+- **Entry:** Tunggu konfirmasi M15 atau M5 MSS setelah sapuan (sweep) pada Monday High/Low. Masuk saat harga *retrace* ke FVG/OB.
+- **Invalidasi (SL):** Di atas *swing high* atau di bawah *swing low* absolut yang dibentuk saat sapuan di hari Selasa.
+- **Target (DOL):** Sisi sebaliknya dari *range* hari Senin. (Contoh: jika kita *long* setelah sapu *Monday Low*, target pertama adalah *Monday High*). Target akhir adalah *Weekly Draw on Liquidity*.
+
+> [!tip] Pesan Mentor
+> Kunci dari setup ini adalah *Displacement*. Menembus *Monday High/Low* saja tidak cukup. Kita butuh melihat algoritma berbalik arah dengan kecepatan dan energi. Jika harga tembus pelan-pelan dan bertahan di atas/di bawah level Senin, berarti itu bukan *Raid*, tapi awal dari kelanjutan tren!

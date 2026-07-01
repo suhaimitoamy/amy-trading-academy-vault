@@ -25,7 +25,7 @@ Oleh karena itu, ketika harga berhasil mencapai [[External Liquidity]], dua hal 
 
 ## Siklus Harga ([[Price Delivery]] Cycle)
 
-Ini adalah rahasia terbesar dalam membaca algoritma harga (IPDA). Algoritma pengiriman harga bekerja dalam sebuah siklus yang berulang tanpa henti:
+Ini adalah rahasia terbesar dalam membaca algoritma harga ([[IPDA]]). Algoritma pengiriman harga bekerja dalam sebuah siklus yang berulang tanpa henti:
 
 **Dari Eksternal menuju Internal, lalu dari Internal kembali ke Eksternal.**
 

@@ -1,35 +1,23 @@
----
-tags:
-  - advanced-concept
-  - draft
-aliases: ["[[Draw on Liquidity]] Hierarchy"]
----
-
-# [[Draw on Liquidity]] Hierarchy
-
+# Draw on Liquidity (DOL) Hierarchy
 > [!info] Ikhtisar
-> Penjelasan singkat tentang apa itu **[[Draw on Liquidity]] Hierarchy** dalam ekosistem ICT.
-> *(Ketik definisi dasar di sini...)*
+> **Draw on Liquidity** adalah magnet utama kemana harga akan bergerak. Algoritma IPDA tidak bergerak acak; harga dikirim untuk mengeliminasi likuiditas tertentu. Memahami *Hierarchy* (tingkat kepentingan) likuiditas adalah kunci membaca arah (bias) mingguan atau harian.
 
-## 🧠 Konsep Utama
-- **Apa itu?** *(Jelaskan fungsinya)*
-- **Mengapa penting?** *(Alasan institusi menggunakan algoritma ini)*
-- **Kapan terjadinya?** *(Sesi atau waktu spesifik)*
+## Apa itu DOL Hierarchy?
+Tidak semua likuiditas bernilai sama. Likuiditas di grafik Bulanan (*Monthly*) memiliki daya tarik gravitasi yang jauh lebih besar daripada likuiditas di grafik 15-Menit.
+Hierarki Likuiditas beroperasi secara "Top-Down" (Dari atas ke bawah).
 
-## 📊 Anatomi & Karakteristik
-- Karakteristik 1: ...
-- Karakteristik 2: ...
+## Susunan Hierarki DOL
+1. **Makro (Monthly/Weekly)**: *Old Highs/Lows*, *Previous Month/Week High/Low*. Menentukan arah utama bulan atau minggu ini.
+2. **Menengah (Daily/4H)**: *Previous Daily High/Low* (PDH/PDL), *Session Highs/Lows*. Menentukan profil harian.
+3. **Mikro (1H/15M/5M)**: *Intraday swing highs/lows*, *Trendline liquidity*. Target scalping.
 
-## 🔎 Langkah Identifikasi di Chart
-1. Langkah pertama...
-2. Langkah kedua...
-3. Konfirmasi (BOS/MSS/Displacement)...
+## Mengapa Ini Penting?
+Jika HTF DOL menunjuk ke atas (ke arah BSL mingguan), maka semua "break of structure" ke bawah di timeframe kecil hanyalah jebakan (*manipulasi*) untuk mendapatkan *sell stops* (SSL) agar institusi bisa membeli lebih banyak sebelum meroket ke target DOL utama.
 
-## 📉 Setup & Eksekusi
-- **Kriteria Entry:** ...
-- **Kondisi Invalidasi (Stop Loss):** *(Kapan skenario ini dianggap gagal/salah analisa?)*
-- **Target Likuiditas (DOL):** *(Ke mana harga ditarik selanjutnya?)*
+## Kriteria Trading
+- **Entry**: Cari pelemahan atau manipulasi berlawanan arah dari DOL HTF (Contoh: Harga menukik ke bawah saat London Session, sementara DOL harian adalah di Atas).
+- **Invalidasi (SL)**: Pergeseran struktur dramatis di Timeframe menengah yang membatalkan narasi DOL.
+- **Target (DOL)**: Harus sejajar dengan Hierarki. Eksekusi di 5M, target akhir mengikuti 1H atau 4H *Draw on Liquidity*.
 
----
-> [!tip] Referensi & Jurnal
-> *Tautkan contoh tangkapan layar (screenshot) backtest Anda di sini menggunakan format `![[nama_file.png]]`.*
+> [!tip] Pesan Mentor
+> Ingat aturan emas: "Dari Eksternal ke Internal, Dari Internal ke Eksternal." Jika harga baru saja menyapu *External Liquidity* (Old High/Low), maka DOL bergeser ke *Internal Liquidity* (FVG terdekat), dan sebaliknya.

@@ -1,35 +1,28 @@
----
-tags:
-  - advanced-concept
-  - draft
-aliases: ["Liquidity Raid vs Liquidity Purge"]
----
-
 # Liquidity Raid vs Liquidity Purge
-
 > [!info] Ikhtisar
-> Penjelasan singkat tentang apa itu **Liquidity Raid vs Liquidity Purge** dalam ekosistem ICT.
-> *(Ketik definisi dasar di sini...)*
+> Keduanya melibatkan harga menembus level tertentu untuk mengeliminasi *Stop Loss* ritel. Namun, intensitas, durasi, dan dampaknya terhadap *Market Structure* berbeda. Ini adalah perbedaan antara "tersentuh sedikit" dengan "dihapus bersih".
 
-## 🧠 Konsep Utama
-- **Apa itu?** *(Jelaskan fungsinya)*
-- **Mengapa penting?** *(Alasan institusi menggunakan algoritma ini)*
-- **Kapan terjadinya?** *(Sesi atau waktu spesifik)*
+## Apa Bedanya?
+**1. Liquidity Raid (Atau Stop Raid)**
+- **Definisi**: Penembusan singkat di bawah/atas swing lama, sering kali hanya dengan **wick** (bayangan candle), lalu berbalik dengan cepat.
+- **Tujuan**: Untuk memanipulasi posisi ritel yang ketat (Stop-Hunt) sambil mengakumulasi posisi bagi *Smart Money*.
+- **Karakteristik**: Reaksi seketika (Rejection). Ini adalah setup pembalikan yang sempurna (*Turtle Soup*).
 
-## 📊 Anatomi & Karakteristik
-- Karakteristik 1: ...
-- Karakteristik 2: ...
+**2. Liquidity Purge (Sweep yang lebih agresif)**
+- **Definisi**: Pergerakan besar melewati kolam likuiditas utama (HTF *pools*) dimana harga sering kali menghabiskan sedikit waktu konsolidasi atau menembus dengan beberapa *body candle* sebelum akhirnya struktur bergeser perlahan.
+- **Tujuan**: Mengosongkan zona likuiditas besar (Misal, *Monthly/Weekly Stops*) untuk mengubah narasi tren besar.
+- **Karakteristik**: Membutuhkan konfirmasi tambahan (seperti MSS di LTF) karena ini bukan sekadar pantulan instan.
 
-## 🔎 Langkah Identifikasi di Chart
-1. Langkah pertama...
-2. Langkah kedua...
-3. Konfirmasi (BOS/MSS/Displacement)...
+## Kapan & Bagaimana Mengidentifikasinya?
+- **Raid**: Lihat ujung sesi atau pembukaan hari. Jika harga memecah *Asian Low* dengan satu *wick* dan langsung memantul kencang, itu adalah *Raid*.
+- **Purge**: Terjadi ketika tren kuat jangka panjang akhirnya mencapai area klimaksnya (misal, titik terendah tahun lalu).
 
-## 📉 Setup & Eksekusi
-- **Kriteria Entry:** ...
-- **Kondisi Invalidasi (Stop Loss):** *(Kapan skenario ini dianggap gagal/salah analisa?)*
-- **Target Likuiditas (DOL):** *(Ke mana harga ditarik selanjutnya?)*
+## Kriteria Trading
+- **Entry**:
+  - Untuk *Raid*: Entry agresif bisa dilakukan segera setelah candle *close* menyisakan *wick* (sebagai penolakan valid).
+  - Untuk *Purge*: Wajib menunggu *Market Structure Shift* dengan FVG terbentuk berlawanan arah.
+- **Invalidasi (SL)**: Batas ekstrim pergerakan Raid/Purge ditambah sedikit *buffer* ruang napas.
+- **Target (DOL)**: Kolam likuiditas terdekat di seberang rentang harian atau mingguan.
 
----
-> [!tip] Referensi & Jurnal
-> *Tautkan contoh tangkapan layar (screenshot) backtest Anda di sini menggunakan format `![[nama_file.png]]`.*
+> [!tip] Pesan Mentor
+> Terkadang apa yang kamu kira sebagai *Break of Structure* (BOS) hanyalah *Liquidity Raid*. Perhatikan *Body vs Wick*. Jika hanya *wick*, kemungkinan besar institusi hanya "mencuri" likuiditas.

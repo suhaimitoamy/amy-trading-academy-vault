@@ -1,35 +1,22 @@
----
-tags:
-  - advanced-concept
-  - draft
-aliases: ["Order Flow Narrative"]
----
-
 # Order Flow Narrative
-
 > [!info] Ikhtisar
-> Penjelasan singkat tentang apa itu **Order Flow Narrative** dalam ekosistem ICT.
-> *(Ketik definisi dasar di sini...)*
+> **Order Flow Narrative** adalah "cerita" di balik pergerakan harga. Ini menggabungkan Waktu (Time), Harga (Price), dan Struktur untuk memberikan konteks pada ke mana pasar sedang menuju.
 
-## 🧠 Konsep Utama
-- **Apa itu?** *(Jelaskan fungsinya)*
-- **Mengapa penting?** *(Alasan institusi menggunakan algoritma ini)*
-- **Kapan terjadinya?** *(Sesi atau waktu spesifik)*
+## Apa itu Narrative?
+Bukan sekadar melihat tren naik atau turun. Narasi adalah pemahaman tentang **mengapa** harga bergerak dari poin A ke poin B. Apakah untuk mengambil likuiditas eksternal? Ataukah untuk menyeimbangkan ulang (*rebalance*) ketidakseimbangan internal (FVG)?
 
-## 📊 Anatomi & Karakteristik
-- Karakteristik 1: ...
-- Karakteristik 2: ...
+## Mengapa Narasi Itu Penting?
+Tanpa narasi, setiap FVG tampak seperti peluang *entry*, setiap OB terlihat menarik. Dengan narasi, kamu bisa membuang setup dengan probabilitas rendah dan hanya berfokus pada titik-titik yang memiliki alasan spesifik bagi *Smart Money* untuk memanipulasi harga.
 
-## 🔎 Langkah Identifikasi di Chart
-1. Langkah pertama...
-2. Langkah kedua...
-3. Konfirmasi (BOS/MSS/Displacement)...
+## Tiga Pilar Narasi ICT
+1. **Dimana kita sekarang?** (Misal: Kita baru saja mengambil BSL di Daily).
+2. **Kemana kita akan pergi?** (Misal: Karena BSL diambil, target selanjutnya adalah FVG diskon atau SSL di bawah).
+3. **Bagaimana kita ke sana?** (Misal: Melalui formasi Market Maker Sell Model di H1/M15).
 
-## 📉 Setup & Eksekusi
-- **Kriteria Entry:** ...
-- **Kondisi Invalidasi (Stop Loss):** *(Kapan skenario ini dianggap gagal/salah analisa?)*
-- **Target Likuiditas (DOL):** *(Ke mana harga ditarik selanjutnya?)*
+## Kriteria Trading
+- **Entry**: Hanya cari setup setelah narasi Harian/Mingguan jelas (contoh: sudah terjadi penyapuan likuiditas HTF, dan kita masuk di LTF).
+- **Invalidasi (SL)**: Narasi batal jika harga gagal bergerak ke target setelah memicu *setup*, atau ketika harga *close* melebihi batas struktural yang mengunci narasi tersebut.
+- **Target (DOL)**: Sesuai dengan obyektif narasi utama (Internal ke Eksternal, atau Eksternal ke Internal).
 
----
-> [!tip] Referensi & Jurnal
-> *Tautkan contoh tangkapan layar (screenshot) backtest Anda di sini menggunakan format `![[nama_file.png]]`.*
+> [!tip] Pesan Mentor
+> Selalu tanyakan pada dirimu saat buka *chart*: "Apa cerita hari ini?" Jika kamu tidak bisa menceritakan alasan logis pergerakan harga hari ini dalam 2 kalimat berdasarkan Liquidity dan Inefficiency, maka jangan *trading*.

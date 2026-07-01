@@ -16,7 +16,7 @@ Bentuk paling umum dan paling kuat dari [[Internal Liquidity]] adalah **[[Fair V
 
 ## Peran [[Internal Liquidity]] dalam Algoritma
 
-Algoritma harga (IPDA) diprogram untuk menjadi seefisien mungkin. Namun, saat institusi memasukkan pesanan besar (yang menyebabkan [[Liquidity Run]]), pergerakan harga menjadi terlalu cepat dan tidak seimbang, sehingga meninggalkan "lubang" (FVG) di chart. Lubang inilah yang disebut [[Internal Liquidity]].
+Algoritma harga ([[IPDA]]) diprogram untuk menjadi seefisien mungkin. Namun, saat institusi memasukkan pesanan besar (yang menyebabkan [[Liquidity Run]]), pergerakan harga menjadi terlalu cepat dan tidak seimbang, sehingga meninggalkan "lubang" (FVG) di chart. Lubang inilah yang disebut [[Internal Liquidity]].
 
 Peran utama [[Internal Liquidity]] adalah sebagai **Area Mitigasi (Rebalancing)**. Algoritma akan menarik harga kembali (pullback) ke dalam "lubang" tersebut untuk menyeimbangkan kembali pesanan yang terlewat. Setelah seimbang (mitigated), barulah harga memiliki fondasi yang kuat untuk melesat lagi menembus [[External Liquidity]].
 

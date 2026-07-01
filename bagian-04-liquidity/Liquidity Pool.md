@@ -18,7 +18,7 @@ Bayangkan sebuah padang pasir yang luas. Di padang pasir tersebut, hewan-hewan t
 
 **[[Liquidity Pool]]** (kolam likuiditas) adalah area spesifik pada chart di mana ribuan, bahkan jutaan order yang tertunda (pending orders seperti Stop Loss, Buy Stop, dan Sell Stop) saling menumpuk dan terkonsentrasi di satu titik harga.
 
-Harga di market jarang sekali bergerak ke area kosong tanpa alasan. Algoritma (IPDA) selalu menarik harga (magnet) menuju ke mana [[Liquidity Pool]] terbesar saat ini berada.
+Harga di market jarang sekali bergerak ke area kosong tanpa alasan. Algoritma ([[IPDA]]) selalu menarik harga (magnet) menuju ke mana [[Liquidity Pool]] terbesar saat ini berada.
 
 ## Mengapa [[Liquidity Pool]] Terbentuk?
 

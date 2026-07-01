@@ -31,7 +31,7 @@ Mari kita pakai logika pedagang besar. Jika kamu punya modal miliaran dolar dan 
 
 Di mana kamu bisa menemukan jutaan orang yang bersedia menjual barangnya di harga murah secara bersamaan? Jawabannya: di area **[[Sell Side Liquidity]]**.
 
-Maka, apa yang dilakukan oleh algoritma pasar (IPDA)? Algoritma akan menekan harga turun hingga menembus level [[Support]] atau Old Low. Tujuannya sangat jelas:
+Maka, apa yang dilakukan oleh algoritma pasar ([[IPDA]])? Algoritma akan menekan harga turun hingga menembus level [[Support]] atau Old Low. Tujuannya sangat jelas:
 
 * Menyapu bersih Stop Loss para pembeli, membuat mereka terpaksa menjual posisi mereka dalam keadaan rugi (cut loss).
 * Memasukkan trader breakout ke pasar dalam posisi Sell di harga paling bawah (pucuk bawah).

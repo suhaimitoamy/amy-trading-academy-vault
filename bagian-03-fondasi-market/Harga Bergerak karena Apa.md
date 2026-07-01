@@ -49,7 +49,7 @@ Supaya Institusi bisa mengeksekusi pesanan raksasa mereka tanpa merusak harga pa
 
 ### Algoritma Pencarian Harga
 
-Market modern tidak bergerak secara acak. Harga bergerak melalui algoritma (sering disebut IPDA - Interbank [[Price Delivery]] Algorithm) yang tugasnya sangat jelas: **Mencari likuiditas untuk memenuhi pesanan Institusi.**
+Market modern tidak bergerak secara acak. Harga bergerak melalui algoritma (sering disebut [[IPDA]] - Interbank [[Price Delivery]] Algorithm) yang tugasnya sangat jelas: **Mencari likuiditas untuk memenuhi pesanan Institusi.**
 
 Di mana likuiditas ini berada? Biasanya ngumpul di atas titik tertinggi (High) atau di bawah titik terendah (Low) yang terlihat jelas di chart. Di situlah para trader retail meletakkan Stop Loss mereka. Uang-uang retail dari Stop Loss inilah yang akan "dimakan" dan dijadikan bahan bakar (bensin) oleh Institusi untuk menggerakkan harga ke arah yang mereka mau.
 

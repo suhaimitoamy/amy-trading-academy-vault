@@ -20,7 +20,7 @@ Tentu tidak. Risiko di akhir pekan (seperti perang yang tiba-tiba meletus, krisi
 
 ### Karakteristik Jumat (Friday Retracement)
 
-Secara umum, algoritma (IPDA) diprogram untuk menarik harga kembali ke dalam rentang mingguan sekitar **20% hingga 30%** dari total pergerakan minggu tersebut.
+Secara umum, algoritma ([[IPDA]]) diprogram untuk menarik harga kembali ke dalam rentang mingguan sekitar **20% hingga 30%** dari total pergerakan minggu tersebut.
 
 * Jika dari Selasa hingga Kamis harga naik 100 pips, jangan heran jika di sesi New York hari Jumat harga tiba-tiba turun 20-30 pips.
 * Banyak trader retail yang tidak paham mengira ini adalah awal dari tren turun yang baru, lalu mereka melakukan Sell. Kenyataannya, itu hanyalah pergerakan sementara akibat *Profit Taking*.

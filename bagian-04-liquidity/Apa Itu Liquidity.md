@@ -36,11 +36,11 @@ Karena hampir semua trader ritel di seluruh dunia membaca buku yang sama dan dia
 
 **Ingat ini:** Stop Loss dari trader yang Sell adalah order Buy. Stop Loss dari trader yang Buy adalah order Sell. Institusi memburu Stop Loss ritel bukan karena mereka "jahat", tapi karena mereka butuh order kamu untuk mengeksekusi posisi mereka.
 
-## Algoritma Harga (IPDA)
+## Algoritma Harga ([[IPDA]])
 
 ![Gambar materi](images/materi/bagian-04-liquidity/01-apa-itu-liquidity-1782179492153-4.jpg)
 
-Dalam konsep ICT, diyakini bahwa pergerakan harga di pasar tidaklah acak (random). Harga digerakkan oleh algoritma yang disebut Interbank [[Price Delivery]] Algorithm (IPDA). Tugas dari algoritma ini hanya dua:
+Dalam konsep ICT, diyakini bahwa pergerakan harga di pasar tidaklah acak (random). Harga digerakkan oleh algoritma yang disebut Interbank [[Price Delivery]] Algorithm ([[IPDA]]). Tugas dari algoritma ini hanya dua:
 
 1. Mencari Liquidity (memancing harga ke area Old Highs/Lows untuk menyapu Stop Loss).
 2. Menuju Inefficiency (menutup area [[Fair Value Gap]] atau imbalance di chart).
