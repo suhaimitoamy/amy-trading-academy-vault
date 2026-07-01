@@ -213,7 +213,7 @@ Selamat datang di beranda utama otak kedua Anda! Gunakan halaman ini sebagai pet
 - [[Trendline Liquidity dan Retail Patterns (Membongkar Jebakan Pola Ritel)|Trendline Liquidity Dan Retail Patterns (Membongkar Jebakan Pola Ritel)]]
 - [[Weak High dan Weak Low|Weak High Dan Weak Low]]
 
-### Order Block Masterclass
+### [[Order Block]] Masterclass
 - [[Apa itu Liquidity Grab (Reaksi Awal Setelah Sapuan)|Apa Itu Liquidity Grab (Reaksi Awal Setelah Sapuan)]]
 - [[Apa itu Liquidity Run (Momen Harga Mulai Berlari)|Apa Itu Liquidity Run (Momen Harga Mulai Berlari)]]
 - [[Apa itu Liquidity Sweep (Seni Membaca Liquidity Sweep)|Apa Itu Liquidity Sweep (Seni Membaca Liquidity Sweep)]]
@@ -260,7 +260,7 @@ Selamat datang di beranda utama otak kedua Anda! Gunakan halaman ini sebagai pet
 - [[Sweep vs Run|Sweep Vs Run]]
 - [[Volume Imbalance dan Gap Analysis|Volume Imbalance Dan Gap Analysis]]
 
-### Idm Inducement Masterclass
+### Idm [[Inducement]] Masterclass
 - [[Breaker + FVG Combination|Breaker + Fvg Combination]]
 - [[CE Consequent Encroachment|Ce Consequent Encroachment]]
 - [[Checklist Decision Model|Checklist Decision Model]]

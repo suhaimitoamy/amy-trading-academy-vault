@@ -10,18 +10,73 @@
           {
             "id": "32b4d64372202930",
             "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "graph",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-git-fork",
+              "title": "Tampilan grafik"
+            }
+          },
+          {
+            "id": "586b66bd88b1b61e",
+            "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "index.html.md",
+                "file": "bagian-17-fvg-masterclass/Draw on Liquidity.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index.html"
+              "title": "Draw on Liquidity"
+            }
+          },
+          {
+            "id": "ad7548e06905fc39",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "bagian-20-idm-inducement-masterclass/Kapan OB Lebih Kuat.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Kapan OB Lebih Kuat"
+            }
+          },
+          {
+            "id": "aa2159adca2e20f5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "bagian-04-liquidity/Sell Side Liquidity.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sell Side Liquidity"
+            }
+          },
+          {
+            "id": "96089295f0d89908",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "bagian-04-liquidity/Internal Liquidity.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Internal Liquidity"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -168,8 +223,20 @@
       "bases:Buat basis baru": false
     }
   },
-  "active": "32b4d64372202930",
+  "active": "96089295f0d89908",
   "lastOpenFiles": [
+    "bagian-04-liquidity/External Liquidity.md",
+    "bagian-04-liquidity/Equal High dan Equal Low.md",
+    "bagian-04-liquidity/Buy Side Liquidity.md",
+    "bagian-04-liquidity/Apa Itu Liquidity.md",
+    "bagian-01-pemula-nol/Apa Itu Trading.md",
+    "bagian-05-smart-money-concept/Fair Value Gap.md",
+    "bagian-03-fondasi-market/Accumulation, Manipulation, Distribution (AMD).md",
+    "bagian-08-session-dan-waktu/Judas Swing.md",
+    "bagian-11-advanced-ict/Breaker + FVG Combination.md",
+    "bagian-04-liquidity/Sell Side Liquidity.md",
+    "bagian-20-idm-inducement-masterclass/Kapan OB Lebih Kuat.md",
+    "bagian-17-fvg-masterclass/Draw on Liquidity.md",
     "index.html.md",
     "🗺️ Dashboard Utama.md",
     "Jurnal Harian/Catatan Pribadi/2026-06-10 - Sjdndjzn.md",
@@ -183,24 +250,12 @@
     "README_UPDATE_16_30.md",
     "08-checklist-sebelum-entry-filter-terakhir-sebelum-eksekusi.html.md",
     "bagian-03-fondasi-market/Power of Three (PO3).md",
-    "bagian-04-liquidity/External Liquidity.md",
     "Amy FX Academy.md",
     "bagian-05-smart-money-concept/Premium dan Discount.md",
     "bagian-05-smart-money-concept/Order Block.md",
     "bagian-31-ict-advanced-concepts/Breaker Blocks dan Mitigation Blocks.md",
-    "bagian-12-risk-management/Cara Hitung Lot.md",
-    "bagian-31-ict-advanced-concepts/SMT Divergence (Smart Money Tool).md",
     "assets/images/breaker_block.svg",
     "assets/images/smt_divergence.svg",
-    "bagian-11-advanced-ict/SMT Divergence.md",
-    "bagian-01-pemula-nol/Stop Loss dan Take Profit.md",
-    "bagian-27-no-trade-advanced/Apa Fungsi Intermarket.md",
-    "bagian-11-advanced-ict/Breaker + FVG Combination.md",
-    "bagian-31-ict-advanced-concepts/IPDA Data Ranges dan Daily Profiles.md",
-    "bagian-31-ict-advanced-concepts/Macro Times dan Algorithmic Time.md",
-    "bagian-31-ict-advanced-concepts/Balanced Price Range (BPR).md",
-    "bagian-31-ict-advanced-concepts/Optimal Trade Entry (OTE).md",
-    "bagian-31-ict-advanced-concepts/Killzones dan True Day Open.md",
     "bagian-31-ict-advanced-concepts"
   ]
 }

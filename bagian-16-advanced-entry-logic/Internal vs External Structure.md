@@ -10,7 +10,7 @@ Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati
 
 ## Cara Membacanya di Chart
 
-1. **Mulai dari context.** Jangan langsung turun ke M1. Lihat dulu HTF, arah draw on liquidity, posisi harga terhadap premium/discount, dan apakah market sedang trending atau ranging.
+1. **Mulai dari context.** Jangan langsung turun ke M1. Lihat dulu HTF, arah [[Draw on Liquidity|draw on liquidity]], posisi harga terhadap premium/discount, dan apakah market sedang trending atau ranging.
 2. **Tandai area penting.** Fokus pada liquidity yang jelas, POI yang fresh, dan level yang punya alasan. Jangan menandai semua swing kecil karena chart akan terlalu ramai.
 3. **Tunggu bukti delivery.** Setup advanced tidak cukup hanya karena harga menyentuh area. Perlu ada reaksi: sweep, displacement, MSS, CISD, IFVG, atau bentuk rejection yang masuk akal.
 4. **Pastikan invalidation jelas.** Sebelum entry, kamu harus tahu di mana ide trade dianggap salah. Kalau stop loss tidak jelas, setup itu belum siap dipakai.
@@ -19,10 +19,10 @@ Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati
 ## Valid Jika
 
 * Ada context HTF yang mendukung, bukan hanya pola kecil di LTF.
-* Harga berada di area yang logis: dekat liquidity, POI, premium/discount, atau draw on liquidity yang jelas.
+* Harga berada di area yang logis: dekat liquidity, POI, premium/discount, atau [[Draw on Liquidity|draw on liquidity]] yang jelas.
 * Ada displacement yang bersih setelah area penting disentuh.
 * Entry masih dekat dengan area terbaik, bukan mengejar candle yang sudah jauh.
-* Stop loss dan take profit bisa ditentukan sebelum posisi dibuka.
+* [[Stop Loss dan Take Profit|Stop loss dan take profit]] bisa ditentukan sebelum posisi dibuka.
 
 ## Invalid Jika
 
@@ -36,21 +36,21 @@ Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati
 
 ## Contoh Cara Berpikir
 
-Misalnya harga sedang menuju external liquidity di atas, lalu masuk ke area premium. Setelah BSL diambil, muncul displacement turun yang memecah structure kecil. Di situ kamu baru mulai mencari POI untuk sell, misalnya FVG, OB, atau IFVG yang masih dekat dengan sumber displacement. Kalau tidak ada POI bersih, kamu tidak perlu memaksa entry.
+Misalnya harga sedang menuju [[External Liquidity|external liquidity]] di atas, lalu masuk ke area premium. Setelah BSL diambil, muncul displacement turun yang memecah structure kecil. Di situ kamu baru mulai mencari POI untuk sell, misalnya FVG, OB, atau IFVG yang masih dekat dengan sumber displacement. Kalau tidak ada POI bersih, kamu tidak perlu memaksa entry.
 
 Sebaliknya, kalau harga hanya bergerak naik turun di tengah range, tidak mengambil liquidity penting, dan displacement tidak jelas, maka meskipun ada FVG kecil di M1, setup itu sebaiknya dilewati.
 
 ## Checklist Singkat
 
 * Apakah context HTF jelas?
-* Apakah draw on liquidity sudah ditentukan?
+* Apakah [[Draw on Liquidity|draw on liquidity]] sudah ditentukan?
 * Apakah POI atau area reaksi masih fresh?
 * Apakah ada sweep/displacement/MSS/CISD yang mendukung?
 * Apakah entry tidak terlalu jauh dari area?
-* Apakah stop loss dan take profit objektif?
+* Apakah [[Stop Loss dan Take Profit|stop loss dan take profit]] objektif?
 * Apakah ada alasan kuat untuk tidak trade?
 
-Materi ini disusun ulang dari Materi Trading Amy untuk bagian advanced 16–30, dengan gaya bahasa Amy FX Academy dan istilah teknis trading tetap dipertahankan.
+Materi ini disusun ulang dari Materi Trading Amy untuk bagian advanced 16–30, dengan gaya bahasa [[Amy FX Academy]] dan istilah teknis trading tetap dipertahankan.
 
 [← CHoCH vs MSS dalam Konteks](03-choch-vs-mss-dalam-konteks.html)
 [Daftar Materi](../daftar-materi.html)

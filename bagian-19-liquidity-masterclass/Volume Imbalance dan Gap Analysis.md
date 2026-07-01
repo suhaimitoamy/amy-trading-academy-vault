@@ -2,13 +2,13 @@
 
 Bagian 19 — POI Selection Masterclass
 
-# Volume Imbalance dan Gap Analysis
+# [[Volume Imbalance dan Gap]] Analysis
 
 **Analogi Amy:** "Market tidak hanya meninggalkan jejak melalui struktur dan candle. Ia juga meninggalkan imbalance melalui cara harga bergerak terlalu cepat, terlalu kosong, atau terlalu berat di satu sisi. Di situlah trader mulai melihat kualitas pergerakan, bukan hanya arahnya."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
-Setelah membahas **Order Block**, **Fair Value Gap**, **Breaker**, **Mitigation**, dan berbagai bentuk **POI**, panduan market akan menjadi lebih tajam jika kamu juga memahami bagaimana imbalance itu terlihat dari sisi **volume** dan **gap**.
+Setelah membahas **[[Order Block]]**, **[[Fair Value Gap]]**, **Breaker**, **Mitigation**, dan berbagai bentuk **POI**, panduan market akan menjadi lebih tajam jika kamu juga memahami bagaimana imbalance itu terlihat dari sisi **volume** dan **gap**.
 
 Dalam pendekatan ICT/SMC, fokus utama memang tetap pada:
 
@@ -101,9 +101,9 @@ Dalam konteks folder ini, gap penting karena ia menunjukkan:
 
 Namun, tidak semua gap punya makna yang sama. Karena itu, trader perlu membedakan jenis-jenis gap secara fungsi, bukan hanya secara tampilan.
 
-## 5. Fair Value Gap (FVG) sebagai Bentuk Gap yang Paling Sering Dipakai
+## 5. [[Fair Value Gap]] (FVG) sebagai Bentuk Gap yang Paling Sering Dipakai
 
-Dalam metodologi ICT/SMC, **Fair Value Gap (FVG)** adalah bentuk gap yang paling sering dipakai.
+Dalam metodologi ICT/SMC, **[[Fair Value Gap]] (FVG)** adalah bentuk gap yang paling sering dipakai.
 
 FVG menunjukkan adanya area imbalance dalam formasi tiga candle, saat harga bergerak terlalu cepat sehingga tidak semua transaksi terdistribusi dengan seimbang.
 
@@ -210,9 +210,9 @@ Contohnya:
 
 Ini yang paling umum. Trader menunggu harga kembali ke area FVG untuk entry continuation atau mitigasi.
 
-### B. Gap sebagai konfirmasi Order Block
+### B. Gap sebagai konfirmasi [[Order Block]]
 
-Kalau sebuah **Order Block** diikuti gap yang jelas, itu memberi tanda bahwa block tersebut benar-benar melahirkan movement yang tidak seimbang.
+Kalau sebuah **[[Order Block]]** diikuti gap yang jelas, itu memberi tanda bahwa block tersebut benar-benar melahirkan movement yang tidak seimbang.
 
 ### C. Liquidity Void sebagai target
 
@@ -226,7 +226,7 @@ Jadi gap tidak hanya berfungsi sebagai area entry, tetapi juga sebagai alat baca
 
 ## 12. Hubungan dengan Delivery
 
-Volume imbalance dan gap analysis harus tetap dibaca dalam konteks **Delivery**.
+[[Volume Imbalance dan Gap|Volume imbalance dan gap]] analysis harus tetap dibaca dalam konteks **Delivery**.
 
 Pertanyaan utamanya bukan:
 
@@ -244,7 +244,7 @@ Kalau market sudah dekat target besar dan muncul gap yang tampak memaksa, maka i
 
 Jadi gap dan volume baru bermakna kuat jika dibaca bersama arah delivery.
 
-## 13. Hubungan dengan Premium dan Discount
+## 13. Hubungan dengan [[Premium dan Discount]]
 
 Gap dan volume imbalance menjadi lebih bernilai jika lokasinya sehat.
 
@@ -261,7 +261,7 @@ Artinya, lokasi tetap menjadi filter penting. Gap yang bagus tetapi berada di lo
 
 **Patokan singkat:**
 
-* ****Fair Value Gap (FVG)**** — **Fungsi Umum:** Imbalance yang sering menjadi area mitigasi atau continuation | **Cara Baca:** POI utama dalam pembacaan SMC/ICT
+* ****[[Fair Value Gap]] (FVG)**** — **Fungsi Umum:** Imbalance yang sering menjadi area mitigasi atau continuation | **Cara Baca:** POI utama dalam pembacaan SMC/ICT
 * ****Liquidity Void**** — **Fungsi Umum:** Area kosong besar akibat pergerakan sangat cepat | **Cara Baca:** Target pengisian ulang atau retracement area
 * ****Runaway Gap**** — **Fungsi Umum:** Gap continuation di tengah dorongan kuat | **Cara Baca:** Mendukung arah delivery aktif
 * ****Exhaustion Gap**** — **Fungsi Umum:** Gap di ujung move yang menunjukkan kelelahan | **Cara Baca:** Waspada reversal atau pelemahan
@@ -271,7 +271,7 @@ Tabel ini membantu membedakan bahwa tidak semua gap harus dibaca dengan logika y
 
 ## 15. Kapan Volume dan Gap Menjadi Tambahan yang Kuat?
 
-Volume imbalance dan gap analysis menjadi paling berguna saat:
+[[Volume Imbalance dan Gap|Volume imbalance dan gap]] analysis menjadi paling berguna saat:
 
 * sudah ada struktur yang jelas
 * sudah ada bias HTF
@@ -311,7 +311,7 @@ Runaway gap dan exhaustion gap tidak bisa diperlakukan sama.
 
 Padahal banyak gap kecil tidak punya arti institusional yang kuat.
 
-## 17. Cara Praktis Membaca Volume Imbalance dan Gap
+## 17. Cara Praktis Membaca [[Volume Imbalance dan Gap]]
 
 Saat melihat area yang bergerak cepat atau tampak kosong, tanyakan:
 
@@ -331,7 +331,7 @@ Kalau pertanyaan-pertanyaan ini dijawab dengan baik, volume dan gap akan menjadi
 * **Low Volume Node (LVN)**: area dengan distribusi volume rendah yang sering tampak seperti ruang kosong
 * **Delta Volume**: selisih agresivitas buyer dan seller
 * **Gap**: celah harga atau ruang distribusi yang tidak seimbang
-* **Fair Value Gap (FVG)**: gap tiga candle yang menunjukkan imbalance
+* **[[Fair Value Gap]] (FVG)**: gap tiga candle yang menunjukkan imbalance
 * **Liquidity Void**: area kosong besar akibat pergerakan harga yang sangat cepat
 * **Runaway Gap**: gap continuation di tengah tren yang kuat
 * **Exhaustion Gap**: gap di ujung move yang menunjukkan kelelahan
@@ -347,9 +347,9 @@ Kalau pertanyaan-pertanyaan ini dijawab dengan baik, volume dan gap akan menjadi
 
 ## Penutup
 
-Memahami **Volume Imbalance dan Gap Analysis** akan membuat panduan market kamu lebih dalam dan lebih halus. Kamu tidak lagi hanya melihat candle bergerak, tetapi mulai membaca kualitas dorongan di baliknya: apakah market bergerak dengan tenaga yang sehat, dengan imbalance yang perlu diisi, atau dengan dorongan terakhir sebelum kelelahan. Di sinilah chart mulai terasa lebih hidup, karena kamu tidak hanya membaca bentuk, tetapi juga membaca **energi** di balik pergerakan itu.
+Memahami **[[Volume Imbalance dan Gap]] Analysis** akan membuat panduan market kamu lebih dalam dan lebih halus. Kamu tidak lagi hanya melihat candle bergerak, tetapi mulai membaca kualitas dorongan di baliknya: apakah market bergerak dengan tenaga yang sehat, dengan imbalance yang perlu diisi, atau dengan dorongan terakhir sebelum kelelahan. Di sinilah chart mulai terasa lebih hidup, karena kamu tidak hanya membaca bentuk, tetapi juga membaca **energi** di balik pergerakan itu.
 
-Di bab berikutnya, kita akan membahas **Rejection Block dan Vacuum Block**, yaitu dua bentuk area lanjutan yang membantu kamu melihat reaksi tajam dan ruang kosong market dengan lebih presisi.
+Di bab berikutnya, kita akan membahas **[[Rejection Block dan Vacuum Block]]**, yaitu dua bentuk area lanjutan yang membantu kamu melihat reaksi tajam dan ruang kosong market dengan lebih presisi.
 
 ## Catatan
 
@@ -365,9 +365,9 @@ Untuk masing-masing contoh, catat:
 * bagaimana bentuk pergerakannya
 * apakah volume mendukung
 * apakah gap itu mendukung continuation atau justru memberi peringatan
-* bagaimana kaitannya dengan bias HTF dan draw on liquidity
+* bagaimana kaitannya dengan bias HTF dan [[Draw on Liquidity|draw on liquidity]]
 
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya Amy FX Academy. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
+Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
 [← Kapan POI Tumpang Tindih Menjadi Kekuatan dan Kapan Menjadi Bias](06-kapan-poi-tumpang-tindih-menjadi-kekuatan-dan-kapan-menjadi-bias.html)
 [Daftar Materi](../daftar-materi.html)

@@ -46,7 +46,7 @@ Ketika pasar sedang ranging atau bergerak menyamping, FVG kehilangan hampir selu
 
 ### 3. Konfluensi "OB + FVG" (The Holy Grail)
 
-Ini adalah setup terkuat di mana Anda tidak perlu pusing memilih. Jika Anda memiliki sebuah OB, dan **tepat di perbatasan akhir/pucuk dari OB tersebut dimulainya FVG**, ini adalah zona "A+ Setup". Area overlap antara pangkal FVG dan penutup OB sering disebut sebagai zona *Institutional Order Flow Entry Drill*. Pada setup ini, FVG berfungsi sebagai corong yang menarik harga ke bawah, dan OB berfungsi sebagai lantai beton pelontar. Entry di perbatasan kedua zona ini memberikan rasio menang tertinggi.
+Ini adalah setup terkuat di mana Anda tidak perlu pusing memilih. Jika Anda memiliki sebuah OB, dan **tepat di perbatasan akhir/pucuk dari OB tersebut dimulainya FVG**, ini adalah zona "A+ Setup". Area overlap antara pangkal FVG dan penutup OB sering disebut sebagai zona *[[Institutional Order Flow]] Entry Drill*. Pada setup ini, FVG berfungsi sebagai corong yang menarik harga ke bawah, dan OB berfungsi sebagai lantai beton pelontar. Entry di perbatasan kedua zona ini memberikan rasio menang tertinggi.
 
 ## Analogi OB vs FVG: Fondasi vs Lubang Jalan
 

@@ -3,7 +3,7 @@
 ZIP ini berisi pengganti materi bagian 16–30 dengan format seperti bagian 1–15: setiap bagian punya banyak bab kecil, bukan 3 bab besar.
 
 Yang diubah:
-- index.html
+- [[index.html]]
 - daftar-materi.html
 - folder bagian 16–30
 

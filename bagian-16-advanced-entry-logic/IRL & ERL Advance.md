@@ -8,7 +8,7 @@ Bagian 16 — Advanced Market Structure Reading
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
-Bab 7 sudah membahas fondasi **Internal Liquidity** dan **External Liquidity** secara sederhana: target kecil di dalam range dan target besar di luar range. Namun dalam pembacaan yang lebih advance, konsep ini berkembang menjadi **IRL (Internal Range Liquidity)** dan **ERL (External Range Liquidity)**.
+Bab 7 sudah membahas fondasi **[[Internal Liquidity]]** dan **[[External Liquidity]]** secara sederhana: target kecil di dalam range dan target besar di luar range. Namun dalam pembacaan yang lebih advance, konsep ini berkembang menjadi **IRL (Internal Range Liquidity)** dan **ERL (External Range Liquidity)**.
 
 Perbedaannya bukan sekadar singkatan.  
 Di bab ini, fokus kita bukan lagi hanya pada:
@@ -18,7 +18,7 @@ Di bab ini, fokus kita bukan lagi hanya pada:
 
 Tetapi pada:
 
-* bagaimana harga bergerak **di dalam dealing range**
+* bagaimana harga bergerak **di dalam [[Dealing Range|dealing range]]**
 * kapan harga sedang memburu **ERL**
 * kapan harga sedang kembali ke **IRL** untuk *rebalancing*
 * bagaimana IRL dan ERL membantu membaca **daily bias**
@@ -26,7 +26,7 @@ Tetapi pada:
 
 Di sini, kamu akan menyatukan banyak istilah glosarium utama ke dalam satu cara baca yang lebih matang, seperti:
 
-* **Dealing Range**
+* **[[Dealing Range]]**
 * **Premium**
 * **Discount**
 * **Equilibrium**
@@ -41,11 +41,11 @@ Di sini, kamu akan menyatukan banyak istilah glosarium utama ke dalam satu cara 
 
 Kalau bab 7 adalah pengenalan dasar, maka bab ini adalah cara **menggunakan** IRL dan ERL untuk membaca narasi market dengan lebih presisi.
 
-## 1. Apa Itu Dealing Range?
+## 1. Apa Itu [[Dealing Range]]?
 
-Sebelum membahas IRL dan ERL, kamu harus memahami dulu **Dealing Range**.
+Sebelum membahas IRL dan ERL, kamu harus memahami dulu **[[Dealing Range]]**.
 
-**Dealing Range** adalah rentang harga aktif yang dibatasi oleh dua titik utama:
+**[[Dealing Range]]** adalah rentang harga aktif yang dibatasi oleh dua titik utama:
 
 * **swing high** yang relevan
 * **swing low** yang relevan
@@ -54,11 +54,11 @@ Di dalam rentang inilah market dibaca sebagai satu “medan kerja” aktif.
 
 Kalau disederhanakan:
 
-* Dealing Range adalah panggung
+* [[Dealing Range]] adalah panggung
 * IRL adalah isi panggung
 * ERL adalah batas luar panggung yang menjadi tujuan penting
 
-Tanpa menentukan dealing range, kamu akan sulit membedakan:
+Tanpa menentukan [[Dealing Range|dealing range]], kamu akan sulit membedakan:
 
 * mana liquidity yang masih internal
 * mana liquidity yang sudah eksternal
@@ -67,15 +67,15 @@ Tanpa menentukan dealing range, kamu akan sulit membedakan:
 
 ## 2. Apa Itu IRL (Internal Range Liquidity)?
 
-**Internal Range Liquidity (IRL)** adalah liquidity yang berada **di dalam Dealing Range**.
+**Internal Range Liquidity (IRL)** adalah liquidity yang berada **di dalam [[Dealing Range]]**.
 
 IRL biasanya berbentuk:
 
-* **Fair Value Gap (FVG)** yang belum terisi
+* **[[Fair Value Gap]] (FVG)** yang belum terisi
 * **minor swing high / low**
 * **EQH / EQL kecil**
-* **Order Block** di dalam range
-* **inducement** kecil
+* **[[Order Block]]** di dalam range
+* **[[Inducement|inducement]]** kecil
 * area **rebalancing**
 * level-level tengah yang menjadi target antara
 
@@ -92,7 +92,7 @@ IRL sering menjadi:
 
 ## 3. Apa Itu ERL (External Range Liquidity)?
 
-**External Range Liquidity (ERL)** adalah liquidity yang berada **di luar Dealing Range** atau di tepi ekstrem range aktif.
+**External Range Liquidity (ERL)** adalah liquidity yang berada **di luar [[Dealing Range]]** atau di tepi ekstrem range aktif.
 
 ERL biasanya berbentuk:
 
@@ -111,25 +111,25 @@ ERL sering menjadi:
 
 * target akhir dari delivery
 * tempat sweep besar terjadi
-* tempat market mengambil external liquidity
+* tempat market mengambil [[External Liquidity|external liquidity]]
 * area yang sering memicu reaksi lebih kuat dibanding IRL
 
 ## Patokan Cepat Saat Melihat Area
 
 **Patokan singkat:**
 
-* ****Lokasi**** — **IRL (Internal Range Liquidity):** Di dalam Dealing Range | **ERL (External Range Liquidity):** Di luar atau di ujung Dealing Range
+* ****Lokasi**** — **IRL (Internal Range Liquidity):** Di dalam [[Dealing Range]] | **ERL (External Range Liquidity):** Di luar atau di ujung [[Dealing Range]]
 * ****Fungsi**** — **IRL (Internal Range Liquidity):** Rebalancing, target antara, pengisian bahan bakar | **ERL (External Range Liquidity):** Tujuan utama, sweep besar, objective utama
-* ****Bentuk Umum**** — **IRL (Internal Range Liquidity):** FVG, OB internal, minor swing, inducement | **ERL (External Range Liquidity):** Major high/low, PDH/PDL, old highs/lows
+* ****Bentuk Umum**** — **IRL (Internal Range Liquidity):** FVG, OB internal, minor swing, [[Inducement|inducement]] | **ERL (External Range Liquidity):** Major high/low, PDH/PDL, old highs/lows
 * ****Bobot**** — **IRL (Internal Range Liquidity):** Lebih ringan | **ERL (External Range Liquidity):** Lebih berat
 * ****Aplikasi**** — **IRL (Internal Range Liquidity):** Entry refinement, partial target | **ERL (External Range Liquidity):** Final target, objective utama
 * ****Reaksi**** — **IRL (Internal Range Liquidity):** Bisa hanya sementara | **ERL (External Range Liquidity):** Sering lebih besar dan lebih tegas
 
-Tabel ini memperjelas bahwa IRL dan ERL bukan sekadar nama berbeda untuk internal/external liquidity biasa, tetapi cara baca yang lebih spesifik **di dalam dealing range**.
+Tabel ini memperjelas bahwa IRL dan ERL bukan sekadar nama berbeda untuk internal/[[External Liquidity|external liquidity]] biasa, tetapi cara baca yang lebih spesifik **di dalam [[Dealing Range|dealing range]]**.
 
 ## 5. Hubungan IRL/ERL dengan Premium, Discount, dan Equilibrium
 
-Setelah dealing range ditentukan, market bisa dibagi menjadi tiga zona:
+Setelah [[Dealing Range|dealing range]] ditentukan, market bisa dibagi menjadi tiga zona:
 
 * **Premium**
 * **Equilibrium**
@@ -153,8 +153,8 @@ Secara umum:
 
 ### c. Equilibrium
 
-Titik tengah 50% dari dealing range.  
-Ini adalah batas keseimbangan antara premium dan discount.
+Titik tengah 50% dari [[Dealing Range|dealing range]].  
+Ini adalah batas keseimbangan antara [[Premium dan Discount|premium dan discount]].
 
 ### Hubungannya dengan IRL/ERL
 
@@ -285,7 +285,7 @@ IRL dan ERL sangat erat dengan:
 
 * **Displacement**
 * **Delivery**
-* **Price Delivery**
+* **[[Price Delivery]]**
 * **Momentum Delivery**
 * **Price Rebalancing**
 
@@ -296,7 +296,7 @@ Market sering memperlihatkan:
 * displacement
 * expansion
 * momentum delivery
-* liquidity run yang lebih bersih
+* [[Liquidity Run|liquidity run]] yang lebih bersih
 
 ### Saat kembali ke IRL
 
@@ -363,7 +363,7 @@ Target mulai disusun berdasarkan bobot liquidity.
 
 ### Skenario Bullish
 
-* Dealing range sudah jelas
+* [[Dealing Range|Dealing range]] sudah jelas
 * harga berada di discount
 * IRL bawah sedang disentuh
 * muncul MSS bullish kecil di LTF
@@ -390,9 +390,9 @@ Karena sekarang trader mulai membaca **siklusnya**.
 
 ### 1) Mengulang Bab 7 tanpa naik level
 
-Trader tahu internal/external liquidity, tetapi belum memakainya dalam dealing range.
+Trader tahu internal/[[External Liquidity|external liquidity]], tetapi belum memakainya dalam [[Dealing Range|dealing range]].
 
-### 2) Tidak menentukan Dealing Range
+### 2) Tidak menentukan [[Dealing Range]]
 
 Tanpa range, IRL dan ERL akan kabur.
 
@@ -410,9 +410,9 @@ Padahal IRL dan ERL memberi cara baca target yang jauh lebih objektif.
 
 ## 15. Glosarium Bab 16
 
-* **Dealing Range:** Rentang harga antara swing high dan swing low utama yang sedang dianalisis.
-* **IRL (Internal Range Liquidity):** liquidity di dalam Dealing Range.
-* **ERL (External Range Liquidity):** liquidity di luar atau di ujung Dealing Range.
+* **[[Dealing Range]]:** Rentang harga antara [[Swing High dan Swing Low|swing high dan swing low]] utama yang sedang dianalisis.
+* **IRL (Internal Range Liquidity):** liquidity di dalam [[Dealing Range]].
+* **ERL (External Range Liquidity):** liquidity di luar atau di ujung [[Dealing Range]].
 * **Premium / Discount / Equilibrium:** Area mahal, murah, dan titik tengah di dalam range.
 * **Liquidity Objective:** Target utama liquidity yang sedang diburu market.
 * **Liquidity Objective Shift:** Perubahan target utama liquidity setelah narasi market berubah.
@@ -421,7 +421,7 @@ Padahal IRL dan ERL memberi cara baca target yang jauh lebih objektif.
 
 ## 16. Ringkasan Bab
 
-* IRL dan ERL adalah versi lebih advance dari internal dan external liquidity karena dibaca di dalam **dealing range**.
+* IRL dan ERL adalah versi lebih advance dari [[Internal dan External Liquidity|internal dan external liquidity]] karena dibaca di dalam **[[Dealing Range|dealing range]]**.
 * **IRL** sering menjadi area rebalancing, entry refinement, dan partial target.
 * **ERL** sering menjadi objective utama dan final target.
 * Market sering bergerak dalam siklus: **ERL → IRL → ERL**.
@@ -431,13 +431,13 @@ Padahal IRL dan ERL memberi cara baca target yang jauh lebih objektif.
 
 ## Penutup
 
-Bab ini adalah versi pendalaman dari konsep internal dan external liquidity. Jika Bab 7 mengajarkan kamu membedakan target kecil dan target besar, maka Bab 16 mengajarkan kamu membaca **bagaimana market bernapas di dalam dealing range**. Dari sinilah panduan market naik kelas: bukan lagi hanya tahu ke mana harga mungkin bergerak, tetapi juga memahami **siklus, konteks, dan objektif** di balik pergerakannya.
+Bab ini adalah versi pendalaman dari konsep [[Internal dan External Liquidity|internal dan external liquidity]]. Jika Bab 7 mengajarkan kamu membedakan target kecil dan target besar, maka Bab 16 mengajarkan kamu membaca **bagaimana market bernapas di dalam [[Dealing Range|dealing range]]**. Dari sinilah panduan market naik kelas: bukan lagi hanya tahu ke mana harga mungkin bergerak, tetapi juga memahami **siklus, konteks, dan objektif** di balik pergerakannya.
 
 ## Catatan
 
-*Materi ini cocok diposisikan sebagai bab advance agar tidak mengulang Bab 7. Fokus utamanya bukan definisi ulang, melainkan penggunaan IRL dan ERL untuk membaca dealing range, objective market, daily bias, serta hubungan antara delivery dan rebalancing secara lebih matang.*
+*Materi ini cocok diposisikan sebagai bab advance agar tidak mengulang Bab 7. Fokus utamanya bukan definisi ulang, melainkan penggunaan IRL dan ERL untuk membaca [[Dealing Range|dealing range]], objective market, daily bias, serta hubungan antara delivery dan rebalancing secara lebih matang.*
 
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya Amy FX Academy. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
+Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
 [← False Displacement dan Cara Membedakannya (Menghindari Jebakan Momentum)](06-false-displacement-dan-cara-membedakannya-menghindari-jebakan-momentum.html)
 [Daftar Materi](../daftar-materi.html)

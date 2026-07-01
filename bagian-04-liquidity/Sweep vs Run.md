@@ -4,7 +4,7 @@ Bagian 04 — Liquidity
 
 # Sweep vs Run
 
-Kita telah mempelajari **Liquidity Sweep** (harga berbalik setelah mengambil likuiditas) dan **Liquidity Run** (harga terus melaju menembus likuiditas). Sekarang, mari kita letakkan keduanya berdampingan. Kemampuan untuk membedakan antara Sweep dan Run secara *real-time* adalah salah satu keterampilan paling berharga yang akan menyelamatkanmu dari banyak kerugian yang tidak perlu (Stop Loss beruntun).
+Kita telah mempelajari **[[Liquidity Sweep]]** (harga berbalik setelah mengambil likuiditas) dan **[[Liquidity Run]]** (harga terus melaju menembus likuiditas). Sekarang, mari kita letakkan keduanya berdampingan. Kemampuan untuk membedakan antara Sweep dan Run secara *real-time* adalah salah satu keterampilan paling berharga yang akan menyelamatkanmu dari banyak kerugian yang tidak perlu (Stop Loss beruntun).
 
 Banyak trader gagal menguasai SMC/ICT karena mereka memperlakukan Sweep sebagai Run, atau memperlakukan Run sebagai Sweep. Jika kamu salah mengidentifikasi, kamu otomatis akan berada di sisi market yang salah (melawan tren atau membeli di pucuk).
 
@@ -23,7 +23,7 @@ Cara termudah untuk membedakan keduanya adalah dengan melihat bentuk fisik candl
 
 Mengapa membedakan keduanya sangat krusial? Mari kita lihat skenario kesalahan yang umum terjadi pada pemula:
 
-**Kasus 1: Menganggap Run sebagai Sweep.** Harga melesat naik dengan kuat menembus Previous Day High. Kamu melihatnya sekilas dan langsung berasumsi, "Wah ini pasti Sweep, mau turun nih, saya Sell sekarang ah!" Ternyata, candle ditutup full body di atas batas (Liquidity Run). Apa yang terjadi? Kamu baru saja melakukan *counter-trend* (melawan arus) di tengah momentum yang sangat besar. Posisi Sell kamu akan langsung tersapu bersih (terkena SL) karena harga lanjut naik.
+**Kasus 1: Menganggap Run sebagai Sweep.** Harga melesat naik dengan kuat menembus Previous Day High. Kamu melihatnya sekilas dan langsung berasumsi, "Wah ini pasti Sweep, mau turun nih, saya Sell sekarang ah!" Ternyata, candle ditutup full body di atas batas ([[Liquidity Run]]). Apa yang terjadi? Kamu baru saja melakukan *counter-trend* (melawan arus) di tengah momentum yang sangat besar. Posisi Sell kamu akan langsung tersapu bersih (terkena SL) karena harga lanjut naik.
 
 **Kasus 2: Menganggap Sweep sebagai Run.** Harga menembus Resistance. Kamu mengira itu Breakout / Run. Kamu langsung entry Buy di pucuk. Beberapa detik kemudian harga ditarik turun drastis, candle ditutup meninggalkan ekor panjang ke atas (Sweep). Kamu pun terjebak membeli di harga paling mahal tepat sebelum market berbalik arah turun (reversal).
 
@@ -31,13 +31,13 @@ Mengapa membedakan keduanya sangat krusial? Mari kita lihat skenario kesalahan y
 
 Satu-satunya cara agar kamu tidak terjebak dalam dua skenario kesalahan di atas adalah dengan mematuhi satu aturan emas: **Jangan Pernah Menebak Sebelum Candle Ditutup (Wait for the Candle Close).**
 
-Saat sebuah candle sedang bergerak (live), ia bisa terlihat sangat besar dan meyakinkan seperti sebuah Liquidity Run. Namun, 1 menit sebelum waktu candle tersebut habis, algoritma bisa tiba-tiba menariknya kembali dan mengubahnya menjadi sebuah Sweep dengan ekor yang panjang. Kamu tidak akan tahu kebenaran dari pergerakan tersebut sampai jam pada candle tersebut berhenti berdetak.
+Saat sebuah candle sedang bergerak (live), ia bisa terlihat sangat besar dan meyakinkan seperti sebuah [[Liquidity Run]]. Namun, 1 menit sebelum waktu candle tersebut habis, algoritma bisa tiba-tiba menariknya kembali dan mengubahnya menjadi sebuah Sweep dengan ekor yang panjang. Kamu tidak akan tahu kebenaran dari pergerakan tersebut sampai jam pada candle tersebut berhenti berdetak.
 
 Oleh karena itu, latih kesabaranmu. Jika kamu melihat harga menyentuh level likuiditas, lipat tanganmu dan tunggu sampai candle selesai (close). Keputusanmu baru dibuat setelah melihat bentuk akhir penutupan candle tersebut.
 
 ## Konflik Multi-Timeframe (MTF)
 
-Ini adalah jebakan tingkat menengah. Bagaimana jika di Time Frame M15 (15 Menit) terjadi **Liquidity Run** (close body di luar batas), tetapi di Time Frame H1 (1 Jam) pergerakan itu ternyata hanyalah sebuah **Liquidity Sweep** (meninggalkan wick panjang)?
+Ini adalah jebakan tingkat menengah. Bagaimana jika di Time Frame M15 (15 Menit) terjadi **[[Liquidity Run]]** (close body di luar batas), tetapi di Time Frame H1 (1 Jam) pergerakan itu ternyata hanyalah sebuah **[[Liquidity Sweep]]** (meninggalkan wick panjang)?
 
 Jawabannya sederhana: **Higher Time Frame (HTF) Selalu Menang.**
 

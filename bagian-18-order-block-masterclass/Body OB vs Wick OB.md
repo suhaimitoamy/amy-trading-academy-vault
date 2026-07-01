@@ -58,7 +58,7 @@ Anggaplah [[Order Block]] seperti sebuah pelabuhan besar tempat kapal kargo (Sma
 
 Salah satu pedoman paling dapat diandalkan dari metode ICT terkait Body dan Wick adalah mengukur 50% dari total panjangnya (ekuilibrium).
 
-* Jika Anda menggunakan **seluruh OB (Body + Wick)**: Tarik Fibonacci dari ujung atas ke ujung bawah candle OB. Level 50%-nya (sering disebut sebagai Mean Threshold) adalah batas maksimal harga boleh masuk. Jika sebuah body candle menembus level 50% ini dengan solid, OB tersebut dianggap sudah invalid atau akan gagal.
+* Jika Anda menggunakan **seluruh OB (Body + Wick)**: Tarik Fibonacci dari ujung atas ke ujung bawah candle OB. Level 50%-nya (sering disebut sebagai [[Mean Threshold]]) adalah batas maksimal harga boleh masuk. Jika sebuah body candle menembus level 50% ini dengan solid, OB tersebut dianggap sudah invalid atau akan gagal.
 * Jika Anda fokus pada **Wick panjang (Sumbu)**: Tarik Fibonacci dari awal mulai wick hingga ujung akhir wick. Titik 50% dari sumbu ini disebut *Consequent Encroachment (CE)*. Area CE ini sangat ajaib dan sering menjadi titik pantulan presisi yang luar biasa.
 
 Sebagai kesimpulan, tidak ada jawaban kaku apakah harus selalu pakai Body atau selalu pakai Wick. Konteks strukturlah yang menentukan. Trader pemula melihat candle hanya sebagai kotak merah dan hijau. Namun, setelah materi ini, Anda harus mulai melihat setiap Body sebagai volume kesepakatan, dan setiap Wick sebagai jejak penyapuan likuiditas. Fleksibilitas Anda dalam membaca "anatomi" ini akan secara dramatis meningkatkan keakuratan entry dan memperkecil rasio resiko (Stop Loss) Anda.

@@ -208,9 +208,9 @@ Entry di bagian awal body candle OB.
 
 Ini lebih agresif karena entry lebih cepat, tetapi belum tentu memberi harga terbaik.
 
-### 2. Mean Threshold (50%)
+### 2. [[Mean Threshold]] (50%)
 
-**Mean Threshold** adalah titik tengah dari body [[Order Block]].
+**[[Mean Threshold]]** adalah titik tengah dari body [[Order Block]].
 
 Ini sering dianggap area entry yang paling seimbang karena:
 
@@ -286,7 +286,7 @@ Jika jawaban dari pertanyaan-pertanyaan ini tidak jelas, maka OB tersebut belum 
 * **MSS (Market Structure Shift)**: perubahan struktur setelah sweep dan displacement
 * **Fresh OB**: [[Order Block]] yang belum disentuh kembali oleh harga
 * **Mitigated OB**: [[Order Block]] yang sudah pernah dikunjungi kembali
-* **Mean Threshold**: titik tengah atau 50% dari body [[Order Block]]
+* **[[Mean Threshold]]**: titik tengah atau 50% dari body [[Order Block]]
 * **Delivery**: proses market bergerak menuju target liquidity
 * **[[Draw on Liquidity]]**: target liquidity yang sedang dituju harga
 
@@ -297,7 +297,7 @@ Jika jawaban dari pertanyaan-pertanyaan ini tidak jelas, maka OB tersebut belum 
 * Bullish OB dan Bearish OB harus dibaca berdasarkan fungsi market, bukan sekadar warna candle.
 * Kualitas OB sangat bergantung pada konteks: lokasi, freshness, struktur, dan arah delivery.
 * Entry terbaik di OB umumnya dicari saat retracement, bukan saat mengejar impuls.
-* Mean Threshold membantu mencari entry yang lebih seimbang dan efisien.
+* [[Mean Threshold]] membantu mencari entry yang lebih seimbang dan efisien.
 
 ## Penutup
 

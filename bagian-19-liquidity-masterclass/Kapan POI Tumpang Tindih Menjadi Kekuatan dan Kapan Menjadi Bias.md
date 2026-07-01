@@ -8,7 +8,7 @@ Bagian 19 — POI Selection Masterclass
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
-Dalam pembacaan **Smart Money Concepts (SMC)** atau **Institutional Order Flow**, trader sering menemukan beberapa **Point of Interest (POI)** yang muncul di area yang sama atau sangat berdekatan. Misalnya:
+Dalam pembacaan **Smart Money Concepts (SMC)** atau **[[Institutional Order Flow]]**, trader sering menemukan beberapa **Point of Interest (POI)** yang muncul di area yang sama atau sangat berdekatan. Misalnya:
 
 * **[[Order Block]]**
 * **[[Fair Value Gap]]**

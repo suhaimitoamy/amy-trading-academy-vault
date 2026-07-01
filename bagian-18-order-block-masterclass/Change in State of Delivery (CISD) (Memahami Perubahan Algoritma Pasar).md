@@ -2,7 +2,7 @@
 
 Bagian 18 — Advanced Sweep & Delivery Model
 
-# Change in State of Delivery (CISD) (Memahami Perubahan Algoritma Pasar)
+# [[Change in State of Delivery (CISD)]] (Memahami Perubahan Algoritma Pasar)
 
 **Analogi Amy:** "Pasar tidak hanya berubah arah; ia berubah cara bergeraknya. CISD adalah tanda bahwa market berhenti mencari liquidity di satu sisi dan mulai mengirim harga ke sisi lainnya."
 
@@ -151,7 +151,7 @@ Ini adalah tanda bahwa:
 
 CISD hampir selalu didahului oleh:
 
-* **Liquidity Sweep**
+* **[[Liquidity Sweep]]**
 * pengambilan **BSL / SSL**
 
 Tanpa sweep:
@@ -207,7 +207,7 @@ Untuk menggunakan CISD:
 
 1. tentukan arah delivery saat ini
 2. identifikasi target liquidity
-3. tunggu **Liquidity Sweep**
+3. tunggu **[[Liquidity Sweep]]**
 4. perhatikan reaksi di FVG / OB
 5. lihat apakah ada perubahan perilaku
 6. konfirmasi dengan displacement
@@ -246,7 +246,7 @@ CISD kurang valid jika:
 * **FVG**: imbalance harga
 * **Inversion FVG**: FVG yang berubah fungsi
 * **Displacement**: dorongan harga kuat
-* **Draw on Liquidity**: target liquidity
+* **[[Draw on Liquidity]]**: target liquidity
 
 ## 14. Ringkasan Bab
 
@@ -278,7 +278,7 @@ Dengan latihan, kamu akan mulai melihat bahwa market bergerak dengan pola yang b
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
 
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya Amy FX Academy. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
+Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
 [← False Displacement dan Cara Membedakannya (Menghindari Jebakan Momentum)](08-false-displacement-dan-cara-membedakannya-menghindari-jebakan-momentum.html)
 [Daftar Materi](../daftar-materi.html)

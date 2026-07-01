@@ -8,7 +8,7 @@ Bagian 20 — FVG, OB, CE & IFVG Decision Model
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
-Setelah kamu mulai memahami **Fair Value Gap (FVG)** dan **Order Block (OB)**, pertanyaan berikutnya biasanya menjadi jauh lebih praktis:
+Setelah kamu mulai memahami **[[Fair Value Gap]] (FVG)** dan **[[Order Block]] (OB)**, pertanyaan berikutnya biasanya menjadi jauh lebih praktis:
 
 * seberapa dalam harga akan masuk ke area itu?
 * apakah harus menunggu full fill?
@@ -25,7 +25,7 @@ Masalah yang sering terjadi adalah menambah lapisan presisi pada pembacaan POI. 
 
 ## 1. Apa Itu Consequent Encroachment?
 
-**Consequent Encroachment (CE)** adalah titik tengah atau **50%** dari sebuah area **Fair Value Gap (FVG)** atau area yang relevan di dalam **Order Block**.
+**Consequent Encroachment (CE)** adalah titik tengah atau **50%** dari sebuah area **[[Fair Value Gap]] (FVG)** atau area yang relevan di dalam **[[Order Block]]**.
 
 Secara sederhana, CE adalah:
 

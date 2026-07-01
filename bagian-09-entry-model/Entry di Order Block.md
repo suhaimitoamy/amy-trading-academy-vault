@@ -29,9 +29,9 @@ Jika sebuah candle memenuhi ketiga syarat di atas, selamat, kamu menemukan [[Ord
 Ketika harga perlahan kembali (pullback) mendekati OB yang sudah terkonfirmasi, di situlah kita menyiapkan jaring. Ada dua titik entry spesifik dan presisi yang bisa kamu gunakan pada [[Order Block]]:
 
 * **Open Price (Titik Bukaan Candle):** Titik entry pertama ada di harga *Open* dari candle OB tersebut. Harga sering kali hanya "mencium" titik Open ini, lalu langsung terbang. Ini adalah titik entry agresif agar tidak tertinggal kereta.
-* **Mean Threshold (50% Badan Candle):** Jika OB-nya memiliki badan (body) candle yang sangat panjang/lebar, entry di Open bisa membuat Stop Loss terlalu besar. Solusinya, ukur 50% (titik tengah) dari *badan candle* saja (tidak termasuk ekor). Titik tengah ini disebut *Mean Threshold*. Ini adalah area paling sensitif di mana algoritma akan bereaksi.
+* **[[Mean Threshold]] (50% Badan Candle):** Jika OB-nya memiliki badan (body) candle yang sangat panjang/lebar, entry di Open bisa membuat Stop Loss terlalu besar. Solusinya, ukur 50% (titik tengah) dari *badan candle* saja (tidak termasuk ekor). Titik tengah ini disebut *[[Mean Threshold]]*. Ini adalah area paling sensitif di mana algoritma akan bereaksi.
 
-**Kapan OB Batal (Invalid)?** Jika harga (terutama *body candle*) menembus dan ditutup (close) melewati Mean Threshold (50% badan OB), maka kekuatan OB tersebut sudah sangat berkurang. Jika ditembus sepenuhnya, OB tersebut resmi invalid dan benteng institusi dinyatakan jebol.
+**Kapan OB Batal (Invalid)?** Jika harga (terutama *body candle*) menembus dan ditutup (close) melewati [[Mean Threshold]] (50% badan OB), maka kekuatan OB tersebut sudah sangat berkurang. Jika ditembus sepenuhnya, OB tersebut resmi invalid dan benteng institusi dinyatakan jebol.
 
 ### Penempatan Stop Loss (SL) yang Tepat
 

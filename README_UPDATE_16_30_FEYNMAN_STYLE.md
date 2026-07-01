@@ -7,7 +7,7 @@ Perubahan utama:
 - Mengubah bagian tabel menjadi patokan cepat/narasi biasa.
 - Menambahkan analogi sederhana seperti gaya bagian 1–15.
 - Mengubah bahasa menjadi lebih santai, langsung, dan tidak akademik.
-- Mempertahankan istilah teknis English: liquidity, sweep, displacement, FVG, OB, IFVG, MSS, CISD, killzone, draw on liquidity.
+- Mempertahankan istilah teknis English: liquidity, sweep, displacement, FVG, OB, IFVG, MSS, CISD, [[Killzone|killzone]], [[Draw on Liquidity|draw on liquidity]].
 
 Cara pakai:
 ```bash

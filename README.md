@@ -12,8 +12,8 @@ Vault ini pada awalnya adalah sebuah situs web statis yang kini telah dikonversi
 
 ## 📚 Daftar Isi Materi
 Vault ini menampung ratusan catatan materi mendalam yang terbagi dalam lebih dari 30 kategori, di antaranya:
-- **Fundamental & Basic:** Market structure dasar, likuiditas, pengenalan platform, dsb.
-- **ICT Core Concepts:** Fair Value Gap (FVG), Order Block (OB), Inducement (IDM), Inversion, dll.
+- **Fundamental & Basic:** [[Market Structure Dasar|Market structure dasar]], likuiditas, pengenalan platform, dsb.
+- **ICT Core Concepts:** [[Fair Value Gap]] (FVG), [[Order Block]] (OB), [[Inducement]] (IDM), Inversion, dll.
 - **Advanced Mastery:** FVG Masterclass, OB Masterclass, Market Maker Models (MMXM), Advanced Premium/Discount, dll.
 - **Trading Models & Playbooks:** XAUUSD Playbooks, Silver Bullet Session, Turtle Soup, Session Entry Models, dll.
 - **Manajemen & Psikologi:** Risk Management, Trading Psychology, panduan Backtesting, hingga Checklist Eksekusi Mandiri.

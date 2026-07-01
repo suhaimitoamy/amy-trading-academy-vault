@@ -10,7 +10,7 @@ Di bab ini, kita akan fokus pada bagian luarnya terlebih dahulu: **External Rang
 
 ## Apa Itu [[External Liquidity]]?
 
-**[[External Liquidity]]** adalah kolam likuiditas yang berada tepat di luar batas atas dan batas bawah dari sebuah *Price Range* (rentang harga) yang sedang aktif. Secara sederhana, ini adalah [[Buy Side Liquidity]] (BSL) yang bersemayam di atas **Swing High** utama, dan [[Sell Side Liquidity]] (SSL) yang bersemayam di bawah **Swing Low** utama.
+**[[External Liquidity]]** adalah [[Liquidity Pool|liquidity pool]] yang berada tepat di luar batas atas dan batas bawah dari sebuah *Price Range* (rentang harga) yang sedang aktif. Secara sederhana, ini adalah [[Buy Side Liquidity]] (BSL) yang bersemayam di atas **Swing High** utama, dan [[Sell Side Liquidity]] (SSL) yang bersemayam di bawah **Swing Low** utama.
 
 Mengapa disebut "Eksternal"? Karena posisinya berada di ujung ekstrem pergerakan harga. Jika harga saat ini sedang bergerak naik turun di antara level 1000 (Low) dan 1100 (High), maka likuiditas yang ada di atas 1100 dan di bawah 1000 itulah yang disebut sebagai [[External Liquidity]].
 

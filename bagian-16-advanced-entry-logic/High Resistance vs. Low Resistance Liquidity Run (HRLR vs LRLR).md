@@ -2,13 +2,13 @@
 
 Bagian 16 — Advanced Market Structure Reading
 
-# High Resistance vs. Low Resistance Liquidity Run (HRLR vs LRLR)
+# High Resistance vs. Low Resistance [[Liquidity Run]] (HRLR vs LRLR)
 
 **Analogi Amy:** "Tidak semua pergerakan harga diciptakan sama. Ada yang bergerak seperti pisau panas menembus mentega, ada yang seperti mendaki gunung yang terjal. Memahami hambatan di jalur harga adalah kunci untuk memprediksi kecepatan dan kualitas sebuah setup."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
-Dalam trading ICT, memahami **ke mana** harga akan pergi melalui **Draw on Liquidity** adalah langkah pertama. Namun, memahami **bagaimana** harga akan sampai ke sana adalah langkah berikutnya yang tidak kalah penting. Di sinilah konsep **HRLR** dan **LRLR** menjadi sangat vital.
+Dalam trading ICT, memahami **ke mana** harga akan pergi melalui **[[Draw on Liquidity]]** adalah langkah pertama. Namun, memahami **bagaimana** harga akan sampai ke sana adalah langkah berikutnya yang tidak kalah penting. Di sinilah konsep **HRLR** dan **LRLR** menjadi sangat vital.
 
 Banyak trader sebenarnya sudah benar membaca arah market, tetapi hasilnya tetap buruk karena mereka tidak memahami kualitas jalur harga. Mereka masuk ke arah yang benar, tetapi market bergerak:
 
@@ -29,15 +29,15 @@ Sebaliknya, ada kondisi di mana market bergerak:
 
 Dua kondisi inilah yang dijelaskan oleh:
 
-* **Low Resistance Liquidity Run (LRLR)**
-* **High Resistance Liquidity Run (HRLR)**
+* **Low Resistance [[Liquidity Run]] (LRLR)**
+* **High Resistance [[Liquidity Run]] (HRLR)**
 
 Di sini, kamu mulai menyatukan banyak konsep glosarium yang sudah kamu bangun:
 
-* **Liquidity Run**
+* **[[Liquidity Run]]**
 * **LRLR**
 * **HRLR**
-* **Draw on Liquidity**
+* **[[Draw on Liquidity]]**
 * **Liquidity Path**
 * **Liquidity Objective**
 * **Liquidity Magnet**
@@ -53,9 +53,9 @@ Dengan memahami HRLR dan LRLR, trader tidak lagi hanya tahu target market, tetap
 * apakah jalurnya bersih atau penuh hambatan
 * apakah layak diikuti atau sebaiknya dihindari
 
-## 1. Apa Itu Liquidity Run?
+## 1. [[Apa Itu Liquidity]] Run?
 
-**Liquidity Run** adalah pergerakan harga yang sedang berusaha menuju atau mengambil liquidity tertentu.
+**[[Liquidity Run]]** adalah pergerakan harga yang sedang berusaha menuju atau mengambil liquidity tertentu.
 
 Sederhananya:
 
@@ -65,23 +65,23 @@ Sederhananya:
 
 Dalam glosarium, ini dekat dengan:
 
-* **Liquidity Run**
+* **[[Liquidity Run]]**
 * **Liquidity Path**
 * **Liquidity Objective**
 * **Liquidity Targeting**
 * **Liquidity Magnet**
 
-Artinya, liquidity run bukan sekadar market bergerak.  
-Liquidity run adalah market yang sedang **berlari menuju target liquidity**.
+Artinya, [[Liquidity Run|liquidity run]] bukan sekadar market bergerak.  
+[[Liquidity Run|Liquidity run]] adalah market yang sedang **berlari menuju target liquidity**.
 
 Tetapi tidak semua run itu sama kualitasnya.  
 Ada yang jalurnya bersih.  
 Ada yang jalurnya penuh gangguan.  
 Di sinilah LRLR dan HRLR menjadi penting.
 
-## 2. Apa Itu Low Resistance Liquidity Run (LRLR)?
+## 2. Apa Itu Low Resistance [[Liquidity Run]] (LRLR)?
 
-**Low Resistance Liquidity Run (LRLR)** adalah kondisi ketika harga bergerak menuju target liquidity dengan sangat lancar, cepat, dan minim hambatan.
+**Low Resistance [[Liquidity Run]] (LRLR)** adalah kondisi ketika harga bergerak menuju target liquidity dengan sangat lancar, cepat, dan minim hambatan.
 
 Kalau disederhanakan:
 
@@ -100,9 +100,9 @@ Ini adalah kondisi yang sangat disukai trader karena:
 
 LRLR biasanya terasa seperti market sedang sangat yakin dengan tujuannya.
 
-## 3. Apa Itu High Resistance Liquidity Run (HRLR)?
+## 3. Apa Itu High Resistance [[Liquidity Run]] (HRLR)?
 
-**High Resistance Liquidity Run (HRLR)** adalah kondisi ketika harga bergerak menuju target liquidity tetapi harus melewati banyak hambatan di jalannya.
+**High Resistance [[Liquidity Run]] (HRLR)** adalah kondisi ketika harga bergerak menuju target liquidity tetapi harus melewati banyak hambatan di jalannya.
 
 Kalau disederhanakan:
 
@@ -149,16 +149,16 @@ Faktor yang membuat jalur terasa ringan:
 * sedikit area supply/demand lawan
 * struktur searah yang masih sangat bersih
 * target liquidity yang sangat jelas
-* adanya displacement dan momentum delivery
+* adanya [[Displacement dan Momentum|displacement dan momentum]] delivery
 
 Faktor yang membuat jalur terasa berat:
 
 * banyak OB atau FVG lawan di jalur
-* banyak internal liquidity yang mengganggu
+* banyak [[Internal Liquidity|internal liquidity]] yang mengganggu
 * struktur saling tabrakan
 * banyak wick dan overlap
 * market berada di area penuh konflik
-* draw on liquidity tidak terlalu bersih
+* [[Draw on Liquidity|draw on liquidity]] tidak terlalu bersih
 
 Jadi HRLR dan LRLR adalah soal:
 **seberapa bersih jalan market menuju targetnya.**
@@ -234,7 +234,7 @@ Di sepanjang jalur harga terdapat:
 * OB lawan
 * breaker atau level reaksi lawan
 * banyak swing kecil
-* banyak internal liquidity yang belum diambil
+* banyak [[Internal Liquidity|internal liquidity]] yang belum diambil
 
 ### d. Candle Banyak Wick
 
@@ -245,9 +245,9 @@ Harga berkali-kali mencoba lanjut tetapi selalu tertahan.
 
 Walaupun target di depan masih ada, market seolah “mendaki gunung”.
 
-## 8. Hubungan HRLR/LRLR dengan Draw on Liquidity
+## 8. Hubungan HRLR/LRLR dengan [[Draw on Liquidity]]
 
-Konsep ini sangat erat dengan **Draw on Liquidity**.
+Konsep ini sangat erat dengan **[[Draw on Liquidity]]**.
 
 Misalnya:
 
@@ -313,7 +313,7 @@ Beberapa hal yang sering membuat jalur menjadi berat:
 
 Misalnya market bullish, tetapi di atas ada banyak bearish FVG atau bearish OB kecil.
 
-### b. Internal Liquidity yang terlalu padat
+### b. [[Internal Liquidity]] yang terlalu padat
 
 Banyak swing kecil di jalur bisa membuat market bolak-balik dulu sebelum lanjut.
 
@@ -452,10 +452,10 @@ Padahal di situlah hambatan jalur sering terlihat paling jelas.
 
 ## 16. Glosarium Bab 15
 
-* **Liquidity Run:** Pergerakan harga yang sedang menuju atau mengambil area liquidity tertentu.
-* **LRLR (Low Resistance Liquidity Run):** Pergerakan harga yang lancar menuju liquidity tanpa hambatan berarti.
-* **HRLR (High Resistance Liquidity Run):** Pergerakan harga yang berat dan terhambat menuju liquidity.
-* **Draw on Liquidity:** Tujuan atau magnet utama harga.
+* **[[Liquidity Run]]:** Pergerakan harga yang sedang menuju atau mengambil area liquidity tertentu.
+* **LRLR (Low Resistance [[Liquidity Run]]):** Pergerakan harga yang lancar menuju liquidity tanpa hambatan berarti.
+* **HRLR (High Resistance [[Liquidity Run]]):** Pergerakan harga yang berat dan terhambat menuju liquidity.
+* **[[Draw on Liquidity]]:** Tujuan atau magnet utama harga.
 * **Liquidity Path:** Jalur logis yang ditempuh harga menuju target liquidity.
 * **Liquidity Corridor:** Koridor atau jalur bersih yang memungkinkan harga bergerak lebih efisien.
 * **Liquidity Objective:** Tujuan liquidity yang sedang diburu market.
@@ -480,7 +480,7 @@ Dengan memahami perbedaan antara **HRLR** dan **LRLR**, kamu tidak lagi hanya se
 
 *Bab ini sangat penting sebagai penutup pembahasan struktur dan liquidity di folder ini. Semakin kamu terbiasa menilai kualitas jalur market, semakin kamu mampu memilih setup yang tidak hanya logis, tetapi juga efisien, bersih, dan lebih nyaman secara psikologis untuk dieksekusi.*
 
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya Amy FX Academy. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
+Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
 [← Complex Structure dan Sub-Structure (Memahami Lapisan Pasar yang Berlapis)](04-complex-structure-dan-sub-structure-memahami-lapisan-pasar-yang-berlapis.html)
 [Daftar Materi](../daftar-materi.html)
