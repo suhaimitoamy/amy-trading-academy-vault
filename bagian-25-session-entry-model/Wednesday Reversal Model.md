@@ -1,13 +1,13 @@
 # Wednesday Reversal Model
 
 > [!info] Ikhtisar
-> **Wednesday Reversal Model** adalah profil di mana pergerakan awal minggu (Senin & Selasa) ternyata adalah manipulasi (Judas Swing) berskala makro, dan hari Rabu menjadi titik putar (reversal) menuju arah mingguan yang sebenarnya.
+> **Wednesday Reversal Model** adalah profil di mana pergerakan awal minggu (Senin & Selasa) ternyata adalah manipulasi ([[Judas Swing]]) berskala makro, dan hari Rabu menjadi titik putar (reversal) menuju arah mingguan yang sebenarnya.
 
 ### 🧐 Apa itu Wednesday Reversal?
-Pasar tidak bergerak dalam satu garis lurus. Terkadang, *Market Makers* membutuhkan dua hari penuh (Senin & Selasa) untuk mengakumulasi posisi dengan menciptakan "tren palsu". Begitu likuiditas retail cukup terkumpul, hari Rabu akan menghantam level HTF PD Array dan berbalik arah sepenuhnya.
+Pasar tidak bergerak dalam satu garis lurus. Terkadang, *Market Makers* membutuhkan dua hari penuh (Senin & Selasa) untuk mengakumulasi posisi dengan menciptakan "tren palsu". Begitu likuiditas retail cukup terkumpul, hari Rabu akan menghantam level HTF [[PD Array]] dan berbalik arah sepenuhnya.
 
 ### ❓ Mengapa kita menunggunya?
-Rabu adalah pertengahan minggu. Jika Senin dan Selasa bergerak agresif tanpa menyentuh *Draw on Liquidity* (DOL) mingguan, maka sangat mungkin itu hanya *inducement*. Algoritma menggunakan hari Rabu untuk mengunci *High* atau *Low* minggu itu.
+Rabu adalah pertengahan minggu. Jika Senin dan Selasa bergerak agresif tanpa menyentuh *[[Draw on Liquidity]]* (DOL) mingguan, maka sangat mungkin itu hanya *[[Inducement|inducement]]*. Algoritma menggunakan hari Rabu untuk mengunci *High* atau *Low* minggu itu.
 
 ### ⏰ Kapan menggunakannya?
 - **Hari:** Rabu (Tentu saja!).
@@ -15,8 +15,8 @@ Rabu adalah pertengahan minggu. Jika Senin dan Selasa bergerak agresif tanpa men
 
 ### 🔍 Bagaimana Identifikasinya?
 1. **Analisis Senin-Selasa:** Senin dan Selasa harus bergerak searah (membentuk semacam tren pendek).
-2. **HTF PD Array:** Cari zona likuiditas major (Weekly FVG, Daily OB) yang berlawanan dengan arah Senin-Selasa.
-3. **The Reversal:** Hari Rabu menembus *High* atau *Low* hari Selasa, menyentuh HTF PD Array tersebut, lalu langsung ditolak (*rejected*) dengan kuat.
+2. **HTF [[PD Array]]:** Cari zona likuiditas major (Weekly FVG, Daily OB) yang berlawanan dengan arah Senin-Selasa.
+3. **The Reversal:** Hari Rabu menembus *High* atau *Low* hari Selasa, menyentuh HTF [[PD Array]] tersebut, lalu langsung ditolak (*rejected*) dengan kuat.
 
 ---
 

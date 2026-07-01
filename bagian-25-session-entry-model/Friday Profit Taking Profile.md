@@ -1,7 +1,7 @@
 # Friday Profit Taking Profile
 
 > [!info] Ikhtisar
-> **Friday Profit Taking Profile** adalah kondisi di mana pasar berbalik dari tren mingguannya karena institusi menutup posisi mereka sebelum akhir pekan. Mirip dengan TGIF, namun ini lebih menekankan pada mekanisme penutupan posisi (liquidation) di sesi siang/sore (PM Session).
+> **Friday Profit Taking Profile** adalah kondisi di mana pasar berbalik dari tren mingguannya karena institusi menutup posisi mereka sebelum akhir pekan. Mirip dengan [[TGIF]], namun ini lebih menekankan pada mekanisme penutupan posisi (liquidation) di sesi siang/sore (PM Session).
 
 ### 🧐 Apa itu Friday Profit Taking?
 Selama seminggu, jika pasar sudah bergerak jauh dari harga pembukaan (Open) hari Senin dan telah menyentuh target likuiditas utamanya (DOL), maka tidak ada alasan bagi algoritma untuk terus mendorong harga. Hari Jumat siang biasanya menjadi waktu *rebalancing* harga.
@@ -11,12 +11,12 @@ Sesi pagi (NY AM) sering kali masih digunakan untuk "manipulasi terakhir" – mi
 
 ### ⏰ Kapan menggunakannya?
 - **Hari:** Jumat.
-- **Waktu:** Sesi NY PM, khususnya setelah pukul 13:30 EST. (Terkadang bisa dimulai sejak akhir London Session jika target sudah tercapai).
+- **Waktu:** Sesi NY PM, khususnya setelah pukul 13:30 EST. (Terkadang bisa dimulai sejak akhir [[London Session]] jika target sudah tercapai).
 
 ### 🔍 Bagaimana Identifikasinya?
-1. **Target Mingguan Tercapai:** Syarat utama adalah harga HARUS sudah menyentuh HTF *Draw on Liquidity* (misal: Daily BSL/SSL atau Weekly FVG) di hari Kamis atau Jumat pagi.
+1. **Target Mingguan Tercapai:** Syarat utama adalah harga HARUS sudah menyentuh HTF *[[Draw on Liquidity]]* (misal: Daily BSL/SSL atau Weekly FVG) di hari Kamis atau Jumat pagi.
 2. **Lethargic Price Action:** Pergerakan harga mulai melambat, *choppy*, dan gagal membuat *Higher High* / *Lower Low* baru secara meyakinkan.
-3. **PM Session Shift:** Terjadi M5 *Market Structure Shift* yang berlawanan dengan arah tren minggu itu.
+3. **PM Session Shift:** Terjadi M5 *[[Market Structure Shift]]* yang berlawanan dengan arah tren minggu itu.
 
 ---
 

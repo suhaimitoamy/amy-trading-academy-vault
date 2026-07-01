@@ -89,7 +89,7 @@ Aturan trading kamu haruslah sederhana, jelas, dan tidak memiliki area abu-abu.
 
 ## Penutup
 
-Saat kamu mulai memiliki alur baca yang tetap, grafik tidak lagi terlihat seperti kumpulan garis yang acak. Kamu akan mulai melihat pasar sebagai sebuah cerita yang memiliki awal, tengah, dan akhir. Kejelasan ini akan memberikan kamu kepercayaan diri yang luar biasa saat melakukan eksekusi. Di bab berikutnya, kita akan membahas **OTE ([[Optimal Trade Entry]])**, sebuah teknik untuk menemukan titik masuk yang paling efisien menggunakan rasio Fibonacci.
+Saat kamu mulai memiliki alur baca yang tetap, grafik tidak lagi terlihat seperti kumpulan garis yang acak. Kamu akan mulai melihat pasar sebagai sebuah cerita yang memiliki awal, tengah, dan akhir. Kejelasan ini akan memberikan kamu kepercayaan diri yang luar biasa saat melakukan eksekusi. Di bab berikutnya, kita akan membahas **[[OTE]] ([[Optimal Trade Entry]])**, sebuah teknik untuk menemukan titik masuk yang paling efisien menggunakan rasio Fibonacci.
 
 ## Catatan
 

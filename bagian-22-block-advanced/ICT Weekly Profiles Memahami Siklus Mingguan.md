@@ -10,7 +10,7 @@ Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced
 
 Kebanyakan trader harian (*day trader*) bangun setiap pagi dengan pertanyaan yang sama: "Apa yang akan dilakukan pasar hari ini?" Mereka menganalisis hari demi hari tanpa melihat konteks mingguan. Akibatnya, mereka sering kali kebingungan saat sistem yang bekerja sangat baik di hari Selasa tiba-tiba hancur total di hari Kamis, padahal mereka melihat pola teknikal (*setup*) yang persis sama.
 
-Kenyataannya, hari-hari dalam seminggu (*Monday to Friday*) tidak diciptakan setara. Algoritma IPDA (Interbank [[Price Delivery]] Algorithm) menyebarkan volume dan liquidity menggunakan jadwal makro yang terprediksi yang disebut **Weekly Profiles**. Dengan mempelajari profil-profil ini, kamu akan tahu kapan *Weekly High/Low* (Puncak atau Dasar mingguan) kemungkinan besar akan terbentuk. Jika kamu bisa mengantisipasi kapan *reversal* mingguan akan terjadi, kamu bisa terhindar dari masuk posisi yang melawan arus besar.
+Kenyataannya, hari-hari dalam seminggu (*Monday to Friday*) tidak diciptakan setara. Algoritma [[IPDA]] (Interbank [[Price Delivery]] Algorithm) menyebarkan volume dan liquidity menggunakan jadwal makro yang terprediksi yang disebut **Weekly Profiles**. Dengan mempelajari profil-profil ini, kamu akan tahu kapan *Weekly High/Low* (Puncak atau Dasar mingguan) kemungkinan besar akan terbentuk. Jika kamu bisa mengantisipasi kapan *reversal* mingguan akan terjadi, kamu bisa terhindar dari masuk posisi yang melawan arus besar.
 
 ## 1. PO3 dalam Skala Mingguan
 

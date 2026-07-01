@@ -31,7 +31,7 @@ Emas tidak memberikan bunga (imbal hasil). Ketika suku bunga/Yield AS naik, inve
 
 ## 3. Penyesuaian Operasional (Eksekusi SMC di XAUUSD)
 
-Jika Trisula Arah di atas sudah memberikan lampu hijau, bagaimana kamu mengeksekusi konsep ICT (seperti MSS, OTE, dan FVG) di emas? kamu harus memodifikasi parameternya.
+Jika Trisula Arah di atas sudah memberikan lampu hijau, bagaimana kamu mengeksekusi konsep ICT (seperti MSS, [[OTE]], dan FVG) di emas? kamu harus memodifikasi parameternya.
 
 * **Stop Loss Placement (Penempatan SL):** Di Forex, menempatkan SL persis 1 pip di bawah *Swing Low* saat [[Order Block]] mungkin cukup. Di emas, kamu harus menambahkan *Buffer* (ruang bernapas) minimal 10 hingga 20 pips ekstra di bawah struktur. Mengapa? Karena algoritma emas senang melakukan "Liquidity Purge" ganda (*sweep* level yang sama dua kali sebelum benar-benar terbang).
 * **Pengurangan Lot (Position Sizing):** Karena SL kamu lebih lebar secara pips, untuk menjaga *Fixed Risk* 1% (seperti aturan di Bab 6 Folder 08), kamu secara otomatis **HARUS** menggunakan lot (*position size*) yang lebih kecil dibandingkan saat kamu bertrading Forex. (Misal, jika di EU kamu biasa Lot 0.5, di XAUUSD mungkin hanya 0.2 Lot).

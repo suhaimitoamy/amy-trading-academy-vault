@@ -60,7 +60,7 @@ Untuk memudahkan memori visual Anda, gunakan panduan matriks berikut saat Anda m
 
 **Catatan Amy:** Kunci dari teknik ini adalah *KESABARAN*. Anda harus rela membiarkan harga masuk ke POI (Point of Interest) HTF Anda, lalu dengan tenang menunggu algoritma di LTF menyelesaikan manipulasinya. Menunggu 1 setup di mana [[HTF dan LTF]] berada pada sinkronisasi Premium/Discount yang sempurna jauh lebih berharga daripada mengambil 10 setup biasa yang tidak jelas arah makronya.
 
-Pemahaman mendalam mengenai bagaimana HTF Premium/Discount memandu arah, dan bagaimana LTF Premium/Discount memberikan entri presisi dengan risiko minimal, adalah perbedaan nyata antara retail trader yang sering menjadi likuiditas, dan trader cerdas yang mengikuti jejak langkah institusi. Di bab berikutnya, kita akan membahas lebih spesifik lagi apa yang sebenarnya kita cari di dalam zona Premium atau Discount tersebut: Apakah itu OTE, FVG, atau [[Order Block]]?
+Pemahaman mendalam mengenai bagaimana HTF Premium/Discount memandu arah, dan bagaimana LTF Premium/Discount memberikan entri presisi dengan risiko minimal, adalah perbedaan nyata antara retail trader yang sering menjadi likuiditas, dan trader cerdas yang mengikuti jejak langkah institusi. Di bab berikutnya, kita akan membahas lebih spesifik lagi apa yang sebenarnya kita cari di dalam zona Premium atau Discount tersebut: Apakah itu [[OTE]], FVG, atau [[Order Block]]?
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 

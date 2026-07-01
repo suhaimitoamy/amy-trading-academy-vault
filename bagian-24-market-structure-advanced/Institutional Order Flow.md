@@ -12,7 +12,7 @@ Karena IOF memberi tahu kita *siapa yang memegang kendali*. Apakah *Market Maker
 
 ## Bagaimana Mengidentifikasi IOF?
 1. Tentukan Timeframe Utama (HTF seperti Daily atau 4H).
-2. Lihat ke mana harga menarik (Draw on Liquidity).
+2. Lihat ke mana harga menarik ([[Draw on Liquidity]]).
 3. Periksa interaksi dengan PD Arrays:
    - Apakah harga *bounce* di FVG/OB lalu menembus *swing high/low*?
    - Apakah FVG berlawanan arah langsung ditembus tanpa perlawanan berarti (menjadi *Inversion FVG*)?

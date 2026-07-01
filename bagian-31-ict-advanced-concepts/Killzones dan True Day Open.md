@@ -1,6 +1,6 @@
 # Killzones dan True Day Open
 
-Algoritma pergerakan harga (*Interbank [[Price Delivery]] Algorithm* / IPDA) tidak berjalan secara acak sepanjang waktu. Dalam konsep ICT, waktu dan harga (*Time & Price*) adalah raja, namun **Waktu selalu mendahului Harga**. Sebagus apa pun setup [[Order Block]] atau [[Fair Value Gap]] yang Anda temukan, jika itu terjadi di zona waktu yang salah, probabilitasnya akan sangat rendah.
+Algoritma pergerakan harga (*Interbank [[Price Delivery]] Algorithm* / [[IPDA]]) tidak berjalan secara acak sepanjang waktu. Dalam konsep ICT, waktu dan harga (*Time & Price*) adalah raja, namun **Waktu selalu mendahului Harga**. Sebagus apa pun setup [[Order Block]] atau [[Fair Value Gap]] yang Anda temukan, jika itu terjadi di zona waktu yang salah, probabilitasnya akan sangat rendah.
 
 Di sinilah konsep **Killzones** dan **True Day Open** bermain. Konsep ini membagi waktu dalam sehari ke dalam jendela-jendela operasi spesifik tempat institusi menyuntikkan volume besar.
 

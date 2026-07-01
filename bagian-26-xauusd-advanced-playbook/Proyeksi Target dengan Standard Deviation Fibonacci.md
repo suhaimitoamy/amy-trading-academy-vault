@@ -1,6 +1,6 @@
 [Beranda](../index.html) › [Bagian 26 — OTE & Standard Deviation Targeting](index.html)
 
-Bagian 26 — OTE & Standard Deviation Targeting
+Bagian 26 — [[OTE]] & Standard Deviation Targeting
 
 # [[Proyeksi Target dengan Standard Deviation Fibonacci]]
 

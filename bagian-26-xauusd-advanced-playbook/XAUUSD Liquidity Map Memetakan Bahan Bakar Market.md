@@ -14,7 +14,7 @@ Harga bergerak dari satu titik likuiditas ke titik likuiditas lainnya (*Liquidit
 
 Untuk menghindari hal ini, sebelum mereka melakukan *Buy*, mereka harus memancing \*retail trader\* untuk melakukan *Sell*, begitu juga sebaliknya. Tempat terbaik untuk menemukan ribuan \*Buy orders\* atau \*Sell orders\* otomatis adalah di level-level *Stop Loss* atau *Pending Order (Breakout)*. Kumpulan order ini disebut sebagai **Liquidity Pools** atau kolam likuiditas.
 
-**Catatan Amy:** XAUUSD adalah instrumen yang memiliki "sayap" yang sangat panjang (sering mencetak *wick* panjang di chart). Ini bukan kebetulan! *Wicks* ini adalah jejak algoritma IPDA yang menjangkau area likuiditas sesaat sebelum membalikkan arah.
+**Catatan Amy:** XAUUSD adalah instrumen yang memiliki "sayap" yang sangat panjang (sering mencetak *wick* panjang di chart). Ini bukan kebetulan! *Wicks* ini adalah jejak algoritma [[IPDA]] yang menjangkau area likuiditas sesaat sebelum membalikkan arah.
 
 ## Dua Kategori Utama Likuiditas
 
@@ -48,7 +48,7 @@ Titik tertinggi dan terendah dari hari sebelumnya adalah target likuiditas terku
 
 ### 2. Equal Highs (EQH) dan Equal Lows (EQL)
 
-Di dunia retail, \*Equal Highs\* disebut sebagai *Double Top* atau \*[[Resistance]]\* yang kuat, dan \*Equal Lows\* disebut sebagai *Double Bottom* atau \*[[Support]]\* yang kuat. Namun, di mata algoritma IPDA, itu adalah **magnet likuiditas**. Mengapa? Karena semakin "rata" sebuah \*[[Support|support]]/[[Resistance|resistance]]\*, semakin banyak \*retail trader\* yang yakin akan level tersebut dan menumpuk \*Stop Loss\* mereka tepat di baliknya. Cepat atau lambat, Gold akan menyapu bersih level EQH/EQL tersebut.
+Di dunia retail, \*Equal Highs\* disebut sebagai *Double Top* atau \*[[Resistance]]\* yang kuat, dan \*Equal Lows\* disebut sebagai *Double Bottom* atau \*[[Support]]\* yang kuat. Namun, di mata algoritma [[IPDA]], itu adalah **magnet likuiditas**. Mengapa? Karena semakin "rata" sebuah \*[[Support|support]]/[[Resistance|resistance]]\*, semakin banyak \*retail trader\* yang yakin akan level tersebut dan menumpuk \*Stop Loss\* mereka tepat di baliknya. Cepat atau lambat, Gold akan menyapu bersih level EQH/EQL tersebut.
 
 ### 3. Session Highs & Lows (Asian, London, NY)
 

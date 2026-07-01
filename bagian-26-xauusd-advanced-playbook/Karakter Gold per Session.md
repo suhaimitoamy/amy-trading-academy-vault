@@ -4,7 +4,7 @@ Bagian 26 — XAUUSD Advanced Playbook
 
 # [[Karakter Gold per Session]]
 
-Selamat datang di materi **[[Karakter Gold per Session]]**. Pembahasan ini adalah fondasi paling esensial dalam **XAUUSD Advanced Playbook**. Dalam metodologi *Smart Money Concepts* (SMC) dan *Inner Circle Trader* (ICT), pergerakan harga emas (XAUUSD) tidak pernah terjadi secara acak. Emas adalah instrumen yang sangat likuid, didorong oleh sentimen makroekonomi, kebijakan bank sentral, dan ketegangan geopolitik. Namun, di level mikro—yakni pada eksekusi intraday—algoritma antarbank (IPDA atau *Interbank [[Price Delivery]] Algorithm*) bekerja secara spesifik berdasarkan parameter "Time and Price".
+Selamat datang di materi **[[Karakter Gold per Session]]**. Pembahasan ini adalah fondasi paling esensial dalam **XAUUSD Advanced Playbook**. Dalam metodologi *Smart Money Concepts* (SMC) dan *Inner Circle Trader* (ICT), pergerakan harga emas (XAUUSD) tidak pernah terjadi secara acak. Emas adalah instrumen yang sangat likuid, didorong oleh sentimen makroekonomi, kebijakan bank sentral, dan ketegangan geopolitik. Namun, di level mikro—yakni pada eksekusi intraday—algoritma antarbank ([[IPDA]] atau *Interbank [[Price Delivery]] Algorithm*) bekerja secara spesifik berdasarkan parameter "Time and Price".
 
 Artinya, menganalisis "Harga" (Price) saja tanpa mempertimbangkan "Waktu" (Time) akan sering kali membuat Anda terjebak dalam manipulasi pasar. Di modul ini, kita akan mengupas secara mendalam bagaimana pergerakan Gold berubah-ubah karakteristiknya pada setiap sesi perdagangan (Asia, London, dan New York).
 
@@ -73,7 +73,7 @@ Ini adalah pola klasik yang sering menjebak trader. Terjadi jika [[London Sessio
 
 ## Menyusun Strategi Trading Harian Berdasarkan Sesi
 
-Sebagai trader XAUUSD profesional, jadwal Anda harus selaras dengan perputaran algoritma (IPDA) ini:
+Sebagai trader XAUUSD profesional, jadwal Anda harus selaras dengan perputaran algoritma ([[IPDA]]) ini:
 
 1. **Observasi Sesi Asia:** Jangan terlalu memaksakan \*trade\*. Biarkan market mencetak \*range\* harganya. Tandai garis *[[Buy Side Liquidity]]* (Asian High) dan *[[Sell Side Liquidity]]* (Asian Low).
 2. **Antisipasi Sesi London:** Tunggu dengan sabar hingga salah satu \*range\* tersebut dijebol (manipulasi). Jika harga menembus ke atas dan masuk ke zona \*[[Resistance]]/[[Order Block]]\* yang lebih tinggi, tunggu adanya *[[Market Structure Shift]]* di timeframe M5 atau M1 ke arah bawah. Jika ya, ini adalah peluang *sell* yang \*high probability\*!

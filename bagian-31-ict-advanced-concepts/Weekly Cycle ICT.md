@@ -15,8 +15,8 @@ Siklus ini dipantau dari **Senin hingga Rabu**. Jika titik ekstrem mingguan belu
 ### Bagaimana Identifikasinya (Contoh Bullish)?
 1. Tentukan Bias Makro Anda (Misal: Naik/Bullish).
 2. Perhatikan hari **Senin**. Senin biasanya membentuk rentang harga awal (Initial Range).
-3. Perhatikan hari **Selasa**. Harga turun menembus titik terendah Senin (*Monday's Low*) dan masuk ke area **Discount (FVG/Order Block) pada kerangka waktu H4/Daily**.
-4. Terjadi penolakan harga pada hari Selasa atau Rabu (London Session). Inilah indikasi bahwa **Low of the Week** telah terbentuk.
+3. Perhatikan hari **Selasa**. Harga turun menembus titik terendah Senin (*Monday's Low*) dan masuk ke area **Discount (FVG/[[Order Block]]) pada kerangka waktu H4/Daily**.
+4. Terjadi penolakan harga pada hari Selasa atau Rabu ([[London Session]]). Inilah indikasi bahwa **Low of the Week** telah terbentuk.
 
 ---
 

@@ -1,6 +1,6 @@
 [Beranda](../index.html) › [Bagian 26 — OTE & Standard Deviation Targeting](index.html)
 
-Bagian 26 — OTE & Standard Deviation Targeting
+Bagian 26 — [[OTE]] & Standard Deviation Targeting
 
 # [[Target 1, 2, 3 STDV]]
 

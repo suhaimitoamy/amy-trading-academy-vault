@@ -15,7 +15,7 @@ Karena institusi besar tidak bisa membeli/menjual semua posisi dalam satu hari. 
 ### Kapan dan Bagaimana Menggunakannya?
 1. Tandai **Yearly Open** (Harga pembukaan awal Januari).
 2. Perhatikan perilaku **Q1**. Apakah ia berkonsolidasi atau mulai membentuk tren kecil?
-3. Waspadai **Q2**. Jika Q1 konsolidasi dan Q2 tiba-tiba bergerak agresif ke satu sisi, tanyakan pada diri sendiri: *"Apakah ini Judas Swing makro untuk menjebak retail sebelum Q3 mendistribusikan harga ke arah sebaliknya?"*
+3. Waspadai **Q2**. Jika Q1 konsolidasi dan Q2 tiba-tiba bergerak agresif ke satu sisi, tanyakan pada diri sendiri: *"Apakah ini [[Judas Swing]] makro untuk menjebak retail sebelum Q3 mendistribusikan harga ke arah sebaliknya?"*
 4. Jika Q2 membentuk Yearly High/Low yang valid, maka fokus **Q3** adalah trading searah dengan trend utama yang baru terbentuk, menargetkan likuiditas besar (HTF Liquidity).
 
 ---

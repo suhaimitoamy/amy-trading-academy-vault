@@ -32,7 +32,7 @@ Apa arti dari fenomena penumpukan pesanan ini? Artinya, tepat di atas Asian High
 
 ## Smart Money dan Fase Akumulasi (Accumulation)
 
-Dalam kacamata algoritma pengiriman harga antar bank (*Interbank [[Price Delivery]] Algorithm* / IPDA) yang dikonseptualisasikan oleh *Inner Circle Trader* (ICT), Sesi Asia ini secara spesifik mewakili fase **Accumulation** (Akumulasi). Institusi besar (Smart Money) yang bertransaksi dengan ukuran pesanan raksasa membutuhkan likuiditas yang masif. Mereka tidak bisa sekadar memencet tombol "Buy" atau "Sell" untuk ribuan lot standar sekaligus di pasar spot tanpa menyebabkan lonjakan harga (*slippage*) yang akan merugikan harga rata-rata masuk mereka.
+Dalam kacamata algoritma pengiriman harga antar bank (*Interbank [[Price Delivery]] Algorithm* / [[IPDA]]) yang dikonseptualisasikan oleh *Inner Circle Trader* (ICT), Sesi Asia ini secara spesifik mewakili fase **Accumulation** (Akumulasi). Institusi besar (Smart Money) yang bertransaksi dengan ukuran pesanan raksasa membutuhkan likuiditas yang masif. Mereka tidak bisa sekadar memencet tombol "Buy" atau "Sell" untuk ribuan lot standar sekaligus di pasar spot tanpa menyebabkan lonjakan harga (*slippage*) yang akan merugikan harga rata-rata masuk mereka.
 
 Untuk mengakali ini, mereka membutuhkan likuiditas (pesanan lawan) yang tersedia di pasar. Jika Smart Money memiliki agenda besar untuk *membeli* (long) dan mendorong harga naik nanti di sesi London, mereka pertama-tama membutuhkan banyak orang yang bersedia *menjual* (sell) kepada mereka di harga yang lebih murah. Di mana mereka bisa menemukan lonjakan pesanan sell secara instan? Jawabannya ada di bawah Asian Low (kumpulan *sell stops* dan *sell breakouts* yang membentuk [[Sell Side Liquidity]]).
 

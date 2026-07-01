@@ -208,7 +208,7 @@ Jika banyak jawaban menunjukkan kelemahan, maka continuation kemungkinan sudah g
 * **Failure Swing**: kegagalan membuat struktur baru
 * **Diminishing Returns**: setiap dorongan semakin lemah
 * **[[Draw on Liquidity]] (DOL)**: target liquidity utama
-* **OTE ([[Optimal Trade Entry]])**: area retracement ideal (0.62 – 0.79)
+* **[[OTE]] ([[Optimal Trade Entry]])**: area retracement ideal (0.62 – 0.79)
 * **Displacement**: dorongan harga kuat
 * **Delivery**: proses pergerakan menuju target liquidity
 

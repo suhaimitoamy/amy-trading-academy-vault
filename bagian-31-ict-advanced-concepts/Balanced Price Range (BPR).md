@@ -17,7 +17,7 @@ Langkah penciptaannya (Contoh BPR Bearish):
 
 ## Psikologi di Balik BPR
 
-Ketika harga menari agresif ke atas dan ke bawah meninggalkan dua celah, algoritma IPDA telah **menyeimbangkan** zona tersebut dari kedua sisi. Tidak ada lagi kepentingan algoritma untuk kembali berlama-lama di dalam zona tersebut.
+Ketika harga menari agresif ke atas dan ke bawah meninggalkan dua celah, algoritma [[IPDA]] telah **menyeimbangkan** zona tersebut dari kedua sisi. Tidak ada lagi kepentingan algoritma untuk kembali berlama-lama di dalam zona tersebut.
 
 Akibatnya, BPR menjadi seperti tembok beton. 
 

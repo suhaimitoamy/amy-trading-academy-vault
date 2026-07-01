@@ -6,7 +6,7 @@
 **1. Liquidity Raid (Atau Stop Raid)**
 - **Definisi**: Penembusan singkat di bawah/atas swing lama, sering kali hanya dengan **wick** (bayangan candle), lalu berbalik dengan cepat.
 - **Tujuan**: Untuk memanipulasi posisi ritel yang ketat (Stop-Hunt) sambil mengakumulasi posisi bagi *Smart Money*.
-- **Karakteristik**: Reaksi seketika (Rejection). Ini adalah setup pembalikan yang sempurna (*Turtle Soup*).
+- **Karakteristik**: Reaksi seketika (Rejection). Ini adalah setup pembalikan yang sempurna (*[[Turtle Soup]]*).
 
 **2. Liquidity Purge (Sweep yang lebih agresif)**
 - **Definisi**: Pergerakan besar melewati kolam likuiditas utama (HTF *pools*) dimana harga sering kali menghabiskan sedikit waktu konsolidasi atau menembus dengan beberapa *body candle* sebelum akhirnya struktur bergeser perlahan.
@@ -20,7 +20,7 @@
 ## Kriteria Trading
 - **Entry**:
   - Untuk *Raid*: Entry agresif bisa dilakukan segera setelah candle *close* menyisakan *wick* (sebagai penolakan valid).
-  - Untuk *Purge*: Wajib menunggu *Market Structure Shift* dengan FVG terbentuk berlawanan arah.
+  - Untuk *Purge*: Wajib menunggu *[[Market Structure Shift]]* dengan FVG terbentuk berlawanan arah.
 - **Invalidasi (SL)**: Batas ekstrim pergerakan Raid/Purge ditambah sedikit *buffer* ruang napas.
 - **Target (DOL)**: Kolam likuiditas terdekat di seberang rentang harian atau mingguan.
 

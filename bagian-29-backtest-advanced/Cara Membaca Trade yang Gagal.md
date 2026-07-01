@@ -58,7 +58,7 @@ Gunakan urutan pertanyaan ini saat mereview *trade* yang gagal:
 Setelah kamu tahu jenis kesalahan kamu, buatlah catatan perbaikan:
 
 * Jika sering salah Ide → Perdalam pemahaman tentang *Daily Bias* dan *[[Draw on Liquidity]]*.
-* Jika sering salah Timing → Berlatihlah menunggu harga masuk ke zona OTE atau menunggu *trigger* M1.
+* Jika sering salah Timing → Berlatihlah menunggu harga masuk ke zona [[OTE]] atau menunggu *trigger* M1.
 * Jika sering salah Disiplin → Gunakan checklist fisik dan kecilkan ukuran lot hingga kamu merasa nyaman.
 
 ## 6. Glosarium Bab 17

@@ -15,10 +15,10 @@ Jika *Daily Candle* hari ini bergerak sepenuhnya di dalam bayang-bayang rentang 
 - H-1 atau beberapa jam sebelum **NFP, FOMC, CPI, PPI**. 
 - Algoritma akan menahan likuiditas, menciptakan *chop* (pergerakan kecil bergerigi). Jangan pernah memegang posisi terbuka melintasi rilis berita sebesar ini.
 
-**3. Konsolidasi London (No Judas Swing)**
+**3. Konsolidasi London (No [[Judas Swing]])**
 Jika sesi London bergerak mendatar (*flat*) dan gagal menyapu likuiditas sesi Asia (*Asian Range*), maka sesi New York kemungkinan besar akan menjadi sangat berantakan (messy). Skenario terburuk: NY yang akhirnya menyapu Asia, namun kembali konsolidasi. *Skip* hari itu.
 
-**4. SMT Divergence Failure (Ketidakselarasan DXY)**
+**4. [[SMT Divergence]] Failure (Ketidakselarasan DXY)**
 Normalnya, DXY naik = Emas turun. Namun jika kamu melihat DXY bergerak NAIK tajam, dan Emas JUGA bergerak NAIK, sistem algoritma sedang melakukan repricing fundamental yang kompleks. Jangan sentuh Emas saat terjadi anomali korelasi ini.
 
 ---

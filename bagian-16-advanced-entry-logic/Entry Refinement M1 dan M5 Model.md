@@ -7,15 +7,15 @@
 Refinement bukan berarti kita asal tebak pucuk atau akar di M1. Ini adalah proses "menunggu konfirmasi" di timeframe kecil setelah harga menyentuh Area of Interest (POI) di timeframe besar. 
 
 ### ❓ Mengapa kita butuh M1 dan M5?
-Jika kamu entry di H1 FVG, Stop Loss kamu mungkin butuh 30-50 pips. Dengan turun ke M5, lalu ke M1, kita bisa menemukan *Order Block* (OB) atau *Fair Value Gap* (FVG) yang lebih presisi, sehingga SL bisa ditekan menjadi 5-10 pips saja. Ini tentang **algorithmic precision**.
+Jika kamu entry di H1 FVG, Stop Loss kamu mungkin butuh 30-50 pips. Dengan turun ke M5, lalu ke M1, kita bisa menemukan *[[Order Block]]* (OB) atau *[[Fair Value Gap]]* (FVG) yang lebih presisi, sehingga SL bisa ditekan menjadi 5-10 pips saja. Ini tentang **algorithmic precision**.
 
 ### ⏰ Kapan menggunakannya?
 - **Waktu:** Hanya selama Killzones (London 02:00-05:00 EST atau New York 07:00-10:00 EST).
-- **Kondisi:** HANYA setelah HTF PD Array (H1/M15) tersentuh (tapped).
+- **Kondisi:** HANYA setelah HTF [[PD Array]] (H1/M15) tersentuh (tapped).
 
 ### 🔍 Bagaimana Identifikasinya (M5 vs M1)?
 1. **Tunggu HTF Tap:** Biarkan harga masuk ke H1/M15 FVG atau OB.
-2. **M5 Narrative Shift:** Turun ke M5. Cari *Market Structure Shift* (MSS) dengan *displacement* yang jelas (candle bodi tebal, bukan sekadar wick). M5 memberikan kita lampu hijau bahwa arah mulai berbalik.
+2. **M5 Narrative Shift:** Turun ke M5. Cari *[[Market Structure Shift]]* (MSS) dengan *displacement* yang jelas (candle bodi tebal, bukan sekadar wick). M5 memberikan kita lampu hijau bahwa arah mulai berbalik.
 3. **M1 Precision Entry:** Setelah M5 MSS terbentuk, turun ke M1 untuk mencari M1 FVG atau M1 OB di dalam kaki *displacement* tersebut. Di sinilah kamu meletakkan limit order.
 
 ---

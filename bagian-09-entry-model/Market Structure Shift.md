@@ -1,7 +1,7 @@
 # Market Structure Shift (MSS)
 
 > [!info] Ikhtisar
-> **Market Structure Shift (MSS)** adalah tanda konfirmasi paling penting bahwa Algoritma (IPDA) telah mengubah program pengantaran harganya dari pola Beli menjadi Jual, atau sebaliknya. MSS adalah "jejak kaki" awal dari pembalikan arah (reversal) Smart Money, dan membedakannya dari sekadar Break of Structure (BOS) yang bersifat kelanjutan (continuation).
+> **Market Structure Shift (MSS)** adalah tanda konfirmasi paling penting bahwa Algoritma ([[IPDA]]) telah mengubah program pengantaran harganya dari pola Beli menjadi Jual, atau sebaliknya. MSS adalah "jejak kaki" awal dari pembalikan arah (reversal) Smart Money, dan membedakannya dari sekadar Break of Structure (BOS) yang bersifat kelanjutan (continuation).
 
 ## 1. Apa Itu Market Structure Shift?
 MSS terjadi ketika harga mengubah tren sementaranya dengan cara menembus (break) **Swing Low terdekat (untuk beralih menjadi Bearish)** atau menembus **Swing High terdekat (untuk beralih menjadi Bullish)**. Namun, tembusan ini harus terjadi dengan satu syarat mutlak: *Displacement* (Momentum tinggi).
@@ -13,15 +13,15 @@ Banyak orang kebingungan membedakannya. Secara sederhana:
 
 ## 3. Kapan MSS Dikatakan Valid?
 MSS tidak boleh terjadi secara acak di tengah chart. MSS hanya valid (berkualitas tinggi) jika terjadi **SETELAH**:
-1. Harga menyapu kolam likuiditas (Liquidity Sweep / Turtle Soup pada BSL/SSL).
-2. Harga menyentuh (mitigasi) area PD Array di Higher Timeframe (misal menyentuh Order Block H4, lalu terjadi MSS di TF 5 Menit).
+1. Harga menyapu kolam likuiditas ([[Liquidity Sweep]] / [[Turtle Soup]] pada BSL/SSL).
+2. Harga menyentuh (mitigasi) area [[PD Array]] di Higher Timeframe (misal menyentuh [[Order Block]] H4, lalu terjadi MSS di TF 5 Menit).
 
 ## 4. Elemen Kunci MSS: Displacement & FVG
 Jika harga menembus Swing High/Low secara perlahan atau hanya dengan sumbu (wick), itu BUKAN MSS (itu adalah indikasi Sweep lanjutan).
 MSS sejati harus memiliki **Displacement**:
 - Satu atau dua candle bodi besar yang tegas menembus struktur.
 - Candle ini bergerak cepat seakan-akan institusi sedang buru-buru masuk.
-- Displacement ini **WAJIB** meninggalkan ruang kosong alias **Fair Value Gap (FVG)** di belakangnya. (Tidak ada FVG, Tidak ada Entry).
+- Displacement ini **WAJIB** meninggalkan ruang kosong alias **[[Fair Value Gap]] (FVG)** di belakangnya. (Tidak ada FVG, Tidak ada Entry).
 
 ## 5. Kriteria Entry & Invalidasi
 - **Entry (Model 2022):** Setelah MSS terjadi dan mengkonfirmasi pembalikan (setelah menyapu likuiditas), pasang limit order atau masuk langsung pada FVG yang ditinggalkan di dalam kaki *Displacement* tersebut.

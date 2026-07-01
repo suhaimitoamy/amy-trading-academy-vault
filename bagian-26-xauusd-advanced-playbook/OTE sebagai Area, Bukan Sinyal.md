@@ -1,10 +1,10 @@
 [Beranda](../index.html) › [Bagian 26 — OTE & Standard Deviation Targeting](index.html)
 
-Bagian 26 — OTE & Standard Deviation Targeting
+Bagian 26 — [[OTE]] & Standard Deviation Targeting
 
 # [[OTE sebagai Area, Bukan Sinyal]]
 
-Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati fondasi 1–15, jadi halaman ini fokus ke **memahami OTE sebagai zona diskon/premium, bukan tombol entry otomatis**. Tujuannya sederhana: kamu tidak cuma tahu nama konsepnya, tapi bisa memutuskan apakah konsep itu layak dipakai untuk entry atau harus diabaikan.
+Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati fondasi 1–15, jadi halaman ini fokus ke **memahami [[OTE]] sebagai zona diskon/premium, bukan tombol entry otomatis**. Tujuannya sederhana: kamu tidak cuma tahu nama konsepnya, tapi bisa memutuskan apakah konsep itu layak dipakai untuk entry atau harus diabaikan.
 
 **[[OTE sebagai Area, Bukan Sinyal]]** dipakai untuk menyaring chart. Kalau semua hal dianggap setup, akhirnya kamu akan overtrade. Tapi kalau kamu punya aturan baca yang jelas, market jadi lebih mudah dipilah: mana yang A+, mana yang biasa saja, dan mana yang sebaiknya dilewati.
 

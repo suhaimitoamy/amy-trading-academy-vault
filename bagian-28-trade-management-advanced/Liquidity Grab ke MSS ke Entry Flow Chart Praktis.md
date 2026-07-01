@@ -19,7 +19,7 @@ Gunakan diagram alur berikut sebagai panduan utama kamu:
 1. **BIAS CHECK:** Apakah arah harian mendukung? (Jika tidak, berhenti atau cari *setup* berlawanan).
 2. **LIQUIDITY EVENT:** Apakah harga sudah menyapu level liquidity penting (SSL/BSL)?
 3. **STRUCTURE SHIFT (MSS):** Apakah ada penembusan struktur dengan *displacement* yang kuat?
-4. **AREA IDENTIFICATION:** Di mana area efisiensi yang ditinggalkan (FVG/Breaker/OTE)?
+4. **AREA IDENTIFICATION:** Di mana area efisiensi yang ditinggalkan (FVG/Breaker/[[OTE]])?
 5. **RETRACEMENT:** Apakah harga kembali masuk ke area tersebut?
 6. **TRIGGER:** Apakah ada reaksi penolakan (*rejection*) di timeframe rendah?
 7. **EXECUTION:** Pasang order dengan SL di bawah/atas titik *grab* dan Target di liquidity berikutnya.
@@ -44,7 +44,7 @@ Setelah liquidity diambil, kita butuh bukti bahwa institusi benar-benar ingin me
 
 Setelah bukti ada, kita tidak mengejar harga. Kita menunggu harga kembali ke area yang efisien untuk *entry*.
 
-* **Apa yang dicari:** Harga masuk kembali ke FVG, Breaker, atau zona OTE.
+* **Apa yang dicari:** Harga masuk kembali ke FVG, Breaker, atau zona [[OTE]].
 * **Pesan Pasar:** "Kita kembali untuk menjemput order yang tertinggal sebelum melanjutkan perjalanan."
 * **Kesalahan Umum:** *Entry* di puncak *displacement* karena takut ketinggalan (*FOMO*).
 

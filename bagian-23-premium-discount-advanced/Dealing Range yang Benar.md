@@ -16,7 +16,7 @@ Bayangkan Anda sedang mengukur lapangan sepak bola untuk membaginya menjadi dua 
 
 Kesalahan paling umum yang dilakukan trader retail, bahkan yang sudah belajar SMC, adalah terjebak pada **Internal Structure** (struktur internal) dan menganggapnya sebagai **External Structure** (struktur eksternal atau [[Dealing Range]] utama).
 
-Market bergerak layaknya ombak di lautan. Ada ombak besar (External Range), dan ada riak-riak kecil di dalam ombak besar tersebut (Internal Range). Jika Anda menarik Fibonacci Retracement dari pucuk riak kecil ke lembah riak kecil, area 50% (Equilibrium) yang Anda dapatkan tidak memiliki bobot institusional yang kuat. Algoritma harga (IPDA - *Interbank [[Price Delivery]] Algorithm*) memprogram pergerakan berdasarkan ombak besar, bukan riak kecil.
+Market bergerak layaknya ombak di lautan. Ada ombak besar (External Range), dan ada riak-riak kecil di dalam ombak besar tersebut (Internal Range). Jika Anda menarik Fibonacci Retracement dari pucuk riak kecil ke lembah riak kecil, area 50% (Equilibrium) yang Anda dapatkan tidak memiliki bobot institusional yang kuat. Algoritma harga ([[IPDA]] - *Interbank [[Price Delivery]] Algorithm*) memprogram pergerakan berdasarkan ombak besar, bukan riak kecil.
 
 ## Langkah demi Langkah Mengidentifikasi [[Dealing Range]] yang Valid
 

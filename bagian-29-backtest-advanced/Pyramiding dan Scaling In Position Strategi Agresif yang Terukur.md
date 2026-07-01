@@ -23,8 +23,8 @@ Memahami perbedaan antara *Pyramiding* dan *Scaling In* akan memberikan kamu keu
 
 *Scaling In* adalah strategi membagi total ukuran posisi yang direncanakan menjadi beberapa bagian dan masuk ke pasar secara bertahap di dalam satu zona POI yang sama.
 
-* **Karakteristik Utama:** Membagi total lot (misal: 1 lot dibagi menjadi 0.3, 0.3, dan 0.4), masuk di level harga yang berbeda di dalam zona POI (seperti di batas FVG, Equilibrium, dan OTE), dan memiliki satu titik invalidasi yang sama untuk semua bagian.
-* **Contoh:** kamu berencana buy total 1 lot di zona [[Order Block]]. Kamu masuk 0.3 lot saat harga menyentuh ujung OB, 0.3 lot di tengah OB, dan 0.4 lot di level 0.705 OTE.
+* **Karakteristik Utama:** Membagi total lot (misal: 1 lot dibagi menjadi 0.3, 0.3, dan 0.4), masuk di level harga yang berbeda di dalam zona POI (seperti di batas FVG, Equilibrium, dan [[OTE]]), dan memiliki satu titik invalidasi yang sama untuk semua bagian.
+* **Contoh:** kamu berencana buy total 1 lot di zona [[Order Block]]. Kamu masuk 0.3 lot saat harga menyentuh ujung OB, 0.3 lot di tengah OB, dan 0.4 lot di level 0.705 [[OTE]].
 
 ## Patokan Cepatnya
 

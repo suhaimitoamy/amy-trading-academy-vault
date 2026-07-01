@@ -6,12 +6,12 @@
 ### 🌙 Sesi Asia (20:00 - 00:00 EST)
 **Karakteristik:** Biasanya lambat, volume rendah, dan cenderung membentuk rentang konsolidasi (*Asian Range*).
 - **Peran:** Membangun likuiditas di kedua sisi (Asia High dan Asia Low).
-- **Setup:** *Jangan* trading breakout di sesi ini. Gunakan rentang ini sebagai *Inducement* untuk sesi berikutnya.
+- **Setup:** *Jangan* trading breakout di sesi ini. Gunakan rentang ini sebagai *[[Inducement]]* untuk sesi berikutnya.
 
 ### 🌅 Sesi London (02:00 - 05:00 EST)
-**Karakteristik:** Volatilitas mulai masuk. Sesi ini sering kali bertugas mencetak *High* atau *Low* harian (The Judas Swing).
+**Karakteristik:** Volatilitas mulai masuk. Sesi ini sering kali bertugas mencetak *High* atau *Low* harian (The [[Judas Swing]]).
 - **Peran:** Melakukan manipulasi awal. London sering kali menyapu *Asia High* untuk kemudian menjatuhkan harga, atau menyapu *Asia Low* untuk kemudian menerbangkan harga.
-- **Setup:** Tunggu harga menyapu *Asian Range*, masuk ke H1/M15 PD Array, dan bentuk M5 MSS. Entri pada saat *retracement*.
+- **Setup:** Tunggu harga menyapu *Asian Range*, masuk ke H1/M15 [[PD Array]], dan bentuk M5 MSS. Entri pada saat *retracement*.
 
 ### 🏙️ Sesi New York AM (07:00 - 10:00 EST)
 **Karakteristik:** Sesi paling brutal, paling volatil, dan paling menguntungkan. Didorong oleh rilis data fundamental (berita pukul 08:30 EST).

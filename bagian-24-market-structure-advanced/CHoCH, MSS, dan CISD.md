@@ -42,7 +42,7 @@ Cara menggunakan MSS untuk Entry:
 
 ## 3. CISD (Change in State of Delivery)
 
-Konsep yang ketiga ini, **[[Change in State of Delivery (CISD)]]**, adalah level yang lebih dalam lagi dari sekadar melihat struktur High dan Low. CISD membahas tentang *Order Flow* atau "Status Pengiriman Harga" yang dilakukan oleh algoritma market maker (sering disebut IPDA - Interbank [[Price Delivery]] Algorithm dalam ICT).
+Konsep yang ketiga ini, **[[Change in State of Delivery (CISD)]]**, adalah level yang lebih dalam lagi dari sekadar melihat struktur High dan Low. CISD membahas tentang *Order Flow* atau "Status Pengiriman Harga" yang dilakukan oleh algoritma market maker (sering disebut [[IPDA]] - Interbank [[Price Delivery]] Algorithm dalam ICT).
 
 Secara esensial, harga bergerak di antara dua mode pengiriman: mengantarkan harga ke area **Premium** (mencari sell) dan mengantarkan harga ke area **Discount** (mencari buy). Dalam sebuah Uptrend, status pengiriman harga didominasi oleh order \*Buy\* institusi. [[Order Block]] \*bullish\* akan dihormati, sementara [[Order Block]] \*bearish\* akan diabaikan/ditembus.
 

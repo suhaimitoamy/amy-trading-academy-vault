@@ -317,7 +317,7 @@ Padahal kualitas pembacaan naik saat level waktu, lokasi harga, dan objective li
 * **Kill Zone**: jendela waktu aktif ketika manipulasi, sweep, dan delivery lebih mungkin terjadi
 * **Premium**: area harga yang relatif mahal terhadap acuan range atau open
 * **Discount**: area harga yang relatif murah terhadap acuan range atau open
-* **IPDA**: cara baca berpikir bahwa harga dideliver menuju liquidity tertentu pada waktu tertentu
+* **[[IPDA]]**: cara baca berpikir bahwa harga dideliver menuju liquidity tertentu pada waktu tertentu
 * **[[Draw on Liquidity]]**: tujuan liquidity yang sedang ditarik oleh harga
 * **Displacement**: dorongan harga yang tegas dan efisien
 * **BSL ([[Buy Side Liquidity]])**: liquidity di atas high

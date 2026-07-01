@@ -10,7 +10,7 @@ Banyak trader eceran (*retail trader*) yang mengalami kerugian beruntun sering k
 
 ## Pentingnya Konsep "Time and Price" (Killzones)
 
-Sebelum kita membedah mekanikanya, Anda harus memahami satu hukum mutlak dalam Smart Money Concepts (SMC) dan ICT: **Time and Price** (Waktu dan Harga). Harga yang mencapai level *[[Order Block]]* atau FVG yang sempurna tidak akan ada artinya jika itu terjadi di waktu yang salah. Algoritma (IPDA) diprogram untuk mengeksekusi pesanan-pesanan besar pada jendela waktu tertentu yang spesifik.
+Sebelum kita membedah mekanikanya, Anda harus memahami satu hukum mutlak dalam Smart Money Concepts (SMC) dan ICT: **Time and Price** (Waktu dan Harga). Harga yang mencapai level *[[Order Block]]* atau FVG yang sempurna tidak akan ada artinya jika itu terjadi di waktu yang salah. Algoritma ([[IPDA]]) diprogram untuk mengeksekusi pesanan-pesanan besar pada jendela waktu tertentu yang spesifik.
 
 Jendela waktu inilah yang kita sebut sebagai **[[Killzone]]**. Mengapa disebut [[Killzone]]? Karena di jam-jam inilah volatilitas meledak, likuiditas "dibunuh" (disapu), dan pergerakan impulsif yang sesungguhnya dimulai. Untuk Sesi London, jendela waktu yang sangat krusial ini—yang kita sebut *London Open [[Killzone]]*—biasanya terjadi antara pukul **02:00 pagi hingga 05:00 pagi waktu New York (EST/EDT)**, atau sekitar pukul 14:00 hingga 17:00 WIB.
 

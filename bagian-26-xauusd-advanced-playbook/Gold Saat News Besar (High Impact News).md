@@ -8,7 +8,7 @@ Selamat datang di materi **Gold Saat News Besar**. Pembahasan ini adalah aspek k
 
 Banyak *retail trader* di luar sana menggunakan strategi "straddle" (memasang *Buy Stop* dan *Sell Stop* secara bersamaan) atau sekadar menebak arah berdasarkan angka rilis berita (hijau berarti \*Sell Gold\*, merah berarti \*Buy Gold\*). Dalam pendekatan *Smart Money Concepts* (SMC) dan ICT, **kita tidak melakukan \*trading\* dari berita itu sendiri, melainkan \*trading\* dari reaksi harga terhadap likuiditas yang diciptakan atau diburu oleh berita tersebut**.
 
-**Catatan Amy:** Algoritma harga (IPDA) sudah tahu ke mana harga akan bergerak jauh sebelum angka rilis berita dipublikasikan. Berita (\*News\*) hanyalah **katalis** atau suntikan volatilitas (*volatility injection*) yang digunakan oleh *Smart Money* untuk mencapai target likuiditas mereka lebih cepat. Jangan terkecoh oleh angka yang rilis di kalender ekonomi; perhatikan \*price action\*-nya!
+**Catatan Amy:** Algoritma harga ([[IPDA]]) sudah tahu ke mana harga akan bergerak jauh sebelum angka rilis berita dipublikasikan. Berita (\*News\*) hanyalah **katalis** atau suntikan volatilitas (*volatility injection*) yang digunakan oleh *Smart Money* untuk mencapai target likuiditas mereka lebih cepat. Jangan terkecoh oleh angka yang rilis di kalender ekonomi; perhatikan \*price action\*-nya!
 
 ## News sebagai Alat Manipulasi (Liquidity Engineering)
 

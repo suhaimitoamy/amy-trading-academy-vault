@@ -1,10 +1,10 @@
 # Macro Times dan Algorithmic Time
 
-Meskipun kita sudah memahami sesi utama menggunakan [[Killzones dan True Day Open]], pergerakan algoritma institusional (*Interbank [[Price Delivery]] Algorithm* / IPDA) sebetulnya berjalan pada tingkat presisi yang jauh lebih mikroskopis. Salah satu rahasia paling mematikan dari kalender harian *Smart Money* adalah konsep **Macro Times**.
+Meskipun kita sudah memahami sesi utama menggunakan [[Killzones dan True Day Open]], pergerakan algoritma institusional (*Interbank [[Price Delivery]] Algorithm* / [[IPDA]]) sebetulnya berjalan pada tingkat presisi yang jauh lebih mikroskopis. Salah satu rahasia paling mematikan dari kalender harian *Smart Money* adalah konsep **Macro Times**.
 
 ## Apa Itu Macro?
 
-*Macro* adalah jendela waktu yang sangat spesifik dan berulang (biasanya berdurasi 20 menit) setiap hari. Dalam rentang waktu 20 menit ini, IPDA diprogram secara sistematis untuk menjalankan tugas utamanya: 
+*Macro* adalah jendela waktu yang sangat spesifik dan berulang (biasanya berdurasi 20 menit) setiap hari. Dalam rentang waktu 20 menit ini, [[IPDA]] diprogram secara sistematis untuk menjalankan tugas utamanya: 
 1. Mencari likuiditas (memburu *Stop Loss* / [[Liquidity Sweep]]).
 2. Menyeimbangkan ketidakefisienan harga (bergerak menutup [[Fair Value Gap]] / BPR).
 

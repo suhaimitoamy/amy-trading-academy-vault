@@ -321,7 +321,7 @@ Padahal sering kali keputusan terbaik justru menunggu atau tidak ikut sama sekal
 * **Abnormal Volatility**: kondisi ketika market bergerak jauh di atas ritme normalnya
 * **Slippage**: selisih antara harga yang diharapkan dan harga eksekusi nyata saat market bergerak terlalu cepat
 * **ADR (Average Daily Range)**: rata-rata jarak pergerakan harian dalam periode tertentu
-* **IPDA**: cara baca berpikir bahwa market melakukan *delivery* berdasarkan waktu, liquidity, dan objective tertentu
+* **[[IPDA]]**: cara baca berpikir bahwa market melakukan *delivery* berdasarkan waktu, liquidity, dan objective tertentu
 * **Double Sweep**: kondisi ketika market menyapu dua sisi liquidity sebelum arah final lebih jelas
 * **HTF Liquidity**: liquidity penting pada timeframe besar seperti H1, H4, Daily, atau Weekly
 * **Displacement**: dorongan harga yang tegas dan efisien

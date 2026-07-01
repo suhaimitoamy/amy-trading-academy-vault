@@ -1,7 +1,7 @@
 > [!info] Ikhtisar
-> **Power of Three (PO3)** adalah inti fundamental dari seluruh konsep ICT, yaitu singkatan dari **AMD (Accumulation, Manipulation, Distribution)**. Ketika diterapkan secara khusus pada skala mingguan, ini berpusat secara mutlak pada **Harga Pembukaan Mingguan (Weekly Open Price)**.
+> **[[Power of Three]] (PO3)** adalah inti fundamental dari seluruh konsep ICT, yaitu singkatan dari **AMD (Accumulation, Manipulation, Distribution)**. Ketika diterapkan secara khusus pada skala mingguan, ini berpusat secara mutlak pada **Harga Pembukaan Mingguan (Weekly Open Price)**.
 
-### Apa itu Power of Three (PO3) Mingguan?
+### Apa itu [[Power of Three (PO3)]] Mingguan?
 Setiap *candle* (lilin) memiliki anatomi: **Open, High, Low, Close**.
 - Jarak antara Open ke Low (pada candle Bullish) disebut **Wick (Sumbu)** bawah.
 - Dalam ICT, *Wick* ini BUKAN kebetulan; *wick* itu adalah fase **Manipulasi**.
@@ -16,7 +16,7 @@ Ini memberikan Anda batas (Parameter) yang jelas, hitam dan putih, tanpa keragua
 1. Catat harga pembukaan minggu pada hari **Minggu 18:00 EST / Senin 00:00 EST**. Tarik garis horizontal melintasi keseluruhan minggu (ke kanan).
 2. Tentukan Bias Mingguan Anda. (Anggaplah *Bearish*/Turun).
 3. Karena *Bearish*, Anda harus menunggu harga naik **di atas** garis pembukaan tersebut. (Ini adalah fase pembentukan Sumbu Atas / *Manipulation*).
-4. Ketika harga berada di atas garis (Premium) dan menyentuh zona *Resistance/FVG*, cari konfirmasi turun di *Lower Timeframe* (M15).
+4. Ketika harga berada di atas garis (Premium) dan menyentuh zona *[[Resistance]]/FVG*, cari konfirmasi turun di *Lower Timeframe* (M15).
 
 ---
 

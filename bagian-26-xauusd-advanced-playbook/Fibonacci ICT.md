@@ -1,10 +1,10 @@
 [Beranda](../index.html) › [Bagian 26 — OTE & Standard Deviation Targeting](index.html)
 
-Bagian 26 — OTE & Standard Deviation Targeting
+Bagian 26 — [[OTE]] & Standard Deviation Targeting
 
 # [[Fibonacci ICT]]
 
-Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati fondasi 1–15, jadi halaman ini fokus ke **mengatur level Fibonacci yang relevan untuk OTE dan target**. Tujuannya sederhana: kamu tidak cuma tahu nama konsepnya, tapi bisa memutuskan apakah konsep itu layak dipakai untuk entry atau harus diabaikan.
+Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati fondasi 1–15, jadi halaman ini fokus ke **mengatur level Fibonacci yang relevan untuk [[OTE]] dan target**. Tujuannya sederhana: kamu tidak cuma tahu nama konsepnya, tapi bisa memutuskan apakah konsep itu layak dipakai untuk entry atau harus diabaikan.
 
 **[[Fibonacci ICT]]** dipakai untuk menyaring chart. Kalau semua hal dianggap setup, akhirnya kamu akan overtrade. Tapi kalau kamu punya aturan baca yang jelas, market jadi lebih mudah dipilah: mana yang A+, mana yang biasa saja, dan mana yang sebaiknya dilewati.
 

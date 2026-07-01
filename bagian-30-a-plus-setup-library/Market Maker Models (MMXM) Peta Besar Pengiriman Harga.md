@@ -14,7 +14,7 @@ Itu terjadi karena kamu terjebak dalam "cara baca kecil" (mikro) tanpa memahami 
 
 ## 1. Anatomi Algoritma Pengiriman Harga
 
-ICT (Inner Circle Trader) memperkenalkan bahwa harga dikendalikan oleh algoritma sentral (IPDA - *Interbank [[Price Delivery]] Algorithm*). Algoritma ini hanya memiliki satu tujuan: Menawarkan harga dari tingkat Premium ke tingkat Discount, atau sebaliknya, untuk menyerap liquidity.
+ICT (Inner Circle Trader) memperkenalkan bahwa harga dikendalikan oleh algoritma sentral ([[IPDA]] - *Interbank [[Price Delivery]] Algorithm*). Algoritma ini hanya memiliki satu tujuan: Menawarkan harga dari tingkat Premium ke tingkat Discount, atau sebaliknya, untuk menyerap liquidity.
 
 Proses perpindahan ini tidak dilakukan dalam satu garis lurus. Ia dilakukan melalui sebuah **Kurva (Curve)** yang simetris, membentuk huruf "U" (untuk *Buy Model*) atau "U terbalik" (untuk *Sell Model*).
 

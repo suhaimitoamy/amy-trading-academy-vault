@@ -6,7 +6,7 @@ Bagian 19 — Liquidity Masterclass
 
 Selamat datang di materi **[[Internal dan External Liquidity]]**. Pembahasan ini adalah bagian paling krusial dari eksekusi tingkat lanjut dalam **Liquidity Masterclass**. Setelah Anda memahami apa itu likuiditas, bagaimana fungsinya sebagai target dan *trigger*, serta bagaimana membedakan *Sweep* dan *Run*, sekarang saatnya kita menyatukan semua kepingan \*puzzle\* tersebut. Kita akan mempelajari bagaimana algoritma (*Smart Money*) memindahkan harga dari satu titik ke titik lain secara sistematis menggunakan konsep Likuiditas Internal dan Eksternal.
 
-Bayangkan pergerakan pasar layaknya ritme pernapasan manusia. Anda menarik napas (mengumpulkan energi ke dalam), lalu menghembuskan napas (mengeluarkan energi keluar). Atau bayangkan sebuah karet gelang yang direntangkan ke luar batasnya, lalu dilepaskan sehingga terpental kembali ke titik tengahnya. Seperti itulah algoritma pengiriman harga (*Interbank [[Price Delivery]] Algorithm* / IPDA) bekerja. Pasar secara abadi bergerak bolak-balik antara *External Range Liquidity* (ERL) dan *Internal Range Liquidity* (IRL).
+Bayangkan pergerakan pasar layaknya ritme pernapasan manusia. Anda menarik napas (mengumpulkan energi ke dalam), lalu menghembuskan napas (mengeluarkan energi keluar). Atau bayangkan sebuah karet gelang yang direntangkan ke luar batasnya, lalu dilepaskan sehingga terpental kembali ke titik tengahnya. Seperti itulah algoritma pengiriman harga (*Interbank [[Price Delivery]] Algorithm* / [[IPDA]]) bekerja. Pasar secara abadi bergerak bolak-balik antara *External Range Liquidity* (ERL) dan *Internal Range Liquidity* (IRL).
 
 ## Apa itu External Range Liquidity (ERL)?
 

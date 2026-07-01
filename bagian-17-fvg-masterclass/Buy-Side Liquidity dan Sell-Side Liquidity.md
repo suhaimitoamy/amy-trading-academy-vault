@@ -37,7 +37,7 @@ Kalau istilah ini terasa berat, kembali ke terjemahan sederhana:
 
 ## 4. Kenapa Konsep Ini Penting
 
-Setelah paham BSL dan SSL, kamu tidak lagi melihat high dan low hanya sebagai bentuk visual.
+Setelah paham [[BSL dan SSL]], kamu tidak lagi melihat high dan low hanya sebagai bentuk visual.
 
 kamu mulai melihatnya sebagai:
 

@@ -6,7 +6,7 @@ Glosarium
 
 Konsep turunan dan spesifik dari ajaran Inner Circle Trader (Michael J. Huddleston) yang berfokus pada waktu (waktu eksekusi algoritma) dan harga ([[Price Delivery]]).
 
-## [[PD Array]] (Premium Discount Array)
+## [[PD Array]] ([[Premium Discount Array]])
 
 Kumpulan elemen atau alat ukur dalam analisis teknikal ICT (seperti OB, FVG, Breaker, dll) yang disusun berdasarkan posisinya, apakah berada di area Premium (di atas harga ekuilibrium) atau Discount (di bawah ekuilibrium).
 
@@ -22,9 +22,9 @@ Pergeseran struktur market. Mirip dengan Change of Character (CHoCH) di aliran S
 
 Pergerakan harga yang sangat kuat dan impulsif, seringkali ditandai dengan candle-candle berbadan besar dan panjang. Displacement yang sejati akan meninggalkan [[Fair Value Gap]] (FVG) di belakangnya, menunjukkan adanya campur tangan institusi besar.
 
-## OTE ([[Optimal Trade Entry]])
+## [[OTE]] ([[Optimal Trade Entry]])
 
-Titik entry paling ideal menurut ICT yang ditarik menggunakan Fibonacci Retracement dari swing low ke swing high (atau sebaliknya). Area OTE umumnya berada di antara level Fibonacci 62% hingga 79%, dengan sweet spot di angka 70.5%.
+Titik entry paling ideal menurut ICT yang ditarik menggunakan Fibonacci Retracement dari swing low ke swing high (atau sebaliknya). Area [[OTE]] umumnya berada di antara level Fibonacci 62% hingga 79%, dengan sweet spot di angka 70.5%.
 
 ## NYMO (New York Midnight Open)
 

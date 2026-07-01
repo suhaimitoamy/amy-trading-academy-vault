@@ -224,7 +224,7 @@ Jadi sweep sering kali adalah:
 Kalau trader tidak memahami ini, mereka akan terus merasa market “mengejar Stop Loss” mereka secara pribadi.  
 Padahal yang dikejar bukan posisi pribadi mereka, tetapi **kumpulan liquidity** di area yang sama.
 
-## 7. Hubungan Sweep dengan BSL dan SSL
+## 7. Hubungan Sweep dengan [[BSL dan SSL]]
 
 Sweep sangat erat dengan dua istilah utama berikut:
 

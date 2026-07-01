@@ -64,7 +64,7 @@ Itulah sebabnya London Judas sangat erat dengan:
 * **Asia High**
 * **Asia Low**
 * range sempit Asia
-* BSL dan SSL yang dibentuk sesi Asia
+* [[BSL dan SSL]] yang dibentuk sesi Asia
 * perubahan tempo dari sesi tenang ke sesi aktif
 
 ### Fungsi utama London Judas
