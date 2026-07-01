@@ -1,0 +1,75 @@
+[Beranda](../index.html) › [Bagian 19 — POI Selection Masterclass](index.html)
+
+Bagian 19 — POI Selection Masterclass
+
+# [[POI Tumpang Tindih]]
+
+![[chart_default_c4ee23fd.svg]]
+
+
+Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati fondasi 1–15, jadi halaman ini fokus ke **membaca confluence tanpa membuat chart terlalu penuh**. Tujuannya sederhana: kamu tidak cuma tahu nama konsepnya, tapi bisa memutuskan apakah konsep itu layak dipakai untuk entry atau harus diabaikan.
+
+**[[POI Tumpang Tindih]]** dipakai untuk menyaring chart. Kalau semua hal dianggap setup, akhirnya kamu akan overtrade. Tapi kalau kamu punya aturan baca yang jelas, market jadi lebih mudah dipilah: mana yang A+, mana yang biasa saja, dan mana yang sebaiknya dilewati.
+
+## Cara Membacanya di Chart
+
+![[chart_default_7c0b645b.svg]]
+
+
+1. **Mulai dari context.** Jangan langsung turun ke M1. Lihat dulu HTF, arah [[Draw on Liquidity]], posisi harga terhadap premium/discount, dan apakah market sedang trending atau ranging.
+2. **Tandai area penting.** Fokus pada liquidity yang jelas, POI yang fresh, dan level yang punya alasan. Jangan menandai semua swing kecil karena chart akan terlalu ramai.
+3. **Tunggu bukti delivery.** Setup advanced tidak cukup hanya karena harga menyentuh area. Perlu ada reaksi: sweep, displacement, MSS, CISD, IFVG, atau bentuk rejection yang masuk akal.
+4. **Pastikan invalidation jelas.** Sebelum entry, kamu harus tahu di mana ide trade dianggap salah. Kalau stop loss tidak jelas, setup itu belum siap dipakai.
+5. **Target harus objektif.** Take profit sebaiknya diarahkan ke liquidity berikutnya, bukan angka acak karena ingin RR terlihat besar.
+
+## Valid Jika
+
+![[chart_default_5d649fe5.svg]]
+
+
+* Ada context HTF yang mendukung, bukan hanya pola kecil di LTF.
+* Harga berada di area yang logis: dekat liquidity, POI, premium/discount, atau [[Draw on Liquidity]] yang jelas.
+* Ada displacement yang bersih setelah area penting disentuh.
+* Entry masih dekat dengan area terbaik, bukan mengejar candle yang sudah jauh.
+* [[Stop Loss dan Take Profit]] bisa ditentukan sebelum posisi dibuka.
+
+## Invalid Jika
+
+![[chart_default_15f70ebb.svg]]
+
+
+* Setup muncul di tengah range tanpa arah yang jelas.
+* Liquidity sudah diambil, tapi tidak ada displacement yang meyakinkan.
+* Harga sudah terlalu extended sehingga entry menjadi chase.
+* POI sudah berkali-kali disentuh dan tidak fresh lagi.
+* Kamu hanya mencari alasan agar tetap bisa entry.
+
+**Catatan Amy:** Di bagian advanced, tugasmu bukan mencari lebih banyak entry. Tugasmu adalah menyaring entry. Setup yang bagus biasanya terasa jelas, sabar, dan punya invalidation yang rapi. Kalau kamu harus memaksa banyak alasan agar setup terlihat valid, kemungkinan besar itu bukan A+ setup.
+
+## Contoh Cara Berpikir
+
+![[chart_default_f509337e.svg]]
+
+
+Misalnya harga sedang menuju [[External Liquidity]] di atas, lalu masuk ke area premium. Setelah BSL diambil, muncul displacement turun yang memecah structure kecil. Di situ kamu baru mulai mencari POI untuk sell, misalnya FVG, OB, atau IFVG yang masih dekat dengan sumber displacement. Kalau tidak ada POI bersih, kamu tidak perlu memaksa entry.
+
+Sebaliknya, kalau harga hanya bergerak naik turun di tengah range, tidak mengambil liquidity penting, dan displacement tidak jelas, maka meskipun ada FVG kecil di M1, setup itu sebaiknya dilewati.
+
+## Checklist Singkat
+
+![[chart_default_dc82abd6.svg]]
+
+
+* Apakah context HTF jelas?
+* Apakah [[Draw on Liquidity]] sudah ditentukan?
+* Apakah POI atau area reaksi masih fresh?
+* Apakah ada sweep/displacement/MSS/CISD yang mendukung?
+* Apakah entry tidak terlalu jauh dari area?
+* Apakah [[Stop Loss dan Take Profit]] objektif?
+* Apakah ada alasan kuat untuk tidak trade?
+
+Materi ini disusun ulang dari Materi Trading Amy untuk bagian advanced 16–30, dengan gaya bahasa [[Amy FX Academy]] dan istilah teknis trading tetap dipertahankan.
+
+[← POI yang Sudah Mitigated](06-poi-yang-sudah-mitigated.html)
+[Daftar Materi](../daftar-materi.html)
+[POI yang Invalid →](08-poi-yang-invalid.html)
