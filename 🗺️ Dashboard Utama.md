@@ -550,5 +550,6 @@ Selamat datang di beranda utama otak kedua Anda! Gunakan halaman ini sebagai pet
 
 ## 📝 Jurnal Harian & Evaluasi
 > [!tip] Area Privat
-> Folder khusus ini bisa Anda buat nanti di Obsidian untuk menyimpan *Daily Notes* atau *Backtesting Log* harian Anda. Ingat untuk selalu me-link catatan harian Anda dengan materi teori di atas! (Contoh: `Hari ini eksekusi [[Silver Bullet Session]] profit`)
+> Folder khusus telah disiapkan! Mulailah mencatat *Daily Notes* dan evaluasi harian Anda di sini:
+> 👉 **[[Buku Jurnal Utama]]**
 
