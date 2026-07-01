@@ -1,22 +1,65 @@
 {
-  "collapse-filter": true,
+  "collapse-filter": false,
   "search": "",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": true,
-  "colorGroups": [],
-  "collapse-display": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"Jurnal Harian\"",
+      "color": {
+        "a": 1,
+        "rgb": 2201331
+      }
+    },
+    {
+      "query": "path:\"bagian-01\" OR path:\"bagian-02\" OR path:\"bagian-03\" OR path:\"bagian-04\"",
+      "color": {
+        "a": 1,
+        "rgb": 5025616
+      }
+    },
+    {
+      "query": "path:\"bagian-05\" OR path:\"bagian-06\" OR path:\"bagian-07\" OR path:\"bagian-08\"",
+      "color": {
+        "a": 1,
+        "rgb": 10233776
+      }
+    },
+    {
+      "query": "path:\"bagian-09\" OR path:\"bagian-10\" OR path:\"bagian-11\"",
+      "color": {
+        "a": 1,
+        "rgb": 16007990
+      }
+    },
+    {
+      "query": "path:\"bagian-12\" OR path:\"bagian-13\" OR path:\"bagian-14\" OR path:\"bagian-15\"",
+      "color": {
+        "a": 1,
+        "rgb": 16750592
+      }
+    },
+    {
+      "query": "path:\"bagian-16\" OR path:\"bagian-17\" OR path:\"bagian-18\" OR path:\"bagian-19\" OR path:\"bagian-20\" OR path:\"bagian-21\" OR path:\"bagian-22\" OR path:\"bagian-23\" OR path:\"bagian-24\" OR path:\"bagian-25\" OR path:\"bagian-26\" OR path:\"bagian-27\" OR path:\"bagian-28\" OR path:\"bagian-29\" OR path:\"bagian-30\" OR path:\"bagian-31\"",
+      "color": {
+        "a": 1,
+        "rgb": 16776960
+      }
+    }
+  ],
+  "collapse-display": false,
   "showArrow": false,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
-  "collapse-forces": true,
+  "collapse-forces": false,
   "centerStrength": 0.518713248970312,
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 6.9198452212948185,
+  "scale": 0.44356064567258384,
   "close": true
 }
