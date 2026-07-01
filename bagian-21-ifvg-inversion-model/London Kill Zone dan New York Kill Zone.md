@@ -22,11 +22,11 @@ Di sinilah **London Kill Zone** dan **New York Kill Zone** menjadi sangat pentin
 
 Dalam cara baca ICT, dua jendela waktu ini bukan sekadar jam sibuk. Keduanya adalah waktu ketika market sering mulai memperlihatkan niat yang lebih jelas. Di dalam jam-jam ini, market lebih sering:
 
-* menyerang **liquidity pool**
+* menyerang **[[Liquidity Pool|liquidity pool]]**
 * menyapu **BSL** atau **SSL**
 * membentuk **Displacement**
 * melakukan **MSS**
-* melanjutkan **delivery** menuju **draw on liquidity** berikutnya
+* melanjutkan **delivery** menuju **[[Draw on Liquidity|draw on liquidity]]** berikutnya
 
 Karena itu, kill zone membantu trader berhenti trading secara merata sepanjang hari. Trader mulai belajar bahwa kualitas entry bukan hanya soal area, tetapi juga soal **kapan** area itu disentuh.
 
@@ -70,11 +70,11 @@ Sebelum London aktif, sesi Asia sering lebih dulu:
 
 Saat London Kill Zone dimulai, market sering mulai bekerja terhadap hasil sesi Asia itu. Di sinilah trader sering melihat:
 
-* **Liquidity Sweep** terhadap high atau low Asia
+* **[[Liquidity Sweep]]** terhadap high atau low Asia
 * **Judas-like move** di awal sesi
 * perubahan tempo yang jelas
 * **Displacement** pertama yang serius
-* *Fair Value Gap* yang mulai terbentuk
+* *[[Fair Value Gap]]* yang mulai terbentuk
 * arah harian yang mulai lebih mudah dibaca
 
 Dengan kata lain, London Kill Zone sering menjadi tempat market **memakai liquidity Asia sebagai bahan bakar**.
@@ -131,7 +131,7 @@ Ini bukan aturan mutlak, tetapi sangat berguna sebagai cara baca baca.
 * sweep terhadap Asia Range
 * perubahan tempo awal
 * manipulasi pembukaan sesi
-* **Judas Swing**
+* **[[Judas Swing]]**
 * pembentukan *daily low* atau *daily high* dalam banyak hari
 * awal **Displacement**
 
@@ -259,9 +259,9 @@ Jadi, kombinasi yang kuat biasanya berisi:
 * displacement
 * lalu semua itu terjadi di kill zone yang tepat
 
-## 9. Kill Zone dan Draw on Liquidity
+## 9. Kill Zone dan [[Draw on Liquidity]]
 
-Kill zone menjadi jauh lebih berguna saat trader juga memahami **draw on liquidity**.
+Kill zone menjadi jauh lebih berguna saat trader juga memahami **[[Draw on Liquidity|draw on liquidity]]**.
 
 Pertanyaan pentingnya:
 
@@ -327,7 +327,7 @@ Pendekatan sederhana yang bisa dipakai sebelum masuk kill zone:
 Tanya:
 
 * bias harian cenderung bullish, bearish, atau lemah?
-* draw on liquidity hari ini mengarah ke mana?
+* [[Draw on Liquidity|draw on liquidity]] hari ini mengarah ke mana?
 
 ### Langkah 2 — tandai level penting
 
@@ -335,8 +335,8 @@ Tandai:
 
 * Asia high / Asia low
 * PDH / PDL
-* POI seperti *Order Block*, *Breaker*, atau *FVG*
-* liquidity pool internal dan external terdekat
+* POI seperti *[[Order Block]]*, *Breaker*, atau *FVG*
+* [[Liquidity Pool|liquidity pool]] internal dan external terdekat
 
 ### Langkah 3 — tunggu kill zone aktif
 
@@ -380,9 +380,9 @@ Dan justru dari kombinasi **lokasi**, **liquidity**, dan **waktu** itulah setup 
 
 ## Catatan
 
-Materi ini bersifat edukatif dan bukan rekomendasi finansial. Gunakan sebagai cara baca untuk menyaring waktu entry yang lebih berkualitas, lalu gabungkan kill zone dengan bias harian, POI, sweep, MSS, dan draw on liquidity agar keputusan eksekusi menjadi lebih matang.
+Materi ini bersifat edukatif dan bukan rekomendasi finansial. Gunakan sebagai cara baca untuk menyaring waktu entry yang lebih berkualitas, lalu gabungkan kill zone dengan bias harian, POI, sweep, MSS, dan [[Draw on Liquidity|draw on liquidity]] agar keputusan eksekusi menjadi lebih matang.
 
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya Amy FX Academy. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
+Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
 [← News Days dan Abnormal Volatility](08-news-days-dan-abnormal-volatility.html)
 [Daftar Materi](../daftar-materi.html)

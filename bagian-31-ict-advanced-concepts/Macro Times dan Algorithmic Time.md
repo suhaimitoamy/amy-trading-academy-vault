@@ -1,6 +1,6 @@
 # Macro Times dan Algorithmic Time
 
-Meskipun kita sudah memahami sesi utama menggunakan [[Killzones dan True Day Open]], pergerakan algoritma institusional (*Interbank Price Delivery Algorithm* / IPDA) sebetulnya berjalan pada tingkat presisi yang jauh lebih mikroskopis. Salah satu rahasia paling mematikan dari kalender harian *Smart Money* adalah konsep **Macro Times**.
+Meskipun kita sudah memahami sesi utama menggunakan [[Killzones dan True Day Open]], pergerakan algoritma institusional (*Interbank [[Price Delivery]] Algorithm* / IPDA) sebetulnya berjalan pada tingkat presisi yang jauh lebih mikroskopis. Salah satu rahasia paling mematikan dari kalender harian *Smart Money* adalah konsep **Macro Times**.
 
 ## Apa Itu Macro?
 
@@ -31,7 +31,7 @@ Setiap sesi besar memiliki jendela eksekusi algoritmiknya sendiri:
 
 ## Cara Menggunakan Macros dalam Trading
 
-1. **Antisipasi, Bukan Reaksi Spontan:** Jangan mulai menganalisis chart persis di detik Macro dimulai. Anda harus sudah melakukan top-down analysis, menandai *Draw on Liquidity* (DOL) atau sasaran harga terdekat SEBELUM jam 09:50 EST.
+1. **Antisipasi, Bukan Reaksi Spontan:** Jangan mulai menganalisis chart persis di detik Macro dimulai. Anda harus sudah melakukan top-down analysis, menandai *[[Draw on Liquidity]]* (DOL) atau sasaran harga terdekat SEBELUM jam 09:50 EST.
 2. **Katalis Pergerakan:** Jika harga sedang bergerak lambat (*consolidation*) pada jam 09:30 EST, ketahuilah bahwa saat jam menyentuh 09:50 EST, algoritma akan "dibangunkan" dan langsung menembak ke area likuiditas (membuat [[Market Structure Shift]] palsu).
 3. **Konfirmasi Entry:** *Trader* profesional ICT biasanya akan menunggu sebuah FVG tercipta *tepat di dalam rentang* Macro (misal di jam 09:55), lalu melakukan *entry* saat harga masuk ke area tersebut, karena mereka sadar algoritma sedang aktif merekam jejak.
 

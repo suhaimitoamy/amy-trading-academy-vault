@@ -10,7 +10,7 @@ Mayoritas \*retail trader\* melakukan backtesting dengan cara yang sangat acak (
 
 ## Mengapa Harus "Per Model"?
 
-Dalam metodologi ICT dan SMC, kita tidak berdagang berdasarkan sekadar "pola" acak. Kita berdagang berdasarkan **Model Entry** yang terstruktur. Model Entry adalah seperangkat aturan yang sangat kaku dan spesifik tentang kondisi apa yang harus terpenuhi sebelum kita menekan tombol \*buy\* atau \*sell\*. Contoh model entry yang populer adalah \*ICT 2022 Mentorship Model\*, \*Market Maker Buy/Sell Model\* (MMXM), \*Turtle Soup\* ([[Liquidity Sweep]]), atau setup \*Silver Bullet\* yang berbasis pada waktu (\*Time/Macro\*).
+Dalam metodologi ICT dan SMC, kita tidak berdagang berdasarkan sekadar "pola" acak. Kita berdagang berdasarkan **Model Entry** yang terstruktur. Model Entry adalah seperangkat aturan yang sangat kaku dan spesifik tentang kondisi apa yang harus terpenuhi sebelum kita menekan tombol \*buy\* atau \*sell\*. Contoh model entry yang populer adalah \*[[ICT 2022 Mentorship Model]]\*, \*Market Maker Buy/Sell Model\* (MMXM), \*Turtle Soup\* ([[Liquidity Sweep]]), atau setup \*Silver Bullet\* yang berbasis pada waktu (\*Time/Macro\*).
 
 Melakukan backtest secara spesifik per model berarti Anda mengisolasi satu strategi tertentu dan mengujinya berulang-ulang tanpa mencampurkannya dengan model lain. Jika Anda sedang menguji \*ICT 2022 Model\*, maka Anda HANYA mencari setup yang dimulai dari \*[[Liquidity Sweep]]\*, diikuti oleh \*Market Structure Shift\* (MSS) dengan \*Displacement\* yang kuat, dan kemudian \*return\* ke \*[[Fair Value Gap]]\* (FVG). Jika salah satu syarat ini tidak ada, Anda tidak menganggapnya sebagai setup. Titik.
 

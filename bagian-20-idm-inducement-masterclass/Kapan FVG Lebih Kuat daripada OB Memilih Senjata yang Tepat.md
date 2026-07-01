@@ -2,13 +2,13 @@
 
 Bagian 20 — FVG, OB, CE & IFVG Decision Model
 
-# Kapan FVG Lebih Kuat daripada OB? Memilih Senjata yang Tepat
+# [[Kapan FVG Lebih Kuat]] daripada OB? Memilih Senjata yang Tepat
 
 **Analogi Amy:** "Dalam pertempuran, kamu tidak selalu menggunakan senjata yang sama. Terkadang, kecepatan dan presisi lebih penting daripada kekuatan mentah. FVG adalah pedang tajam, sementara OB adalah perisai kokoh—keduanya penting, tetapi penggunaannya tergantung pada situasi."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
-Setelah mempelajari **Order Block (OB)** dan **Fair Value Gap (FVG)** secara terpisah, banyak trader mulai masuk ke pertanyaan yang lebih sulit dan lebih praktis:
+Setelah mempelajari **[[Order Block]] (OB)** dan **[[Fair Value Gap]] (FVG)** secara terpisah, banyak trader mulai masuk ke pertanyaan yang lebih sulit dan lebih praktis:
 
 * kalau ada OB dan FVG berdekatan, mana yang lebih diprioritaskan?
 * kalau harga hanya retrace ke FVG lalu lanjut, apakah OB masih penting?
@@ -22,7 +22,7 @@ Artinya, tidak ada jawaban mutlak bahwa FVG selalu lebih kuat daripada OB, atau 
 * kualitas **Displacement**
 * lokasi area dalam **Premium/Discount**
 * arah **Delivery**
-* dan urgensi market untuk mencapai **Draw on Liquidity**
+* dan urgensi market untuk mencapai **[[Draw on Liquidity]]**
 
 Di sini, kamu belajar memahami **hubungan halus antara FVG dan OB**, bukan sekadar memilih salah satu secara buta.
 
@@ -30,9 +30,9 @@ Di sini, kamu belajar memahami **hubungan halus antara FVG dan OB**, bukan sekad
 
 Sebelum membandingkan mana yang lebih kuat, kamu harus memahami dulu bahwa **FVG** dan **OB** memang tidak punya fungsi yang persis sama.
 
-### Order Block (OB)
+### [[Order Block]] (OB)
 
-**Order Block** lebih dekat ke area asal dorongan penting. Ia sering dibaca sebagai jejak di mana market melakukan transaksi besar sebelum terjadi gerakan impulsif.
+**[[Order Block]]** lebih dekat ke area asal dorongan penting. Ia sering dibaca sebagai jejak di mana market melakukan transaksi besar sebelum terjadi gerakan impulsif.
 
 Fokus OB lebih dekat ke:
 
@@ -41,9 +41,9 @@ Fokus OB lebih dekat ke:
 * lokasi mitigasi yang lebih dalam
 * fondasi dari dorongan harga
 
-### Fair Value Gap (FVG)
+### [[Fair Value Gap]] (FVG)
 
-**Fair Value Gap** lebih dekat ke area imbalance yang ditinggalkan oleh **Displacement**.
+**[[Fair Value Gap]]** lebih dekat ke area imbalance yang ditinggalkan oleh **Displacement**.
 
 Fokus FVG lebih dekat ke:
 
@@ -157,7 +157,7 @@ Karena fungsi FVG sangat cocok dengan market yang sedang:
 * efisien
 * punya momentum
 * punya arah jelas
-* dan ingin cepat mencapai **Draw on Liquidity**
+* dan ingin cepat mencapai **[[Draw on Liquidity]]**
 
 Kalau market seperti ini dipaksa harus selalu kembali ke OB, trader sering tertinggal.
 
@@ -196,7 +196,7 @@ Kalau FVG seperti ini terbentuk dalam kondisi:
 
 * searah HTF bias
 * setelah sweep atau event penting
-* mengarah ke liquidity pool yang jelas
+* mengarah ke [[Liquidity Pool|liquidity pool]] yang jelas
 * masih fresh
 * dan berada di lokasi sehat
 
@@ -329,14 +329,14 @@ Kalau banyak jawaban “ya”, maka FVG lebih layak diprioritaskan.
 
 ## 15. Glosarium Bab 15
 
-* **Fair Value Gap (FVG)**: area imbalance harga yang terbentuk akibat displacement cepat
-* **Order Block (OB)**: area candle terakhir sebelum pergerakan impulsif yang menunjukkan jejak order institusional
+* **[[Fair Value Gap]] (FVG)**: area imbalance harga yang terbentuk akibat displacement cepat
+* **[[Order Block]] (OB)**: area candle terakhir sebelum pergerakan impulsif yang menunjukkan jejak order institusional
 * **Displacement**: dorongan harga yang kuat, cepat, dan tegas
 * **Market Efficiency**: kondisi saat market bergerak dengan retracement yang relatif dangkal dan efisien
 * **Freshness**: kondisi area yang belum pernah diuji kembali sejak terbentuk
 * **Consequent Encroachment (CE)**: titik tengah atau 50% dari sebuah FVG
 * **Delivery**: proses market bergerak menuju target liquidity
-* **Draw on Liquidity**: target liquidity yang sedang dibidik harga
+* **[[Draw on Liquidity]]**: target liquidity yang sedang dibidik harga
 
 ## 16. Ringkasan Bab
 
@@ -350,7 +350,7 @@ Kalau banyak jawaban “ya”, maka FVG lebih layak diprioritaskan.
 
 Memahami kapan **FVG lebih kuat daripada OB** akan membuat pembacaan kamu jauh lebih fleksibel. Kamu tidak lagi memaksakan market untuk selalu kembali ke area yang lebih dalam. Kamu mulai memahami bahwa kadang market hanya ingin menyeimbangkan sedikit imbalance, lalu langsung melanjutkan arah. Di situlah FVG menjadi senjata yang lebih tepat.
 
-Di bab berikutnya, kita akan membahas kebalikannya, yaitu **kapan OB lebih kuat daripada FVG**, agar pembacaan antara dua POI penting ini menjadi benar-benar seimbang dan matang.
+Di bab berikutnya, kita akan membahas kebalikannya, yaitu **[[Kapan OB Lebih Kuat|kapan OB lebih kuat]] daripada FVG**, agar pembacaan antara dua POI penting ini menjadi benar-benar seimbang dan matang.
 
 ## Catatan
 
@@ -364,12 +364,12 @@ Setelah itu, catat:
 
 * apakah displacement-nya kuat
 * apakah FVG-nya fresh
-* apakah market sedang mendesak ke draw on liquidity
+* apakah market sedang mendesak ke [[Draw on Liquidity|draw on liquidity]]
 * apakah lokasi FVG lebih sehat daripada OB
 
 Dari sana kamu akan mulai melihat kapan FVG benar-benar lebih layak diprioritaskan.
 
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya Amy FX Academy. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
+Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
 [← Inversion Fair Value Gap (IFVG): Saat Support Menjadi Resistance](04-inversion-fair-value-gap-ifvg-saat-support-menjadi-resistance.html)
 [Daftar Materi](../daftar-materi.html)

@@ -2,13 +2,13 @@
 tags:
   - advanced-concept
   - draft
-aliases: ["XAUUSD Daily Bias Template"]
+aliases: ["[[XAUUSD Daily Bias]] Template"]
 ---
 
-# XAUUSD Daily Bias Template
+# [[XAUUSD Daily Bias]] Template
 
 > [!info] Ikhtisar
-> Penjelasan singkat tentang apa itu **XAUUSD Daily Bias Template** dalam ekosistem ICT.
+> Penjelasan singkat tentang apa itu **[[XAUUSD Daily Bias]] Template** dalam ekosistem ICT.
 > *(Ketik definisi dasar di sini...)*
 
 ## 🧠 Konsep Utama

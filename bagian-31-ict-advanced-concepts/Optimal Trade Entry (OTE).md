@@ -1,8 +1,8 @@
-# Optimal Trade Entry (OTE)
+# [[Optimal Trade Entry]] (OTE)
 
-**Optimal Trade Entry (OTE)** adalah salah satu pola *entry* tertua, paling murni, dan paling sering dibahas oleh pencipta ICT. Di saat *trader* ritel menggunakan alat Fibonacci Retracement secara acak untuk memprediksi pantulan harga, ICT menspesifikasikan zona emas tertentu yang disebut OTE, di mana institusi *Smart Money* selalu menempatkan pesanan limit mereka secara mekanis.
+**[[Optimal Trade Entry]] (OTE)** adalah salah satu pola *entry* tertua, paling murni, dan paling sering dibahas oleh pencipta ICT. Di saat *trader* ritel menggunakan alat Fibonacci Retracement secara acak untuk memprediksi pantulan harga, ICT menspesifikasikan zona emas tertentu yang disebut OTE, di mana institusi *Smart Money* selalu menempatkan pesanan limit mereka secara mekanis.
 
-## Rentang Fibonacci OTE
+## Rentang [[Fibonacci OTE]]
 
 Dalam penggunaan OTE, Anda harus menarik Fibonacci Retracement dari ayunan terendah (*Swing Low*) ke ayunan tertinggi (*Swing High*) untuk tren Bullish, atau sebaliknya dari *Swing High* ke *Swing Low* untuk tren Bearish.
 
@@ -32,6 +32,6 @@ Untuk mengubahnya menjadi setup *A+* (*high probability*), sebuah zona OTE harus
 
 ## Sinkronisasi dengan Waktu
 
-Seperti hukum mutlak ICT lainnya (lihat [[Killzones dan True Day Open]]), pola OTE paling mematikan terjadi pada waktu-waktu spesifik. Jika Anda menemukan formasi pergerakan *Impulse* dan Anda menarik fibonacci, pastikan bahwa *Retracement* (penurunan ke area 70.5%) **terjadi tepat saat salah satu Killzone terbuka** (misalnya pada 08:30 AM EST atau di dalam rentang waktu London). 
+Seperti hukum mutlak ICT lainnya (lihat [[Killzones dan True Day Open]]), pola OTE paling mematikan terjadi pada waktu-waktu spesifik. Jika Anda menemukan formasi pergerakan *Impulse* dan Anda menarik fibonacci, pastikan bahwa *Retracement* (penurunan ke area 70.5%) **terjadi tepat saat salah satu [[Killzone]] terbuka** (misalnya pada 08:30 AM EST atau di dalam rentang waktu London). 
 
 *(Waktu + Harga OTE + FVG = Precision Strike)*.

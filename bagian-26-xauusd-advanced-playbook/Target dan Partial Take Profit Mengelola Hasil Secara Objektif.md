@@ -2,7 +2,7 @@
 
 Bagian 26 — OTE & Standard Deviation Targeting
 
-# Target dan Partial Take Profit: Mengelola Hasil Secara Objektif
+# Target dan [[Partial Take Profit]]: Mengelola Hasil Secara Objektif
 
 **Analogi Amy:** "Entry yang sehat adalah awal dari sebuah peluang, tetapi exit yang sehat adalah akhir dari sebuah keberhasilan. Banyak trader gagal bukan karena tidak bisa masuk ke pasar, melainkan karena tidak tahu kapan harus keluar. Target harus lahir dari narasi market, bukan dari rasa takut atau serakah."
 
@@ -16,11 +16,11 @@ Masalah seperti ini biasanya bukan soal analisis arah semata, tetapi soal ketida
 * target itu didasarkan pada apa?
 * kapan saya sebaiknya ambil sebagian profit?
 * kapan saya sebaiknya biarkan sisa posisi tetap berjalan?
-* apakah market masih punya **draw on liquidity** yang jelas atau justru objective utamanya sudah selesai?
+* apakah market masih punya **[[Draw on Liquidity|draw on liquidity]]** yang jelas atau justru objective utamanya sudah selesai?
 
 Dalam pendekatan ICT, target tidak seharusnya dipasang secara acak, misalnya hanya karena ingin sekian poin, sekian pips, atau sekian dolar. Target yang sehat harus datang dari **struktur** dan **liquidity**. Market bergerak dari satu area liquidity ke area liquidity lain. Karena itu, exit yang sehat juga harus dibangun dari logika yang sama.
 
-Di sini, trader belajar mengelola hasil secara objektif. Dengan target yang jelas dan rencana *partial take profit* yang rapi, trader akan jauh lebih tenang, lebih disiplin, dan tidak mudah dikuasai oleh euforia atau ketakutan saat posisi sedang berjalan.
+Di sini, trader belajar mengelola hasil secara objektif. Dengan target yang jelas dan rencana *[[Partial Take Profit|partial take profit]]* yang rapi, trader akan jauh lebih tenang, lebih disiplin, dan tidak mudah dikuasai oleh euforia atau ketakutan saat posisi sedang berjalan.
 
 ## 1. Kenapa Target Tidak Boleh Acak?
 
@@ -49,27 +49,27 @@ Dalam konsep ICT, harga cenderung bergerak dari satu area liquidity ke area liqu
 
 Secara umum, target bisa dibagi menjadi dua kelompok besar:
 
-### A. Internal Liquidity
+### A. [[Internal Liquidity]]
 
-**Internal Liquidity** adalah liquidity yang berada di dalam range aktif. Target jenis ini biasanya lebih dekat dan lebih realistis untuk target awal.
+**[[Internal Liquidity]]** adalah liquidity yang berada di dalam range aktif. Target jenis ini biasanya lebih dekat dan lebih realistis untuk target awal.
 
 Contohnya:
 
-* *Fair Value Gap* yang belum terisi
+* *[[Fair Value Gap]]* yang belum terisi
 * swing internal
 * equal highs atau equal lows kecil
 * high atau low intraday yang relatif dekat
-* *Order Block* kecil yang menjadi magnet harga
+* *[[Order Block]]* kecil yang menjadi magnet harga
 
-Internal liquidity sering cocok dipakai sebagai:
+[[Internal Liquidity|Internal liquidity]] sering cocok dipakai sebagai:
 
 * **TP1**
-* area untuk *partial take profit*
+* area untuk *[[Partial Take Profit|partial take profit]]*
 * target konservatif saat market belum terlalu matang
 
-### B. External Liquidity
+### B. [[External Liquidity]]
 
-**External Liquidity** adalah liquidity yang berada di luar range aktif. Ini biasanya menjadi objective yang lebih besar.
+**[[External Liquidity]]** adalah liquidity yang berada di luar range aktif. Ini biasanya menjadi objective yang lebih besar.
 
 Contohnya:
 
@@ -79,9 +79,9 @@ Contohnya:
 * old low
 * weekly high
 * weekly low
-* liquidity pool besar di luar range
+* [[Liquidity Pool|liquidity pool]] besar di luar range
 
-External liquidity lebih sering cocok dipakai sebagai:
+[[External Liquidity|External liquidity]] lebih sering cocok dipakai sebagai:
 
 * **TP2**
 * target utama
@@ -90,12 +90,12 @@ External liquidity lebih sering cocok dipakai sebagai:
 
 Jadi, secara sederhana:
 
-* **internal liquidity** sering cocok untuk target awal
-* **external liquidity** sering cocok untuk target lanjutan atau target akhir
+* **[[Internal Liquidity|internal liquidity]]** sering cocok untuk target awal
+* **[[External Liquidity|external liquidity]]** sering cocok untuk target lanjutan atau target akhir
 
-## 3. Target Harus Selaras dengan Draw on Liquidity
+## 3. Target Harus Selaras dengan [[Draw on Liquidity]]
 
-Target yang sehat harus selalu sejalan dengan **Draw on Liquidity (DoL)**.
+Target yang sehat harus selalu sejalan dengan **[[Draw on Liquidity]] (DoL)**.
 
 Misalnya:
 
@@ -115,9 +115,9 @@ Maka target seharusnya mengarah ke bawah, bukan asal menutup posisi hanya karena
 
 Ini penting karena banyak trader sebenarnya benar soal arah, tetapi salah soal exit. Mereka keluar terlalu cepat di tengah jalan, padahal market masih punya objective yang belum selesai.
 
-## 4. Apa Itu Partial Take Profit?
+## 4. Apa Itu [[Partial Take Profit]]?
 
-**Partial Take Profit** adalah tindakan menutup sebagian posisi di target tertentu, sambil membiarkan sisa posisi tetap terbuka menuju target berikutnya.
+**[[Partial Take Profit]]** adalah tindakan menutup sebagian posisi di target tertentu, sambil membiarkan sisa posisi tetap terbuka menuju target berikutnya.
 
 Misalnya:
 
@@ -125,7 +125,7 @@ Misalnya:
 * di target pertama kamu tutup 50%
 * sisanya 50% dibiarkan berjalan ke target kedua
 
-Konsep ini sangat berguna karena market tidak selalu bergerak lurus. Kadang price sudah mencapai target dekat lalu retrace cukup dalam. Kadang juga price terus lanjut jauh. Dengan *partial take profit*, trader tidak dipaksa memilih salah satu secara ekstrem.
+Konsep ini sangat berguna karena market tidak selalu bergerak lurus. Kadang price sudah mencapai target dekat lalu retrace cukup dalam. Kadang juga price terus lanjut jauh. Dengan *[[Partial Take Profit|partial take profit]]*, trader tidak dipaksa memilih salah satu secara ekstrem.
 
 ### Manfaat utama Partial TP
 
@@ -159,7 +159,7 @@ Keduanya punya tempat masing-masing. Yang penting adalah tahu kapan satu pendeka
 
 Tidak ada yang mutlak lebih baik. Yang lebih penting adalah kesesuaian dengan konteks market.
 
-## 6. Kapan Partial Take Profit Lebih Masuk Akal?
+## 6. Kapan [[Partial Take Profit]] Lebih Masuk Akal?
 
 Partial TP lebih masuk akal ketika:
 
@@ -171,8 +171,8 @@ Partial TP lebih masuk akal ketika:
 
 Contoh paling umum:
 
-* **TP1** di internal liquidity
-* **TP2** di external liquidity
+* **TP1** di [[Internal Liquidity|internal liquidity]]
+* **TP2** di [[External Liquidity|external liquidity]]
 
 Dalam kondisi seperti ini, partial membantu kamu tetap disiplin dan tidak panik saat market belum langsung bergerak mulus ke target akhir.
 
@@ -186,7 +186,7 @@ Full exit bisa lebih masuk akal ketika:
 * ada risiko tinggi market segera berbalik
 * kamu sedang trading di kondisi yang lebih sempit, misalnya scalping atau target sesi pendek
 
-Misalnya, kalau kamu masuk hanya untuk mengambil reaksi ke internal liquidity yang dekat, maka keluar penuh di target itu bisa lebih masuk akal daripada memaksa menyisakan runner.
+Misalnya, kalau kamu masuk hanya untuk mengambil reaksi ke [[Internal Liquidity|internal liquidity]] yang dekat, maka keluar penuh di target itu bisa lebih masuk akal daripada memaksa menyisakan runner.
 
 Jadi, keputusan antara full exit dan partial bukan soal mana yang lebih keren, tetapi mana yang lebih sesuai dengan objective trade itu sendiri.
 
@@ -211,12 +211,12 @@ Maka rencana keluar yang sehat bisa seperti ini:
 ### Target 1 (Partial)
 
 **2365**  
-Ini adalah internal liquidity. Kamu menutup sebagian posisi di sini, misalnya 50%.
+Ini adalah [[Internal Liquidity|internal liquidity]]. Kamu menutup sebagian posisi di sini, misalnya 50%.
 
 ### Target 2 (Final)
 
 **2380**  
-Ini adalah external liquidity. Sisa posisi dibiarkan berjalan ke sana.
+Ini adalah [[External Liquidity|external liquidity]]. Sisa posisi dibiarkan berjalan ke sana.
 
 Dengan struktur seperti ini, jika harga menyentuh **2365** lalu retrace dalam, kamu tetap sudah mengunci sebagian hasil. Tetapi jika harga lanjut ke **2380**, kamu masih ikut menikmati delivery yang lebih besar.
 
@@ -226,7 +226,7 @@ Salah satu kebiasaan trader yang lebih matang adalah menentukan rencana keluar *
 
 Urutannya bisa seperti ini:
 
-### Langkah 1 — tentukan draw on liquidity
+### Langkah 1 — tentukan [[Draw on Liquidity|draw on liquidity]]
 
 Tanya:
 
@@ -235,11 +235,11 @@ Tanya:
 
 ### Langkah 2 — tandai target internal
 
-Cari area internal liquidity yang realistis untuk target awal.
+Cari area [[Internal Liquidity|internal liquidity]] yang realistis untuk target awal.
 
 ### Langkah 3 — tandai target external
 
-Cari objective yang lebih besar seperti PDH, PDL, old high, old low, atau liquidity pool lain.
+Cari objective yang lebih besar seperti PDH, PDL, old high, old low, atau [[Liquidity Pool|liquidity pool]] lain.
 
 ### Langkah 4 — tentukan apakah trade ini cocok untuk full exit atau partial
 
@@ -304,7 +304,7 @@ Perlu dipahami bahwa kualitas trade tidak hanya ditentukan oleh entry. Trade yan
 Trade yang sehat biasanya punya:
 
 * alasan entry yang jelas
-* invalidation yang jelas
+* [[Invalidation yang Jelas|invalidation yang jelas]]
 * objective target yang jelas
 * rencana manajemen posisi yang jelas
 
@@ -313,10 +313,10 @@ Jadi, target bukan bagian tambahan. Target adalah bagian inti dari keseluruhan e
 ## 13. Glosarium Bab 3
 
 * **Take Profit (TP):** titik harga untuk menutup posisi dan mengambil keuntungan
-* **Partial Take Profit:** menutup sebagian posisi di target tertentu, sementara sisanya dibiarkan berjalan
-* **Internal Liquidity:** liquidity di dalam range aktif, seperti FVG, swing internal, atau equal highs/lows kecil
-* **External Liquidity:** liquidity di luar range aktif, seperti PDH, PDL, old high, atau old low
-* **Draw on Liquidity (DoL):** tujuan liquidity utama yang sedang ditarik oleh harga
+* **[[Partial Take Profit]]:** menutup sebagian posisi di target tertentu, sementara sisanya dibiarkan berjalan
+* **[[Internal Liquidity]]:** liquidity di dalam range aktif, seperti FVG, swing internal, atau equal highs/lows kecil
+* **[[External Liquidity]]:** liquidity di luar range aktif, seperti PDH, PDL, old high, atau old low
+* **[[Draw on Liquidity]] (DoL):** tujuan liquidity utama yang sedang ditarik oleh harga
 * **Runner:** sisa posisi yang dibiarkan tetap terbuka untuk mengejar target lebih jauh
 * **Delivery:** proses market bergerak menuju target liquidity tertentu
 
@@ -325,10 +325,10 @@ Jadi, target bukan bagian tambahan. Target adalah bagian inti dari keseluruhan e
 Inti bab ini adalah:
 
 * target harus objektif dan lahir dari struktur serta liquidity
-* internal liquidity sering cocok untuk target awal
-* external liquidity sering cocok untuk target lanjutan atau target akhir
-* partial take profit membantu menyeimbangkan keamanan hasil dan peluang menangkap pergerakan besar
-* target harus selaras dengan draw on liquidity, bukan ditentukan secara acak
+* [[Internal Liquidity|internal liquidity]] sering cocok untuk target awal
+* [[External Liquidity|external liquidity]] sering cocok untuk target lanjutan atau target akhir
+* [[Partial Take Profit|partial take profit]] membantu menyeimbangkan keamanan hasil dan peluang menangkap pergerakan besar
+* target harus selaras dengan [[Draw on Liquidity|draw on liquidity]], bukan ditentukan secara acak
 * rencana keluar sebaiknya dibuat sebelum entry, bukan saat posisi sudah berjalan
 * kualitas exit sangat memengaruhi konsistensi jangka panjang
 
@@ -338,13 +338,13 @@ Menguasai cara keluar dari market adalah tanda kedewasaan seorang trader. Saat k
 
 Trader yang matang tidak hanya tahu cara masuk. Ia juga tahu bagaimana mengelola hasil. Dan justru dari manajemen exit yang sehat inilah pertumbuhan akun menjadi lebih konsisten.
 
-Di bab berikutnya, kita akan membahas **Do Not Chase**, agar kamu tidak masuk ke market di lokasi yang buruk hanya karena takut tertinggal pergerakan.
+Di bab berikutnya, kita akan membahas **[[Do Not Chase]]**, agar kamu tidak masuk ke market di lokasi yang buruk hanya karena takut tertinggal pergerakan.
 
 ## Catatan
 
-*Tugas praktik: lihat 5 trade terakhir kamu. Apakah kamu sudah punya target yang jelas sebelum entry? Apakah target itu didasarkan pada internal atau external liquidity? Lalu coba simulasikan satu skenario sederhana: tentukan TP1 di internal liquidity dan TP2 di external liquidity. Catat apakah pendekatan itu membuat kamu lebih tenang saat posisi sedang berjalan.*
+*Tugas praktik: lihat 5 trade terakhir kamu. Apakah kamu sudah punya target yang jelas sebelum entry? Apakah target itu didasarkan pada internal atau [[External Liquidity|external liquidity]]? Lalu coba simulasikan satu skenario sederhana: tentukan TP1 di [[Internal Liquidity|internal liquidity]] dan TP2 di [[External Liquidity|external liquidity]]. Catat apakah pendekatan itu membuat kamu lebih tenang saat posisi sedang berjalan.*
 
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya Amy FX Academy. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
+Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
 [← Consequent Encroachment (CE): Presisi di Jantung Imbalance](04-consequent-encroachment-ce-presisi-di-jantung-imbalance.html)
 [Daftar Materi](../daftar-materi.html)

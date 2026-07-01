@@ -2,7 +2,7 @@
 
 Bagian 21 — Session Timing Advanced
 
-# Opening Gap dan Session Transitions
+# [[Opening Gap dan Session]] Transitions
 
 **Analogi Amy:** "Pasar tidak bergerak dalam garis lurus. Ia bergerak dalam perpindahan tenaga. Saat satu sesi melemah dan sesi lain mulai aktif, market sering mengubah tempo, arah, dan cara ia mengambil liquidity. Di situlah banyak trader masuk terlalu cepat lalu terjebak."
 
@@ -10,19 +10,19 @@ Bagian 21 — Session Timing Advanced
 
 Banyak trader merasa strategi mereka terlihat baik di satu sesi, tetapi tiba-tiba gagal saat sesi berikutnya dimulai. Setup yang tampak rapi di akhir Asia bisa langsung rusak saat London buka. Arah yang terlihat kuat di akhir London bisa mendadak tertahan atau bahkan dibalik ketika New York aktif. Masalahnya sering bukan pada level yang dipakai, tetapi pada kegagalan membaca **transisi sesi**.
 
-Dalam pendekatan ICT, perpindahan sesi bukan hanya pergantian jam. Ia adalah momen ketika karakter market bisa berubah. liquidity yang dibangun di sesi sebelumnya mulai diuji, tenaga baru masuk, dan harga sering bergerak lebih cepat untuk mengambil **liquidity pool** yang sudah tersedia.
+Dalam pendekatan ICT, perpindahan sesi bukan hanya pergantian jam. Ia adalah momen ketika karakter market bisa berubah. liquidity yang dibangun di sesi sebelumnya mulai diuji, tenaga baru masuk, dan harga sering bergerak lebih cepat untuk mengambil **[[Liquidity Pool|liquidity pool]]** yang sudah tersedia.
 
 Di fase inilah trader sering terjebak karena:
 
 * mengira lonjakan awal adalah arah final
-* masuk pada *false break* yang ternyata hanya **liquidity sweep**
+* masuk pada *false break* yang ternyata hanya **[[Liquidity Sweep|liquidity sweep]]**
 * gagal membaca perubahan tempo
 * memaksa continuation padahal market sedang reset
 * tidak sadar bahwa sesi baru sering datang untuk mengambil **Stop Loss liquidity** dari sesi sebelumnya
 
 Memahami **Opening Gap** dan **Session Transitions** membantu trader membaca bagaimana market memindahkan kontrol dari satu fase ke fase berikutnya. Dengan begitu, trader tidak lagi melihat perpindahan sesi sebagai gangguan, tetapi sebagai petunjuk penting tentang apakah market sedang bersiap melakukan manipulasi, continuation, atau reversal.
 
-## 1. Apa Itu Opening Gap Intraday?
+## 1. [[Apa Itu Opening Gap]] Intraday?
 
 Dalam market seperti forex, **opening gap** intraday biasanya tidak tampil sebagai celah kosong besar seperti *weekend gap*. Namun dalam pembacaan ICT, opening gap lebih berguna dipahami sebagai **lompatan perilaku harga** saat sesi baru mulai aktif.
 
@@ -52,17 +52,17 @@ Sesi baru sering datang bukan untuk langsung continuation, tetapi untuk lebih du
 
 Dari sudut pandang fungsi market, opening gap intraday sering menandakan bahwa sesi baru sedang mulai bekerja terhadap liquidity yang sudah dibangun sesi sebelumnya.
 
-## 2. Mengapa Session Transition Penting?
+## 2. Mengapa [[Session Transition]] Penting?
 
 Setiap sesi membawa karakter berbeda. Asia cenderung lebih tenang dan sering membangun range. London lebih agresif dan sering mulai menyapu liquidity. New York sering melanjutkan atau menguji ulang apa yang sudah dibangun London. Karena itu, saat terjadi perpindahan sesi, market sering tidak bergerak mulus. Ia harus menyesuaikan diri dengan arus liquidity baru.
 
-Di sinilah **session transition** menjadi penting.
+Di sinilah **[[Session Transition|session transition]]** menjadi penting.
 
 Perpindahan sesi membantu trader menjawab pertanyaan berikut:
 
 * apakah market masih menghormati struktur sesi sebelumnya?
 * apakah sesi baru datang untuk continuation atau justru untuk mengambil liquidity lebih dulu?
-* apakah gerakan pertama sesi baru adalah *delivery* yang nyata atau hanya **liquidity grab**?
+* apakah gerakan pertama sesi baru adalah *delivery* yang nyata atau hanya **[[Liquidity Grab|liquidity grab]]**?
 * apakah objective liquidity dari sesi sebelumnya sudah selesai atau belum?
 
 Tanpa pembacaan transisi, trader mudah salah menilai gerakan awal sesi baru sebagai sinyal langsung, padahal market sering butuh fase adaptasi lebih dulu.
@@ -82,8 +82,8 @@ Saat London mulai aktif, market sering tidak datang untuk langsung menghormati a
 
 Karena itu, transisi Asia ke London sering menjadi fase:
 
-* **liquidity sweep** terhadap high atau low Asia
-* **liquidity grab** awal sesi
+* **[[Liquidity Sweep|liquidity sweep]]** terhadap high atau low Asia
+* **[[Liquidity Grab|liquidity grab]]** awal sesi
 * perubahan tempo dari tenang ke agresif
 * awal **displacement**
 * pembentukan narasi harian yang lebih jelas
@@ -158,7 +158,7 @@ Karena itu, trader perlu belajar membaca bukan hanya bentuk harga, tetapi juga:
 
 ## 7. Perubahan Tempo sebagai Petunjuk Awal
 
-Salah satu tanda paling jelas dari session transition adalah **perubahan tempo**.
+Salah satu tanda paling jelas dari [[Session Transition|session transition]] adalah **perubahan tempo**.
 
 Perubahan tempo bisa terlihat dari:
 
@@ -166,7 +166,7 @@ Perubahan tempo bisa terlihat dari:
 * kecepatan pergerakan naik
 * munculnya wick tajam ke high atau low tertentu
 * harga mulai bergerak menjauh dari *equilibrium*
-* munculnya **displacement** dan *fair value gap*
+* munculnya **displacement** dan *[[Fair Value Gap|fair value gap]]*
 
 Tempo penting karena memberi petunjuk bahwa sesi baru mulai aktif secara fungsional, bukan hanya secara jam.
 
@@ -186,9 +186,9 @@ Tetapi:
 
 * “liquidity mana yang sedang diserang?”
 * “Apakah ini raid awal atau delivery yang sesungguhnya?”
-* “Setelah sapuan ini, ke mana **draw on liquidity** berikutnya?”
+* “Setelah sapuan ini, ke mana **[[Draw on Liquidity|draw on liquidity]]** berikutnya?”
 
-## 8. False Break dalam Session Transition
+## 8. False Break dalam [[Session Transition]]
 
 Transisi sesi adalah tempat yang sangat subur untuk **false break**.
 
@@ -222,7 +222,7 @@ Jadi, pada masa transisi, penembusan level tidak boleh langsung dianggap valid. 
 
 **Patokan singkat:**
 
-* ****Asia → London**** — **Fokus Utama:** Sweep terhadap Asia Range, awal manipulasi, awal expansion | **Risiko Utama:** Terjebak **Judas Swing** atau breakout palsu
+* ****Asia → London**** — **Fokus Utama:** Sweep terhadap Asia Range, awal manipulasi, awal expansion | **Risiko Utama:** Terjebak **[[Judas Swing]]** atau breakout palsu
 * ****London → New York**** — **Fokus Utama:** Continuation, retrace, atau penyelesaian delivery | **Risiko Utama:** Salah membaca retrace sebagai reversal atau sebaliknya
 * ****New York → London Close**** — **Fokus Utama:** Perlambatan, profit taking, koreksi | **Risiko Utama:** Memaksa continuation saat energi market mulai habis
 * ****London Close → Asia**** — **Fokus Utama:** Konsolidasi dan build ulang | **Risiko Utama:** Terjebak *noise* pada market yang tipis
@@ -255,7 +255,7 @@ Saat volume tiba-tiba naik, gerakan kecil bisa terlihat seperti awal tren besar,
 
 Karena itu, trader perlu lebih waspada saat jam sesi berganti. Bukan berarti harus takut, tetapi harus lebih sadar bahwa market sedang dalam fase perpindahan tenaga.
 
-## 11. Cara Membaca Session Transition dengan Lebih Sehat
+## 11. Cara Membaca [[Session Transition]] dengan Lebih Sehat
 
 Pendekatan yang lebih sehat saat mendekati pergantian sesi adalah:
 
@@ -280,11 +280,11 @@ Break awal saat sesi berganti sering bukan jawaban final. Tunggu apakah market m
 
 ### 5. Cari konfirmasi dari lokasi dan struktur
 
-Jika sapuan terjadi di POI yang logis lalu muncul MSS, displacement, atau reaksi dari FVG/Order Block, maka pembacaan menjadi lebih kuat.
+Jika sapuan terjadi di POI yang logis lalu muncul MSS, displacement, atau reaksi dari FVG/[[Order Block]], maka pembacaan menjadi lebih kuat.
 
 Dengan urutan ini, trader berhenti menjadi korban transisi dan mulai memakai transisi sebagai sumber informasi.
 
-## 12. Hubungan Session Transition dengan Delivery
+## 12. Hubungan [[Session Transition]] dengan Delivery
 
 Transisi sesi sangat erat hubungannya dengan **delivery**.
 
@@ -295,7 +295,7 @@ Setiap sesi tidak datang dari nol. Sesi baru sering datang untuk:
 * memindahkan harga dari IRL ke ERL
 * atau membalik arah jika objective lama sudah selesai
 
-Itulah sebabnya session transition sangat penting dalam pembacaan intraday. Ia membantu trader memahami apakah market sedang:
+Itulah sebabnya [[Session Transition|session transition]] sangat penting dalam pembacaan intraday. Ia membantu trader memahami apakah market sedang:
 
 * memulai delivery baru
 * melanjutkan delivery lama
@@ -306,18 +306,18 @@ Dengan membaca transisi secara benar, trader tidak hanya tahu kapan market aktif
 
 ## 13. Glosarium Bab 9
 
-* **Session Transition**: periode perpindahan ketika satu sesi melemah dan sesi berikutnya mulai mengambil alih karakter market
+* **[[Session Transition]]**: periode perpindahan ketika satu sesi melemah dan sesi berikutnya mulai mengambil alih karakter market
 * **Opening Gap**: lompatan perilaku harga atau volatilitas saat sesi baru mulai aktif
 * **Handover**: perpindahan kontrol atau fokus delivery dari satu sesi ke sesi berikutnya
 * **False Break**: penembusan level yang tidak diikuti kelanjutan yang valid
-* **Liquidity Sweep**: sapuan terhadap area liquidity yang jelas
-* **Liquidity Grab**: pengambilan liquidity secara cepat, sering terlihat seperti breakout singkat
-* **BSL (Buy Side Liquidity)**: liquidity di atas high
-* **SSL (Sell Side Liquidity)**: liquidity di bawah low
+* **[[Liquidity Sweep]]**: sapuan terhadap area liquidity yang jelas
+* **[[Liquidity Grab]]**: pengambilan liquidity secara cepat, sering terlihat seperti breakout singkat
+* **BSL ([[Buy Side Liquidity]])**: liquidity di atas high
+* **SSL ([[Sell Side Liquidity]])**: liquidity di bawah low
 * **Stop Loss Liquidity**: kumpulan Stop Loss yang menjadi target market
 * **Displacement**: dorongan harga yang tegas dan efisien
 * **Delivery**: proses market bergerak menuju objective liquidity tertentu
-* **Draw on Liquidity**: target liquidity yang sedang dituju harga
+* **[[Draw on Liquidity]]**: target liquidity yang sedang dituju harga
 
 ## 14. Ringkasan Bab
 
@@ -347,7 +347,7 @@ Dan di situlah kualitas timing mulai naik, karena trader tidak hanya membaca lev
 
 Menganggap jam tertentu otomatis menghasilkan setup. Waktu hanya berguna jika selaras dengan struktur dan liquidity.
 
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya Amy FX Academy. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
+Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
 [← Bedanya Judas Swing London vs New York](06-bedanya-judas-swing-london-vs-new-york.html)
 [Daftar Materi](../daftar-materi.html)

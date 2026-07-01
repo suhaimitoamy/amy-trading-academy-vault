@@ -8,7 +8,7 @@ Bagian 23 — ICT Macro & Silver Bullet Model
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
-Banyak trader sudah memahami konsep seperti *Order Block*, *Fair Value Gap*, *Liquidity Sweep*, atau *Market Structure Shift*, tetapi hasil eksekusinya tetap buruk. Masalahnya sering bukan karena konsepnya salah, melainkan karena setup dicari di waktu yang salah.
+Banyak trader sudah memahami konsep seperti *[[Order Block]]*, *[[Fair Value Gap]]*, *[[Liquidity Sweep]]*, atau *Market Structure Shift*, tetapi hasil eksekusinya tetap buruk. Masalahnya sering bukan karena konsepnya salah, melainkan karena setup dicari di waktu yang salah.
 
 Trader sering:
 
@@ -138,7 +138,7 @@ Jawaban untuk pertanyaan itu tetap harus datang dari:
 
 * HTF context
 * daily bias
-* draw on liquidity
+* [[Draw on Liquidity|draw on liquidity]]
 * session narrative
 * objective liquidity
 
@@ -186,7 +186,7 @@ Ini membantu membedakan antara:
 
 ### 3. Terbentuk FVG
 
-Setelah shift, market sering meninggalkan **Fair Value Gap** dari dorongan impulsif yang baru terbentuk.
+Setelah shift, market sering meninggalkan **[[Fair Value Gap]]** dari dorongan impulsif yang baru terbentuk.
 
 FVG ini menjadi area yang bisa dipakai untuk mencari entry saat retrace.
 
@@ -204,7 +204,7 @@ Entry tetap harus punya tujuan yang jelas, misalnya:
 * internal low
 * PDH
 * PDL
-* liquidity pool berikutnya
+* [[Liquidity Pool|liquidity pool]] berikutnya
 * target harian yang masih terbuka
 
 Tanpa target liquidity yang jelas, setup Silver Bullet mudah berubah menjadi entry yang rapi secara bentuk tetapi lemah secara konteks.
@@ -217,7 +217,7 @@ Karena itu, karakter London Silver Bullet sangat dekat dengan:
 
 * Asia High / Asia Low
 * sweep awal London
-* Judas Swing
+* [[Judas Swing]]
 * displacement pertama yang serius
 * awal delivery harian
 
@@ -311,9 +311,9 @@ Karena hanya mencari setup di jendela waktu tertentu, trader lebih kecil kemungk
 
 Jadi, efektivitas Silver Bullet bukan karena jam itu ajaib, tetapi karena jam itu sering menjadi saat ketika **fungsi market lebih jelas**.
 
-## 10. Hubungan Silver Bullet dengan Liquidity Sweep
+## 10. Hubungan Silver Bullet dengan [[Liquidity Sweep]]
 
-Silver Bullet akan jauh lebih kuat jika trader memahami bahwa inti setup-nya sangat sering berawal dari **Liquidity Sweep**.
+Silver Bullet akan jauh lebih kuat jika trader memahami bahwa inti setup-nya sangat sering berawal dari **[[Liquidity Sweep]]**.
 
 Tanpa sweep, trader berisiko hanya membeli retrace atau menjual retrace tanpa tahu apakah market sudah benar-benar mengambil liquidity yang dibutuhkannya.
 
@@ -385,7 +385,7 @@ Gunakan urutan berpikir seperti ini:
 ### Langkah 1 — tentukan bias harian
 
 * market lebih sehat bullish, bearish, atau netral?
-* draw on liquidity hari ini mengarah ke mana?
+* [[Draw on Liquidity|draw on liquidity]] hari ini mengarah ke mana?
 
 ### Langkah 2 — tandai liquidity penting
 
@@ -422,11 +422,11 @@ Dengan urutan ini, Silver Bullet dipakai sebagai alat baca yang disiplin, bukan 
 
 * **Silver Bullet**: jendela waktu tertentu untuk mencari setup probabilitas tinggi dengan entry yang lebih presisi
 * **NYT (New York Time)**: standar waktu yang dipakai untuk membaca window Silver Bullet
-* **FVG (Fair Value Gap)**: imbalance harga yang sering dipakai untuk area retrace entry
+* **FVG ([[Fair Value Gap]])**: imbalance harga yang sering dipakai untuk area retrace entry
 * **MSS (Market Structure Shift)**: perubahan struktur yang membantu menandai arah baru setelah sweep
 * **Kill Zone**: jendela waktu aktif ketika market lebih likuid dan lebih mungkin memberi setup bermakna
-* **Liquidity Sweep**: sapuan terhadap area liquidity yang jelas
-* **Draw on Liquidity**: target liquidity yang sedang dituju market
+* **[[Liquidity Sweep]]**: sapuan terhadap area liquidity yang jelas
+* **[[Draw on Liquidity]]**: target liquidity yang sedang dituju market
 * **Displacement**: dorongan harga yang tegas dan efisien
 * **Delivery**: proses market bergerak menuju target liquidity tertentu
 
@@ -452,9 +452,9 @@ Dan justru dari kombinasi **waktu**, **liquidity**, dan **struktur** itulah setu
 
 ## Catatan
 
-*Tugas praktik: tandai jendela Silver Bullet pada chart kamu selama beberapa hari. Amati apakah di dalam window itu terjadi sweep, MSS, dan FVG yang jelas. Catat mana yang benar-benar selaras dengan bias dan draw on liquidity, lalu bandingkan hasilnya dengan setup yang kamu temukan di luar jam tersebut.*
+*Tugas praktik: tandai jendela Silver Bullet pada chart kamu selama beberapa hari. Amati apakah di dalam window itu terjadi sweep, MSS, dan FVG yang jelas. Catat mana yang benar-benar selaras dengan bias dan [[Draw on Liquidity|draw on liquidity]], lalu bandingkan hasilnya dengan setup yang kamu temukan di luar jam tersebut.*
 
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya Amy FX Academy. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
+Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
 [Daftar Materi](../daftar-materi.html)
 [Macro ICT (Time Windows): Detail Timing di Balik Pergerakan Harga →](02-macro-ict-time-windows-detail-timing-di-balik-pergerakan-harga.html)

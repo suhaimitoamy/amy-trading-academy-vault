@@ -2,7 +2,7 @@
 
 **Balanced Price Range (BPR)** atau Rentang Harga Seimbang adalah konsep penyempurnaan dari [[Fair Value Gap]] (FVG) yang sangat mematikan. Sementara FVG adalah jejak kaki ketidakseimbangan harga yang ditinggalkan oleh satu pihak (misal: *Buy Side Imbalance*), BPR adalah bukti terjadinya pertempuran brutal dua sisi yang berakhir dengan dominasi absolut secara instan.
 
-BPR adalah salah satu dari sedikit *PD Array* tingkat atas dalam ekosistem *Inner Circle Trader (ICT)* yang jarang dipahami oleh trader amatir.
+BPR adalah salah satu dari sedikit *[[PD Array]]* tingkat atas dalam ekosistem *Inner Circle Trader (ICT)* yang jarang dipahami oleh trader amatir.
 
 ## Anatomi Terjadinya BPR
 

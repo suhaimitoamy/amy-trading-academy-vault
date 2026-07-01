@@ -14,7 +14,7 @@ Memahami **Inversion FVG (iFVG)** dan bagaimana menggunakannya sebagai model *en
 
 ## 1. Apa Itu Inversion Entry Model?
 
-Inversion Entry Model adalah strategi masuk ke pasar menggunakan area **Fair Value Gap** yang telah ditembus secara signifikan, sehingga fungsinya berbalik (*inverted*).
+Inversion Entry Model adalah strategi masuk ke pasar menggunakan area **[[Fair Value Gap]]** yang telah ditembus secara signifikan, sehingga fungsinya berbalik (*inverted*).
 
 **Logika Perubahan Fungsi:**
 
@@ -36,11 +36,11 @@ Tidak semua FVG yang ditembus otomatis menjadi *Inversion* yang bagus. Kita butu
 
 **Patokan singkat:**
 
-* ****Fungsi Awal**** — **Fair Value Gap (FVG) Biasa:** Menahan harga (Support/Resistance) | **Inversion FVG (iFVG):** Gagal menahan harga
-* ****Arah Entry**** — **Fair Value Gap (FVG) Biasa:** Searah dengan pembentukan FVG | **Inversion FVG (iFVG):** Berlawanan dengan pembentukan awal
-* ****Psikologi**** — **Fair Value Gap (FVG) Biasa:** Menunggu kelanjutan tren | **Inversion FVG (iFVG):** Menunggu konfirmasi pembalikan/transisi
-* ****Kekuatan**** — **Fair Value Gap (FVG) Biasa:** Tergantung pada *Order Flow* | **Inversion FVG (iFVG):** Sangat kuat jika disertai *Displacement*
-* ****Status**** — **Fair Value Gap (FVG) Biasa:** Area yang dihormati | **Inversion FVG (iFVG):** Area yang "dikhianati" dan berubah fungsi
+* ****Fungsi Awal**** — **[[Fair Value Gap]] (FVG) Biasa:** Menahan harga (Support/Resistance) | **Inversion FVG (iFVG):** Gagal menahan harga
+* ****Arah Entry**** — **[[Fair Value Gap]] (FVG) Biasa:** Searah dengan pembentukan FVG | **Inversion FVG (iFVG):** Berlawanan dengan pembentukan awal
+* ****Psikologi**** — **[[Fair Value Gap]] (FVG) Biasa:** Menunggu kelanjutan tren | **Inversion FVG (iFVG):** Menunggu konfirmasi pembalikan/transisi
+* ****Kekuatan**** — **[[Fair Value Gap]] (FVG) Biasa:** Tergantung pada *Order Flow* | **Inversion FVG (iFVG):** Sangat kuat jika disertai *Displacement*
+* ****Status**** — **[[Fair Value Gap]] (FVG) Biasa:** Area yang dihormati | **Inversion FVG (iFVG):** Area yang "dikhianati" dan berubah fungsi
 
 ## 4. Contoh Kasus (XAU/Gold)
 
@@ -71,7 +71,7 @@ Inversion sangat kuat karena ia menunjukkan **kegagalan satu sisi pasar**. Saat 
 
 ## 8. Glosarium Bab 8
 
-* **Inversion FVG (iFVG):** Fair Value Gap yang telah ditembus dan kini berfungsi sebagai area berlawanan.
+* **Inversion FVG (iFVG):** [[Fair Value Gap]] yang telah ditembus dan kini berfungsi sebagai area berlawanan.
 * **Failed Level:** Level harga yang gagal menjalankan fungsinya sebagai support atau resistance.
 * **Order Flow Transition:** Proses perpindahan kontrol pasar dari pembeli ke penjual atau sebaliknya.
 * **Re-test:** Pergerakan harga kembali ke level yang baru saja ditembus untuk menguji kekuatannya.
@@ -87,13 +87,13 @@ Inversion sangat kuat karena ia menunjukkan **kegagalan satu sisi pasar**. Saat 
 
 ## Penutup
 
-Menguasai Inversion Entry Model akan membuat kamu menjadi trader yang sangat adaptif. Kamu tidak lagi merasa frustrasi saat sebuah level yang kamu harapkan jebol, karena kamu tahu bahwa penembusan tersebut justru bisa menjadi tiket untuk peluang yang lebih besar. Di bab berikutnya, kita akan membahas **Proyeksi Target dengan Standard Deviation Fibonacci**, untuk menentukan sejauh mana harga akan bergerak setelah sebuah *setup* terbentuk.
+Menguasai Inversion Entry Model akan membuat kamu menjadi trader yang sangat adaptif. Kamu tidak lagi merasa frustrasi saat sebuah level yang kamu harapkan jebol, karena kamu tahu bahwa penembusan tersebut justru bisa menjadi tiket untuk peluang yang lebih besar. Di bab berikutnya, kita akan membahas **[[Proyeksi Target dengan Standard Deviation Fibonacci]]**, untuk menentukan sejauh mana harga akan bergerak setelah sebuah *setup* terbentuk.
 
 ## Catatan
 
 *Tugas Praktik: Cari 3 contoh Inversion FVG di chart XAU/Gold (Timeframe M15 atau H1). Tandai FVG awal yang gagal, lalu tandai di mana harga melakukan re-test ke area tersebut sebelum melanjutkan arah barunya. Perhatikan seberapa efektif area tersebut menahan harga setelah berubah fungsi. Catat hasil pengamatan kamu.*
 
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya Amy FX Academy. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
+Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
 [← Kapan CE Lebih Berguna daripada Full Fill FVG? Membaca Kedalaman Mitigasi Pasar](07-kapan-ce-lebih-berguna-daripada-full-fill-fvg-membaca-kedalaman-mitigasi-pasar.html)
 [Daftar Materi](../daftar-materi.html)

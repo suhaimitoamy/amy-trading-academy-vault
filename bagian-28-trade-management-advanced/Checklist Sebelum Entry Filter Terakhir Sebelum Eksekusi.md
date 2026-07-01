@@ -28,11 +28,11 @@ Checklist adalah jaring pengaman kamu. Ia memastikan bahwa kamu tidak melewatkan
 Gunakan daftar berikut sebagai filter wajib sebelum kamu membuka posisi:
 
 1. **Daily Bias:** Apakah arah harian mendukung posisi saya?
-2. **Draw on Liquidity:** Di mana target liquidity terdekat yang ingin dicapai harga?
+2. **[[Draw on Liquidity]]:** Di mana target liquidity terdekat yang ingin dicapai harga?
 3. **Premium/Discount:** Apakah harga berada di area yang murah (untuk Buy) atau mahal (untuk Sell)?
 4. **Point of Interest (POI):** Apakah harga bereaksi di area FVG, OB, atau Breaker yang valid?
 5. **Time (Kill Zone):** Apakah saat ini adalah jam aktif pasar (London/New York)?
-6. **Liquidity Sweep:** Apakah harga sudah menyapu liquidity lawan arah sebelum berbalik?
+6. **[[Liquidity Sweep]]:** Apakah harga sudah menyapu liquidity lawan arah sebelum berbalik?
 7. **Market Structure Shift (MSS):** Apakah sudah ada penembusan struktur dengan *displacement*?
 8. **Entry Model:** Apakah ini Model 2022, Unicorn, Inversion, atau OTE?
 9. **Risk Management:** Berapa lot yang saya gunakan? Di mana SL dan TP saya?

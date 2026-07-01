@@ -8,7 +8,7 @@ profit_loss: 0
 emosi_sebelum_entry: 
 setup_digunakan: 
 ---
-# Jurnal Trading Harian - {{date}}
+# [[Jurnal Trading]] Harian - {{date}}
 
 ## 🧠 Persiapan Mental
 - **Emosi Sebelum Trading:** (Contoh: Tenang, FOMO, Ragu, Overconfident)

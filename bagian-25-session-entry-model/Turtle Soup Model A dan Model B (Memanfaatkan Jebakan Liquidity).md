@@ -2,7 +2,7 @@
 
 Bagian 25 — Turtle Soup & Smart Money Reversal
 
-# Turtle Soup Model A dan Model B (Memanfaatkan Jebakan Liquidity)
+# [[Turtle Soup Model A]] dan Model B (Memanfaatkan Jebakan Liquidity)
 
 **Analogi Amy:** "Turtle Soup bukan tentang melawan pasar, tetapi tentang memahami siapa yang sedang dijebak. Ketika breakout trader masuk, liquidity terbentuk—dan di situlah peluang muncul."
 
@@ -49,7 +49,7 @@ Setelah itu:
 * market berbalik arah
 * karena order besar sudah terisi
 
-Inilah inti dari **Liquidity Sweep → Reversal**.
+Inilah inti dari **[[Liquidity Sweep]] → Reversal**.
 
 ## 2. Apa Itu Turtle Soup?
 
@@ -63,7 +63,7 @@ Dengan kata lain:
 
 **Intinya:** bukan entry saat break, tetapi setelah break gagal
 
-## 3. Turtle Soup Model A (Agresif)
+## 3. [[Turtle Soup Model A]] (Agresif)
 
 Model A adalah pendekatan cepat dan langsung setelah sweep.
 
@@ -98,7 +98,7 @@ Model A adalah pendekatan cepat dan langsung setelah sweep.
 * lebih sering terkena stop
 * tidak ada konfirmasi struktur
 
-## 4. Turtle Soup Model B (Konservatif)
+## 4. [[Turtle Soup Model B]] (Konservatif)
 
 Model B menunggu konfirmasi sebelum entry.
 
@@ -110,11 +110,11 @@ Model B menunggu konfirmasi sebelum entry.
 
 ### Urutan
 
-1. Harga melakukan **Liquidity Sweep**
+1. Harga melakukan **[[Liquidity Sweep]]**
 2. Harga berbalik dengan **Displacement**
 3. Terjadi **Market Structure Shift (MSS)**
 4. Harga melakukan **Retracement**
-5. Entry di area **FVG / Order Block**
+5. Entry di area **FVG / [[Order Block]]**
 
 ### Entry
 
@@ -164,7 +164,7 @@ Semakin jelas liquiditynya, semakin besar potensi reaksi.
 
 Turtle Soup adalah implementasi langsung dari:
 
-* **Liquidity Sweep**
+* **[[Liquidity Sweep]]**
 * **Stop Loss Liquidity**
 * **Reversal setelah liquidity diambil**
 
@@ -175,7 +175,7 @@ Artinya:
 
 ## 8. Hubungan dengan SMR Model
 
-Turtle Soup Model B sangat dekat dengan **SMR Model**:
+[[Turtle Soup Model B]] sangat dekat dengan **SMR Model**:
 
 * Sweep → sama
 * Displacement → sama
@@ -198,7 +198,7 @@ Dalam Model B, displacement sangat penting:
 
 Tanpa displacement, setup lebih lemah.
 
-## 10. Peran Timing (Killzone)
+## 10. Peran Timing ([[Killzone]])
 
 Waktu sangat mempengaruhi kualitas setup.
 
@@ -239,12 +239,12 @@ Hindari jika:
 ## 13. Glosarium Bab 12
 
 * **Turtle Soup**: strategi memanfaatkan kegagalan breakout
-* **Liquidity Sweep**: pengambilan liquidity
+* **[[Liquidity Sweep]]**: pengambilan liquidity
 * **Rejection**: penolakan harga cepat
 * **MSS (Market Structure Shift)**: perubahan struktur
 * **FVG**: imbalance harga
 * **BSL / SSL**: area liquidity
-* **Killzone**: waktu dengan volume tinggi
+* **[[Killzone]]**: waktu dengan volume tinggi
 * **POI (Point of Interest)**: area entry potensial
 
 ## 14. Ringkasan Bab
@@ -275,7 +275,7 @@ Dari situ kamu akan mulai melihat pola Turtle Soup secara langsung.
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
 
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya Amy FX Academy. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
+Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
 [← SMR (Smart Money Reversal) Model (Seni Menangkap Puncak dan Lembah)](01-smr-smart-money-reversal-model-seni-menangkap-puncak-dan-lembah.html)
 [Daftar Materi](../daftar-materi.html)

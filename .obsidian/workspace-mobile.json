@@ -34,20 +34,6 @@
             }
           },
           {
-            "id": "ad7548e06905fc39",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "bagian-20-idm-inducement-masterclass/Kapan OB Lebih Kuat.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Kapan OB Lebih Kuat"
-            }
-          },
-          {
             "id": "aa2159adca2e20f5",
             "type": "leaf",
             "state": {
@@ -76,7 +62,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -226,6 +212,7 @@
   "active": "96089295f0d89908",
   "lastOpenFiles": [
     "bagian-04-liquidity/External Liquidity.md",
+    "bagian-04-liquidity/Internal Liquidity.md",
     "bagian-04-liquidity/Equal High dan Equal Low.md",
     "bagian-04-liquidity/Buy Side Liquidity.md",
     "bagian-04-liquidity/Apa Itu Liquidity.md",
@@ -253,7 +240,6 @@
     "Amy FX Academy.md",
     "bagian-05-smart-money-concept/Premium dan Discount.md",
     "bagian-05-smart-money-concept/Order Block.md",
-    "bagian-31-ict-advanced-concepts/Breaker Blocks dan Mitigation Blocks.md",
     "assets/images/breaker_block.svg",
     "assets/images/smt_divergence.svg",
     "bagian-31-ict-advanced-concepts"

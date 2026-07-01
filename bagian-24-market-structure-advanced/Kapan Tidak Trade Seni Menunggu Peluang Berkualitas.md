@@ -18,8 +18,8 @@ Banyak trader pemula menganggap hari tanpa *trade* sebagai hari yang sia-sia. Se
 
 **Kapan "Tidak Trade" Menjadi Keputusan Terbaik:**
 
-* **Konteks Tidak Jelas:** kamu tidak bisa menentukan ke mana arah *Draw on Liquidity* hari ini.
-* **Kriteria Tidak Terpenuhi:** Ada *Liquidity Grab* tapi tidak ada *MSS*, atau ada *MSS* tapi tidak ada *FVG*.
+* **Konteks Tidak Jelas:** kamu tidak bisa menentukan ke mana arah *[[Draw on Liquidity]]* hari ini.
+* **Kriteria Tidak Terpenuhi:** Ada *[[Liquidity Grab]]* tapi tidak ada *MSS*, atau ada *MSS* tapi tidak ada *FVG*.
 * **Lokasi Buruk:** Harga berada di tengah-tengah rentang (*Equilibrium*), bukan di *Discount* atau *Premium*.
 * **Waktu Salah:** Peluang muncul di jam sepi (seperti saat pergantian sesi atau hari libur bank).
 
@@ -87,13 +87,13 @@ Belajar untuk berkata "tidak" pada pasar akan memberikan kamu rasa kendali yang 
 
 ## Catatan
 
-*Tugas Praktik: Tinjau kembali jurnal trading kamu. Cari 3 trade yang berakhir rugi karena kamu memaksakan entry di pasar yang choppy atau saat bias tidak jelas. Hitung berapa banyak modal yang bisa kamu selamatkan jika kamu memilih untuk tidak trade pada hari itu. Jadikan ini sebagai pengingat kuat untuk disiplin menunggu di masa depan.*
+*Tugas Praktik: Tinjau kembali [[Jurnal Trading|jurnal trading]] kamu. Cari 3 trade yang berakhir rugi karena kamu memaksakan entry di pasar yang choppy atau saat bias tidak jelas. Hitung berapa banyak modal yang bisa kamu selamatkan jika kamu memilih untuk tidak trade pada hari itu. Jadikan ini sebagai pengingat kuat untuk disiplin menunggu di masa depan.*
 
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Mencari trigger lebih dulu lalu mencari alasan setelah posisi terbuka. Urutan yang sehat adalah validasi dulu, trigger kemudian.
 
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya Amy FX Academy. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
+Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
 [← Volume Imbalance dan Gap Analysis](03-volume-imbalance-dan-gap-analysis.html)
 [Daftar Materi](../daftar-materi.html)

@@ -2,13 +2,13 @@
 tags:
   - advanced-concept
   - draft
-aliases: ["TGIF Setup"]
+aliases: ["[[TGIF]] Setup"]
 ---
 
-# TGIF Setup
+# [[TGIF]] Setup
 
 > [!info] Ikhtisar
-> Penjelasan singkat tentang apa itu **TGIF Setup** dalam ekosistem ICT.
+> Penjelasan singkat tentang apa itu **[[TGIF]] Setup** dalam ekosistem ICT.
 > *(Ketik definisi dasar di sini...)*
 
 ## 🧠 Konsep Utama

@@ -2,13 +2,13 @@
 tags:
   - advanced-concept
   - draft
-aliases: ["Dealing Range Expansion Model"]
+aliases: ["[[Dealing Range]] Expansion Model"]
 ---
 
-# Dealing Range Expansion Model
+# [[Dealing Range]] Expansion Model
 
 > [!info] Ikhtisar
-> Penjelasan singkat tentang apa itu **Dealing Range Expansion Model** dalam ekosistem ICT.
+> Penjelasan singkat tentang apa itu **[[Dealing Range]] Expansion Model** dalam ekosistem ICT.
 > *(Ketik definisi dasar di sini...)*
 
 ## 🧠 Konsep Utama

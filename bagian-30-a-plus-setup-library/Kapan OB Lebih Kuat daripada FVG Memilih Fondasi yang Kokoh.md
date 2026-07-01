@@ -168,7 +168,7 @@ Freshness tetap menjadi faktor penting.
 **Fresh OB** yang belum pernah disentuh sering lebih kuat daripada FVG yang sudah pernah dimitigasi. Selain itu, kadang OB juga lebih jelas batasnya dibanding FVG, terutama jika:
 
 * block terbentuk dari candle yang rapi
-* area mean threshold-nya jelas
+* area [[Mean Threshold|mean threshold]]-nya jelas
 * invalidasi lebih logis
 * konteks kelahirannya kuat
 
@@ -225,14 +225,14 @@ Dalam skenario ini, OB lebih kuat karena:
 
 Ini contoh klasik ketika market ingin menguji fondasi dorongan, bukan hanya jejak impulsnya.
 
-## 11. Hubungan OB dengan Mean Threshold dan CE
+## 11. Hubungan OB dengan [[Mean Threshold]] dan CE
 
-Saat OB lebih kuat, kamu juga bisa memakai **Mean Threshold** dari OB untuk membaca titik tengah area block.
+Saat OB lebih kuat, kamu juga bisa memakai **[[Mean Threshold]]** dari OB untuk membaca titik tengah area block.
 
 Ini penting karena market tidak selalu harus menyentuh seluruh body atau wick OB. Kadang market cukup masuk ke:
 
 * open body
-* mean threshold
+* [[Mean Threshold|mean threshold]]
 * atau sedikit di atasnya
 
 lalu langsung continuation.
@@ -302,7 +302,7 @@ Kalau banyak jawaban “ya”, maka OB lebih layak dijadikan area utama.
 * **[[Fair Value Gap]] (FVG)**: area imbalance harga yang terbentuk akibat displacement cepat
 * **[[Liquidity Sweep]]**: pengambilan liquidity di area BSL atau SSL
 * **Market Structure Shift (MSS)**: perubahan struktur yang mengonfirmasi pergeseran arah
-* **Mean Threshold**: titik tengah atau 50% dari [[Order Block]]
+* **[[Mean Threshold]]**: titik tengah atau 50% dari [[Order Block]]
 * **Displacement**: dorongan harga yang kuat, cepat, dan tegas
 * **Delivery**: proses market bergerak menuju target liquidity
 * **[[Dealing Range]]**: rentang harga aktif untuk membaca premium, discount, dan equilibrium
