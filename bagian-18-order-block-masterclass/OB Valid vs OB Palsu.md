@@ -1,4 +1,4 @@
-[Beranda](../index.html) › [Bagian 18 — [[Order Block]] Masterclass](index.html)
+[Beranda](../index.html) › [Bagian 18 — [[Order Block]] Masterclass]([[index.html]])
 
 Bagian 18 — [[Order Block]] Masterclass
 

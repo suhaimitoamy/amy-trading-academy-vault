@@ -95,6 +95,6 @@ Dengan menguasai Proyeksi Standard Deviation, kamu tidak lagi menjadi trader yan
 
 Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
-[← OTE: [[Optimal Trade Entry]]: Menemukan Titik Masuk Paling Efisien](01-ote-optimal-trade-entry-menemukan-titik-masuk-paling-efisien.html)
+[← [[OTE]]: [[Optimal Trade Entry]]: Menemukan Titik Masuk Paling Efisien](01-[[OTE|ote]]-optimal-trade-entry-menemukan-titik-masuk-paling-efisien.html)
 [Daftar Materi](../daftar-materi.html)
 [Dealing Range, Premium, dan Discount →](03-dealing-range-premium-dan-discount.html)

@@ -420,4 +420,4 @@ Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy
 
 [← [[Inducement]] vs. Break of Structure (BOS)](03-[[Inducement]]-vs-break-of-structure-bos.html)
 [Daftar Materi](../daftar-materi.html)
-[High Resistance vs. Low Resistance [[Liquidity Run]] (HRLR vs LRLR) →](05-high-resistance-vs-low-resistance-liquidity-run-hrlr-vs-lrlr.html)
+[High [[Resistance]] vs. Low [[Resistance]] [[Liquidity Run]] (HRLR vs LRLR) →](05-high-[[Resistance|resistance]]-vs-low-[[Resistance|resistance]]-liquidity-run-hrlr-vs-lrlr.html)

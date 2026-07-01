@@ -71,7 +71,7 @@ Berarti **2406** adalah Consequent Encroachment dari area tersebut.
 
 Logikanya sama. Ambil batas area OB yang sedang digunakan, lalu cari titik tengahnya.
 
-Dalam praktik OB, titik 50% ini sangat dekat dengan konsep **Mean Threshold**, yaitu titik tengah area block yang sering menjadi lokasi mitigasi yang efisien.
+Dalam praktik OB, titik 50% ini sangat dekat dengan konsep **[[Mean Threshold]]**, yaitu titik tengah area block yang sering menjadi lokasi mitigasi yang efisien.
 
 Jadi, baik pada FVG maupun OB, CE membantu memberi titik referensi yang lebih presisi daripada hanya melihat seluruh area secara umum.
 
@@ -158,7 +158,7 @@ Jadi CE memberi kamu tingkat detail yang lebih halus di dalam FVG.
 
 ## 6. Hubungan CE dengan [[Order Block]]
 
-Dalam **[[Order Block]]**, konsep CE sangat dekat dengan **Mean Threshold**.
+Dalam **[[Order Block]]**, konsep CE sangat dekat dengan **[[Mean Threshold]]**.
 
 Titik 50% dari sebuah [[Order Block]] sering menjadi area mitigasi yang sangat penting karena:
 
@@ -373,7 +373,7 @@ Kalau pertanyaan-pertanyaan ini bisa dijawab dengan baik, CE menjadi alat yang s
 * **Consequent Encroachment (CE)**: titik tengah atau 50% dari sebuah FVG atau area relevan di dalam OB
 * **[[Fair Value Gap]] (FVG)**: celah imbalance harga dalam formasi 3-candle
 * **[[Order Block]] (OB)**: area candle terakhir sebelum pergerakan impulsif yang menunjukkan jejak order institusional
-* **Mean Threshold**: titik tengah atau 50% dari sebuah [[Order Block]]
+* **[[Mean Threshold]]**: titik tengah atau 50% dari sebuah [[Order Block]]
 * **Equilibrium**: titik keseimbangan; di kondisi seperti ini adalah titik tengah dari suatu area
 * **Imbalance**: imbalance harga akibat gerakan yang terlalu cepat
 * **Mitigasi**: proses harga kembali ke area tertentu untuk menyelesaikan order atau menyeimbangkan pergerakan

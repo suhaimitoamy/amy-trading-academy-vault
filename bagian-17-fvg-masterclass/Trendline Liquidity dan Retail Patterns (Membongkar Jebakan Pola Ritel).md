@@ -429,4 +429,4 @@ Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy
 
 [← Liquidity Void dan Cara Mengisinya (Memahami Imbalance Harga yang Impulsif)](05-liquidity-void-dan-cara-mengisinya-memahami-imbalance-harga-yang-impulsi.html)
 [Daftar Materi](../daftar-materi.html)
-[High Resistance vs. Low Resistance [[Liquidity Run]] (HRLR vs LRLR) →](07-high-resistance-vs-low-resistance-liquidity-run-hrlr-vs-lrlr.html)
+[High [[Resistance]] vs. Low [[Resistance]] [[Liquidity Run]] (HRLR vs LRLR) →](07-high-[[Resistance|resistance]]-vs-low-[[Resistance|resistance]]-liquidity-run-hrlr-vs-lrlr.html)

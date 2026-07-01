@@ -400,6 +400,6 @@ Setelah itu, urutkan dari yang paling kuat sampai yang paling lemah. Latihan ini
 
 Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
-[← [[POI dalam Trend]] vs POI dalam Range](04-poi-dalam-trend-vs-poi-dalam-range.html)
+[← [[POI dalam Trend]] vs [[POI dalam Range]]](04-poi-dalam-trend-vs-poi-dalam-range.html)
 [Daftar Materi](../daftar-materi.html)
 [Kapan [[POI Tumpang Tindih]] Menjadi Kekuatan dan Kapan Menjadi Bias →](06-kapan-poi-tumpang-tindih-menjadi-kekuatan-dan-kapan-menjadi-bias.html)

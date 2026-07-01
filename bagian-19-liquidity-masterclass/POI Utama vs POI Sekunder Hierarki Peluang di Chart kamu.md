@@ -381,4 +381,4 @@ Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy
 
 [← [[Kapan POI Diabaikan]]? Seni Memilih yang Terbaik](02-kapan-poi-diabaikan-seni-memilih-yang-terbaik.html)
 [Daftar Materi](../daftar-materi.html)
-[POI dalam Trend vs [[POI dalam Range]] →](04-poi-dalam-trend-vs-poi-dalam-range.html)
+[[[POI dalam Trend]] vs [[POI dalam Range]] →](04-poi-dalam-trend-vs-poi-dalam-range.html)

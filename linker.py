@@ -26,10 +26,10 @@ def replace_topic(text, topic):
     escaped_topic = re.escape(topic)
     start_bound, end_bound = get_word_boundaries(topic)
     
-    ignore_pattern = r'(?:\A---\n.*?\n---)|(```.*?```|`[^`\n]*`|\[\[.*?\]\]|!?\[.*?\]\(.*?\)|\b(?:https?|ftp|file)://\S+)'
+    ignore_pattern = r'(?:\A---\r?\n[\s\S]*?\n---)|(```[\s\S]*?```|`[^`\n]*`|\[\[[^\]]*\]\]|!?\[[^\]]*\]\([^\)]*\)|\b(?:https?|ftp|file)://\S+)'
     topic_pattern = rf'({start_bound}{escaped_topic}{end_bound})'
-    
-    regex = re.compile(ignore_pattern + r'|' + topic_pattern, flags=re.IGNORECASE | re.DOTALL)
+
+    regex = re.compile(ignore_pattern + r'|' + topic_pattern, flags=re.IGNORECASE)
     
     def replacer(match):
         if match.group(1) is not None:

@@ -1,4 +1,4 @@
-[Beranda](../index.html) › [Bagian 20 — IDM / [[Inducement]] Masterclass](index.html)
+[Beranda](../index.html) › [Bagian 20 — IDM / [[Inducement]] Masterclass]([[index.html]])
 
 Bagian 20 — IDM / [[Inducement]] Masterclass
 

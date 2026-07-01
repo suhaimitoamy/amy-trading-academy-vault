@@ -1,4 +1,4 @@
-[Beranda](../index.html) › [Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced](index.html)
+[Beranda](../index.html) › [Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced]([[index.html]])
 
 Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced
 

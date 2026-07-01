@@ -1,4 +1,4 @@
-[Beranda](../index.html) › [Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced](index.html)
+[Beranda](../index.html) › [Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced]([[index.html]])
 
 Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced
 
@@ -39,7 +39,7 @@ Terkadang, hari Selasa tidak cukup kuat untuk menciptakan manipulasi (misalnya k
 * **Senin - Selasa:** Harga bergerak *choppy* (berantakan) atau turun dengan lambat. Ritel semakin yakin trennya turun.
 * **Rabu:** Ada rilis berita (seperti CPI atau FOMC). Berita tersebut menekan harga jatuh sedikit lebih rendah (membuat *Low of the Week*), lalu segera berbalik tajam. Sisa hari Rabu dan Kamis menjadi fase Distribusi yang sangat agresif.
 
-## 4. Profil 3: Consolidation / Non-Farm Payroll (NFP) Week
+## 4. Profil 3: Consolidation / [[Non-Farm Payroll (NFP)]] Week
 
 Ini sering terjadi pada minggu pertama setiap bulan (Minggu NFP) atau menjelang libur besar (akhir tahun/akhir bulan).
 

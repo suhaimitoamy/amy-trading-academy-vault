@@ -67,11 +67,11 @@ CE = \frac{2404 + 2408}{2} = 2406
 
 Berarti **2406** adalah Consequent Encroachment dari area tersebut.
 
-### Untuk Order Block
+### Untuk [[Order Block]]
 
 Logikanya sama. Ambil batas area OB yang sedang digunakan, lalu cari titik tengahnya.
 
-Dalam praktik OB, titik 50% ini sangat dekat dengan konsep **Mean Threshold**, yaitu titik tengah area block yang sering menjadi lokasi mitigasi yang efisien.
+Dalam praktik OB, titik 50% ini sangat dekat dengan konsep **[[Mean Threshold]]**, yaitu titik tengah area block yang sering menjadi lokasi mitigasi yang efisien.
 
 Jadi, baik pada FVG maupun OB, CE membantu memberi titik referensi yang lebih presisi daripada hanya melihat seluruh area secara umum.
 
@@ -117,7 +117,7 @@ CE adalah **referensi kritis**, bukan tombol otomatis entry.
 Artinya, saat harga menyentuh CE, trader tetap harus bertanya:
 
 * apakah arah **Delivery** masih sama?
-* apakah **Draw on Liquidity** masih jelas?
+* apakah **[[Draw on Liquidity]]** masih jelas?
 * apakah area ini sejalan dengan **Higher Timeframe Bias**?
 * apakah sebelumnya ada **Displacement** yang kuat?
 * apakah ada reaksi harga yang mendukung?
@@ -134,7 +134,7 @@ Tetapi:
 
 ## 5. Hubungan CE dengan FVG
 
-CE paling sering dibahas dalam konteks **Fair Value Gap**.
+CE paling sering dibahas dalam konteks **[[Fair Value Gap]]**.
 
 FVG menunjukkan adanya **imbalance**. CE menunjukkan titik tengah imbalance itu. Karena market sering mencari keseimbangan, maka CE menjadi salah satu titik yang sangat penting untuk diamati.
 
@@ -156,11 +156,11 @@ FVG menunjukkan adanya **imbalance**. CE menunjukkan titik tengah imbalance itu.
 
 Jadi CE memberi kamu tingkat detail yang lebih halus di dalam FVG.
 
-## 6. Hubungan CE dengan Order Block
+## 6. Hubungan CE dengan [[Order Block]]
 
-Dalam **Order Block**, konsep CE sangat dekat dengan **Mean Threshold**.
+Dalam **[[Order Block]]**, konsep CE sangat dekat dengan **[[Mean Threshold]]**.
 
-Titik 50% dari sebuah Order Block sering menjadi area mitigasi yang sangat penting karena:
+Titik 50% dari sebuah [[Order Block]] sering menjadi area mitigasi yang sangat penting karena:
 
 * tidak terlalu dangkal
 * tidak terlalu dalam
@@ -277,7 +277,7 @@ Interpretasinya:
 * market cukup menyeimbangkan area sampai titik tengah
 * continuation bearish tetap sehat
 
-## 11. Hubungan CE dengan Premium dan Discount
+## 11. Hubungan CE dengan [[Premium dan Discount]]
 
 CE menjadi jauh lebih kuat jika lokasinya sejalan dengan **Premium** dan **Discount**.
 
@@ -301,7 +301,7 @@ Dengan kata lain, CE menjadi lebih bernilai jika:
 
 * area imbalance-nya valid
 * titik tengahnya jelas
-* lokasinya juga tepat dalam dealing range
+* lokasinya juga tepat dalam [[Dealing Range|dealing range]]
 
 ## 12. Hubungan CE dengan Market Structure dan Delivery
 
@@ -315,7 +315,7 @@ Jadi sebelum memakai CE, kamu tetap harus tahu:
 
 * struktur aktifnya apa?
 * delivery sedang ke mana?
-* draw on liquidity-nya apa?
+* [[Draw on Liquidity|draw on liquidity]]-nya apa?
 
 Tanpa jawaban ini, CE hanya menjadi angka 50% yang berdiri sendiri.
 
@@ -340,7 +340,7 @@ CE hanyalah referensi penting, bukan jaminan pantulan.
 
 ### 2. Mengabaikan konteks market
 
-CE tanpa struktur, tanpa bias, dan tanpa draw on liquidity menjadi jauh lebih lemah.
+CE tanpa struktur, tanpa bias, dan tanpa [[Draw on Liquidity|draw on liquidity]] menjadi jauh lebih lemah.
 
 ### 3. Tidak menunggu reaksi harga
 
@@ -362,7 +362,7 @@ Saat melihat CE, gunakan pertanyaan berikut:
 * apakah sebelumnya ada displacement yang jelas?
 * apakah CE ini searah dengan bias HTF?
 * apakah lokasinya di premium atau discount yang tepat?
-* apakah ada draw on liquidity yang jelas?
+* apakah ada [[Draw on Liquidity|draw on liquidity]] yang jelas?
 * apakah harga bereaksi di sekitar CE?
 * apakah reaksi itu cukup kuat untuk continuation?
 
@@ -371,9 +371,9 @@ Kalau pertanyaan-pertanyaan ini bisa dijawab dengan baik, CE menjadi alat yang s
 ## 16. Glosarium Bab 10
 
 * **Consequent Encroachment (CE)**: titik tengah atau 50% dari sebuah FVG atau area relevan di dalam OB
-* **Fair Value Gap (FVG)**: celah imbalance harga dalam formasi 3-candle
-* **Order Block (OB)**: area candle terakhir sebelum pergerakan impulsif yang menunjukkan jejak order institusional
-* **Mean Threshold**: titik tengah atau 50% dari sebuah Order Block
+* **[[Fair Value Gap]] (FVG)**: celah imbalance harga dalam formasi 3-candle
+* **[[Order Block]] (OB)**: area candle terakhir sebelum pergerakan impulsif yang menunjukkan jejak order institusional
+* **[[Mean Threshold]]**: titik tengah atau 50% dari sebuah [[Order Block]]
 * **Equilibrium**: titik keseimbangan; di kondisi seperti ini adalah titik tengah dari suatu area
 * **Imbalance**: imbalance harga akibat gerakan yang terlalu cepat
 * **Mitigasi**: proses harga kembali ke area tertentu untuk menyelesaikan order atau menyeimbangkan pergerakan
@@ -387,13 +387,13 @@ Kalau pertanyaan-pertanyaan ini bisa dijawab dengan baik, CE menjadi alat yang s
 * Market tidak selalu harus full fill; kadang reaksi di CE sudah cukup.
 * Reaksi di CE sering menunjukkan bahwa arah sebelumnya masih sehat.
 * CE bukan level sakti, tetapi referensi presisi yang harus dibaca bersama konteks market.
-* Integrasi CE dengan Premium/Discount, struktur, dan draw on liquidity membuat pembacaan menjadi jauh lebih kuat.
+* Integrasi CE dengan Premium/Discount, struktur, dan [[Draw on Liquidity|draw on liquidity]] membuat pembacaan menjadi jauh lebih kuat.
 
 ## Penutup
 
 Dengan memahami **Consequent Encroachment**, kamu menambahkan satu lapisan presisi yang sangat penting dalam membaca POI. Kamu tidak lagi hanya melihat “kotak area”, tetapi mulai memahami titik kritis di dalam area itu. Ini membantu entry menjadi lebih efisien, panduan market menjadi lebih halus, dan pengelolaan risiko menjadi lebih masuk akal.
 
-Di bab berikutnya, kita akan membahas **Order Block yang High Probability**, yaitu bagaimana menggabungkan semua elemen yang sudah dipelajari untuk memilih OB dengan kualitas terbaik.
+Di bab berikutnya, kita akan membahas **[[Order Block yang High Probability]]**, yaitu bagaimana menggabungkan semua elemen yang sudah dipelajari untuk memilih OB dengan kualitas terbaik.
 
 ## Catatan
 
@@ -406,7 +406,7 @@ Latihan: pilih 5 FVG atau OB di chart kamu, lalu:
 
 Dari situ, kamu akan mulai melihat bahwa CE sering menjadi titik yang sangat penting di dalam sebuah imbalance.
 
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya Amy FX Academy. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
+Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
 [← Order Block (OB): Jejak Kaki Sang Gajah](02-order-block-ob-jejak-kaki-sang-gajah.html)
 [Daftar Materi](../daftar-materi.html)

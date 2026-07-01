@@ -36,7 +36,7 @@ Setelah kamu melihat konfirmasi tanda reaksi yang valid di M5, turunlah selangka
 1. **[M15]** Kamu menganalisa tren sedang *Bearish*. Harga baru saja *drop* sangat kuat ke bawah dan meninggalkan celah kekosongan berupa FVG M15 di kisaran harga $2050. Kamu menggambar kotak merah di 2050 dan menyetel alarm. Kamu **menunggu dengan sabar**.
 2. **[M15]** Satu jam kemudian, alarm berbunyi. Harga perlahan-lahan *pullback* (naik sementara) menyentuh angka $2050 dan masuk ke area kotak merahmu.
 3. **[M5]** Kamu segera *zoom-in* (turun) ke TF M5. Kamu melihat harga mencoba menembus $2051 ke atas tapi langsung ditarik turun meninggalkan ekor panjang (Sweep). *Candle* 5 menit berikutnya lalu ditutup merah tebal ke bawah.
-4. **[M1]** Kamu *zoom-in* lagi ke M1 untuk detail. Di M1, gerakan terjun bebas tadi sukses mematahkan struktur *Support* (MSS) dan menyisakan celah FVG M1 kecil di harga $2049.50.
+4. **[M1]** Kamu *zoom-in* lagi ke M1 untuk detail. Di M1, gerakan terjun bebas tadi sukses mematahkan struktur *[[Support]]* (MSS) dan menyisakan celah FVG M1 kecil di harga $2049.50.
 5. **[Eksekusi]** Kamu pasang *Sell Limit* di $2049.50. Pasang *Stop Loss* di $2051.50 (Jarak risiko 20 pips). Target TP diletakkan di *Swing Low* M15 sebelumnya di harga $2040 (Potensi profit 95 pips). *Boom! Rasio 1:4.7 tereksekusi mulus.*
 
 ## Bahaya Fatal Timeframe M1

@@ -439,5 +439,5 @@ Bab ini adalah versi pendalaman dari konsep [[Internal dan External Liquidity]].
 
 Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
-[← High Resistance vs. Low Resistance [[Liquidity Run]] (HRLR vs LRLR)](07-high-resistance-vs-low-resistance-liquidity-run-hrlr-vs-lrlr.html)
+[← High [[Resistance]] vs. Low [[Resistance]] [[Liquidity Run]] (HRLR vs LRLR)](07-high-[[Resistance|resistance]]-vs-low-[[Resistance|resistance]]-liquidity-run-hrlr-vs-lrlr.html)
 [Daftar Materi](../daftar-materi.html)

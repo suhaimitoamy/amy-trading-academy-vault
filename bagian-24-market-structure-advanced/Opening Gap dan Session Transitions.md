@@ -350,4 +350,4 @@ Menganggap jam tertentu otomatis menghasilkan setup. Waktu hanya berguna jika se
 Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
 [Daftar Materi](../daftar-materi.html)
-[NDOG dan [[NWOG]]: Membaca Gap Pembukaan sebagai Petunjuk Arah →](02-[[NDOG]]-dan-[[NWOG]]-membaca-gap-pembukaan-sebagai-petunjuk-arah.html)
+[[[NDOG]] dan [[NWOG]]: Membaca Gap Pembukaan sebagai Petunjuk Arah →](02-[[NDOG]]-dan-[[NWOG]]-membaca-gap-pembukaan-sebagai-petunjuk-arah.html)
