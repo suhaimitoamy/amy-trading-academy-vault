@@ -4,15 +4,9 @@ Bagian 16 — Advanced Market Structure Reading
 
 # [[Struktur Minor vs Struktur Mayor (Navigasi Berlapis dalam Pergerakan Harga)]]
 
-![[chart_default_98dc41ee.svg]]
-
-
 **Analogi Amy:** "Kesalahan terbesar trader adalah melihat pasar secara datar. Pasar adalah sebuah fraktal; di dalam sebuah gelombang besar, terdapat ribuan riak kecil. Jika kamu tidak bisa membedakan mana riak dan mana arus, kamu akan tenggelam dalam kebingungan."
 
 ## Jangan Semua Patah Struktur Dianggap Sinyal
-
-![[chart_fvg_a613bf04.svg]]
-
 
 Salah satu alasan utama mengapa trader sering merasa "tergocek" oleh market adalah karena mereka mencampuradukkan semua level struktur menjadi satu. Mereka melihat sebuah *high* kecil ditembus dan langsung menyimpulkan bahwa tren telah berbalik, padahal itu mungkin hanyalah pergerakan internal di dalam struktur yang jauh lebih besar.
 
@@ -41,9 +35,6 @@ Kalau trader belum bisa membedakan struktur minor dan mayor, mereka akan sangat 
 
 ## 1. Apa Itu Struktur Minor?
 
-![[chart_default_0642e5d2.svg]]
-
-
 **Struktur Minor** adalah rangkaian puncak dan lembah kecil yang terbentuk di dalam sebuah pergerakan yang lebih besar.
 
 Kalau disederhanakan:
@@ -70,9 +61,6 @@ Struktur minor biasanya terdiri dari:
 Jadi struktur minor itu penting, tetapi bobotnya tidak sebesar struktur mayor.
 
 ## 2. Apa Itu Struktur Mayor?
-
-![[chart_default_2676b1bf.svg]]
-
 
 **Struktur Mayor** adalah cara baca utama yang menentukan arah dominan market. Ini adalah “tulang punggung” dari trend yang sedang berlangsung.
 
@@ -101,9 +89,6 @@ Jadi saat trader ingin tahu arah utama market, struktur mayor lebih penting dari
 
 ## 3. Kenapa Market Harus Dibaca Berlapis?
 
-![[chart_default_1bcfe1ca.svg]]
-
-
 Karena market bukan satu garis lurus.
 
 Sering kali kondisi seperti ini terjadi:
@@ -126,9 +111,6 @@ Lapisan lain menjelaskan gerakan kecil di dalam arah itu.
 
 ## Patokan Cepat Saat Membaca Structure
 
-![[chart_default_d7076d21.svg]]
-
-
 **Patokan singkat:**
 
 * ****Bobot Analisis**** — **Struktur Minor:** Lebih rendah, sering untuk timing | **Struktur Mayor:** Lebih tinggi, penentu bias utama
@@ -141,9 +123,6 @@ Tabel ini sangat penting karena banyak trader salah memberi bobot.
 Mereka memperlakukan minor structure seperti mayor structure, padahal efeknya berbeda jauh.
 
 ## 5. Hubungan Struktur Minor dengan [[Internal Liquidity]]
-
-![[chart_liquidity_f8ffbcac.svg]]
-
 
 Struktur minor sangat erat dengan **[[Internal Liquidity]]**.
 
@@ -169,9 +148,6 @@ Jadi kalau market mengambil struktur minor, itu belum tentu berarti arah besar b
 
 ## 6. Hubungan Struktur Mayor dengan [[External Liquidity]]
 
-![[chart_liquidity_29a7280e.svg]]
-
-
 Struktur mayor lebih erat dengan **[[External Liquidity]]**.
 
 Kenapa?
@@ -193,9 +169,6 @@ Artinya, struktur mayor sering menjadi cara baca yang membantu trader membaca:
 Jadi kalau struktur mayor rusak, bobotnya jauh lebih besar dibanding kerusakan struktur minor.
 
 ## 7. Bullish Mayor vs Bearish Minor: Kondisi yang Sering Membingungkan
-
-![[chart_bullish_b12d859b.svg]]
-
 
 Ini adalah salah satu kondisi yang paling sering menipu pemula.
 
@@ -223,9 +196,6 @@ Inilah yang dimaksud dengan membaca market secara berlapis.
 
 ## 8. Bearish Mayor vs Bullish Minor
 
-![[chart_bullish_c85bc081.svg]]
-
-
 Kondisi sebaliknya juga sering terjadi.
 
 ### Contoh Skenario
@@ -245,9 +215,6 @@ Padahal bisa jadi:
 Jadi bullish minor di dalam bearish mayor belum otomatis berarti reversal besar.
 
 ## 9. Aturan Emas Membaca Minor dan Mayor
-
-![[chart_default_6663ffd4.svg]]
-
 
 Agar tidak bingung, pegang aturan sederhana ini:
 
@@ -275,9 +242,6 @@ Jadi yang paling penting bukan sekadar “ada break”, tetapi:
 
 ## 10. Hubungan dengan MSS
 
-![[chart_default_158ef07a.svg]]
-
-
 Banyak kebingungan soal **MSS** sebenarnya datang dari ketidakmampuan membedakan minor dan mayor.
 
 ### MSS Minor
@@ -303,9 +267,6 @@ MSS mayor jauh lebih penting. Ia biasanya:
 Jadi trader tidak boleh langsung mengubah seluruh bias HTF hanya karena melihat MSS kecil di level minor.
 
 ## 11. Cara Menentukan Apakah Perubahan Itu Minor atau Mayor
-
-![[chart_default_cde6d81d.svg]]
-
 
 Gunakan pertanyaan-pertanyaan ini:
 
@@ -337,9 +298,6 @@ maka kemungkinan besar itu **perubahan mayor**.
 
 ## 12. Struktur Minor Sebagai Alat Timing
 
-![[chart_default_6c9c0986.svg]]
-
-
 Walaupun bobotnya lebih kecil, struktur minor tetap sangat penting.
 
 Fungsinya:
@@ -360,9 +318,6 @@ Dalam konteks ini, struktur mayor memberi arah, sedangkan struktur minor memberi
 
 ## 13. Struktur Mayor Sebagai Kompas
 
-![[chart_default_846692f6.svg]]
-
-
 Kalau struktur minor adalah alat timing, maka struktur mayor adalah kompas.
 
 Struktur mayor membantu trader menjawab:
@@ -375,9 +330,6 @@ Struktur mayor membantu trader menjawab:
 Tanpa kompas ini, trader akan terlalu mudah terseret oleh semua gerakan kecil.
 
 ## 14. Hubungan dengan Fraktal Market
-
-![[chart_default_528e2b72.svg]]
-
 
 Pasar bersifat **fraktal**. Artinya, pola yang mirip bisa muncul di banyak skala:
 
@@ -402,9 +354,6 @@ Tugas trader adalah tahu:
 
 ## 15. Kesalahan Umum Trader
 
-![[chart_default_4ccd92d2.svg]]
-
-
 ### 1) Menganggap semua struktur punya bobot yang sama
 
 Padahal struktur minor dan mayor sangat berbeda nilainya.
@@ -427,9 +376,6 @@ Padahal struktur minor lebih dekat ke [[Internal Liquidity]], sedangkan struktur
 
 ## 16. Glosarium Bab 9
 
-![[chart_default_4c6c657c.svg]]
-
-
 * **Struktur Minor:** Susunan puncak dan lembah kecil di dalam struktur yang lebih besar.
 * **Struktur Mayor:** Kerangka utama yang menentukan arah dominan market.
 * **Internal Move:** Pergerakan harga yang terjadi sepenuhnya di dalam range struktur mayor.
@@ -442,9 +388,6 @@ Padahal struktur minor lebih dekat ke [[Internal Liquidity]], sedangkan struktur
 
 ## 17. Ringkasan Bab
 
-![[chart_default_facc9ecd.svg]]
-
-
 * Market tidak bergerak dalam satu garis lurus; ia punya lapisan struktur minor dan mayor.
 * **Struktur Mayor** adalah kompas arah utama.
 * **Struktur Minor** adalah alat presisi untuk timing.
@@ -455,15 +398,9 @@ Padahal struktur minor lebih dekat ke [[Internal Liquidity]], sedangkan struktur
 
 ## Penutup
 
-![[chart_default_31acf59c.svg]]
-
-
 Dengan mulai membedakan struktur minor dan mayor, kamu telah naik satu level dalam kematangan analisis. Kamu tidak lagi reaktif terhadap setiap gerakan harga, melainkan menjadi trader yang lebih strategis—mampu melihat gambaran besar di tengah kebisingan market. Dari sinilah pembacaan struktur menjadi jauh lebih stabil dan tidak mudah goyah hanya karena break kecil di timeframe rendah.
 
 ## Catatan
-
-![[chart_default_f011fa2d.svg]]
-
 
 *Materi ini adalah fondasi penting sebelum masuk lebih dalam ke pembahasan validitas MSS dan struktur lanjutan. Pastikan kamu benar-benar bisa membedakan mana break yang hanya berarti perubahan kecil, dan mana yang memang mulai menggeser narasi market secara keseluruhan.*
 

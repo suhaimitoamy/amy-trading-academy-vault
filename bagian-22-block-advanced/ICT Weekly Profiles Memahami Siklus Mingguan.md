@@ -4,24 +4,15 @@ Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced
 
 # [[ICT Weekly Profiles]]: Memahami Siklus Mingguan
 
-![[chart_default_bd72f360.svg]]
-
-
 **Analogi Amy:** "Pasar tidak bergerak tanpa jadwal. Sebagaimana ada ritme harian dalam pembentukan satu buah candle (Power of 3), ada ritme mingguan dalam pembentukan sekumpulan hari. Mengetahui '[[Weekly Profile]]' (Profil Mingguan) apa yang sedang dimainkan oleh algoritma memberi kamu hak istimewa untuk mengetahui hari apa kamu harus bertrading sangat agresif, dan hari apa kamu harus menahan diri sepenuhnya."
 
 ## Market Punya Jam Ramai dan Jam Menipu
-
-![[chart_default_f7d1cce1.svg]]
-
 
 Kebanyakan trader harian (*day trader*) bangun setiap pagi dengan pertanyaan yang sama: "Apa yang akan dilakukan pasar hari ini?" Mereka menganalisis hari demi hari tanpa melihat konteks mingguan. Akibatnya, mereka sering kali kebingungan saat sistem yang bekerja sangat baik di hari Selasa tiba-tiba hancur total di hari Kamis, padahal mereka melihat pola teknikal (*setup*) yang persis sama.
 
 Kenyataannya, hari-hari dalam seminggu (*Monday to Friday*) tidak diciptakan setara. Algoritma IPDA (Interbank [[Price Delivery]] Algorithm) menyebarkan volume dan liquidity menggunakan jadwal makro yang terprediksi yang disebut **Weekly Profiles**. Dengan mempelajari profil-profil ini, kamu akan tahu kapan *Weekly High/Low* (Puncak atau Dasar mingguan) kemungkinan besar akan terbentuk. Jika kamu bisa mengantisipasi kapan *reversal* mingguan akan terjadi, kamu bisa terhindar dari masuk posisi yang melawan arus besar.
 
 ## 1. PO3 dalam Skala Mingguan
-
-![[chart_default_e9ea0dff.svg]]
-
 
 Sama seperti Bab 3 di mana kita membedah *Candle Harian* (Accumulation -> Manipulation -> Distribution), *Candle Mingguan* juga dibentuk oleh logika yang sama, namun setiap fasenya sering kali mewakili durasi satu hari penuh:
 
@@ -31,9 +22,6 @@ Sama seperti Bab 3 di mana kita membedah *Candle Harian* (Accumulation -> Manipu
 * **Jumat (Close / Retracement):** Pasar mengambil napas. Profit diambil (*profit taking*), sehingga harga sering sedikit memantul kembali (*retrace*) ke tengah sebelum pasar ditutup untuk akhir pekan.
 
 ## 2. Profil 1: Classic Tuesday Reversal (Profil Paling Umum)
-
-![[chart_default_06720231.svg]]
-
 
 Ini adalah profil yang paling penting untuk dihapal. Jika kamu memproyeksikan minggu tersebut akan Bullish (naik), ini yang terjadi:
 
@@ -46,18 +34,12 @@ Ini adalah profil yang paling penting untuk dihapal. Jika kamu memproyeksikan mi
 
 ## 3. Profil 2: Wednesday Reversal (Efek Berita Tengah Minggu)
 
-![[chart_default_5fadf12d.svg]]
-
-
 Terkadang, hari Selasa tidak cukup kuat untuk menciptakan manipulasi (misalnya karena tidak ada jadwal rilis berita besar). Algoritma akan menunda *[[Judas Swing]]* hingga hari Rabu.
 
 * **Senin - Selasa:** Harga bergerak *choppy* (berantakan) atau turun dengan lambat. Ritel semakin yakin trennya turun.
 * **Rabu:** Ada rilis berita (seperti CPI atau FOMC). Berita tersebut menekan harga jatuh sedikit lebih rendah (membuat *Low of the Week*), lalu segera berbalik tajam. Sisa hari Rabu dan Kamis menjadi fase Distribusi yang sangat agresif.
 
 ## 4. Profil 3: Consolidation / Non-Farm Payroll (NFP) Week
-
-![[chart_default_96a83ee6.svg]]
-
 
 Ini sering terjadi pada minggu pertama setiap bulan (Minggu NFP) atau menjelang libur besar (akhir tahun/akhir bulan).
 
@@ -67,9 +49,6 @@ Ini sering terjadi pada minggu pertama setiap bulan (Minggu NFP) atau menjelang 
 
 ## 5. Glosarium Bab 4
 
-![[chart_default_a00cdcce.svg]]
-
-
 * **[[Weekly Profile]]:** Pola perilaku pergerakan harga yang berulang selama siklus satu minggu perdagangan (Senin hingga Jumat).
 * **High/Low of the Week:** Titik harga tertinggi atau terendah absolut yang dicapai dalam satu minggu; biasanya terbentuk antara hari Selasa dan Rabu.
 * **Classic Tuesday Reversal:** Profil mingguan ideal di mana manipulasi (pembentukan puncak/dasar palsu) terjadi dan diselesaikan pada hari Selasa.
@@ -77,9 +56,6 @@ Ini sering terjadi pada minggu pertama setiap bulan (Minggu NFP) atau menjelang 
 * **Profit Taking:** Aksi institusi/trader menutup posisi untung mereka di akhir minggu (biasanya Jumat sore), yang menyebabkan harga bergerak mundur melawan tren mingguan.
 
 ## 6. Ringkasan Bab
-
-![[chart_default_7e9e8bda.svg]]
-
 
 * Menganalisis pergerakan hari ini tanpa memahami kita sedang berada di hari apa dalam sebuah *[[Weekly Profile]]* sama seperti membaca satu bab tanpa tahu alur novelnya.
 * Konsep AMD (Akumulasi, Manipulasi, Distribusi) sangat kuat saat diterapkan dalam rentang waktu Senin (Akumulasi), Selasa/Rabu (Manipulasi), dan Kamis (Distribusi).
@@ -89,22 +65,13 @@ Ini sering terjadi pada minggu pertama setiap bulan (Minggu NFP) atau menjelang 
 
 ## Penutup
 
-![[chart_default_e1eab094.svg]]
-
-
 Dengan menambahkan pemahaman tentang siklus mingguan, kamu telah melengkapi analisis *top-down* dari skala makro hingga keseharian. Kamu kini tahu hari apa yang harus diperhatikan lebih tajam. Di bab berikutnya, kita akan menyelam lebih dalam ke cara baca waktu (*timeframe*) harian yang paling akurat, dengan mempelajari algoritma waktu yang sangat presisi: **ICT Silver Bullet: Strategi Waktu Spesifik**.
 
 ## Catatan
 
-![[chart_default_9c30a031.svg]]
-
-
 *Tugas Praktik: Buka kalender atau chart H4 pair mayor (seperti EURUSD). Mundur ke belakang (backtest) selama 4 minggu berturut-turut. Catat untuk setiap minggunya: Di hari apa titik Tertinggi (High) minggu itu terbentuk? Di hari apa titik Terendah (Low) minggu itu terbentuk? Hitung seberapa sering hari Selasa dan Rabu muncul sebagai pembuat titik ekstrem tersebut.*
 
 ## Kesalahan Umum yang Perlu Dihindari
-
-![[chart_default_24afcde2.svg]]
-
 
 Menumpuk terlalu banyak konsep advanced sampai chart menjadi penuh bias. Semakin tinggi level materi, semakin penting disiplin menyaring informasi.
 

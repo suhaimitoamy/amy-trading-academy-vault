@@ -4,15 +4,9 @@ Bagian 19 — POI Selection Masterclass
 
 # [[Checklist Menilai Kekuatan POI]]
 
-![[chart_default_fbe07035.svg]]
-
-
 **Analogi Amy:** "Dalam dunia trading yang penuh dengan informasi, kemampuan untuk menyaring adalah kekuatan sejati. Checklist bukanlah sekadar daftar, melainkan perisai kamu dari kebisingan dan kompas kamu menuju peluang yang paling berharga."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_7b53c9d2.svg]]
-
 
 Setelah mempelajari berbagai jenis **Point of Interest (POI)** seperti **[[Order Block]]**, **[[Fair Value Gap]]**, **[[Breaker Block]]**, **[[Mitigation Block]]**, **IFVG**, dan area lain yang berkaitan dengan **Delivery**, tantangan trader biasanya berubah. Masalahnya bukan lagi tidak menemukan area, tetapi justru menemukan terlalu banyak area.
 
@@ -36,9 +30,6 @@ tetapi berubah menjadi:
 Bab ini menjadi penting karena semua materi POI sebelumnya pada akhirnya harus bertemu di satu titik: **proses seleksi**. Trader yang matang bukan trader yang menandai semua area, tetapi trader yang tahu area mana yang paling pantas diberi perhatian.
 
 ## 1. Kenapa POI Perlu Dinilai, Bukan Sekadar Ditandai?
-
-![[chart_default_f5e4ea6a.svg]]
-
 
 Banyak trader berhenti di tahap identifikasi. Mereka melihat **OB**, **FVG**, atau **Breaker**, lalu langsung menganggap area itu layak dipakai. Padahal nama area tidak otomatis menjamin kualitasnya.
 
@@ -64,9 +55,6 @@ Karena itu, trader tidak cukup hanya mengenali jenis POI. Trader harus menilai:
 Checklist membantu semua pertanyaan itu menjadi lebih tertata.
 
 ## 2. Fungsi Utama Checklist POI
-
-![[chart_default_17e16e35.svg]]
-
 
 Checklist ini berguna untuk beberapa hal penting:
 
@@ -94,15 +82,9 @@ Jadi, checklist bukan sekadar daftar pertanyaan. Ia adalah alat disiplin.
 
 ## 3. Checklist Utama Menilai Kekuatan POI
 
-![[chart_default_9360fe42.svg]]
-
-
 Berikut adalah pertanyaan utama yang sebaiknya selalu dipakai saat menilai sebuah POI.
 
 ## 4. Apakah POI Ini Searah dengan Bias Higher Timeframe?
-
-![[chart_default_5e28cad2.svg]]
-
 
 Ini adalah filter pertama dan salah satu yang paling penting.
 
@@ -133,9 +115,6 @@ Kalau melawan HTF, biasanya nilainya turun.
 
 ## 5. Apakah POI Ini Berada di Lokasi yang Sehat?
 
-![[chart_default_cbaa8bb9.svg]]
-
-
 Setelah bias, periksa lokasi.
 
 Di bab sebelumnya kita sudah membahas bahwa lokasi sangat penting:
@@ -157,9 +136,6 @@ Contoh:
 Jadi, lokasi area terhadap **[[Dealing Range]]** harus selalu ikut dinilai.
 
 ## 6. Apakah POI Ini Lahir Setelah Liquidity Event Penting?
-
-![[chart_liquidity_fd1b10cc.svg]]
-
 
 POI yang paling kuat biasanya lahir dari peristiwa market yang penting, terutama:
 
@@ -184,9 +160,6 @@ Jadi, area yang lahir setelah event liquidity biasanya punya nilai lebih tinggi.
 
 ## 7. Apakah Ada Market Structure Shift yang Mendukung?
 
-![[chart_default_34d5d9f8.svg]]
-
-
 Sebuah POI menjadi jauh lebih kuat jika setelah area itu terbentuk, market menunjukkan **Market Structure Shift (MSS)** atau setidaknya continuation structure yang jelas.
 
 Mengapa?
@@ -203,9 +176,6 @@ Ini memberi tanda bahwa area itu punya fungsi struktural, bukan hanya reaksi kec
 Kalau area tidak didukung perubahan struktur atau continuation yang jelas, kualitasnya cenderung menurun.
 
 ## 8. Apakah Area Ini Diikuti oleh Displacement yang Jelas?
-
-![[chart_default_f5616db9.svg]]
-
 
 **Displacement** adalah salah satu tanda terpenting bahwa area tersebut benar-benar didukung oleh komitmen market.
 
@@ -231,9 +201,6 @@ Jadi, displacement adalah salah satu bukti paling kuat bahwa area itu layak diho
 
 ## 9. Apakah POI Ini Masih Fresh?
 
-![[chart_default_cf31b018.svg]]
-
-
 **Freshness** sangat penting dalam menilai kekuatan area.
 
 POI yang masih **fresh** berarti:
@@ -254,9 +221,6 @@ Kalau area sudah terlalu sering diuji, checklist harus memberi nilai yang lebih 
 
 ## 10. Apakah Ada Confluence dengan Alasan Lain?
 
-![[chart_default_92548cb8.svg]]
-
-
 **Confluence** berarti beberapa alasan teknis bertemu di satu area yang sama.
 
 Ini sangat penting karena area yang didukung oleh satu alasan saja biasanya lebih lemah dibanding area yang didukung beberapa alasan sekaligus.
@@ -275,9 +239,6 @@ Namun penting diingat, confluence bukan berarti menumpuk semua hal secara paksa.
 
 ## 11. Apakah Target liquidity Setelah Area Ini Masih Masuk Akal?
 
-![[chart_liquidity_b23c968a.svg]]
-
-
 Sebuah area bisa saja kuat, tetapi kalau target setelah area itu terlalu dekat atau sudah tercapai, maka kualitas setup-nya menurun.
 
 Itulah mengapa pertanyaan tentang **[[Draw on Liquidity]]** sangat penting.
@@ -292,9 +253,6 @@ Tanyakan:
 Kalau tidak ada target yang jelas, atau target sudah terlalu dekat, maka meskipun area itu bagus, setup-nya bisa menjadi kurang menarik.
 
 ## 12. Apakah Waktu dan Sesi Mendukung?
-
-![[chart_default_75b40f47.svg]]
-
 
 Waktu juga penting.
 
@@ -312,9 +270,6 @@ Waktu bukan faktor utama, tetapi jelas menjadi filter tambahan yang berguna.
 
 ## Patokan Cepat Saat Melihat Area
 
-![[chart_default_6f199bec.svg]]
-
-
 **Patokan singkat:**
 
 * ****Bias HTF**** — **Pertanyaan:** Searah bias besar? | **Tanda Kuat:** Ya | **Tanda Lemah:** Melawan HTF
@@ -330,9 +285,6 @@ Waktu bukan faktor utama, tetapi jelas menjadi filter tambahan yang berguna.
 Semakin banyak kolom “tanda kuat” yang terpenuhi, semakin tinggi kualitas area tersebut.
 
 ## 14. Contoh Cara Menggunakan Checklist
-
-![[chart_default_240961a0.svg]]
-
 
 Misalnya ada **Bullish OB** di area **2405–2407**.
 
@@ -372,9 +324,6 @@ maka meskipun itu tetap disebut POI, kualitasnya jauh lebih rendah.
 
 ## 15. Checklist Bukan untuk Mencari Pembenaran
 
-![[chart_default_1265f918.svg]]
-
-
 Ini sangat penting.
 
 Checklist bukan alat untuk memaksa area terlihat bagus. Checklist justru dipakai untuk **menguji** apakah area itu layak atau tidak.
@@ -394,9 +343,6 @@ Checklist dipakai untuk membatasi diri, bukan untuk membenarkan semua setup.
 
 ## 16. Fleksibilitas dalam Penggunaan Checklist
 
-![[chart_default_11b0f6a6.svg]]
-
-
 Checklist ini bukan aturan kaku yang harus selalu 100% sempurna.
 
 Kadang ada area yang tidak memenuhi semua poin, tetapi tetap menarik karena beberapa faktor utamanya sangat kuat. Misalnya:
@@ -412,9 +358,6 @@ Jadi checklist dipakai untuk **menimbang bobot**, bukan sekadar menghitung angka
 
 ## 17. Glosarium Bab 17
 
-![[chart_default_f30c51f5.svg]]
-
-
 * **Checklist POI**: alat sistematis untuk menilai kualitas sebuah Point of Interest
 * **Bias Higher Timeframe (HTF)**: arah dominan market pada timeframe besar
 * **Liquidity Event**: peristiwa penting saat market mengambil liquidity, seperti sweep BSL atau SSL
@@ -427,9 +370,6 @@ Jadi checklist dipakai untuk **menimbang bobot**, bukan sekadar menghitung angka
 
 ## 18. Ringkasan Bab
 
-![[chart_default_50af048d.svg]]
-
-
 * Tidak semua POI layak diprioritaskan.
 * Checklist membantu trader menilai kualitas area dengan lebih objektif.
 * Faktor utama yang memperkuat area adalah: searah HTF, lokasi sehat, adanya sweep, displacement, struktur yang jelas, freshness, confluence, target liquidity, dan waktu yang mendukung.
@@ -438,17 +378,11 @@ Jadi checklist dipakai untuk **menimbang bobot**, bukan sekadar menghitung angka
 
 ## Penutup
 
-![[chart_default_85f65bab.svg]]
-
-
 Dengan menggunakan **[[Checklist Menilai Kekuatan POI]]**, kamu mulai membangun kebiasaan yang sangat penting dalam trading: tidak mudah tergoda oleh semua area yang terlihat bagus. Kamu mulai berpikir lebih selektif, lebih tenang, dan lebih fokus pada peluang yang benar-benar punya bobot. Dari sini, chart menjadi lebih bersih, analisis lebih jernih, dan keputusan entry menjadi lebih masuk akal.
 
 Di bab berikutnya, kita akan membahas **kapan CE lebih berguna daripada full fill FVG**, agar kamu semakin presisi dalam membaca kedalaman mitigasi dan kualitas reaksi harga di dalam sebuah area imbalance.
 
 ## Catatan
-
-![[chart_default_91e5acf9.svg]]
-
 
 Latihan: pilih 5 POI yang berbeda di chart kamu, lalu nilai masing-masing dengan checklist ini:
 

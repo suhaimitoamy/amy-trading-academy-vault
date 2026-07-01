@@ -4,15 +4,9 @@ Bagian 16 — Advanced Market Structure Reading
 
 # High Resistance vs. Low Resistance Liquidity Run (HRLR vs LRLR)
 
-![[chart_liquidity_531af4e0.svg]]
-
-
 **Analogi Amy:** "Tidak semua pergerakan harga diciptakan sama. Ada yang bergerak seperti pisau panas menembus mentega, ada yang seperti mendaki gunung yang terjal. Memahami hambatan di jalur harga adalah kunci untuk memprediksi kecepatan dan kualitas sebuah setup."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_b2398fe6.svg]]
-
 
 Dalam trading ICT, memahami **ke mana** harga akan pergi melalui **Draw on Liquidity** adalah langkah pertama. Namun, memahami **bagaimana** harga akan sampai ke sana adalah langkah berikutnya yang tidak kalah penting. Di sinilah konsep **HRLR** dan **LRLR** menjadi sangat vital.
 
@@ -61,9 +55,6 @@ Dengan memahami HRLR dan LRLR, trader tidak lagi hanya tahu target market, tetap
 
 ## 1. Apa Itu Liquidity Run?
 
-![[chart_liquidity_6c1afc31.svg]]
-
-
 **Liquidity Run** adalah pergerakan harga yang sedang berusaha menuju atau mengambil liquidity tertentu.
 
 Sederhananya:
@@ -90,9 +81,6 @@ Di sinilah LRLR dan HRLR menjadi penting.
 
 ## 2. Apa Itu Low Resistance Liquidity Run (LRLR)?
 
-![[chart_liquidity_fd19beb6.svg]]
-
-
 **Low Resistance Liquidity Run (LRLR)** adalah kondisi ketika harga bergerak menuju target liquidity dengan sangat lancar, cepat, dan minim hambatan.
 
 Kalau disederhanakan:
@@ -113,9 +101,6 @@ Ini adalah kondisi yang sangat disukai trader karena:
 LRLR biasanya terasa seperti market sedang sangat yakin dengan tujuannya.
 
 ## 3. Apa Itu High Resistance Liquidity Run (HRLR)?
-
-![[chart_liquidity_7eff53ff.svg]]
-
 
 **High Resistance Liquidity Run (HRLR)** adalah kondisi ketika harga bergerak menuju target liquidity tetapi harus melewati banyak hambatan di jalannya.
 
@@ -139,9 +124,6 @@ Masalahnya adalah **jalurnya buruk**.
 
 ## Patokan Cepat Saat Melihat Area
 
-![[chart_default_1711296e.svg]]
-
-
 **Patokan singkat:**
 
 * ****Kecepatan**** — **LRLR (Low Resistance):** Cepat, impulsif | **HRLR (High Resistance):** Lambat, berat
@@ -156,9 +138,6 @@ Tabel ini penting karena membantu trader memahami bahwa:
 **arah benar saja tidak cukup. Jalur menuju arah itu juga harus dinilai.**
 
 ## 5. Kenapa Ada Jalur yang Ringan dan Ada Jalur yang Berat?
-
-![[chart_default_9b7b18a1.svg]]
-
 
 Karena market tidak bergerak di ruang kosong.  
 Di sebelah kiri chart sering ada banyak hal yang bisa menjadi hambatan atau justru membebaskan jalur harga.
@@ -185,9 +164,6 @@ Jadi HRLR dan LRLR adalah soal:
 **seberapa bersih jalan market menuju targetnya.**
 
 ## 6. Ciri-Ciri Spesifik LRLR
-
-![[chart_default_295531c2.svg]]
-
 
 Agar lebih praktis, berikut ciri-ciri LRLR yang kuat:
 
@@ -236,9 +212,6 @@ Dalam glosarium, ini sangat dekat dengan:
 
 ## 7. Ciri-Ciri Spesifik HRLR
 
-![[chart_default_5403253d.svg]]
-
-
 Sekarang kebalikannya. HRLR biasanya punya ciri seperti ini:
 
 ### a. Struktur Berantakan
@@ -274,9 +247,6 @@ Walaupun target di depan masih ada, market seolah “mendaki gunung”.
 
 ## 8. Hubungan HRLR/LRLR dengan Draw on Liquidity
 
-![[chart_liquidity_b5e87f35.svg]]
-
-
 Konsep ini sangat erat dengan **Draw on Liquidity**.
 
 Misalnya:
@@ -304,9 +274,6 @@ Tetapi juga:
 * “ini liquidity path yang ringan atau berat?”
 
 ## 9. Liquidity Path, Liquidity Corridor, dan Hambatan Jalur
-
-![[chart_liquidity_ee356212.svg]]
-
 
 Di glosarium utama, ada istilah-istilah yang sangat cocok dimasukkan di bab ini:
 
@@ -340,9 +307,6 @@ maka kondisi itu lebih dekat dengan **HRLR**.
 
 ## 10. Hambatan Apa Saja yang Bisa Membuat HRLR?
 
-![[chart_default_4979051d.svg]]
-
-
 Beberapa hal yang sering membuat jalur menjadi berat:
 
 ### a. POI lawan di sepanjang jalur
@@ -368,9 +332,6 @@ Akibatnya harga bergerak sangat lambat dan tidak bersih.
 
 ## 11. Hubungan LRLR dengan Displacement dan Liquidity Void
 
-![[chart_liquidity_3d700a59.svg]]
-
-
 LRLR sering sangat dekat dengan:
 
 * **Displacement**
@@ -394,9 +355,6 @@ Jadi LRLR sering terlihat seperti:
 
 ## 12. Hubungan HRLR dengan Overlap dan Rejection
 
-![[chart_default_71c6b4d0.svg]]
-
-
 Sebaliknya, HRLR sering sangat dekat dengan:
 
 * overlap
@@ -414,9 +372,6 @@ Artinya market memang bisa tetap sampai ke target, tetapi:
 * lebih berisiko membuat entry bagus terlihat buruk
 
 ## 13. Strategi Membaca Jalur Sebelum Entry
-
-![[chart_default_74e33d9f.svg]]
-
 
 Agar bab ini terasa praktis, gunakan langkah sederhana berikut:
 
@@ -453,9 +408,6 @@ Dalam kondisi begitu, trader yang sabar lebih baik menunggu peluang yang lebih b
 
 ## 14. Contoh Sederhana
 
-![[chart_default_d05c551b.svg]]
-
-
 ### Contoh LRLR
 
 * market bullish
@@ -477,9 +429,6 @@ Ini adalah contoh jalur ringan.
 Ini adalah contoh jalur berat.
 
 ## 15. Kesalahan Umum Trader
-
-![[chart_default_e592c5b0.svg]]
-
 
 ### 1) Hanya fokus ke target, tidak ke jalur
 
@@ -503,9 +452,6 @@ Padahal di situlah hambatan jalur sering terlihat paling jelas.
 
 ## 16. Glosarium Bab 15
 
-![[chart_default_9d7efd3f.svg]]
-
-
 * **Liquidity Run:** Pergerakan harga yang sedang menuju atau mengambil area liquidity tertentu.
 * **LRLR (Low Resistance Liquidity Run):** Pergerakan harga yang lancar menuju liquidity tanpa hambatan berarti.
 * **HRLR (High Resistance Liquidity Run):** Pergerakan harga yang berat dan terhambat menuju liquidity.
@@ -518,9 +464,6 @@ Padahal di situlah hambatan jalur sering terlihat paling jelas.
 
 ## 17. Ringkasan Bab
 
-![[chart_default_f42d9f08.svg]]
-
-
 * Tidak semua run menuju liquidity punya kualitas yang sama.
 * **LRLR** adalah jalur ringan, cepat, dan bersih.
 * **HRLR** adalah jalur berat, lambat, dan penuh gangguan.
@@ -531,15 +474,9 @@ Padahal di situlah hambatan jalur sering terlihat paling jelas.
 
 ## Penutup
 
-![[chart_default_1abfc015.svg]]
-
-
 Dengan memahami perbedaan antara **HRLR** dan **LRLR**, kamu tidak lagi hanya sekadar tahu ke mana harga mungkin pergi, tetapi juga tahu seberapa bersih dan seberapa efisien perjalanan itu. Dari sinilah trader mulai lebih selektif: bukan sekadar mencari arah yang benar, tetapi mencari **arah yang benar dengan jalur terbaik**.
 
 ## Catatan
-
-![[chart_default_e1dea258.svg]]
-
 
 *Bab ini sangat penting sebagai penutup pembahasan struktur dan liquidity di folder ini. Semakin kamu terbiasa menilai kualitas jalur market, semakin kamu mampu memilih setup yang tidak hanya logis, tetapi juga efisien, bersih, dan lebih nyaman secara psikologis untuk dieksekusi.*
 

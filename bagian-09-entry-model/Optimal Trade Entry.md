@@ -4,9 +4,6 @@ Bagian 09 — Entry Model
 
 # [[Optimal Trade Entry]]
 
-![[chart_default_ca672b1f.svg]]
-
-
 Bayangkan kamu sudah lama mengincar sebuah smartphone terbaru yang harganya belasan juta rupiah. Tiba-tiba, kamu mendengar kabar bahwa minggu depan akan ada "Flash Sale" besar-besaran di mana smartphone incaranmu itu akan didiskon hingga 70%. Apa yang akan kamu lakukan? Sebagai pembeli yang cerdas, kamu pasti akan menahan diri, menyimpan uangmu sekarang, dan menunggu saat hari diskon tiba untuk membelinya dengan harga miring.
 
 Prinsip sederhana dalam berbelanja ini rupanya adalah rahasia terbesar dari profitabilitas institusi raksasa di pasar finansial. Di dalam dunia Smart Money Concepts (SMC), kita menyebut konsep berbelanja barang diskon ini sebagai **[[Optimal Trade Entry]] (OTE)**.
@@ -14,9 +11,6 @@ Prinsip sederhana dalam berbelanja ini rupanya adalah rahasia terbesar dari prof
 Konsep OTE hadir untuk menyelesaikan satu masalah psikologis terbesar para trader pemula: FOMO (*Fear of Missing Out* atau takut ketinggalan kereta). OTE bertindak sebagai rem tangan yang memaksamu untuk tidak membeli di harga yang sedang mahal (Premium) dan tidak menjual di harga yang sedang murah (Discount). Kita ingin mendapatkan *value* atau nilai terbaik dari setiap rupiah risiko yang kita pertaruhkan di market.
 
 ## Mengapa OTE Sangat Penting Bagi Akunmu?
-
-![[chart_fvg_109e7308.svg]]
-
 
 Sering kali, saat tren market sedang naik tajam (bullish), emosi kita terpancing. Kita melihat rentetan candle hijau besar yang bergerak sangat kencang menembus *resistance*. Insting trader retail rata-rata adalah langsung klik tombol "Buy" saat itu juga. Mereka berpikir, "Wah, trennya kuat banget, kalau nggak beli sekarang aku bakal ketinggalan cuan!"
 
@@ -28,9 +22,6 @@ Konsep OTE menyelamatkanmu dari siklus menyakitkan ini. OTE mengajarkan kita unt
 
 ## Mengenal Zona Premium, Discount, dan Equilibrium
 
-![[chart_default_1e84de32.svg]]
-
-
 Untuk memahami cara kerja OTE, kita harus membagi sebuah pergerakan harga—dari titik terendah (Swing Low) ke titik tertinggi (Swing High)—menjadi dua bagian yang sama besar, atau 50:50. Garis tengah 50% ini disebut sebagai titik **Equilibrium** (Harga Wajar).
 
 Dari pembagian ini, kita mendapatkan dua wilayah utama:
@@ -41,9 +32,6 @@ Dari pembagian ini, kita mendapatkan dua wilayah utama:
 **Prinsip Grosir vs Eceran:** Institusi raksasa tidak pernah membeli barang yang sedang di-hype. Mereka selalu membeli secara diam-diam di harga grosir terbawah (Discount), lalu menjualnya kembali saat trader retail sedang berebut beli di harga yang sudah sangat tinggi (Premium). Jadilah trader yang berpikir seperti pemilik toko, bukan seperti pembeli FOMO!
 
 ## Di Mana Letak Pasti [[Optimal Trade Entry]]?
-
-![[chart_default_4d465497.svg]]
-
 
 Meskipun semua yang berada di bawah level 50% adalah zona diskon, konsep OTE mencari titik diskon yang jauh lebih dalam dan spesifik. [[Optimal Trade Entry]] biasanya berada di rentang **62% hingga 79%** dari total pergerakan harga *swing* sebelumnya.
 

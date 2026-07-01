@@ -4,17 +4,11 @@ Bagian 10 — XAUUSD Playbook
 
 # [[XAUUSD Sweep, MSS, FVG]]
 
-![[chart_liquidity_ebe4312b.svg]]
-
-
 Jika kamu hanya boleh menggunakan satu buah jurus (setup) untuk bertarung di ganasnya pasar Gold, maka pola inilah yang harus kamu kuasai sampai di luar kepala. Rangkaian kejadian **Sweep -> MSS -> FVG** adalah "Tiga Pilar Suci" (Holy Trinity) dari strategi *Smart Money Concepts (SMC)*.
 
 Ini adalah sebuah pola mekanis. Artinya, ia bekerja seperti daftar periksa (checklist). Jika satu bagian saja tidak ada di *chart*, maka kamu tidak boleh masuk pasar. Mari kita bedah ketiga langkah ini satu per satu agar kamu tahu persis kapan harus menarik pelatuk.
 
 ## 1. Sweep (Sapuan Likuiditas)
-
-![[chart_liquidity_4c5ce110.svg]]
-
 
 Semuanya dimulai dari jebakan ini. **Sweep** adalah kondisi di mana harga menembus sebuah area likuiditas penting (seperti *Previous Daily High/Low*, *Session High/Low*, atau *Equal Highs/Lows*), namun **hanya menembusnya dengan ekor/jarum (wick) *candle* saja**, dan gagal menutup *body candle* melewati garis tersebut.
 
@@ -24,9 +18,6 @@ Semuanya dimulai dari jebakan ini. **Sweep** adalah kondisi di mana harga menemb
 **Checklist 1:** Apakah harga baru saja menembus dan menyapu level likuiditas penting, tapi hanya meninggalkan ekor jarum panjang? (Jika Ya, bersiaplah lanjut ke langkah 2).
 
 ## 2. MSS (Market Structure Shift) dengan Displacement
-
-![[chart_default_6e01e5fb.svg]]
-
 
 Setelah jarum *Sweep* puas memakan *Stop Loss* ritel, apa yang dilakukan harga selanjutnya? Jika itu benar-benar sebuah manipulasi *Smart Money*, harga harus segera **berbalik arah dengan sangat agresif dan keras.**
 
@@ -39,9 +30,6 @@ Gerakan berbalik arah seketika inilah yang akan mematahkan struktur ayunan harga
 
 ## 3. FVG ([[Fair Value Gap]]) sebagai Titik Eksekusi
 
-![[chart_fvg_3ff925f3.svg]]
-
-
 Gerakan agresif (Displacement) pada langkah 2 tidak terjadi tanpa jejak. Karena harganya bergerak terlalu cepat, pesanan lawan belum sempat terpenuhi. Ini akan meninggalkan jejak berupa **[[Fair Value Gap]] (FVG)** atau ruang kosong antar *candle*.
 
 Sebagai pengingat, FVG terjadi pada susunan tiga *candle* berurutan, di mana ujung jarum *candle* pertama tidak bersentuhan dengan ujung jarum *candle* ketiga, sehingga menyisakan celah kosong pada badan *candle* kedua.
@@ -52,9 +40,6 @@ Sebagai pengingat, FVG terjadi pada susunan tiga *candle* berurutan, di mana uju
 **Checklist 3:** Apakah gerakan MSS tadi meninggalkan area FVG yang jelas? (Jika Ya, ini adalah *setup High Probability* yang valid untuk kamu eksekusi).
 
 ## Visualisasi Skenario Eksekusi Buy di XAUUSD
-
-![[chart_bullish_90599765.svg]]
-
 
 Bayangkan kamu sedang mengintai chart Gold M5 di awal Sesi New York:
 

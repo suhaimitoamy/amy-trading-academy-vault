@@ -4,15 +4,9 @@ Bagian 21 — Session Timing Advanced
 
 # [[Kapan Asia Membuat Jebakan untuk London]]
 
-![[chart_default_b8878a19.svg]]
-
-
 **Analogi Amy:** "Justru karena ketenangannya, sesi Asia sering menjadi tempat market membangun jebakan untuk sesi berikutnya. Apa yang terlihat seperti breakout kecil atau arah semu di Asia sering kali bukan tujuan akhir, melainkan umpan untuk liquidity yang nanti dipakai London."
 
 ## Market Punya Jam Ramai dan Jam Menipu
-
-![[chart_default_cc748db9.svg]]
-
 
 Banyak trader ritel terlalu cepat percaya pada gerakan awal di sesi Asia. Mereka melihat high Asia ditembus sedikit lalu langsung menganggapnya sebagai breakout valid. Atau mereka melihat low Asia pecah tipis lalu langsung berasumsi hari itu akan bearish continuation. Masalahnya, dalam banyak hari, apa yang dibangun Asia justru bukan arah akhir, melainkan **kondisi yang sengaja disiapkan untuk disapu oleh London**.
 
@@ -31,9 +25,6 @@ Bab ini membantu trader memahami bahwa Asia tidak hanya bisa **build** range, te
 
 ## 1. Kenapa Asia Mudah Menjadi Tempat Jebakan?
 
-![[chart_default_e739a301.svg]]
-
-
 Salah satu alasan utama Asia sering menjadi tempat jebakan adalah karena sesi ini bergerak lebih tenang, lebih rapat, dan lebih mudah membentuk level-level yang bersih.
 
 Saat market bergerak tenang, high dan low yang terbentuk jadi sangat jelas. Trader di seluruh dunia bisa melihat level yang sama. Akibatnya, order dan *Stop Loss* mulai menumpuk di area yang sama. Inilah yang menciptakan **liquidity yang rapi**.
@@ -50,9 +41,6 @@ Bagi market, kondisi seperti ini sangat ideal.
 Jadi, Asia sering menjadi tempat market membangun jebakan bukan karena sesi ini tidak penting, tetapi justru karena sesi ini **sangat efisien untuk menyiapkan liquidity**.
 
 ## 2. Asia Trap Bukan Selalu Candle Aneh
-
-![[chart_default_88750af0.svg]]
-
 
 Banyak trader membayangkan jebakan selalu muncul dalam bentuk candle yang aneh atau spike yang jelas sekali. Padahal kenyataannya, jebakan Asia sering justru terlihat sangat rapi dan sangat meyakinkan.
 
@@ -72,9 +60,6 @@ Itulah sebabnya Asia Trap tidak boleh dibaca hanya dari bentuk candle. Yang haru
 * atau hanya sedang membangun liquidity yang nanti dipakai London?
 
 ## 3. Bentuk Jebakan Asia yang Paling Umum
-
-![[chart_default_79a80247.svg]]
-
 
 Ada beberapa bentuk jebakan Asia yang paling sering muncul.
 
@@ -96,9 +81,6 @@ Kadang Asia bergerak naik pelan atau turun pelan dengan tampilan yang sangat mey
 
 ## 4. Contoh Skenario: Asia Build Bullish Palsu
 
-![[chart_bullish_fbcf7590.svg]]
-
-
 Misalnya:
 
 1. XAU/USD naik pelan dari **2402** ke **2410** di sesi Asia
@@ -114,9 +96,6 @@ Yang terlihat sebagai kekuatan ternyata hanya umpan untuk membangun liquidity bu
 
 ## 5. Contoh Skenario: Asia Build Bearish Palsu
 
-![[chart_bearish_f7462f8a.svg]]
-
-
 Misalnya:
 
 1. Asia turun pelan dari **2410** ke **2402**
@@ -131,9 +110,6 @@ Dalam contoh ini, Asia sedang membangun **jebakan bearish**.
 Arah turun Asia bukan delivery utama, tetapi hanya cara market membentuk **SSL** yang nanti diambil lebih dulu sebelum bullish move berjalan.
 
 ## 6. Kenapa Trader Mudah Terjebak?
-
-![[chart_default_f3c2b950.svg]]
-
 
 Ada beberapa alasan kenapa jebakan Asia sangat efektif.
 
@@ -155,9 +131,6 @@ Karena tidak ingin ketinggalan, trader mencoba masuk lebih awal. Akibatnya, mere
 
 ## 7. Breakout Asia Sehat vs Jebakan Asia
 
-![[chart_default_8d1154ab.svg]]
-
-
 **Patokan singkat:**
 
 * ****Displacement**** — **Breakout Asia yang Lebih Sehat:** Ada dorongan yang cukup tegas | **Jebakan Asia:** Lemah, tipis, atau hanya spike kecil
@@ -170,9 +143,6 @@ Karena tidak ingin ketinggalan, trader mencoba masuk lebih awal. Akibatnya, mere
 Tabel ini tidak berarti breakout Asia sehat selalu aman ditradingkan. Maksudnya adalah trader harus menilai kualitas gerakan Asia sebelum terlalu percaya pada arah yang sedang terlihat.
 
 ## 8. Kapan Trader Harus Curiga?
-
-![[chart_default_4a8cc487.svg]]
-
 
 Trader sebaiknya mulai curiga bahwa Asia sedang menjadi umpan jika muncul beberapa kondisi berikut:
 
@@ -188,9 +158,6 @@ Kecurigaan ini penting karena membantu trader berhenti masuk terlalu cepat.
 Tujuannya bukan menjadi paranoid terhadap semua gerakan Asia, tetapi menjadi lebih sadar bahwa **Asia sering dipakai market untuk menyiapkan liquidity, bukan selalu untuk menyatakan arah final**.
 
 ## 9. Hubungan Asia Trap dengan Daily Bias
-
-![[chart_default_7f2bfb22.svg]]
-
 
 Salah satu filter terbaik untuk membaca Asia Trap adalah **daily bias**.
 
@@ -219,9 +186,6 @@ Jadi, daily bias membantu trader membedakan:
 
 ## 10. Hubungan Asia Trap dengan London
 
-![[chart_default_c5678430.svg]]
-
-
 Asia Trap hampir selalu baru benar-benar terbaca saat London mulai aktif.
 
 Kenapa?
@@ -243,9 +207,6 @@ Maka cara baca yang sehat adalah:
 Jika London menyapu high Asia lalu langsung berbalik, atau menyapu low Asia lalu langsung memantul kuat, itu tanda sangat jelas bahwa Asia sebelumnya memang sedang membangun jebakan.
 
 ## 11. Cara Membaca Secara Lebih Sehat
-
-![[chart_default_c26fef45.svg]]
-
 
 Agar tidak terjebak, gunakan urutan berpikir berikut:
 
@@ -291,9 +252,6 @@ Dengan urutan ini, trader tidak lagi mudah terpancing oleh breakout kecil Asia.
 
 ## 12. Kesalahan Umum Trader
 
-![[chart_default_ae829d38.svg]]
-
-
 ### 1. Menganggap breakout Asia otomatis valid
 
 Ini kesalahan paling umum. Asia breakout sering justru menjadi umpan.
@@ -320,9 +278,6 @@ Padahal sering kali kebenaran arah Asia baru terlihat setelah London memperlakuk
 
 ## 13. Glosarium Bab 18
 
-![[chart_default_54389008.svg]]
-
-
 * **Asia Trap**: jebakan liquidity yang dibangun selama sesi Asia dan sering dipakai oleh London
 * **False Breakout**: penembusan level yang tidak diikuti continuation sehat
 * **[[Liquidity Grab]]**: pengambilan liquidity di atas atau di bawah level penting
@@ -336,9 +291,6 @@ Padahal sering kali kebenaran arah Asia baru terlihat setelah London memperlakuk
 
 ## 14. Ringkasan Bab
 
-![[chart_default_dfc91eb8.svg]]
-
-
 Inti bab ini adalah:
 
 * Asia sering membangun liquidity yang nanti dipakai London sebagai bahan bakar
@@ -350,9 +302,6 @@ Inti bab ini adalah:
 
 ## Penutup
 
-![[chart_default_90b27cd9.svg]]
-
-
 Saat kamu mulai memahami kapan Asia membangun jebakan untuk London, chart akan terasa jauh lebih tajam. Ia tidak lagi mudah tergoda oleh gerakan awal yang terlihat rapi. Sebaliknya, ia mulai bertanya:
 
 * ini arah sungguhan?
@@ -363,9 +312,6 @@ Dan dari pertanyaan itulah kualitas panduan market naik. Trader tidak lagi hanya
 Di bab berikutnya, pembahasan bisa masuk ke **Silver Bullet Session**, yaitu jendela waktu yang sering dipakai untuk mencari setup yang lebih presisi setelah market menyingkap liquidity yang dibutuhkannya.
 
 ## Catatan
-
-![[chart_default_13965423.svg]]
-
 
 *Tugas praktik: amati chart hari ini lalu tandai high dan low Asia. Perhatikan apakah London menyapu salah satu sisi itu sebelum bergerak ke arah yang lebih jelas. Catat apakah gerak Asia sebelumnya benar-benar memberi arah, atau ternyata hanya membangun umpan untuk London.*
 

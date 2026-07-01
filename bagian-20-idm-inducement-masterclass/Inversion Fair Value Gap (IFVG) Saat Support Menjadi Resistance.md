@@ -4,15 +4,9 @@ Bagian 20 — FVG, OB, CE & IFVG Decision Model
 
 # Inversion [[Fair Value Gap]] (IFVG): Saat Support Menjadi Resistance
 
-![[chart_fvg_32c2c8c8.svg]]
-
-
 **Analogi Amy:** "Market tidak selalu menghormati area yang kita gambar. Namun, saat sebuah area imbalance ditembus, ia tidak hilang begitu saja—ia seringkali berubah fungsi menjadi senjata bagi arah yang berlawanan."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_19b8138f.svg]]
-
 
 Banyak trader pemula berpikir terlalu kaku tentang **[[Fair Value Gap]] (FVG)**. Mereka menganggap:
 
@@ -32,9 +26,6 @@ Memahami IFVG sangat penting karena membantu kamu membaca perubahan kontrol mark
 Masalah yang sering terjadi adalah mengajarkan bahwa market tidak hanya bergerak dari area ke area, tetapi juga **mengubah fungsi area** sesuai perubahan narasi.
 
 ## 1. Apa Itu Inversion [[Fair Value Gap]]?
-
-![[chart_fvg_cbc360ee.svg]]
-
 
 **Inversion [[Fair Value Gap]] (IFVG)** adalah **[[Fair Value Gap]]** yang gagal dipertahankan oleh arah aslinya, lalu setelah ditembus dengan tegas, area tersebut berubah fungsi dan menjadi area referensi bagi arah yang berlawanan.
 
@@ -58,9 +49,6 @@ Jadi, inti dari IFVG bukan pada bentuk area barunya, tetapi pada **perubahan fun
 
 ## 2. Mengapa IFVG Terjadi?
 
-![[chart_fvg_d0fb09f9.svg]]
-
-
 IFVG terjadi karena market menunjukkan bahwa pihak yang sebelumnya mengontrol area itu sudah tidak lagi dominan.
 
 Contohnya:
@@ -82,9 +70,6 @@ Jadi IFVG bukan hanya area teknis, tetapi bukti bahwa **kontrol market telah ber
 
 ## 3. Perbedaan FVG Biasa dan IFVG
 
-![[chart_fvg_97455e37.svg]]
-
-
 Banyak trader menandai FVG tetapi lupa memperhatikan apakah area itu masih dihormati atau sudah ditembus.
 
 **Patokan singkat:**
@@ -103,9 +88,6 @@ IFVG menunjukkan imbalance yang sudah gagal, lalu dipakai untuk arah lawan.
 
 ## 4. Logika Dasar Perubahan Fungsi
 
-![[chart_default_0e15d2f9.svg]]
-
-
 Untuk memahami IFVG, lihat urutannya seperti ini:
 
 1. market membentuk **FVG**
@@ -123,9 +105,6 @@ Jadi yang perlu diperhatikan bukan hanya “ada FVG atau tidak”, tetapi:
 Di sinilah IFVG menjadi sangat berguna sebagai alat baca perubahan narasi.
 
 ## 5. Bullish FVG yang Berubah Menjadi Bearish IFVG
-
-![[chart_bullish_c5c37431.svg]]
-
 
 Ini adalah contoh paling umum.
 
@@ -150,9 +129,6 @@ Ini menunjukkan bahwa market tidak lagi tertarik memakai area tersebut untuk buy
 
 ## 6. Bearish FVG yang Berubah Menjadi Bullish IFVG
 
-![[chart_bullish_1387759d.svg]]
-
-
 Kebalikannya juga bisa terjadi.
 
 Urutannya:
@@ -176,9 +152,6 @@ Ini memberi tanda bahwa seller gagal mempertahankan kontrol sebelumnya.
 
 ## 7. Hubungan IFVG dengan Failed Imbalance
 
-![[chart_fvg_d9413ef0.svg]]
-
-
 IFVG sangat erat dengan konsep **Failed Imbalance**.
 
 FVG pada awalnya adalah area imbalance yang diharapkan mendukung arah tertentu. Ketika area itu gagal, maka market memberi pesan bahwa imbalance lama sudah tidak cukup kuat.
@@ -197,9 +170,6 @@ Ini penting karena trader yang paham IFVG tidak buru-buru membuang area yang gag
 
 ## 8. Hubungan IFVG dengan Displacement
 
-![[chart_fvg_3937f959.svg]]
-
-
 IFVG yang kuat biasanya ditembus dengan **Displacement** yang jelas.
 
 Ini sangat penting.
@@ -213,9 +183,6 @@ Displacement membantu menjawab pertanyaan ini:
 Semakin bersih displacement-nya, semakin kuat kualitas IFVG tersebut.
 
 ## 9. Hubungan IFVG dengan Market Structure Shift (MSS)
-
-![[chart_fvg_026481ce.svg]]
-
 
 IFVG sering muncul dekat dengan **Market Structure Shift (MSS)**, bahkan kadang menjadi peringatan lebih awal sebelum MSS terlihat jelas.
 
@@ -237,9 +204,6 @@ Tentu saja, IFVG paling kuat jika akhirnya didukung juga oleh MSS yang jelas.
 
 ## 10. Hubungan IFVG dengan Delivery
 
-![[chart_fvg_c5e2a8ee.svg]]
-
-
 IFVG sangat berguna dalam membaca perubahan **Delivery**.
 
 Kalau sebelumnya market bullish, lalu Bullish FVG gagal dan berubah menjadi Bearish IFVG, maka ini bisa menandakan bahwa market:
@@ -253,9 +217,6 @@ Begitu juga sebaliknya untuk Bullish IFVG.
 Jadi, IFVG bukan hanya alat entry. Ia juga alat untuk membaca apakah market masih melanjutkan arah lama atau justru sedang membangun arah baru.
 
 ## 11. Mengapa IFVG Menarik untuk Entry?
-
-![[chart_fvg_533b2457.svg]]
-
 
 IFVG menarik karena memberi area retest yang lebih jelas setelah penembusan penting.
 
@@ -278,9 +239,6 @@ Karena area inversion biasanya jelas, invalidasi juga lebih mudah ditentukan.
 IFVG bukan setup acak. Ia biasanya muncul saat market sedang mengubah dominasi atau delivery.
 
 ## 12. Cara Mengidentifikasi IFVG dalam Praktik
-
-![[chart_fvg_1c55d10f.svg]]
-
 
 Untuk menemukan IFVG yang lebih berkualitas, gunakan urutan seperti ini:
 
@@ -310,9 +268,6 @@ Kalau ya, berarti IFVG mulai terkonfirmasi.
 
 ## 13. Kapan IFVG Dianggap Kuat?
 
-![[chart_fvg_b6d6b99c.svg]]
-
-
 IFVG menjadi lebih kuat jika:
 
 * FVG awalnya jelas
@@ -326,9 +281,6 @@ IFVG menjadi lebih kuat jika:
 Semakin banyak faktor ini hadir, semakin menarik IFVG tersebut.
 
 ## 14. Kapan IFVG Lemah atau Gagal?
-
-![[chart_fvg_d1d6018b.svg]]
-
 
 IFVG bisa menjadi lemah jika:
 
@@ -358,9 +310,6 @@ Jika area terlalu sering diuji, kualitas reaksinya bisa menurun.
 
 ## 15. Cara Membaca IFVG di Chart
 
-![[chart_fvg_350a5fb8.svg]]
-
-
 Saat melihat kemungkinan IFVG, tanyakan:
 
 * apakah sebelumnya ini FVG yang valid?
@@ -375,9 +324,6 @@ Kalau pertanyaan-pertanyaan ini bisa dijawab dengan jelas, area itu layak dijadi
 
 ## 16. Glosarium Bab 7
 
-![[chart_default_be6e0086.svg]]
-
-
 * **Inversion FVG (IFVG)**: [[Fair Value Gap]] yang telah ditembus dan berubah fungsi menjadi area referensi untuk arah lawan
 * **FVG ([[Fair Value Gap]])**: celah imbalance harga dalam formasi 3-candle
 * **Failed Imbalance**: area imbalance yang gagal memberikan reaksi sesuai fungsi awalnya
@@ -390,9 +336,6 @@ Kalau pertanyaan-pertanyaan ini bisa dijawab dengan jelas, area itu layak dijadi
 
 ## 17. Ringkasan Bab
 
-![[chart_default_46b9aed7.svg]]
-
-
 * IFVG adalah FVG yang gagal dipertahankan lalu berubah fungsi.
 * Bullish FVG bisa berubah menjadi Bearish IFVG, dan sebaliknya.
 * IFVG memberi petunjuk bahwa kontrol market telah bergeser.
@@ -402,17 +345,11 @@ Kalau pertanyaan-pertanyaan ini bisa dijawab dengan jelas, area itu layak dijadi
 
 ## Penutup
 
-![[chart_default_cab9278a.svg]]
-
-
 Memahami IFVG akan mengubah cara kamu melihat kegagalan sebuah area. Kamu tidak lagi langsung menganggap analisis salah saat FVG ditembus. Kamu justru mulai membaca apakah penembusan itu sedang membentuk peluang baru untuk arah yang berlawanan.
 
 Di bab berikutnya, kita akan membahas **[[Propulsion Block]]**, yaitu area continuation yang lebih agresif saat market sedang bergerak kuat dan tidak banyak memberi retracement yang dalam.
 
 ## Catatan
-
-![[chart_default_218f60a5.svg]]
-
 
 Latihan: cari 3 contoh di chart kamu di mana sebuah **Bullish FVG** ditembus ke bawah, lalu:
 
@@ -424,9 +361,6 @@ Latihan: cari 3 contoh di chart kamu di mana sebuah **Bullish FVG** ditembus ke 
 Lakukan hal yang sama pada **Bearish FVG** yang berubah menjadi support.
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_c613b352.svg]]
-
 
 Entry hanya karena melihat OB atau FVG, tanpa mengecek bias, premium-discount, session, dan target liquidity.
 

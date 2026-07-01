@@ -4,15 +4,9 @@ Bagian 17 — Advanced Liquidity Mapping
 
 # [[Liquidity Void dan Cara Mengisinya (Memahami Imbalance Harga yang Impulsif)]]
 
-![[chart_liquidity_d5142c37.svg]]
-
-
 **Analogi Amy:** "Pasar membenci kekosongan. Ketika harga meledak terlalu cepat, ia meninggalkan jejak inefisiensi yang harus diseimbangkan kembali. Liquidity Void adalah janji pasar untuk kembali, memberikan peluang bagi mereka yang sabar menunggu pengisiannya."
 
 ## Masalah yang Sering Menjebak Trader
-
-![[chart_default_adb647c9.svg]]
-
 
 Dalam analisis *Smart Money Concepts* (SMC) dan *Inner Circle Trader* (ICT), kita sering melihat pergerakan harga yang sangat cepat dan impulsif, meninggalkan area yang terasa “kosong” atau tidak terlayani dengan seimbang. Area ini dikenal sebagai **Liquidity Void** atau bentuk **inefficiency** yang lebih lebar.
 
@@ -47,9 +41,6 @@ Jadi bab ini bukan konsep baru yang berdiri sendiri. Ini adalah kelanjutan logis
 
 ## 1. [[Apa Itu Liquidity]] Void?
 
-![[chart_liquidity_83e3b7fd.svg]]
-
-
 **Liquidity Void** adalah area di chart di mana harga bergerak sangat cepat dalam satu arah, dengan sedikit atau hampir tanpa retracement, sehingga meninggalkan ruang yang terasa “kosong” atau tidak terdistribusi secara seimbang.
 
 Secara sederhana:
@@ -75,9 +66,6 @@ Karena itulah liquidity void sering terlihat seperti:
 
 ## 2. Hubungan Liquidity Void dengan Imbalance
 
-![[chart_liquidity_214e8302.svg]]
-
-
 Liquidity Void sangat erat dengan **imbalance**.
 
 **Imbalance** berarti imbalance antara buyer dan seller.  
@@ -101,9 +89,6 @@ Jadi saat market membentuk liquidity void, sebenarnya ia sedang menunjukkan:
 **harga bergerak terlalu cepat dan distribusi harga menjadi tidak seimbang.**
 
 ## 3. Karakteristik Visual Liquidity Void
-
-![[chart_liquidity_f5594d31.svg]]
-
 
 Agar tidak bingung, liquidity void biasanya punya ciri visual seperti ini:
 
@@ -136,9 +121,6 @@ Inilah sebabnya liquidity void sangat sering muncul setelah:
 
 ## Patokan Cepat Saat Melihat Area
 
-![[chart_default_0ae90e0e.svg]]
-
-
 **Patokan singkat:**
 
 * ****Struktur**** — **Pergerakan Normal:** Bertahap, naik-turun dengan ritme | **Liquidity Void:** Sangat cepat, cenderung lurus
@@ -151,9 +133,6 @@ Inilah sebabnya liquidity void sangat sering muncul setelah:
 Tabel ini membantu trader memahami bahwa tidak semua gerakan cepat otomatis void besar, tetapi void biasanya memang terasa “berbeda” dari gerakan normal.
 
 ## 5. Kenapa Liquidity Void Terjadi?
-
-![[chart_liquidity_e93e3ec7.svg]]
-
 
 Liquidity void tidak muncul tanpa sebab. Biasanya ada alasan yang mendorong market bergerak terlalu cepat.
 
@@ -188,9 +167,6 @@ market sedang menjalankan **[[Price Delivery]]** dengan sangat kuat, sehingga ba
 
 ## 6. Kenapa Harga Sering Kembali Mengisi Void?
 
-![[chart_default_d1acec74.svg]]
-
-
 Ini inti terpenting dari bab ini.
 
 Pasar tidak selalu suka meninggalkan area kosong terlalu lama.  
@@ -221,9 +197,6 @@ Kadang market hanya perlu menyeimbangkan bagian tertentu saja.
 
 ## 7. Consequent Encroachment (CE): Titik Tengah yang Penting
 
-![[chart_default_7ee8ccd0.svg]]
-
-
 Salah satu istilah glosarium yang sangat penting di bab ini adalah **CE (Consequent Encroachment)**.
 
 ### Apa itu CE?
@@ -246,9 +219,6 @@ Jadi CE membantu trader punya titik referensi yang lebih presisi.
 Bukan hanya melihat area void secara kasar, tetapi juga tahu di mana titik tengah yang sering diperhatikan market.
 
 ## 8. Liquidity Void, FVG, dan Liquidity Gap
-
-![[chart_liquidity_549ffe2a.svg]]
-
 
 Ketiga istilah ini sering terasa mirip, jadi perlu dibedakan secara sederhana.
 
@@ -275,9 +245,6 @@ Untuk pemula, yang terpenting bukan terlalu sibuk membedakan istilah, tetapi pah
 **market bergerak terlalu cepat → area jadi tidak seimbang → harga sering tertarik kembali ke sana.**
 
 ## 9. Partial Fill vs Full Fill
-
-![[chart_default_93e611b8.svg]]
-
 
 Saat market kembali ke liquidity void, pengisiannya bisa berbeda-beda.
 
@@ -311,9 +278,6 @@ Yang lebih sehat adalah:
 
 ## 10. Peran Liquidity Void dalam Narasi Harga
 
-![[chart_liquidity_17d230cb.svg]]
-
-
 Liquidity void bukan hanya bentuk visual, tetapi bagian dari narasi market.
 
 Misalnya:
@@ -339,9 +303,6 @@ Jadi liquidity void sering menjadi:
 * bagian dari delivery phase yang lebih besar
 
 ## 11. Aplikasi Strategis dalam Trading
-
-![[chart_default_61fdc3dc.svg]]
-
 
 ### a. Sebagai Area Retracement
 
@@ -375,9 +336,6 @@ Jadi trader bisa bertanya:
 
 ## 12. Kesalahan Umum Trader
 
-![[chart_default_f06531b3.svg]]
-
-
 ### 1) Mengejar Harga yang Sedang Meledak
 
 Padahal market bisa kapan saja kembali mengisi void.
@@ -406,9 +364,6 @@ Void jauh lebih berguna kalau dibaca bersama:
 
 ## 13. Glosarium Bab 13
 
-![[chart_default_da01a2b3.svg]]
-
-
 * **Liquidity Void:** Area kekosongan harga akibat pergerakan impulsif yang sangat cepat.
 * **Liquidity Gap:** Ruang distribusi harga yang tipis atau kosong akibat gerakan agresif.
 * **Imbalance:** Imbalance antara penawaran dan permintaan.
@@ -421,9 +376,6 @@ Void jauh lebih berguna kalau dibaca bersama:
 
 ## 14. Ringkasan Bab
 
-![[chart_default_75f65d3a.svg]]
-
-
 * Liquidity Void adalah jejak harga yang bergerak terlalu cepat dan terlalu agresif.
 * Void menunjukkan adanya imbalance distribusi harga.
 * Market sering tertarik kembali ke area void untuk melakukan rebalancing.
@@ -434,15 +386,9 @@ Void jauh lebih berguna kalau dibaca bersama:
 
 ## Penutup
 
-![[chart_default_2b7471fd.svg]]
-
-
 Memahami **Liquidity Void** akan memberi kamu keunggulan dalam membaca ke mana harga mungkin akan “pulang” untuk menyeimbangkan diri. Kamu tidak lagi bingung saat market retrace tajam setelah sebuah ledakan harga, karena kamu tahu bahwa market hanya sedang menjalankan tugasnya untuk menutup kekosongan distribusi yang tadi tercipta. Dari titik ini, trader mulai semakin matang: bukan lagi mengejar ledakan harga, tetapi menunggu market kembali ke area yang lebih logis.
 
 ## Catatan
-
-![[chart_default_1ba1915a.svg]]
-
 
 *Materi ini adalah bagian penting dari fondasi pembacaan imbalance harga. Semakin kamu terbiasa melihat void, gap, FVG, dan CE sebagai satu keluarga besar konsep imbalance, semakin mudah kamu membaca kapan market sedang agresif, kapan sedang kosong, dan kapan kemungkinan akan kembali mengisi area yang ditinggalkannya.*
 

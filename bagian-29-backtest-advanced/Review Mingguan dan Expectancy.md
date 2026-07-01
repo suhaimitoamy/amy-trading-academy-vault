@@ -4,17 +4,11 @@ Bagian 29 — Backtest Advanced
 
 # [[Review Mingguan dan Expectancy]]
 
-![[chart_default_12c9aa92.svg]]
-
-
 Selamat datang di materi **[[Review Mingguan dan Expectancy]]**. Salah satu rahasia terbesar yang membedakan antara 1% \*trader\* elit yang konsisten mencetak profit (\*funded trader\* atau manajer \*prop firm\*) dengan 99% \*retail trader\* yang selalu kehilangan uang adalah pada rutinitas pasca-perdagangan mereka. \*Trader\* amatir selesai trading pada hari Jumat, menutup laptop, dan melupakan pasar hingga Senin pagi. Di sisi lain, \*trader\* profesional mendedikasikan waktu di akhir pekan untuk melakukan kalibrasi menyeluruh. Inilah tahap puncak dari **Backtest Advanced**.
 
 Dalam materi ini, kita akan membahas dua komponen vital yang harus ada dalam kehidupan seorang \*trader\* profesional: Proses *Weekly Review* ([[Review Mingguan]]) dan pemahaman mendalam tentang *Trading Expectancy* (Harapan Matematis).
 
 ## Proses [[Review Mingguan]] (Weekly Review)
-
-![[chart_default_4c1ada13.svg]]
-
 
 [[Review Mingguan]] adalah waktu di mana pasar tutup (akhir pekan), sehingga Anda terbebas dari tekanan \*live market\*. Anda bisa melihat segalanya dengan kepala dingin dan lensa objektivitas. Tujuan dari proses ini bukan untuk menyesali kerugian, melainkan untuk mengumpulkan data, mengidentifikasi kesalahan, dan mempersiapkan peta jalan (\*roadmap\*) untuk minggu berikutnya.
 
@@ -33,9 +27,6 @@ Langkah selanjutnya adalah membersihkan chart (Hapus semua \*drawings\*) dan mul
 **Catatan Amy:** Jangan pernah memulai hari Senin tanpa \*Weekly Review\*. Anda akan tersesat di tengah hiruk-pikuk \*Lower Timeframe\* karena Anda tidak memiliki peta dari \*Higher Timeframe\*. \*Failing to plan is planning to fail.\*
 
 ## Memahami Trading Expectancy (Harapan Matematis)
-
-![[chart_default_678924c7.svg]]
-
 
 Setelah Anda melakukan \*Backtest\* yang disiplin dan mencatat hasil eksekusi dalam Jurnal Mingguan, Anda akan mendapatkan data yang dapat digunakan untuk menghitung **Trading Expectancy**. Konsep ini adalah "Holy Grail" yang sesungguhnya dalam dunia finansial.
 
@@ -67,9 +58,6 @@ Apa arti dari **+0.6R** ini? Artinya, **setiap kali Anda menekan tombol eksekusi
 **Penting:** Rahasia dari SMC dan ICT bukanlah memiliki \*win rate\* 90%. Rahasianya adalah menangkap asimetri risiko. Jika Anda disiplin memotong kerugian dengan cepat (-1R) dan membiarkan keuntungan mengalir menuju target likuiditas terdekat (+3R hingga +5R), sistem Anda akan memiliki expectancy positif yang tidak bisa dihancurkan, bahkan jika \*win rate\* Anda turun hingga 35%.
 
 ## Berpikir dalam Rangkaian Eksekusi (Thinking in Probabilities)
-
-![[chart_order_block_08ed40ea.svg]]
-
 
 Ketika Anda sudah mengetahui dan meyakini bahwa Anda memiliki *Positive Expectancy* dari hasil backtest dan [[Review Mingguan]] Anda, psikologi Anda akan berubah secara fundamental. Anda tidak akan lagi menangis saat terkena \*Stop Loss\*. Anda tidak akan gemetar ketakutan setelah mengalami 3 kali \*loss\* berturut-turut.
 

@@ -4,17 +4,11 @@ Bagian 07 — Bias dan Top Down
 
 # [[Top Down Analysis]]
 
-![[chart_default_259abfe6.svg]]
-
-
 Bayangkan kamu sedang menonton film detektif. Kamu tidak bisa langsung melompat ke 10 menit terakhir untuk tahu siapa pembunuhnya. Kamu harus menonton dari awal untuk membangun *cerita* dan memahami motifnya. Di dunia trading, proses merangkai cerita dari gambaran besar ke detail terkecil ini disebut **[[Top Down Analysis]]**.
 
 *[[Top Down Analysis]]* adalah fondasi utama bagi *Price Action Trader*. Ini adalah teknik menganalisa pergerakan harga yang dimulai dari *Timeframe* paling besar (Makro), lalu diturunkan perlahan ke *Timeframe* eksekusi (Mikro). Tujuannya agar kita tidak tersesat dalam *noise* (gangguan) grafik kecil yang sering kali menipu.
 
 ## Hierarki Timeframe (Dari Makro ke Mikro)
-
-![[chart_default_28a9abb3.svg]]
-
 
 Kita tidak perlu membuka semua *timeframe* yang ada di platform trading. Cukup gunakan hierarki yang jelas dan memiliki fungsi spesifik:
 
@@ -52,9 +46,6 @@ Saat harga akhirnya memasuki kotak POI yang sudah kamu gambar di H1, jangan lang
 
 ## Menyusun Cerita (Narrative)
 
-![[chart_default_d127827f.svg]]
-
-
 Jika kamu melakukan *[[Top Down Analysis]]* dengan benar, hasil akhirmu di pagi hari bukan cuma berupa sinyal "Buy di sini, Sell di situ", melainkan sebuah **cerita yang masuk akal (Narrative)**.
 
 Contoh cerita yang baik:
@@ -64,9 +55,6 @@ Contoh cerita yang baik:
 **Rahasia Profesional:** Trading tanpa *Narrative* ibarat menembak dalam gelap. Jika kamu tidak bisa menceritakan alasan *entry*-mu dalam 3 kalimat logis, berarti analisamu belum matang.
 
 ## Kesalahan Umum Pemula
-
-![[chart_default_03e320d7.svg]]
-
 
 Kesalahan fatal yang sering terjadi adalah **Bottom Up Analysis** (menganalisa dari bawah ke atas). Trader bangun tidur, langsung buka chart M5, lihat harga naik kencang, langsung berasumsi "Ini tren naik!", lalu Buy. Padahal, kenaikan di M5 itu hanyalah manipulasi kecil menuju *Supply Area* besar di H4 yang siap membanting harga ke dasar laut.
 

@@ -4,15 +4,9 @@ Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced
 
 # PDH dan PDL: Level Kunci Liquidity Harian
 
-![[chart_liquidity_9f43375d.svg]]
-
-
 **Analogi Amy:** "Dalam intraday trading, **PDH** dan **PDL** adalah dua level liquidity yang paling jelas dan paling sering dipakai market. Memahami bagaimana harga berinteraksi dengan level ini akan sangat membantu dalam membaca bias harian, sweep, dan target delivery."
 
 ## Market Punya Jam Ramai dan Jam Menipu
-
-![[chart_default_61767d32.svg]]
-
 
 Banyak trader terlalu fokus pada indikator, pola candle, atau setup yang terlihat rumit, tetapi justru mengabaikan dua level yang paling sederhana dan paling penting di chart: **Previous Day High (PDH)** dan **Previous Day Low (PDL)**.
 
@@ -37,9 +31,6 @@ Masalah yang sering terjadi adalah PDH dan PDL adalah bagian inti dari pembacaan
 
 ## 1. Apa Itu PDH dan PDL?
 
-![[chart_default_ddf097ec.svg]]
-
-
 **PDH (Previous Day High)** adalah harga tertinggi yang dicapai pada hari trading sebelumnya.
 
 **PDL (Previous Day Low)** adalah harga terendah yang dicapai pada hari trading sebelumnya.
@@ -61,9 +52,6 @@ Secara sederhana:
 Karena itu, begitu hari baru dimulai, dua level ini hampir selalu layak ditandai lebih dulu.
 
 ## 2. Kenapa PDH dan PDL Sangat Penting?
-
-![[chart_default_a67bf299.svg]]
-
 
 Ada beberapa alasan kenapa PDH dan PDL sangat penting dalam pembacaan intraday.
 
@@ -93,9 +81,6 @@ Dengan kata lain, PDH dan PDL membantu trader menjawab:
 
 ## 3. PDH vs PDL
 
-![[chart_default_954ff294.svg]]
-
-
 **Patokan singkat:**
 
 * ****Nama**** — **PDH:** Previous Day High | **PDL:** Previous Day Low
@@ -108,9 +93,6 @@ Dengan kata lain, PDH dan PDL membantu trader menjawab:
 Tabel ini sederhana, tetapi sangat penting karena membantu trader melihat bahwa PDH dan PDL bukan sekadar level statis. Keduanya adalah level yang sangat aktif secara fungsi.
 
 ## 4. [[PDH dan PDL sebagai Draw]] on Liquidity
-
-![[chart_liquidity_07f3be74.svg]]
-
 
 Dalam cara baca ICT, harga bergerak dari satu area liquidity ke area liquidity lain. Dari sudut pandang ini, PDH dan PDL adalah dua objective harian yang paling jelas.
 
@@ -151,9 +133,6 @@ Atau:
 Inilah cara PDH dan PDL membantu menerjemahkan bias menjadi objective yang lebih nyata.
 
 ## 5. Tiga Bentuk Interaksi Harga dengan PDH/PDL
-
-![[chart_default_3a88fc9e.svg]]
-
 
 Harga biasanya berinteraksi dengan PDH atau PDL dalam tiga bentuk utama.
 
@@ -200,9 +179,6 @@ Karena itu, trader tidak boleh otomatis menganggap setiap sentuhan PDH/PDL akan 
 
 ## 6. Sweep PDH/PDL Bukan Selalu Reversal
 
-![[chart_liquidity_38363c97.svg]]
-
-
 Ini salah satu kesalahan terbesar trader.
 
 Banyak trader mengira:
@@ -228,9 +204,6 @@ Karena itu, setelah sweep terjadi, trader tetap perlu melihat:
 Jadi, sweep adalah informasi penting, tetapi bukan sinyal final sendirian.
 
 ## 7. Menggunakan PDH dan PDL Bersama Session Timing
-
-![[chart_default_c42dede0.svg]]
-
 
 PDH dan PDL menjadi jauh lebih bermakna saat digabung dengan **session timing**.
 
@@ -271,9 +244,6 @@ Jadi, level PDH/PDL paling kuat saat dibaca bersama:
 
 ## 8. Hubungan PDH/PDL dengan [[OHLC dan OLHC]]
 
-![[chart_default_94e89f0a.svg]]
-
-
 PDH dan PDL sangat cocok digabung dengan pembacaan **OHLC** dan **OLHC**.
 
 ### Dalam skenario OLHC bullish
@@ -302,9 +272,6 @@ Dengan cara ini, PDH dan PDL membantu membuat pembacaan OHLC/OLHC menjadi jauh l
 
 ## 9. Hubungan PDH/PDL dengan Daily Bias
 
-![[chart_default_949e27ac.svg]]
-
-
 PDH dan PDL sangat berguna untuk memperhalus **daily bias**.
 
 ### Jika PDH masih utuh
@@ -330,9 +297,6 @@ Dalam kondisi ini, PDH dan PDL membantu trader membedakan antara:
 * atau hari yang kemungkinan masih dua arah dulu
 
 ## 10. Cara Membaca PDH dan PDL Secara Sehat
-
-![[chart_default_6fa29fbb.svg]]
-
 
 Gunakan urutan berpikir berikut:
 
@@ -377,9 +341,6 @@ Dengan urutan ini, PDH dan PDL dipakai sebagai alat baca yang matang, bukan seka
 
 ## 11. Kesalahan Umum Trader
 
-![[chart_default_252a9ed9.svg]]
-
-
 ### 1. Menganggap sweep PDH/PDL selalu reversal
 
 Padahal sweep bisa menjadi awal continuation.
@@ -406,9 +367,6 @@ Yang paling penting bukan hanya price menyentuh level, tetapi apa yang terjadi s
 
 ## 12. Glosarium Bab 23
 
-![[chart_default_07f13ce8.svg]]
-
-
 * **PDH (Previous Day High)**: harga tertinggi yang dicapai pada hari trading sebelumnya
 * **PDL (Previous Day Low)**: harga terendah yang dicapai pada hari trading sebelumnya
 * **[[Draw on Liquidity]]**: konsep bahwa market bergerak menuju area liquidity tertentu
@@ -422,9 +380,6 @@ Yang paling penting bukan hanya price menyentuh level, tetapi apa yang terjadi s
 
 ## 13. Ringkasan Bab
 
-![[chart_default_62e46f74.svg]]
-
-
 Inti bab ini adalah:
 
 * PDH dan PDL adalah dua level liquidity harian yang sangat penting
@@ -437,9 +392,6 @@ Inti bab ini adalah:
 
 ## Penutup
 
-![[chart_default_7663ed08.svg]]
-
-
 Dengan memahami PDH dan PDL, chart intraday akan terasa jauh lebih sederhana namun jauh lebih tajam. Trader tidak lagi melihat sesi aktif sebagai chaos. Ia mulai melihat bahwa market sering bekerja menuju dua level yang sangat jelas: **high** dan **low** hari sebelumnya.
 
 Dari situ kualitas pembacaan naik. Trader mulai tahu:
@@ -451,9 +403,6 @@ Dari situ kualitas pembacaan naik. Trader mulai tahu:
 Di titik inilah pembacaan intraday menjadi jauh lebih dewasa.
 
 ## Catatan
-
-![[chart_default_fbcf68b1.svg]]
-
 
 *Tugas praktik: setiap hari sebelum sesi London atau New York dimulai, tandai PDH dan PDL di chart kamu. Lalu amati apakah market lebih dulu sweep, reject, atau breakout level tersebut. Catat juga apakah interaksi itu terjadi searah dengan bias harian dan apakah setelahnya muncul MSS atau displacement yang jelas.*
 

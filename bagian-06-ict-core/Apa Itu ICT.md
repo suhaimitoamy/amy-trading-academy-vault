@@ -4,24 +4,15 @@ Bagian 06 — ICT Core
 
 # [[Apa Itu ICT]]
 
-![[chart_default_e89e717c.svg]]
-
-
 Bagi sebagian orang, mendengar kata "ICT" mungkin terdengar seperti belajar bahasa alien. Ada *[[Fair Value Gap]]* (FVG), *[[Order Block]]* (OB), *[[Liquidity Sweep]]*, dan banyak istilah lainnya. Tapi tenang, mari kita bahas pelan-pelan pakai bahasa tongkrongan.
 
 ## Mengenal ICT (Inner Circle Trader)
-
-![[chart_default_d785f0d5.svg]]
-
 
 **ICT** singkatan dari *Inner Circle Trader*. Ini adalah metodologi trading yang diciptakan oleh **Michael J. Huddleston**. ICT bukanlah sekadar indikator atau garis support/resistance. ICT adalah cara pandang atau "kacamata" untuk melihat bagaimana pasar (terutama algoritma) memindahkan harga dari satu titik ke titik lainnya.
 
 Dalam dunia ICT, harga tidak bergerak secara acak. Harga dikendalikan oleh sesuatu yang disebut algoritma pergerakan harga (*algorithmic [[Price Delivery]]*). Ibaratnya, harga itu seperti paket pengiriman; ia punya tujuan pasti, entah itu ke alamat A atau alamat B. Tugas kita bukan menyetir mobil pengirimannya, tapi menumpang di mobil tersebut saat ia mengarah ke tujuannya.
 
 ## Perbedaan ICT dan Retail Trading
-
-![[chart_default_117c2a60.svg]]
-
 
 Kalau kamu pernah belajar trading ritel biasa (Support & Resistance, Trendline, Indikator RSI/MACD), kamu mungkin sering mencari "titik pantul". Kalau harga kena Support, buy. Kena Resistance, sell.
 
@@ -31,9 +22,6 @@ Tapi dalam kacamata ICT, konsepnya dibalik. Level [[Support dan Resistance]] yan
 
 ## Konsep Inti dalam ICT
 
-![[chart_default_71b3ab6f.svg]]
-
-
 Ada beberapa pilar utama dalam ICT yang akan terus kita pelajari ke depannya:
 
 * **Liquidity (Likuiditas):** Uang/order yang tertinggal di pasar. Tanpa likuiditas, market tidak bergerak. Harga selalu mencari likuiditas terdekat.
@@ -42,9 +30,6 @@ Ada beberapa pilar utama dalam ICT yang akan terus kita pelajari ke depannya:
 * **Time and Price:** Waktu adalah hal yang krusial. ICT percaya bahwa algoritma bergerak berdasarkan waktu tertentu (misalnya sesi London atau New York), bukan cuma sekadar level harga.
 
 ## Kenapa Belajar ICT Terasa Susah Awalnya?
-
-![[chart_default_905ed569.svg]]
-
 
 Karena kita harus memprogram ulang cara berpikir kita. Dulu mungkin kamu senang kalau melihat "Double Bottom" karena itu tanda mau naik. Sekarang, di ICT, kamu justru waspada melihat Double Bottom, karena di bawahnya adalah **Sell-side Liquidity (SSL)** yang rawan dimakan / disapu (*sweep*).
 

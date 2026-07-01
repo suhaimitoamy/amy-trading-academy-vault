@@ -1,8 +1,5 @@
 # Update Revisi 16–30 Amy Trading Academy
 
-![[chart_default_1c54019b.svg]]
-
-
 ZIP ini mengganti materi advanced 16–30 versi sebelumnya yang terlalu template.
 
 Perubahan utama:

@@ -4,13 +4,7 @@ Bagian 08 — Session dan Waktu
 
 # Wednesday Low/High of Week
 
-![[chart_default_05f80190.svg]]
-
-
 ## Rabu: Rencana Cadangan Smart Money
-
-![[chart_default_c727eee1.svg]]
-
 
 Meskipun hari Selasa secara statistik paling sering mencetak titik ekstrem (High/Low) mingguan, pasar finansial bukanlah ilmu pasti yang kaku. Terkadang, algoritma membutuhkan lebih banyak waktu, atau mereka sedang menunggu rilis berita ekonomi besar (High Impact News) untuk menggerakkan harga.
 

@@ -4,13 +4,7 @@ Bagian 08 — Session dan Waktu
 
 # [[Mengapa Waktu Penting]]
 
-![[chart_fvg_f09652a3.svg]]
-
-
 ## Bukan Hanya Soal Harga, Tapi Kapan Harga Itu Disentuh
-
-![[chart_default_da43a7b7.svg]]
-
 
 Dalam dunia trading, khususnya bagi pemula, fokus utama seringkali hanya tertuju pada satu hal: **Harga (Price)**. Kita sering sibuk mencari di mana letak [[Support dan Resistance]], di mana [[Order Block]] terbaik, atau di level berapa harga akan berbalik arah. Namun, ada satu dimensi lain yang sama pentingnya, bahkan bisa dibilang lebih penting, yaitu **Waktu (Time)**.
 

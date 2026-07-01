@@ -4,24 +4,15 @@ Bagian 27 — Intermarket & SMT Confirmation
 
 # [[SMT Divergence]]: Konfirmasi Institusi dan Jejak Rahasia
 
-![[chart_default_c961b9d5.svg]]
-
-
 **Analogi Amy:** "Ketika indikator teknikal gagal memberitahu kamu apakah sebuah penembusan harga (breakout) adalah asli atau sekadar jebakan manipulasi (sweep), kamu harus melihat keluar dari kotak chart tersebut. [[SMT Divergence]] adalah 'kebocoran informasi' institusional yang paling bisa diandalkan, karena uang pintar (Smart Money) selalu meninggalkan jejak dalam aset yang berkorelasi."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_1169fe90.svg]]
-
 
 Salah satu dilema terbesar dalam *Smart Money Concepts* (SMC/ICT) adalah membedakan antara penembusan *Break of Structure* (BOS) yang sah dan *[[Liquidity Sweep]]* (manipulasi). Seringkali, pergerakan harga pada satu *pair* mata uang terlihat sangat meyakinkan menembus sebuah *Resistance*, dan trader ritel akan langsung melompat untuk posisi *Buy*. Namun beberapa saat kemudian, harga anjlok tajam.
 
 Di sinilah **Smart Money Tool (SMT) Divergence** menjadi penyelamat. SMT bukanlah indikator matematika yang *lagging* seperti MACD atau RSI. SMT adalah analisis perbandingan langsung (komparatif) antara dua instrumen yang memiliki korelasi sangat tinggi. Melalui SMT, kita bisa memergoki saat institusi sedang melakukan akumulasi posisi diam-diam di tengah kepanikan ritel. Bab ini akan mengajarkan kamu cara membaca "kebocoran" ini untuk menyaring *setup* probabilitas tinggi (Grade A+).
 
 ## 1. Apa Itu [[SMT Divergence]]?
-
-![[chart_default_b6bb325d.svg]]
-
 
 Istilah *Divergence* (Penyimpangan) biasanya digunakan pada indikator (misalnya: Harga membuat *Higher High*, tetapi indikator RSI membuat *Lower High*). [[SMT Divergence]] sangat berbeda. Ia terjadi BUKAN antara harga dan indikator, melainkan **antara harga dan harga dari aset kembarannya**.
 
@@ -37,9 +28,6 @@ Keretakan inilah yang disebut [[SMT Divergence]].
 
 ## 2. Mengapa SMT Terjadi? (Logika Uang Pintar)
 
-![[chart_fvg_89734d5f.svg]]
-
-
 Mengapa dua mata uang yang seharusnya bergerak bersama tiba-tiba tidak sinkron? Jawabannya adalah **Akumulasi dan Distribusi Institusional**.
 
 Ketika EURUSD didorong naik untuk membuat puncak baru, itu dilakukan secara sengaja (*manipulasi*) untuk menyapu level *Stop Loss* ([[Buy Side Liquidity]]) para penjual eceran. Sementara itu, pada GBPUSD, institusi atau "Uang Pintar" sudah mulai melakukan posisi jual dalam jumlah besar sehingga harga GBP tertahan dan gagal menembus puncak lamanya.
@@ -47,9 +35,6 @@ Ketika EURUSD didorong naik untuk membuat puncak baru, itu dilakukan secara seng
 Penolakan GBPUSD untuk mengikuti EURUSD membuat puncak baru menunjukkan adanya tekanan jual institusional (*underlying weakness*). Ini adalah konfirmasi terkuat bahwa puncak baru pada EURUSD BUKANLAH awal dari tren naik yang baru, melainkan sekadar jebakan liquidity (*[[Liquidity Sweep]]*). Setelah SMT ini terbentuk, kedua *pair* biasanya akan anjlok bersamaan.
 
 ## 3. Pasangan SMT Utama (The Pairs)
-
-![[chart_default_1cd1cbaf.svg]]
-
 
 Untuk menggunakan teknik ini, kamu harus tahu siapa berpasangan dengan siapa:
 
@@ -64,9 +49,6 @@ Untuk menggunakan teknik ini, kamu harus tahu siapa berpasangan dengan siapa:
 
 ## 4. Cara Praktis Menggunakan SMT
 
-![[chart_default_8d679403.svg]]
-
-
 SMT bukanlah alat prediktif (yang menyuruh kamu masuk posisi saat itu juga). SMT adalah **Alat Konfirmatif** (Bab 13) yang memberikan kekuatan ekstra pada sebuah *setup*.
 
 * **Waktu Penggunaan:** SMT paling akurat jika dicari pada level makro (seperti di sekitar area PDH/PDL - *Previous Daily High/Low*, atau *Session High/Low*).
@@ -74,9 +56,6 @@ SMT bukanlah alat prediktif (yang menyuruh kamu masuk posisi saat itu juga). SMT
 * **Cara Eksekusi di TradingView:** Buka chart EURUSD. Gunakan fitur "Compare" (ikon tanda plus di atas), masukkan kode "GBPUSD", lalu ubah tampilannya menjadi "Line" (Garis). Sekarang kamu bisa melihat kedua aset bertumpukan dalam satu *chart* dan mencari titik simpangannya.
 
 ## 5. Glosarium Bab 2
-
-![[chart_default_cd762b5d.svg]]
-
 
 * **SMT (Smart Money Tool) Divergence:** Perbedaan struktural sementara antara dua aset yang memiliki korelasi tinggi, menandakan intervensi dan akumulasi institusional.
 * **Korelasi Positif:** Dua instrumen yang secara fundamental bergerak searah (contoh: Euro dan Poundsterling melawan Dolar).
@@ -86,9 +65,6 @@ SMT bukanlah alat prediktif (yang menyuruh kamu masuk posisi saat itu juga). SMT
 
 ## 6. Ringkasan Bab
 
-![[chart_default_f86d236d.svg]]
-
-
 * [[SMT Divergence]] adalah alat konfirmasi paling "jujur" karena mengamati aliran pesanan lintas aset, bukan sekadar formula matematika yang tertinggal (*lagging*).
 * Keretakan korelasi (di mana Aset A membuat HH sementara Aset B membuat LH) adalah jejak digital institusi yang sedang memposisikan diri untuk pembalikan arah pasar.
 * Gunakan SMT di area liquidity penting (PDH, PDL, Session Highs/Lows) untuk memverifikasi apakah penembusan yang terjadi adalah *Breakout* murni atau manipulasi (Sweep).
@@ -97,22 +73,13 @@ SMT bukanlah alat prediktif (yang menyuruh kamu masuk posisi saat itu juga). SMT
 
 ## Penutup
 
-![[chart_default_4221d501.svg]]
-
-
 Dengan menguasai [[SMT Divergence]], kamu mendapatkan "kacamata tembus pandang" untuk melihat niat sejati di balik pergerakan harga yang terlihat agresif. SMT mengonfirmasi titik balik ekstrem. Namun, setelah harga berbalik, bagaimana kita tahu arah umum pasar sepanjang hari tersebut? Di bab selanjutnya, kita akan membahas **Power of 3 (PO3): Logika Candle Harian**, yang akan membongkar DNA dari setiap *candle* yang terbentuk di pasar.
 
 ## Catatan
 
-![[chart_default_19ae7637.svg]]
-
-
 *Tugas Praktik: Buka TradingView kamu. Tampilkan chart EURUSD pada timeframe 15 menit. Masukkan indikator/tools komparasi "GBPUSD" dalam bentuk garis kuning (Line chart). Carilah kejadian di mana EURUSD menembus sebuah garis resistensi yang penting, sementara garis kuning GBPUSD justru gagal menembus puncaknya. Lihat apa yang terjadi pada kedua pair tersebut di jam-jam berikutnya.*
 
 ## Kesalahan Umum yang Perlu Dihindari
-
-![[chart_default_70cb6c42.svg]]
-
 
 Menumpuk terlalu banyak konsep advanced sampai chart menjadi penuh bias. Semakin tinggi level materi, semakin penting disiplin menyaring informasi.
 

@@ -4,17 +4,11 @@ Bagian 11 — Advanced ICT
 
 # [[Buy Model dan Sell Model]]
 
-![[chart_bullish_27923b8d.svg]]
-
-
 Setelah memahami gambaran besar dari Market Maker Model (MMXM), sekarang kita akan memecahnya menjadi dua bentuk spesifik yang akan selalu kamu temui di chart: **Market Maker Buy Model (MMBM)** dan **Market Maker Sell Model (MMSM)**.
 
 Meskipun namanya "Model", jangan bayangkan ini seperti rumus matematika yang kaku. Ini adalah *framework* (kerangka kerja) narasi. Ini cara kita bercerita tentang ke mana harga sedang bergerak, dari mana ia berasal, dan di mana ia akan berakhir.
 
 ## 1. Market Maker Buy Model (MMBM)
-
-![[chart_bullish_6398c541.svg]]
-
 
 MMBM adalah model di mana algoritma secara perlahan menurunkan harga untuk "membeli murah" (Buy) di area *Discount*, lalu membalikkan harga ke atas untuk mengambil likuiditas yang sudah diciptakan selama penurunan tadi.
 
@@ -32,9 +26,6 @@ Target akhir dari MMBM adalah menjemput pesanan Sell Stop atau Buy Stop dari rit
 
 ## 2. Market Maker Sell Model (MMSM)
 
-![[chart_bearish_cc7e9982.svg]]
-
-
 MMSM adalah kebalikan persis dari MMBM. Model ini dirancang oleh algoritma untuk menaikkan harga agar mereka bisa "menjual mahal" (Sell) di area *Premium*, lalu membalikkan harga ke bawah untuk menghancurkan posisi ritel trader yang ikut-ikutan Buy.
 
 ### Ciri-Ciri MMSM:
@@ -46,9 +37,6 @@ MMSM adalah kebalikan persis dari MMBM. Model ini dirancang oleh algoritma untuk
 * **Target Akhir:** Harga meluncur kembali turun ke Original Consolidation.
 
 ## Kesalahan Fatal Saat Membaca Model
-
-![[chart_default_d18f1904.svg]]
-
 
 Meskipun terdengar sederhana, banyak trader terjebak saat mempraktikkannya. Berikut adalah kesalahan yang paling sering terjadi:
 

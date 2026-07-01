@@ -4,15 +4,9 @@ Bagian 19 — POI Selection Masterclass
 
 # [[Rejection Block dan Vacuum Block]]
 
-![[chart_default_0ed9eefa.svg]]
-
-
 **Analogi Amy:** "Market tidak selalu bergerak dengan rapi. Kadang ia menolak harga dengan sangat keras, kadang ia melesat terlalu cepat sampai meninggalkan ruang kosong. Dua jejak ini sering diabaikan, padahal justru sangat penting untuk membaca niat market."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_ca940973.svg]]
-
 
 Setelah mempelajari **[[Order Block]]**, **[[Fair Value Gap]]**, **[[Breaker Block]]**, dan **[[Mitigation Block]]**, kamu akan mulai sadar bahwa market tidak selalu memberi POI dalam bentuk yang rapi dan klasik.
 
@@ -31,9 +25,6 @@ Kalau dua jejak ini bisa dibaca dengan benar, kamu akan lebih peka terhadap:
 
 ## 1. Apa Itu [[Rejection Block]]?
 
-![[chart_default_7e8087c7.svg]]
-
-
 **[[Rejection Block]]** adalah area yang terbentuk saat market menunjukkan penolakan yang sangat jelas terhadap satu level harga.
 
 Secara visual, area ini biasanya terlihat dari candle yang memiliki:
@@ -51,9 +42,6 @@ Dalam bahasa sederhana:
 Karena itu, area ini sering menjadi tanda bahwa di level tersebut ada respons kuat dari pelaku besar.
 
 ## 2. Ciri-Ciri [[Rejection Block]] yang Layak Diperhatikan
-
-![[chart_default_a932ecf7.svg]]
-
 
 Tidak semua wick panjang otomatis penting. [[Rejection Block]] yang layak diperhatikan biasanya punya beberapa ciri berikut:
 
@@ -85,9 +73,6 @@ Setelah rejection muncul, market idealnya menunjukkan dorongan yang cukup jelas 
 
 ## 3. Bullish dan Bearish [[Rejection Block]]
 
-![[chart_bullish_11c4e23c.svg]]
-
-
 ### A. Bullish [[Rejection Block]]
 
 Terjadi ketika harga turun ke bawah suatu level penting, lalu ditolak naik dengan keras.
@@ -116,9 +101,6 @@ Ini menunjukkan bahwa buyer sempat mendorong harga naik, tetapi seller menolak h
 
 ## 4. Logika di Balik [[Rejection Block]]
 
-![[chart_default_5e3dedb9.svg]]
-
-
 Yang penting dari [[Rejection Block]] bukan wick-nya saja, tetapi **cerita di balik wick itu**.
 
 Wick panjang menunjukkan bahwa market sempat masuk ke area tertentu, tetapi kemudian area itu ditolak. Penolakan ini sering terjadi karena:
@@ -131,9 +113,6 @@ Wick panjang menunjukkan bahwa market sempat masuk ke area tertentu, tetapi kemu
 Jadi [[Rejection Block]] bisa dibaca sebagai bukti bahwa ada **ketidaksepakatan keras** di level tersebut, dan pihak yang menang kemudian mendorong market ke arah sebaliknya.
 
 ## 5. Apa Itu Vacuum Block?
-
-![[chart_default_45493b69.svg]]
-
 
 **Vacuum Block** adalah area di mana harga bergerak sangat cepat dan sangat impulsif, sehingga hampir tidak meninggalkan interaksi yang sehat di tengah jalan.
 
@@ -155,9 +134,6 @@ Vacuum Block biasanya sangat dekat dengan ide:
 Jadi, kalau [[Rejection Block]] lebih dekat ke ide **penolakan ekstrem**, maka Vacuum Block lebih dekat ke ide **percepatan ekstrem**.
 
 ## 6. Ciri-Ciri Vacuum Block
-
-![[chart_default_ea7fe5ec.svg]]
-
 
 Vacuum Block biasanya punya karakter seperti ini:
 
@@ -187,9 +163,6 @@ Karena market bergerak terlalu cepat di sana, area ini sering menjadi tempat ret
 
 ## 7. Kenapa Vacuum Block Penting?
 
-![[chart_default_2fb5ef33.svg]]
-
-
 Vacuum Block penting karena area seperti ini sering menyimpan “urusan yang belum selesai”.
 
 Saat market bergerak terlalu cepat, distribusi transaksi di area itu menjadi tidak seimbang. Akibatnya, ketika harga nanti retrace, market sering kembali ke area tersebut untuk:
@@ -208,9 +181,6 @@ Karena itu, Vacuum Block sering menjadi:
 Jadi fungsinya sangat berguna untuk membaca **kedalaman retracement** dan kualitas continuation.
 
 ## 8. Hubungan Vacuum Block dengan FVG dan Liquidity Void
-
-![[chart_liquidity_e5318c21.svg]]
-
 
 Vacuum Block sangat dekat dengan dua konsep yang sudah lebih dulu dibahas:
 
@@ -232,9 +202,6 @@ Ketiganya saling berkaitan.
 
 ## 9. Perbedaan [[Rejection Block dan Vacuum Block]]
 
-![[chart_default_65006a8c.svg]]
-
-
 Walaupun sama-sama bisa menjadi POI tambahan, fungsi keduanya berbeda.
 
 **Patokan singkat:**
@@ -251,9 +218,6 @@ Singkatnya:
 * **Vacuum Block** = market meninggalkan harga terlalu cepat
 
 ## 10. Kapan [[Rejection Block]] Menjadi POI yang Kuat?
-
-![[chart_default_7bdca561.svg]]
-
 
 [[Rejection Block]] menjadi lebih kuat jika:
 
@@ -275,9 +239,6 @@ Dalam kondisi seperti ini, [[Rejection Block]] sangat layak diamati sebagai area
 
 ## 11. Kapan Vacuum Block Menjadi POI yang Kuat?
 
-![[chart_default_6902641e.svg]]
-
-
 Vacuum Block menjadi lebih kuat jika:
 
 * muncul dari displacement yang sangat jelas
@@ -293,9 +254,6 @@ Vacuum Block sangat berguna saat kamu ingin memahami:
 * dan apakah continuation setelah retrace masih sehat
 
 ## 12. Cara Menggunakan [[Rejection Block]] sebagai POI
-
-![[chart_default_9db3e5ef.svg]]
-
 
 [[Rejection Block]] lebih aman dibaca sebagai **area perhatian**, bukan sinyal entry buta.
 
@@ -313,9 +271,6 @@ Area ini bisa dipakai untuk:
 * membaca apakah market menerima atau menolak area tertentu
 
 ## 13. Cara Menggunakan Vacuum Block sebagai POI
-
-![[chart_default_433ca5fa.svg]]
-
 
 Vacuum Block lebih sering dipakai untuk membaca:
 
@@ -335,9 +290,6 @@ Vacuum Block lebih dekat ke fungsi **lokasi rebalancing**, bukan sekadar titik r
 
 ## 14. Confluence yang Membuat Keduanya Lebih Kuat
 
-![[chart_default_980db8fe.svg]]
-
-
 Baik [[Rejection Block]] maupun Vacuum Block menjadi jauh lebih menarik jika didukung oleh faktor berikut:
 
 * ada **[[Liquidity Sweep]]**
@@ -350,9 +302,6 @@ Baik [[Rejection Block]] maupun Vacuum Block menjadi jauh lebih menarik jika did
 Kalau faktor-faktor ini tidak ada, maka area tetap bisa diperhatikan, tetapi kualitasnya turun.
 
 ## 15. Kesalahan Umum
-
-![[chart_default_0b333e81.svg]]
-
 
 ### 1. Menganggap semua wick panjang sebagai [[Rejection Block]]
 
@@ -376,9 +325,6 @@ Padahal [[Rejection Block dan Vacuum Block]] punya cerita market yang berbeda.
 
 ## 16. Checklist Sederhana Sebelum Memakai Keduanya
 
-![[chart_default_f57bea72.svg]]
-
-
 Sebelum menganggap area ini layak dipakai, tanyakan:
 
 1. apakah area ini searah dengan HTF bias?
@@ -393,9 +339,6 @@ Kalau sebagian besar jawabannya tidak jelas, sebaiknya area itu hanya dijadikan 
 
 ## 17. Glosarium Bab 21
 
-![[chart_default_470cbbd5.svg]]
-
-
 * **[[Rejection Block]]**: area yang terbentuk dari candle dengan wick menonjol yang menunjukkan penolakan keras pada level harga tertentu
 * **Vacuum Block**: area percepatan harga yang dilewati sangat cepat dan meninggalkan ruang distribusi yang tidak seimbang
 * **Wick**: bayangan candle yang menunjukkan harga sempat mencapai level tertentu tetapi tidak bertahan di sana
@@ -407,9 +350,6 @@ Kalau sebagian besar jawabannya tidak jelas, sebaiknya area itu hanya dijadikan 
 
 ## 18. Ringkasan Bab
 
-![[chart_default_94cfe6ab.svg]]
-
-
 * [[Rejection Block dan Vacuum Block]] adalah dua bentuk POI lanjutan yang membantu membaca reaksi ekstrem dan percepatan harga.
 * [[Rejection Block]] menunjukkan penolakan agresif terhadap level tertentu.
 * Vacuum Block menunjukkan area yang dilewati market terlalu cepat dan sering diuji kembali.
@@ -418,15 +358,9 @@ Kalau sebagian besar jawabannya tidak jelas, sebaiknya area itu hanya dijadikan 
 
 ## Penutup
 
-![[chart_default_a0db87dc.svg]]
-
-
 Memahami **[[Rejection Block]]** dan **Vacuum Block** akan membuat pembacaan chart kamu menjadi lebih kaya. Kamu tidak lagi hanya melihat POI yang klasik, tetapi mulai membaca bagaimana market menolak harga dengan keras dan bagaimana market bergerak terlalu cepat sampai meninggalkan ruang yang belum seimbang. Dari sini, kemampuan membaca area sensitif menjadi lebih tajam, karena kamu mulai menangkap detail-detail yang sering dilewatkan trader lain.
 
 ## Catatan
-
-![[chart_default_44e125ad.svg]]
-
 
 Latihan: buka chart kamu lalu cari:
 

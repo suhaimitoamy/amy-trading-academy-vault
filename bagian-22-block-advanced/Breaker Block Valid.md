@@ -4,17 +4,11 @@ Bagian 22 — Breaker, Mitigation, Rejection Advanced
 
 # [[Breaker Block Valid]]
 
-![[chart_order_block_61c32d3a.svg]]
-
-
 Selamat datang di materi **[[Breaker Block Valid]]**. Jika di materi dasar kamu sudah belajar tentang [[Order Block]] (OB) sebagai area di mana Smart Money menempatkan pesanan besar mereka, kini saatnya kita membahas saudaranya yang jauh lebih mematikan dan sering disalahpahami oleh banyak trader: **[[Breaker Block]] (BB)**.
 
 Secara sederhana, [[Breaker Block]] adalah [[Order Block]] yang gagal. Namun, jangan salah paham. Kegagalan ini bukan karena "analisanya salah", melainkan karena [[Order Block]] tersebut sengaja dijebol oleh institusi sebagai bagian dari manipulasi likuiditas, sebelum akhirnya harga berbalik arah dan mengkonfirmasi struktur yang baru. Ketika harga kembali ke area [[Order Block]] yang gagal tersebut, area itu berubah fungsi menjadi [[Breaker Block]] yang valid dan sangat kuat untuk kita jadikan acuan entry.
 
 ## Apa itu [[Breaker Block]] (BB)?
-
-![[chart_order_block_6691e8e0.svg]]
-
 
 [[Breaker Block]] pada dasarnya adalah konsep [[Order Block]] yang tertembus oleh pergerakan impulsif, lalu harga kembali lagi (retest) ke area tersebut sebelum melanjutkan pergerakan barunya. Mirip dengan konsep *Support Become Resistance* (SBR) atau *Resistance Become Support* (RBS) pada teknikal analisis klasik, tetapi dengan fondasi logika likuiditas institusional (Smart Money Concepts).
 
@@ -23,9 +17,6 @@ Perbedaan mendasar antara SBR/RBS klasik dengan [[Breaker Block]] terletak pada 
 **Catatan Amy:** Banyak trader pemula bingung membedakan antara [[Mitigation Block]] dan [[Breaker Block]] karena bentuknya mirip. Kunci utama dari [[Breaker Block]] adalah: **HARUS ADA SWEEP LIQUIDITY** sebelum harga berbalik arah dan menembus [[Order Block]] tersebut. Jika tidak ada sweep liquidity (high/low sebelumnya tidak ditembus sebelum reversal), itu namanya [[Mitigation Block]]. Kita akan bahas [[Mitigation Block]] di materi selanjutnya.
 
 ## Anatomi Bearish [[Breaker Block]]
-
-![[chart_bearish_850c85a6.svg]]
-
 
 Mari kita bayangkan anatomi dari sebuah **Bearish [[Breaker Block]]**. Kondisi ini sering terjadi saat pergantian tren dari bullish ke bearish di pucuk (puncak) pergerakan.
 
@@ -38,9 +29,6 @@ Mari kita bayangkan anatomi dari sebuah **Bearish [[Breaker Block]]**. Kondisi i
 Lalu di mana bagian manipulasi likuiditasnya? Ingat, sebelum harga terjun menembus HL dan Bullish OB tersebut, harga di puncak harus terlebih dahulu menyapu likuiditas ([[Liquidity Sweep]]) dari high sebelumnya. Ini yang kita sebut sebagai "Turtle Soup" atau "Stop Hunt". Tanpa sapuan likuiditas di puncak, [[Breaker Block]] tersebut memiliki probabilitas yang rendah.
 
 ## Anatomi Bullish [[Breaker Block]]
-
-![[chart_bullish_dd722ddb.svg]]
-
 
 Kebalikan dari Bearish [[Breaker Block]] adalah **Bullish [[Breaker Block]]**. Proses terjadinya sama, namun arahnya terbalik.
 
@@ -55,9 +43,6 @@ Kebalikan dari Bearish [[Breaker Block]] adalah **Bullish [[Breaker Block]]**. P
 
 ## Kriteria [[Breaker Block]] dengan Probabilitas A+
 
-![[chart_order_block_9bb890d9.svg]]
-
-
 Dalam trading ICT dan SMC, kita tidak mengambil sembarang setup. Kita ingin setup dengan probabilitas tertinggi. Berikut adalah daftar periksa (checklist) untuk menentukan apakah sebuah [[Breaker Block]] sangat kuat dan layak dijadikan titik entry:
 
 * **Didahului oleh [[Liquidity Sweep]]:** Ini syarat mutlak. Sebelum harga berbalik dan menembus OB, harga harus memanipulasi high/low sebelumnya untuk mengambil likuiditas (stop loss retail trader). Manipulasi ini memberikan "bahan bakar" bagi Smart Money untuk membalikkan arah pasar dengan keras.
@@ -68,9 +53,6 @@ Dalam trading ICT dan SMC, kita tidak mengambil sembarang setup. Kita ingin setu
 
 ## Psikologi di Balik [[Breaker Block]]
 
-![[chart_order_block_9fac19f1.svg]]
-
-
 Mengapa [[Breaker Block]] berfungsi dengan sangat baik? Jawabannya terletak pada cara institusi besar mengelola order mereka. Saat institusi ingin membeli dalam jumlah besar (Buy), mereka butuh pihak yang bersedia menjual. Untuk memancing penjualan, mereka melakukan manipulasi ke bawah ([[Liquidity Sweep]]) agar retail trader yang menempatkan Stop Loss (Sell Stop) atau trader breakout (Sell Stop) tereksekusi.
 
 Ketika pesanan Sell dari retail tereksekusi, institusi dengan cepat memborong pesanan tersebut (Buy), yang menyebabkan harga melonjak tajam menembus *Bearish [[Order Block]]* sebelumnya. Namun, institusi mungkin masih memiliki sebagian pesanan jual yang terjebak di *Bearish [[Order Block]]* (karena mereka sebelumnya juga ikut menjual untuk mendorong harga turun menyapu likuiditas).
@@ -78,9 +60,6 @@ Ketika pesanan Sell dari retail tereksekusi, institusi dengan cepat memborong pe
 Oleh karena itu, ketika harga turun kembali (pullback) ke *Bearish [[Order Block]]* yang kini tertembus, institusi akan **menutup posisi jual mereka yang merugi** pada titik impas (break-even), dan sekaligus menambah posisi beli yang baru. Inilah yang menciptakan reaksi penolakan (bounce) keras dari [[Breaker Block]] tersebut. Inilah inti dari mekanika mitigasi di [[Breaker Block]].
 
 ## Langkah Eksekusi Trading dengan [[Breaker Block]]
-
-![[chart_order_block_4ac6100f.svg]]
-
 
 Sekarang, bagaimana cara kita menerapkannya di chart sesungguhnya? Ikuti rutinitas sederhana ini saat kamu mendapati kondisi market yang berpotensi membentuk [[Breaker Block]]:
 

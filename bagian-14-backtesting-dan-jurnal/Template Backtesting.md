@@ -4,17 +4,11 @@ Bagian 14 — Backtesting dan Jurnal
 
 # [[Template Backtesting]]
 
-![[chart_default_2b3118f5.svg]]
-
-
 Salah satu kendala terbesar saat memulai backtesting adalah kebingungan mengenai apa saja yang harus dicatat. Jika kamu hanya mencatat "Profit $10" atau "Loss $5", data tersebut sama sekali tidak berguna untuk dianalisis di masa depan. Sebuah **[[Template Backtesting]]** yang baik harus bisa menceritakan "apa, mengapa, dan bagaimana" suatu trade dieksekusi.
 
 Dalam bab ini, kita akan membahas kolom-kolom esensial yang wajib ada di dalam *spreadsheet* backtesting kamu. Kamu tidak harus menggunakan *software* berbayar; cukup gunakan Google Sheets, Microsoft Excel, atau Notion. Yang terpenting adalah kedisiplinanmu dalam mengisi data tersebut.
 
 ## Struktur Dasar Jurnal Backtesting
-
-![[chart_default_5beef9e7.svg]]
-
 
 Sebuah tabel backtesting setidaknya harus dibagi menjadi tiga fase: **Informasi Umum, Eksekusi, dan Hasil Akhir**. Mari kita bedah satu per satu kolom yang dibutuhkan.
 
@@ -57,9 +51,6 @@ Inilah tempat kamu mencatat *outcome* secara jujur dan melampirkan "barang bukti
 
 ## Contoh Baris (Row) dalam Spreadsheet
 
-![[chart_default_423db591.svg]]
-
-
 | No | Tanggal/Jam | Pair | Sesi | Arah | Kriteria Entry | RR | Hasil | Link Gambar |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 12 Ags, 14:30 WIB | EURUSD | London | Short | Sweep London High + M5 CHoCH | 1:3 | Win | [Link TV](#) |
@@ -68,9 +59,6 @@ Inilah tempat kamu mencatat *outcome* secara jujur dan melampirkan "barang bukti
   
 
 ## Kekuatan Sebuah Catatan Visual
-
-![[chart_default_b9b57ae4.svg]]
-
 
 Mencatat angka itu penting untuk menghitung persentase menang (win rate). Namun, **menyimpan Link Screenshot jauh lebih penting untuk melatih mata (Pattern Recognition)**.
 

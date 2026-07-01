@@ -4,9 +4,6 @@ Bagian 26 — XAUUSD Advanced Playbook
 
 # [[Gold Saat News Besar (High Impact News)]]
 
-![[chart_default_dd1fa243.svg]]
-
-
 Selamat datang di materi **Gold Saat News Besar**. Pembahasan ini adalah aspek krusial dalam **XAUUSD Advanced Playbook**. Rilis data fundamental ekonomi Amerika Serikat yang memiliki dampak tinggi (seperti NFP, CPI, atau FOMC) adalah momen yang ditunggu-tunggu sekaligus ditakuti oleh banyak \*trader\*. Volatilitas yang tercipta pada detik-detik rilis berita tersebut dapat mencetak pergerakan ratusan pips (puluhan dolar pada harga emas) hanya dalam hitungan menit.
 
 Banyak *retail trader* di luar sana menggunakan strategi "straddle" (memasang *Buy Stop* dan *Sell Stop* secara bersamaan) atau sekadar menebak arah berdasarkan angka rilis berita (hijau berarti \*Sell Gold\*, merah berarti \*Buy Gold\*). Dalam pendekatan *Smart Money Concepts* (SMC) dan ICT, **kita tidak melakukan \*trading\* dari berita itu sendiri, melainkan \*trading\* dari reaksi harga terhadap likuiditas yang diciptakan atau diburu oleh berita tersebut**.
@@ -14,9 +11,6 @@ Banyak *retail trader* di luar sana menggunakan strategi "straddle" (memasang *B
 **Catatan Amy:** Algoritma harga (IPDA) sudah tahu ke mana harga akan bergerak jauh sebelum angka rilis berita dipublikasikan. Berita (\*News\*) hanyalah **katalis** atau suntikan volatilitas (*volatility injection*) yang digunakan oleh *Smart Money* untuk mencapai target likuiditas mereka lebih cepat. Jangan terkecoh oleh angka yang rilis di kalender ekonomi; perhatikan \*price action\*-nya!
 
 ## News sebagai Alat Manipulasi (Liquidity Engineering)
-
-![[chart_liquidity_f6342ad9.svg]]
-
 
 Institusi besar membutuhkan likuiditas dalam jumlah masif untuk dapat memasukkan order berskala miliaran dolar ke pasar tanpa menyebabkan \*slippage\* yang parah. Bagaimana cara mereka mendapatkan likuiditas masif ini dalam waktu singkat? Jawabannya: melalui rilis berita ekonomi \*High Impact\*.
 
@@ -26,9 +20,6 @@ Saat berita dirilis, terjadilah ledakan volatilitas. Biasanya, pergerakan pertam
 
 ## Tiga Berita Paling Mematikan di XAUUSD
 
-![[chart_default_d44872aa.svg]]
-
-
 Sebagai trader XAUUSD, Anda tidak perlu memperhatikan setiap pidato anggota bank sentral atau berita kecil. Namun, tiga berita makroekonomi AS ini wajib Anda tandai di kalender dengan tinta merah:
 
 1. **Non-Farm Payrolls (NFP):** Dirilis pada hari Jumat pertama setiap bulan. Berita ketenagakerjaan ini adalah yang paling ditunggu. Sering kali menciptakan *whipsaw* ekstrem (pergerakan tajam ke atas dan ke bawah dalam satu \*candle\* M1).
@@ -36,9 +27,6 @@ Sebagai trader XAUUSD, Anda tidak perlu memperhatikan setiap pidato anggota bank
 3. **FOMC Rate Decision & Press Conference:** Pengumuman suku bunga oleh Bank Sentral AS (The Fed) dan pidato ketuanya (Jerome Powell). Volatilitas pada FOMC sering kali terjadi dalam dua tahap: tahap pertama saat suku bunga diumumkan, dan tahap kedua (yang sering kali membalikkan arah awal) saat sesi tanya jawab dimulai 30 menit kemudian.
 
 ## Playbook Eksekusi: Bagaimana SMC Trading Saat News?
-
-![[chart_default_94178d90.svg]]
-
 
 Dalam metode ICT/SMC, ada satu aturan emas (Golden Rule) saat menghadapi berita besar: **Jangan berada di dalam market pada detik saat berita dirilis.** Risiko *slippage* dan pelebaran *spread* yang gila-gilaan dapat melompati *Stop Loss* Anda, menyebabkan kerugian jauh melebihi batas risiko 1-2% Anda.
 
@@ -67,9 +55,6 @@ Terkadang, berita dirilis selaras sempurna dengan \*Higher Timeframe Bias\*. Ali
 Oleh karena itu, masuk setelah badai berlalu adalah ciri dari eksekusi profesional tingkat lanjut.
 
 ## Kesimpulan: Sabar adalah Senjata Utama
-
-![[chart_default_b7359c50.svg]]
-
 
 Bermain di pergerakan *High Impact News* di Gold tidak diciptakan untuk mereka yang lemah jantung. Dalam *Advanced Playbook*, peran Anda bukanlah menebak masa depan, melainkan menjadi pemburu yang bereaksi pada manipulasi institusi.
 

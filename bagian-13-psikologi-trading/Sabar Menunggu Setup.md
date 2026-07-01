@@ -4,9 +4,6 @@ Bagian 13 — Psikologi Trading
 
 # [[Sabar Menunggu Setup]]
 
-![[chart_default_51e73fe6.svg]]
-
-
 Banyak pemula yang salah paham tentang apa sebenarnya deskripsi pekerjaan seorang trader profesional. Mereka sering berpikir bahwa *trader* adalah orang sibuk yang pekerjaannya menatap 6 layar monitor, memencet tombol Buy dan Sell setiap menit layaknya bermain *video game* aksi. Padahal kenyataannya, lebih dari 90% waktu seorang trader profesional dihabiskan murni untuk **MENUNGGU**. Menunggu adalah inti sari dari pekerjaan ini. Kalau kamu tidak bisa duduk diam dan bersabar, market akan memaksamu membayar sangat mahal atas ketidaksabaranmu tersebut.
 
 **Analogi Pemancing Profesional:** Bayangkan seorang pemancing ahli yang sedang mengikuti turnamen besar. Apakah dia akan melemparkan kailnya ke sembarang tempat berair, lalu menariknya setiap 10 detik, dan marah-marah kalau tidak ada ikan yang nyangkut? Tentu tidak.
@@ -16,9 +13,6 @@ Pemancing profesional akan datang pagi-pagi, mempelajari arus air, mencari lubuk
 
 ## Kenapa Pemula Sangat Sulit Bersabar?
 
-![[chart_default_64f36860.svg]]
-
-
 Ketidaksabaran ini bukan sepenuhnya salahmu; ini adalah efek dari gaya hidup modern dan kesalahan *mindset* dasar:
 
 1. **Kecanduan Dopamin Instan:** Di era TikTok dan media sosial, otak kita dilatih untuk mendapatkan hiburan dan kepuasan (dopamin) secara instan setiap kali men-*scroll* layar. Pemula membawa kebiasaan ini ke market: mereka ingin klik *Buy* sekarang dan melihat profit biru dalam waktu 2 menit. Kalau harga malah *sideways* (bergerak lambat ke samping), mereka gelisah, bosan, lalu menutup posisi secara prematur.
@@ -26,9 +20,6 @@ Ketidaksabaran ini bukan sepenuhnya salahmu; ini adalah efek dari gaya hidup mod
 3. **Ilusi Kontrol (Bekerja Keras vs Trading Keras):** Di dunia kerja nyata, semakin keras dan semakin lama kamu bekerja (lembur), biasanya semakin besar uang yang kamu hasilkan. Celakanya, di trading, "bekerja lebih keras" (menatap *chart* 12 jam non-stop dan mencari-cari alasan untuk entry) justru berbanding terbalik dengan hasil. Semakin kamu memaksa *market*, semakin besar uangmu yang dirampas.
 
 ## Cara Taktis Melatih Kesabaran di Market
-
-![[chart_default_c42701c7.svg]]
-
 
 Kesabaran bukanlah bakat bawaan lahir, melainkan sebuah *skill* teknis yang bisa dilatih. Terapkan cara-cara berikut:
 

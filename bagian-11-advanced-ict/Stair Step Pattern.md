@@ -4,17 +4,11 @@ Bagian 11 — Advanced ICT
 
 # [[Stair Step Pattern]]
 
-![[chart_default_722a29d8.svg]]
-
-
 Pernah melihat pergerakan harga yang seolah-olah sedang menaiki atau menuruni anak tangga dengan sangat rapi? Dalam literatur ICT, bentuk ini sering disebut sebagai **[[Stair Step Pattern]]**.
 
 [[Stair Step Pattern]] adalah bentuk visual dari *Efficient [[Price Delivery]]* (Pengiriman Harga yang Efisien). Pola ini menunjukkan bahwa algoritma sedang memegang kendali penuh atas arah tren, tanpa ada hambatan yang berarti. Biasanya, pola ini muncul di "Sisi Kanan Kurva" setelah *[[Smart Money Reversal (SMR)]]* terjadi.
 
 ## Mekanisme Stair Step
-
-![[chart_default_071f7746.svg]]
-
 
 Bayangkan kamu sedang menaiki tangga. Kamu melangkah naik, kaki berpijak datar sejenak, lalu melangkah naik lagi. Di market, pijakan datar itu adalah *pullback* atau area konsolidasi kecil sebelum harga melanjutkan ekspansinya.
 
@@ -34,9 +28,6 @@ Sebaliknya, dalam tren turun, harga akan jatuh tajam menembus *Support/Low*. Lal
 
 ## Kenapa Pola Ini Sangat Menguntungkan?
 
-![[chart_default_6a89eae2.svg]]
-
-
 [[Stair Step Pattern]] adalah kondisi market yang memiliki **Low Resistance [[Liquidity Run]] (LRLR)**. Artinya, jalur yang dilewati harga sangat mulus karena tidak ada *support* atau *resistance* berarti dari Timeframe Besar yang menghalangi.
 
 Keuntungannya bagi kita sebagai trader:
@@ -48,9 +39,6 @@ Keuntungannya bagi kita sebagai trader:
 **Cara Membaca Kekuatan Tangga:** Stair Step yang sehat biasanya meninggalkan FVG ([[Fair Value Gap]]) terbuka sebagian (disebut Measuring Gap) dan tidak pernah menutup sempurna. Jika harga tiba-tiba mulai menembus masuk terlalu dalam hingga menghancurkan pijakan sebelumnya, itu pertanda tren mulai kehabisan bensin.
 
 ## Kapan Harus Berhenti?
-
-![[chart_default_7b4b40d3.svg]]
-
 
 Satu kesalahan terbesar trader pemula adalah mengira anak tangga ini akan terus terbentuk sampai ke langit. Ingat kembali materi **MMXM**!
 

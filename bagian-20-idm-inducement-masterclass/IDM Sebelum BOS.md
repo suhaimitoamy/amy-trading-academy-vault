@@ -4,24 +4,15 @@ Bagian 20 — IDM / [[Inducement]] Masterclass
 
 # [[IDM Sebelum BOS]]
 
-![[chart_default_9be4af33.svg]]
-
-
 Selamat datang di materi **[[IDM Sebelum BOS]]**. Pembahasan ini merupakan gerbang utama menuju pemahaman tingkat lanjut dalam **IDM / [[Inducement]] Masterclass**. Pada tahap ini, kita tidak lagi hanya melihat market dari kacamata *support* dan *resistance* tradisional, melainkan menukik jauh ke dalam mekanika sejati yang menggerakkan harga: *Liquidity* dan jebakan (*trap*) yang dipasang oleh *Smart Money*.
 
 ## Apa Itu [[Inducement]] (IDM)?
-
-![[chart_default_19dbcb2d.svg]]
-
 
 Dalam bahasa sederhana, **[[Inducement]] (IDM)** adalah sebuah "pancingan" atau "jebakan" yang sengaja diciptakan oleh algoritma pergerakan harga atau institusi finansial berskala besar (Smart Money) untuk memicu *retail trader* agar masuk ke dalam pasar terlalu dini. Mereka diinduksi (didorong) untuk mengambil posisi beli atau jual di area yang sebenarnya tidak valid secara struktur utama.
 
 Bayangkan Anda sedang berada di sebuah jalan tol yang sepi. Anda melihat pintu keluar yang tampak sangat meyakinkan dengan papan penunjuk jalan yang terang. Anda memutuskan untuk keluar di sana, hanya untuk menyadari bahwa jalan tersebut adalah jalan buntu atau wilayah yang dijaga ketat oleh perampok. Dalam trading, pintu keluar palsu itulah yang disebut sebagai [[Inducement]].
 
 ## Hubungan Kritis antara IDM dan Break of Structure (BOS)
-
-![[chart_default_39b35082.svg]]
-
 
 Konsep *Break of Structure* (BOS) adalah fondasi dalam menentukan tren. Namun, ini adalah rahasia terbesar yang sering disalahpahami oleh 90% trader pemula: **Sebuah BOS tidak akan pernah terkonfirmasi valid jika harga belum menyapu (sweep) [[Inducement]] (IDM) sebelumnya.**
 
@@ -35,9 +26,6 @@ Sebelum *Smart Money* melanjutkan dorongan harga ke atas untuk memecahkan *Highe
 
 ## Mengapa Smart Money Membutuhkan IDM?
 
-![[chart_fvg_354edfb2.svg]]
-
-
 Institusi perbankan tidak bisa sekadar menekan tombol "Buy" di platform trading dengan ukuran lot jutaan dolar seperti trader biasa. Jika mereka melakukan itu, *slippage* akan sangat parah dan mereka akan mendapatkan harga rata-rata (*average price*) yang sangat buruk karena tidak ada cukup penjual di harga tersebut. Untuk membeli dalam jumlah raksasa, mereka butuh orang-orang yang bersedia menjual kepada mereka.
 
 Ketika harga menyapu IDM ke arah bawah, apa yang terjadi di bursa?   
@@ -47,9 +35,6 @@ Ketika harga menyapu IDM ke arah bawah, apa yang terjadi di bursa?
 Banjir pesanan "Sell" (likuiditas jual) dari kedua kelompok ritel inilah yang diborong oleh institusi untuk memenuhi pesanan "Buy" raksasa mereka secara instan tanpa menggeser harga. Setelah pesanan terpenuhi di area harga murah (*discount*), harga ditarik naik dengan cepat ke arah tren asli, meninggalkan *retail trader* dalam keadaan rugi, kebingungan, dan putus asa.
 
 ## Langkah-langkah Memetakan [[IDM Sebelum BOS]]
-
-![[chart_default_1484ef30.svg]]
-
 
 Untuk menghindari jebakan berulang ini, Anda harus melatih mata Anda memetakan grafik dengan aturan yang baku dan mekanis. Jauhkan emosi dan tebakan, gunakan langkah mekanis berikut:
 
@@ -64,17 +49,11 @@ Untuk menghindari jebakan berulang ini, Anda harus melatih mata Anda memetakan g
 
 ## Mitos "[[Support dan Resistance]]" dalam Konteks IDM
 
-![[chart_default_0877ca21.svg]]
-
-
 Sering kali, level IDM bertepatan persis dengan area yang oleh buku teks klasik disebut sebagai *Minor Support* atau *Minor Resistance*. Selama puluhan tahun, buku teks mengajarkan satu mantra: "Beli saat harga menyentuh support, Jual saat harga menyentuh resistance". Di era algoritma modern, inilah jebakan terbesarnya.
 
 Dalam kacamata *Smart Money Concepts* (SMC), sebuah *minor support* bukanlah lantai beton tebal yang dirancang untuk menahan harga. Sebaliknya, ia adalah lantai kaca tipis yang sengaja dipasang agar kerumunan orang beramai-ramai melangkah dan berdiri di atasnya. Ketika beban sudah dirasa cukup berat (akumulasi order), lantai kaca itu dipecahkan. Pemahaman bahwa IDM adalah ilusi *support/resistance* yang didesain secara spesifik untuk ditembus akan mengubah total cara pandang Anda melihat pergerakan *candlestick*.
 
 ## Contoh Kasus Pergerakan di Chart
-
-![[chart_default_959b0d16.svg]]
-
 
 Mari kita visualisasikan simulasi pada pasangan mata uang GBP/USD di *timeframe* 15 menit (M15). Harga sedang bergerak naik sangat kuat (*Impulsive move*). Tiba-tiba di pertengahan jalan, harga membuat jeda sesaat berupa satu *candle* merah yang menembus *low* dari *candle* hijau sebelumnya, lalu harga kembali lanjut terbang ke atas mencetak rekor harga tertinggi baru di sesi itu.
 

@@ -4,17 +4,11 @@ Bagian 10 — XAUUSD Playbook
 
 # [[Contoh Playbook Harian]]
 
-![[chart_default_cbb604f0.svg]]
-
-
 Sepanjang **Bagian 10: XAUUSD Playbook** ini, kita telah membedah banyak "potongan puzzle" secara terpisah: Karakter volatilitas Gold, Waktu Terbaik (Killzones), Penentuan Daily Bias, Pemetaan Liquidity Map, hingga teknik eksekusi M15-M5-M1. Sekarang, tiba saatnya menyatukan semua potongan puzzle tersebut menjadi satu kerangka rutinitas utuh.
 
 Trader yang sukses adalah trader yang sangat membosankan. Mereka jarang merasakan adrenalin karena mereka hanya mengeksekusi *Standard Operating Procedure (SOP)* yang sama secara mekanis setiap hari. Berikut adalah contoh **Playbook Harian (Daily Routine)** dari seorang *Day Trader* berbasis *Smart Money Concepts*.
 
 ## Fase 1: Persiapan Pagi (Pukul 07.00 - 08.00 WIB)
-
-![[chart_default_f064bec5.svg]]
-
 
 Pagi hari bukanlah waktu untuk buru-buru menekan tombol *Buy* atau *Sell*, melainkan waktu tenang untuk "menggambar peta pertempuran" hari ini.
 
@@ -26,9 +20,6 @@ Pagi hari bukanlah waktu untuk buru-buru menekan tombol *Buy* atau *Sell*, melai
 
 ## Fase 2: London [[Killzone]] (Pukul 14.00 - 17.00 WIB)
 
-![[chart_default_b9d4009e.svg]]
-
-
 Bursa Eropa mulai buka dan beroperasi. Volume uang nyata mulai masuk ke *order book*. Saatnya mengintip apakah ada peluang *setup* yang sejalan dengan bias kita tadi pagi.
 
 1. **Tandai Kotak Sesi Asia:** Buka chart M15. Tarik garis kotak yang melingkupi pergerakan harga tertinggi (Asian High) dan terendah (Asian Low) dari jam 06.00 hingga 13.00 WIB.
@@ -39,9 +30,6 @@ Bursa Eropa mulai buka dan beroperasi. Volume uang nyata mulai masuk ke *order b
 
 ## Fase 3: New York [[Killzone]] (Pukul 19.30 - 22.30 WIB)
 
-![[chart_default_79d63372.svg]]
-
-
 Ini adalah jam tayang utama (Prime Time). Di sinilah sebagian besar uang global berpindah tangan dengan sangat cepat.
 
 1. **Tandai Ujung London:** Buka *chart*, tandai titik tertinggi dan terendah baru yang baru saja dicetak oleh pergerakan Sesi London sore tadi. (London High & London Low).
@@ -51,18 +39,12 @@ Ini adalah jam tayang utama (Prime Time). Di sinilah sebagian besar uang global 
 
 ## Fase 4: Penutupan Hari (Review & Journaling)
 
-![[chart_default_fd78675b.svg]]
-
-
 Seorang *trader* amatir akan langsung menutup laptop setelah profit besar untuk pamer, atau membanting laptop karena marah habis kena SL. Sebaliknya, *trader* profesional selalu mengakhiri hari dengan evaluasi dingin.
 
 * Lakukan Screenshot (tangkap layar) pada chart di tempat jarum posisimu masuk (entry) dan keluar (exit).
 * Tulis di **[[Jurnal Trading]]** (bisa di aplikasi Notion, Excel, atau buku catatan fisik): Apakah kamu disiplin mematuhi SOP hari ini? Apakah emosimu sempat terpancing FOMO? Jika transaksimu terkena SL, apakah karena memang analisamu yang cacat struktural, atau karena pelebaran *spread* konyol saat berita?
 
 ## Kata Penutup untuk XAUUSD Playbook
-
-![[chart_default_5f04ffd8.svg]]
-
 
 Gold (XAUUSD) bukanlah monster buas yang tidak bisa dijinakkan. Ia hanyalah sebuah instrumen berkecepatan tinggi. Ia adalah mesin pencetak peluang konsisten, asalkan kamu mampu memandang *chart* dengan logika kacamata likuiditas (Liquidity & Order Flow), BUKAN dengan nafsu cepat kaya (Greed) atau rasa takut ketinggalan kereta (FOMO).
 

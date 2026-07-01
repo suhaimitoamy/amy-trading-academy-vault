@@ -4,15 +4,9 @@ Bagian 21 — IFVG / Inversion Model
 
 # [[FVG Gagal Menjadi IFVG]]
 
-![[chart_fvg_1d3c6e9f.svg]]
-
-
 Selamat datang di materi **[[FVG Gagal Menjadi IFVG]]**. Pembahasan ini adalah bagian dari eksekusi tingkat lanjut dalam **Smart Money Concepts (SMC)** dan **Inner Circle Trader (ICT)**, khususnya mengenai **IFVG / Inversion Model**. Pada materi sebelumnya, kita telah banyak membahas mengenai [[Fair Value Gap]] (FVG) sebagai area ketidakseimbangan pasar yang bertindak sebagai magnet atau area pantulan harga. Namun, apa yang terjadi ketika harga ternyata tidak memantul di area FVG tersebut dan justru menjebolnya dengan kuat? Di sinilah konsep **Inversion [[Fair Value Gap]] (IFVG)** lahir dan memberikan kita perspektif baru tentang fleksibilitas pasar.
 
 ## Apa Itu IFVG (Inversion [[Fair Value Gap]])?
-
-![[chart_fvg_b91c8fc5.svg]]
-
 
 Inversion [[Fair Value Gap]], atau sering disingkat sebagai IFVG, secara harfiah berarti FVG yang berbalik fungsi. Dalam konsep *support* dan *resistance* klasik pada \*price action\* konvensional, kita mengenal istilah \*Support Becomes Resistance\* (SBR) dan \*Resistance Becomes Support\* (RBS). Konsep IFVG dalam metodologi ICT memiliki kemiripan filosofis dengan hal tersebut, namun secara khusus diterapkan pada area *imbalance* (ketidakseimbangan harga berupa celah FVG) bukan sekadar garis harga semata.
 
@@ -27,9 +21,6 @@ Menariknya, dalam logika Smart Money, sebuah FVG yang gagal ini tidak lantas men
 
 ## Mekanika Pasar & Psikologi: Mengapa FVG Bisa Gagal?
 
-![[chart_fvg_743154dc.svg]]
-
-
 Untuk benar-benar menguasai Inversion Model, kita tidak boleh hanya sekadar menghafal bentuk pola *candle* di layar grafik. Kita dituntut untuk memahami narasi atau aliran pesanan (\*order flow\*) dan psikologi massa di baliknya. Mengapa Smart Money membiarkan sebuah FVG tertembus begitu saja?
 
 Bayangkan situasi pasar sedang dalam tren turun (Downtrend) yang jelas, dan banyak FVG Bearish terbentuk berturut-turut. Para trader ritel dan bahkan algoritma-algoritma kecil secara konsisten melakukan aksi jual setiap kali harga naik menguji FVG Bearish tersebut (karena itu adalah *Premium Array* yang ideal). Tiba-tiba, institusi perbankan besar memutuskan bahwa fase akumulasi mereka di harga bawah telah selesai, atau terjadi perilisan berita fundamental makroekonomi yang membalikkan fundamental pasar.
@@ -39,9 +30,6 @@ Saat institusi ingin membalikkan arah pasar menjadi tren naik (Uptrend), mereka 
 Tertembusnya FVG tersebut menandakan bahwa likuiditas di sisi penjual (tenaga *seller*) di area tersebut telah habis atau tidak lagi relevan untuk menahan gelombang dari *buyer* besar (Smart Money). Institusi kini mengubah FVG lama tersebut menjadi titik keseimbangan baru. Ketika harga kemudian mengalami koreksi turun dan menguji area FVG yang sudah tertembus itu (sekarang beralih fungsi menjadi Bullish IFVG), itu adalah momen di mana algoritma perbankan menempatkan lebih banyak posisi *buy*, menyerap sisa-sisa aksi jual trader yang masih kebingungan, dan harga pun akan memantul naik secara eksponensial. Itulah rahasia mengapa FVG yang gagal justru berubah menjadi area pijakan peluncuran roket yang sangat kuat.
 
 ## Ciri-Ciri FVG yang Gagal Menjadi IFVG Valid
-
-![[chart_fvg_3bb14e67.svg]]
-
 
 Sebagai trader disiplin, kita tahu bahwa pasar dipenuhi oleh manipulasi. Oleh karena itu, tidak semua FVG yang sekilas tampak tertembus otomatis menjadi IFVG yang layak dan aman untuk ditradingkan. Berikut adalah seperangkat kriteria ketat untuk mengonfirmasi bahwa sebuah FVG telah sah bertransformasi menjadi IFVG yang valid:
 
@@ -58,9 +46,6 @@ Sebagai trader disiplin, kita tahu bahwa pasar dipenuhi oleh manipulasi. Oleh ka
 
 ## Analogi Menarik IFVG: Lantai dan Plafon Kaca Tempered
 
-![[chart_fvg_29cb07fd.svg]]
-
-
 Mari kita gunakan sebuah perumpamaan visual yang sederhana untuk melekatkan pemahaman Anda mengenai konsep FVG yang gagal ini. Bayangkan setiap FVG yang terbentuk di *chart* sebagai sebuah lembaran kaca *tempered* yang dipasang melintang. Bullish FVG ibarat lantai kaca yang tebal di bawah kaki Anda (Support), dan Bearish FVG ibarat plafon kaca yang tebal di atas kepala Anda (Resistance).
 
 Saat Anda melemparkan bola karet (harga yang berjalan normal) dengan tenaga biasa ke arah plafon kaca (Bearish FVG), bola itu akan memantul keras kembali ke bawah karena kaca *tempered* tersebut cukup kuat menahan benturan biasa. Ini adalah fungsi dan sifat natural FVG pada umumnya.
@@ -70,9 +55,6 @@ Namun, bayangkan skenario ekstrem: apa yang terjadi jika seseorang menembakkan p
 Nah, karena area plafon kaca tersebut sekarang sudah tertembus dan terbuka, ia bukan lagi penghalang. Jika Anda kemudian melompat ke lantai atas (berada di atas area plafon yang berlubang tersebut), bingkai baja tebal bekas dudukan plafon kaca tadi tidak hilang. Jika Anda melangkah mundur, pinggiran bingkai tersebut kini berfungsi sebagai pinggiran **lantai baru** bagi Anda untuk berdiri dengan kokoh. Lantai baru inilah analogi sempurna dari Inversion [[Fair Value Gap]]. Ledakan tenaga dari peluru meriam Smart Money telah menghancurkan FVG lama dan membalikkan fungsinya 180 derajat untuk menjadi pijakan (IFVG) bagi pendakian harga selanjutnya.
 
 ## Mengapa Trading Menggunakan Inversion Model Sangat Menguntungkan?
-
-![[chart_fvg_06e2f698.svg]]
-
 
 Dunia trading itu kejam bagi mereka yang kaku, dan bersahabat bagi mereka yang fleksibel. Mayoritas trader ritel terjebak saat menganalisis pasar karena mereka sering kali bersikap terlalu egois mempertahankan bias satu arah. Mereka terlalu mencintai analisis awal mereka. Ketika harga mendekati FVG andalan mereka, mereka langsung menaruh harapan penuh. Jika ternyata harga tanpa ampun menjebol FVG tersebut, mereka akan merasakan panik luar biasa, terkena Stop Loss dengan menyakitkan, lalu marah dan kehilangan arah (\*tilt\*).
 

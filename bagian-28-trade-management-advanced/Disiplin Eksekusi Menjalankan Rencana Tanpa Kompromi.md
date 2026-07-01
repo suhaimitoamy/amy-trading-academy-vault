@@ -4,24 +4,15 @@ Bagian 28 — Advanced Entry Workflow
 
 # Disiplin Eksekusi: Menjalankan Rencana Tanpa Kompromi
 
-![[chart_default_82619301.svg]]
-
-
 **Analogi Amy:** "Analisis yang hebat tidak akan pernah menghasilkan keuntungan jika tidak dibarengi dengan eksekusi yang disiplin. Trading bukan tentang seberapa pintar kamu menebak arah pasar, melainkan seberapa setia kamu pada rencana yang telah kamu buat sendiri. Disiplin adalah jembatan antara rencana dan hasil."
 
 ## Masalah yang Sering Menjebak Trader
-
-![[chart_default_8df657e9.svg]]
-
 
 Banyak trader memiliki strategi yang menguntungkan di atas kertas, namun gagal total saat berhadapan dengan pasar yang sedang bergerak. Masalahnya bukan pada strateginya, melainkan pada **eksekusi**. Saat emosi seperti rasa takut, serakah, dan harapan mulai muncul, trader seringkali melanggar aturan mereka sendiri: masuk terlalu cepat, keluar terlalu lambat, memindahkan *Stop Loss*, atau bahkan tidak berani mengambil *setup* yang sudah valid.
 
 Memahami **Disiplin Eksekusi** adalah pembeda antara trader amatir dan profesional. Disiplin bukan berarti kaku, melainkan memiliki kendali penuh atas tindakan kamu di depan layar. Kita akan membongkar bagaimana membangun mentalitas eksekusi yang kuat, cara mengatasi hambatan psikologis saat menekan tombol *entry*, dan bagaimana menjaga konsistensi tindakan agar hasil trading kamu menjadi terukur dan dapat diulang.
 
 ## 1. Apa Itu Disiplin Eksekusi? (The "How")
-
-![[chart_default_9ea3768a.svg]]
-
 
 Disiplin eksekusi adalah kemampuan untuk melakukan tindakan yang tepat, di waktu yang tepat, sesuai dengan rencana yang telah ditetapkan sebelumnya, tanpa terpengaruh oleh kondisi emosional sesaat.
 
@@ -34,9 +25,6 @@ Disiplin eksekusi adalah kemampuan untuk melakukan tindakan yang tepat, di waktu
 
 ## 2. Musuh Utama Disiplin Eksekusi
 
-![[chart_default_ceae433e.svg]]
-
-
 Ada tiga emosi utama yang seringkali merusak disiplin seorang trader saat berada di depan layar:
 
 * **Rasa Takut (Fear):** Takut rugi, takut salah, atau takut kehilangan profit yang sudah ada. Ini menyebabkan trader ragu untuk *entry* atau keluar terlalu cepat.
@@ -44,9 +32,6 @@ Ada tiga emosi utama yang seringkali merusak disiplin seorang trader saat berada
 * **Harapan (Hope):** Berharap harga akan berbalik arah saat sudah mengenai *Stop Loss*. Ini adalah emosi paling berbahaya yang menyebabkan kerugian besar.
 
 ## Patokan Cepatnya
-
-![[chart_default_c07d1b18.svg]]
-
 
 **Patokan singkat:**
 
@@ -57,9 +42,6 @@ Ada tiga emosi utama yang seringkali merusak disiplin seorang trader saat berada
 * ****Kesiapan**** — **Eksekusi Profesional:** Sudah tahu apa yang dilakukan jika salah | **Eksekusi Amatir:** Panik saat harga bergerak melawan
 
 ## 4. Cara Membangun Disiplin Eksekusi
-
-![[chart_default_2b75391f.svg]]
-
 
 Disiplin bukanlah bakat bawaan, melainkan otot mental yang harus dilatih setiap hari.
 
@@ -72,17 +54,11 @@ Disiplin bukanlah bakat bawaan, melainkan otot mental yang harus dilatih setiap 
 
 ## 5. Disiplin dalam Menghadapi Kerugian
 
-![[chart_default_97c442ba.svg]]
-
-
 Salah satu ujian terbesar disiplin adalah saat harga mendekati *Stop Loss*. Trader yang disiplin akan membiarkan pasar membuktikan bahwa ide mereka salah. Trader yang tidak disiplin akan memindahkan *Stop Loss*, melakukan *averaging down*, atau menutup posisi secara manual karena takut, yang seringkali justru merusak statistik jangka panjang mereka.
 
 Ingatlah: **Satu kerugian yang disiplin jauh lebih baik daripada satu keuntungan yang didapat dari melanggar aturan.**
 
 ## 6. Kesalahan Umum dalam Eksekusi
-
-![[chart_default_d3948a9c.svg]]
-
 
 * **Hesitation (Ragu-ragu):** Menunggu konfirmasi terlalu banyak hingga harga sudah lari jauh (akhirnya berujung pada *chasing*).
 * **Revenge Trading:** Langsung masuk lagi setelah rugi untuk "mengambil kembali" uang yang hilang.
@@ -90,9 +66,6 @@ Ingatlah: **Satu kerugian yang disiplin jauh lebih baik daripada satu keuntungan
 * **Melanggar Batas Risiko:** Menggunakan *lot* yang lebih besar dari biasanya karena merasa "sangat yakin" pada satu *setup*.
 
 ## 7. Glosarium Bab 5
-
-![[chart_default_ec933f71.svg]]
-
 
 * **Disiplin Eksekusi:** Kesetiaan pada rencana trading saat melakukan tindakan di pasar.
 * **Trading Plan:** Dokumen tertulis yang berisi aturan lengkap untuk melakukan trading.
@@ -102,9 +75,6 @@ Ingatlah: **Satu kerugian yang disiplin jauh lebih baik daripada satu keuntungan
 
 ## 8. Ringkasan Bab
 
-![[chart_default_3d69fd8e.svg]]
-
-
 * Disiplin eksekusi adalah kunci untuk mengubah strategi menjadi keuntungan nyata.
 * Emosi (takut, serakah, harapan) adalah penghambat utama disiplin yang harus dikelola.
 * Trader profesional fokus pada kualitas proses, sementara amatir fokus pada hasil uang instan.
@@ -113,15 +83,9 @@ Ingatlah: **Satu kerugian yang disiplin jauh lebih baik daripada satu keuntungan
 
 ## Penutup
 
-![[chart_default_a68f5b66.svg]]
-
-
 Disiplin eksekusi adalah bentuk tertinggi dari rasa hormat terhadap diri sendiri dan modal kamu. Saat kamu mulai bisa mengeksekusi rencana dengan dingin, tanpa drama emosional, kamu telah melangkah masuk ke dunia trading profesional. Di bab berikutnya, kita akan mulai membahas model-model eksekusi spesifik, dimulai dengan **2022 Mentorship Entry Model**, untuk memberikan kamu cara baca kerja teknis yang lebih tajam.
 
 ## Catatan
-
-![[chart_default_341f938e.svg]]
-
 
 *Tugas Praktik: Buatlah checklist sederhana berisi 5 kriteria utama kamu sebelum entry (misalnya: Bias, POI, Time, Sweep, MSS). Gunakan checklist ini untuk 10 trade berikutnya. Jangan lakukan entry jika ada satu kriteria yang tidak tercentang. Setelah 10 trade, evaluasi bagaimana checklist ini membantu kamu tetap disiplin dan mengurangi kesalahan emosional.*
 

@@ -4,9 +4,6 @@ Bagian 13 — Psikologi Trading
 
 # [[Revenge Trading (Balas Dendam ke Market)]]
 
-![[chart_default_605fc9ad.svg]]
-
-
 **Revenge Trading** (Trading Balas Dendam) adalah tindakan impulsif di mana seorang trader mencoba secara paksa dan agresif untuk mendapatkan kembali uang yang baru saja hilang akibat posisinya terkena Stop Loss (SL). Ini adalah penyakit lanjutan yang sering kali terjadi hanya dalam hitungan detik setelah kerugian dicetak di layar.
 
 Reaksi ini sangatlah natural bagi manusia. Ketika kita di dunia nyata kehilangan sesuatu yang berharga, insting primitif kita akan menyuruh kita untuk merebutnya kembali saat itu juga. Di kehidupan sosial, bersikap ngotot mungkin kadang berhasil. Tapi di hadapan market global yang dikendalikan triliunan dolar, insting balas dendam ini adalah resep pasti menuju kebangkrutan total (*Margin Call*).
@@ -18,9 +15,6 @@ Itulah visualisasi nyata dari *Revenge Trading*. Kamu tidak lagi bermain untuk m
 
 ## Tanda-Tanda Kamu Sedang Melakukan Revenge Trading
 
-![[chart_default_8268d6ab.svg]]
-
-
 Sangat mudah untuk terjebak tanpa sadar. Perhatikan gejala-gejala klinis berikut pada dirimu:
 
 * **Entry Instan Pasca-Loss:** Begitu posisimu terkena Stop Loss merah, belum ada 1 menit berlalu, kamu sudah memencet tombol *Buy/Sell* lagi untuk membuka posisi baru. Seringkali kamu berbalik arah dari analisa awal (tadi Buy kena SL, sekarang langsung balas Sell).
@@ -29,17 +23,11 @@ Sangat mudah untuk terjebak tanpa sadar. Perhatikan gejala-gejala klinis berikut
 
 ## Kenapa Balas Dendam ke Market Selalu Berakhir Bencana?
 
-![[chart_default_8eeeb7ba.svg]]
-
-
 Ketika kamu melakukan balas dendam, kamu beroperasi murni dengan bahan bakar amarah (*anger*) dan kepanikan (*panic*). Secara medis, dalam kondisi ini aliran darah lari ke *amygdala* (otak primitif) dan meninggalkan *prefrontal cortex* (pusat logika). Singkatnya, IQ trading-mu secara harfiah turun drastis seketika.
 
 Kamu kehilangan kemampuan untuk melihat chart secara objektif. *Market* yang sebenarnya sedang tidak jelas arahnya (*choppy/sideways*) tiba-tiba terlihat seperti setup A+ di matamu yang sedang kalap. Kerugian kedua dan ketiga pun datang bertubi-tubi. Satu sesi *revenge trading* berdurasi 10 menit bisa dengan mudah menghapus seluruh profit konsisten yang kamu kumpulkan susah payah selama satu bulan penuh.
 
 ## Cara Memutus Rantai Balas Dendam
-
-![[chart_default_e1856899.svg]]
-
 
 Untuk mengobati *revenge trading*, kamu harus memiliki "SOP Keselamatan Darurat" yang bersifat memaksa:
 

@@ -4,15 +4,9 @@ Bagian 18 — Advanced Sweep & Delivery Model
 
 # [[Apa Itu Liquidity]] Run? (Momen Harga Mulai Berlari)
 
-![[chart_liquidity_3524cc03.svg]]
-
-
 **Analogi Amy:** "Jika [[Liquidity Grab]] adalah sapuan awal yang masih ragu-ragu, maka [[Liquidity Run]] adalah kondisi di mana pasar sudah benar-benar mulai 'berlari' menuju target berikutnya. Inilah momen di mana narasi pasar berubah dari manipulasi menjadi distribusi yang bertenaga."
 
 ## Gerakan Besar Belum Tentu Gerakan Benar
-
-![[chart_default_0c46b8bd.svg]]
-
 
 Banyak trader bisa melihat sapuan liquidity (*Sweep*), tetapi tidak semua bisa membedakan antara reaksi awal yang masih rapuh (*Grab*) dan pergerakan yang sudah benar-benar berjalan (*Run*). Kegagalan membedakan keduanya sering membuat trader:
 
@@ -48,9 +42,6 @@ Jadi bab ini adalah tahap ketika kamu mulai memahami:
 
 ## 1. [[Apa Itu Liquidity]] Run?
 
-![[chart_liquidity_570f87f8.svg]]
-
-
 **[[Liquidity Run]]** adalah kondisi ketika setelah terjadi *liquidity event* seperti **Sweep** atau **Grab**, market benar-benar mulai bergerak secara agresif dan terarah menuju target liquidity berikutnya.
 
 Sederhananya:
@@ -72,9 +63,6 @@ Kalau bab 2 masih bicara tentang reaksi awal, maka bab 3 mulai bicara tentang:
 **perjalanan yang benar-benar berjalan.**
 
 ## 2. Urutan Sederhana: Sweep → Grab → Run
-
-![[chart_liquidity_a440c7d7.svg]]
-
 
 Agar bab ini lebih mudah dipahami, lihat urutan dasarnya seperti ini:
 
@@ -99,9 +87,6 @@ Jadi [[Liquidity Run]] biasanya lahir **setelah**:
 Inilah kenapa trader yang terburu-buru masuk di fase grab sering merasa setup-nya “belum enak”, sedangkan trader yang masuk saat run sudah jelas biasanya lebih tenang.
 
 ## 3. Apa Bedanya Run dengan Grab?
-
-![[chart_default_8390b408.svg]]
-
 
 Ini bagian terpenting dari bab ini.
 
@@ -128,9 +113,6 @@ Jadi:
 
 ## 4. Cara Baca Sederhana [[Liquidity Run]]
 
-![[chart_liquidity_2fe74fc9.svg]]
-
-
 Agar lebih gampang, [[Liquidity Run]] biasanya punya urutan seperti ini:
 
 1. **liquidity diambil**
@@ -143,9 +125,6 @@ Agar lebih gampang, [[Liquidity Run]] biasanya punya urutan seperti ini:
 Kalau semua ini mulai terlihat, maka trader bisa membaca bahwa market tidak lagi sekadar “bereaksi”, tetapi mulai **delivery** ke arah objective selanjutnya.
 
 ## 5. Kenapa [[Liquidity Run]] Penting?
-
-![[chart_liquidity_b27bf8b0.svg]]
-
 
 Karena inilah fase ketika trader mulai punya dasar yang lebih kuat untuk:
 
@@ -169,9 +148,6 @@ Tanpa memahami [[Liquidity Run]], trader sering:
 
 ## Patokan Cepat Saat Membaca Gerakan Harga
 
-![[chart_default_0993526c.svg]]
-
-
 **Patokan singkat:**
 
 * ****Kematangan**** — **[[Liquidity Grab]]:** Reaksi awal, masih rapuh | **[[Liquidity Run]]:** Pergerakan matang, lebih bertenaga
@@ -183,9 +159,6 @@ Tanpa memahami [[Liquidity Run]], trader sering:
 Tabel ini membantu trader memahami bahwa run bukan sekadar grab yang lebih besar, tetapi fase yang berbeda dalam cerita market.
 
 ## 7. Ciri Umum [[Liquidity Run]] di Chart
-
-![[chart_liquidity_26469010.svg]]
-
 
 Beberapa tanda visual yang sering muncul saat market berada dalam fase [[Liquidity Run]]:
 
@@ -219,9 +192,6 @@ Arah market mulai terasa tertarik ke:
 
 ## 8. [[Liquidity Run]] dan Displacement
 
-![[chart_liquidity_adfd0b43.svg]]
-
-
 Salah satu kata kunci terbesar di bab ini adalah **Displacement**.
 
 ### Apa itu displacement?
@@ -253,9 +223,6 @@ Jadi displacement adalah salah satu tanda paling penting bahwa run sudah mulai m
 
 ## 9. [[Liquidity Run]] dan MSS
 
-![[chart_liquidity_bfc0199e.svg]]
-
-
 **Market Structure Shift (MSS)** juga sangat erat dengan [[Liquidity Run]].
 
 Sering kali run menjadi lebih meyakinkan ketika:
@@ -275,9 +242,6 @@ Dalam urutan ini:
 Jadi [[Liquidity Run]] sering menjadi fase sesudah atau bersamaan dengan konfirmasi struktural yang lebih kuat.
 
 ## 10. [[Liquidity Run]] dan BOS
-
-![[chart_liquidity_fd81364e.svg]]
-
 
 Selain MSS, **BOS** juga bisa hadir dalam [[Liquidity Run]].
 
@@ -300,9 +264,6 @@ Jadi dalam banyak kasus:
 * **Run** adalah fase ketika semua itu mulai terasa hidup
 
 ## 11. Hubungan Run dengan Konsep Delivery
-
-![[chart_default_6281da1a.svg]]
-
 
 [[Liquidity Run]] adalah salah satu inti dari **Delivery**.
 
@@ -329,9 +290,6 @@ ia adalah momen ketika narasi market berubah dari manipulasi menjadi ekspansi ya
 
 ## 12. [[Liquidity Run]] dan [[Draw on Liquidity]]
 
-![[chart_liquidity_20f629a5.svg]]
-
-
 Kalau ingin memahami run dengan baik, selalu hubungkan dengan **[[Draw on Liquidity]]**.
 
 Pertanyaan pentingnya:
@@ -352,9 +310,6 @@ Jadi run tidak dibaca sendirian.
 Run dibaca bersama target yang sedang diburu.
 
 ## 13. Liquidity Path dan Liquidity Objective
-
-![[chart_liquidity_6eeb6ef0.svg]]
-
 
 Bab ini juga sangat cocok untuk memasukkan dua istilah glosarium penting:
 
@@ -381,9 +336,6 @@ Jadi [[Liquidity Run]] bukan sekadar gerakan cepat, tetapi gerakan cepat yang:
 
 ## 14. Liquidity Expansion dan Momentum Delivery
 
-![[chart_liquidity_28b19dee.svg]]
-
-
 [[Liquidity Run]] juga sangat dekat dengan:
 
 * **Liquidity Expansion**
@@ -403,9 +355,6 @@ Di sinilah trader mulai melihat bahwa market benar-benar:
 
 ## 15. Ciri Run yang Lemah
 
-![[chart_default_3b1ee3ca.svg]]
-
-
 Tidak semua yang terlihat seperti run itu kuat.
 
 Ciri run yang lemah:
@@ -421,9 +370,6 @@ Kalau tanda-tanda ini muncul, trader harus hati-hati.
 Bisa jadi market belum benar-benar run, masih stuck di fase grab atau manipulation.
 
 ## 16. Kesalahan Umum Trader
-
-![[chart_default_a89a0821.svg]]
-
 
 ### 1) Mengira Grab Sudah Sama dengan Run
 
@@ -447,9 +393,6 @@ Padahal harus dilihat juga konteks sweep, grab, MSS, dan target berikutnya.
 
 ## 17. Glosarium Bab 3
 
-![[chart_default_dc1f44d2.svg]]
-
-
 * **[[Liquidity Run]]:** Pergerakan harga yang agresif dan terarah menuju target liquidity berikutnya.
 * **Delivery:** Proses market mengantar harga dari satu level ke level berikutnya.
 * **Displacement:** Pergerakan harga yang sangat kuat dan cepat, menunjukkan niat institusional.
@@ -462,9 +405,6 @@ Padahal harus dilihat juga konteks sweep, grab, MSS, dan target berikutnya.
 
 ## 18. Ringkasan Bab
 
-![[chart_default_97907236.svg]]
-
-
 * **[[Liquidity Run]]** adalah tahap ketika market benar-benar mulai bergerak menuju target berikutnya.
 * Run berbeda dari grab karena sudah lebih matang, lebih tegas, dan lebih bertenaga.
 * Tanda penting run adalah adanya displacement, arah yang lebih jelas, dan objective yang lebih terbaca.
@@ -474,15 +414,9 @@ Padahal harus dilihat juga konteks sweep, grab, MSS, dan target berikutnya.
 
 ## Penutup
 
-![[chart_default_8509930e.svg]]
-
-
 Saat kamu mulai bisa membedakan antara **grab** dan **run**, chart akan terasa jauh lebih masuk akal. Kamu tidak lagi hanya melihat bahwa market sudah menyapu liquidity, tetapi juga mulai memahami apakah market benar-benar sedang mempersiapkan pergerakan besar atau baru memberi tanda awal. Dari titik ini, trader mulai membaca market dengan lebih dewasa: bukan sekadar melihat sapuan, tetapi melihat **kapan market mulai berlari menuju objective berikutnya**.
 
 ## Catatan
-
-![[chart_default_647eac46.svg]]
-
 
 *Bab ini adalah kunci untuk memahami kapan sebuah setup mulai matang untuk dipegang dengan lebih percaya diri. Latih mata kamu untuk membedakan antara reaksi awal yang masih rapuh dan pergerakan yang benar-benar sudah punya displacement, objective, dan delivery yang jelas.*
 

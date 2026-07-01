@@ -4,24 +4,15 @@ Bagian 30 — A+ Setup Library & Full Checklist
 
 # Market Maker Models (MMXM): Peta Besar Pengiriman Harga
 
-![[chart_default_ec626b9d.svg]]
-
-
 **Analogi Amy:** "Harga tidak bergerak secara acak mencari pembeli atau penjual. Harga dikirimkan (*delivered*) oleh algoritma dari satu [[Liquidity Pool]] ke [[Liquidity Pool]] lainnya. Market Maker Models (MMXM) adalah cara baca kerja tertinggi yang mengungkap bagaimana siklus pengumpulan, manipulasi, dan distribusi ini berulang di semua timeframe."
 
 ## Setelah Entry, Tugasmu Bukan Lagi Menebak
-
-![[chart_default_b9b6bd5d.svg]]
-
 
 Selama ini, mungkin kamu bertrading dengan melihat satu demi satu *setup* kecil. Kamu melihat FVG, kamu *entry*. Kamu melihat [[Order Block]], kamu *entry*. Meskipun cara ini bisa menghasilkan profit sesaat, kamu sering kali kebingungan saat harga tiba-tiba berbalik tajam dan menembus semua area tahanan kamu seolah-olah tidak ada apa-apa di sana.
 
 Itu terjadi karena kamu terjebak dalam "cara baca kecil" (mikro) tanpa memahami **peta besar** makro. *Market Maker Models* (terdiri dari *Buy Model* dan *Sell Model*, atau disingkat MMXM) adalah cetak biru tentang bagaimana institusi secara metodis membalikkan arah pasar. Dengan memahami MMXM, kamu akan tahu persis di tahap mana pasar saat ini berada, dan yang lebih penting, kamu akan tahu kapan *setup* FVG kamu hanyalah sebuah jebakan di dalam fase distribusi, dan kapan *setup* tersebut adalah awal dari sebuah tren raksasa.
 
 ## 1. Anatomi Algoritma Pengiriman Harga
-
-![[chart_default_e84e87dd.svg]]
-
 
 ICT (Inner Circle Trader) memperkenalkan bahwa harga dikendalikan oleh algoritma sentral (IPDA - *Interbank [[Price Delivery]] Algorithm*). Algoritma ini hanya memiliki satu tujuan: Menawarkan harga dari tingkat Premium ke tingkat Discount, atau sebaliknya, untuk menyerap liquidity.
 
@@ -31,9 +22,6 @@ Proses perpindahan ini tidak dilakukan dalam satu garis lurus. Ia dilakukan mela
 * **Sisi Kanan (The Buy Curve pada Buy Model):** Setelah titik terendah (Reversal) terjadi, harga berbalik naik tajam. Ini adalah tahap Distribusi, di mana institusi mengirimkan harga ke titik awal konsolidasi lama untuk menjual aset mereka dengan keuntungan.
 
 ## 2. Lima Fase Market Maker Sell Model (MMSM)
-
-![[chart_bearish_9d2d7401.svg]]
-
 
 Mari kita bedah model *Sell* (ketika harga akan berbalik turun):
 
@@ -47,17 +35,11 @@ Mari kita bedah model *Sell* (ketika harga akan berbalik turun):
 
 ## 3. "The Left Curve Provides The Target" (Sisi Kiri Adalah Peta)
 
-![[chart_default_470bf878.svg]]
-
-
 Keajaiban MMXM terletak pada simetrinya. Segala rintangan (konsolidasi kecil, [[Order Block]], atau level support/resistance) yang terbentuk saat harga *bergerak ke arah yang salah* (Sisi Kiri), akan menjadi **Target liquidity** yang mudah ditembus saat harga bergerak di *Sisi Kanan*.
 
 Artinya, jika kamu sudah berhasil mengonfirmasi bahwa *Smart Money Reversal* (SMR) telah terjadi, kamu tidak perlu menebak-nebak di mana Take Profit (TP) kamu. Kamu hanya perlu melihat ke sisi kiri layar. Setiap lembah kecil yang ada di sisi kiri adalah *[[Draw on Liquidity]]* (Magnet Harga) di sisi kanan, hingga bermuara kembali ke *Original Consolidation*.
 
 ## 4. Jebakan Ritel: Bertrading Melawan Model
-
-![[chart_default_9c90775c.svg]]
-
 
 Kesalahan paling fatal dari trader teknikal standar adalah mereka tidak tahu di fase mana mereka berada.
 
@@ -65,9 +47,6 @@ Misalkan harga sedang berada di fase akhir Distribusi menuju *Original Consolida
 Hasilnya? Harganya tembus tanpa perlawanan. Mengapa? Karena di dalam MMXM, setiap penahanan (*support/resistance*) di sisi kiri **dirancang untuk dihancurkan** oleh sisi kanan. Sisi kiri hanyalah "bahan bakar" liquidity. Jangan pernah mencoba menjadi pahlawan dengan menahan laju sisi kanan algoritma.
 
 ## 5. Glosarium Bab 1
-
-![[chart_default_1df25672.svg]]
-
 
 * **MMXM:** Singkatan kolektif untuk Market Maker Buy Model (MMBM) dan Market Maker Sell Model (MMSM).
 * **Original Consolidation (OC):** Fase awal mula pergerakan menyamping (sideways) yang berfungsi sebagai asal mula liquidity dan sekaligus target akhir dari penyelesaian model.
@@ -77,9 +56,6 @@ Hasilnya? Harganya tembus tanpa perlawanan. Mengapa? Karena di dalam MMXM, setia
 
 ## 6. Ringkasan Bab
 
-![[chart_default_d76253df.svg]]
-
-
 * MMXM memberikan "Konteks Tertinggi" di mana *setup* kamu (FVG/OB) bisa dipercaya atau harus dihindari.
 * Model ini selalu berawal dari sebuah konsolidasi (*Original Consolidation*) dan, setelah melakukan serangkaian manuver manipulatif, akan kembali ke konsolidasi awal tersebut.
 * Sisi kiri kurva berfungsi untuk menjebak ritel dan membangun liquidity. Sisi kanan kurva berfungsi untuk mencairkan keuntungan institusi dengan sangat agresif.
@@ -88,22 +64,13 @@ Hasilnya? Harganya tembus tanpa perlawanan. Mengapa? Karena di dalam MMXM, setia
 
 ## Penutup
 
-![[chart_default_2a489b53.svg]]
-
-
 Memahami MMXM berarti kamu akhirnya bisa "Melihat Matrix" dari pasar. Kamu tidak lagi reaktif melihat setiap *candle*, karena kamu sudah tahu skenario besarnya. Untuk mengonfirmasi titik puncak (Smart Money Reversal) secara lebih akurat dan memastikan kamu tidak sedang ditipu, institusi menggunakan jejak korelasi antar aset. Ini akan kita bahas di bab selanjutnya: **[[SMT Divergence]]: Konfirmasi Institusi**.
 
 ## Catatan
 
-![[chart_default_d25078eb.svg]]
-
-
 *Tugas Praktik: Buka chart D1 (Daily) atau H4. Temukan satu pergerakan naik yang panjang (Buy Curve), yang kemudian berbalik menjadi pergerakan turun yang panjang (Sell Curve). Cobalah gambar kotak pada awal mula pergerakan tersebut (Original Consolidation). Perhatikan bagaimana pergerakan turun di sisi kanan akhirnya dengan sempurna menyentuh kotak konsolidasi asli kamu di sebelah kiri.*
 
 ## Kesalahan Umum yang Perlu Dihindari
-
-![[chart_default_54701926.svg]]
-
 
 Menumpuk terlalu banyak konsep advanced sampai chart menjadi penuh bias. Semakin tinggi level materi, semakin penting disiplin menyaring informasi.
 

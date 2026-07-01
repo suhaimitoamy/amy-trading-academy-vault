@@ -4,17 +4,11 @@ Bagian 25 — Session Entry Model
 
 # [[London Manipulation]]
 
-![[chart_default_7d4728d2.svg]]
-
-
 Selamat datang kembali di Bagian 25! Di materi sebelumnya, kita telah membahas bagaimana Sesi Asia bertindak sebagai sebuah kotak yang mengumpulkan likuiditas (fase *Accumulation*). Sekarang, kita memasuki fase kedua dari siklus harian AMD, yaitu fase yang paling mematikan sekaligus paling menguntungkan jika Anda memahaminya: **Manipulation**, yang hampir selalu terjadi di **Sesi London**.
 
 Banyak trader eceran (*retail trader*) yang mengalami kerugian beruntun sering kali mengeluh, "Kenapa setiap kali saya entry buy, harganya malah turun kena Stop Loss saya, lalu baru naik tinggi ke arah Take Profit saya? Apakah broker mengincar Stop Loss saya?" Jawabannya adalah tidak, broker tidak secara personal mengincar Anda. Yang terjadi adalah Anda baru saja menjadi korban dari apa yang disebut sebagai *[[London Manipulation]]* atau pergerakan manipulatif yang sengaja dirancang oleh algoritma pasar antarbank.
 
 ## Pentingnya Konsep "Time and Price" (Killzones)
-
-![[chart_default_fc22b962.svg]]
-
 
 Sebelum kita membedah mekanikanya, Anda harus memahami satu hukum mutlak dalam Smart Money Concepts (SMC) dan ICT: **Time and Price** (Waktu dan Harga). Harga yang mencapai level *[[Order Block]]* atau FVG yang sempurna tidak akan ada artinya jika itu terjadi di waktu yang salah. Algoritma (IPDA) diprogram untuk mengeksekusi pesanan-pesanan besar pada jendela waktu tertentu yang spesifik.
 
@@ -23,9 +17,6 @@ Jendela waktu inilah yang kita sebut sebagai **[[Killzone]]**. Mengapa disebut [
 Di dalam jendela waktu tiga jam inilah fase manipulasi sering kali diluncurkan secara agresif.
 
 ## Mekanika "[[Judas Swing]]": Tipuan Sang Pengkhianat
-
-![[chart_liquidity_51438858.svg]]
-
 
 Dalam terminologi ICT, gerakan manipulasi di awal sesi ini sering disebut sebagai **[[Judas Swing]]**. Sama seperti nama tokoh sejarahnya, gerakan ini bersifat mengkhianati atau menipu mayoritas partisipan pasar. Bagaimana cara kerjanya?
 
@@ -43,9 +34,6 @@ Analogi terbaik untuk [[Judas Swing]] adalah **ketapel (slingshot)**. Jika Anda 
 
 ## Cara Mengidentifikasi dan Trading di Fase Manipulasi
 
-![[chart_liquidity_9b8b15d7.svg]]
-
-
 Sebagai trader SMC/ICT, kita tidak mencoba untuk memprediksi puncak atau dasar absolut dari [[Judas Swing]] ini. Hal itu terlalu berisiko. Sebaliknya, kita menunggu konfirmasi bahwa manipulasi tersebut telah selesai, dan algoritma mulai bergeser ke arah yang sebenarnya. Berikut adalah SOP (*Standard Operating Procedure*) mekanis yang bisa Anda terapkan:
 
 1. **Tunggu Waktu yang Tepat:** Pastikan Anda berada di dalam *London Open [[Killzone]]* (02:00 - 05:00 EST). Abaikan pergerakan yang terjadi sebelum jam ini.
@@ -57,9 +45,6 @@ Sebagai trader SMC/ICT, kita tidak mencoba untuk memprediksi puncak atau dasar a
 **Penting:** Kunci utama dari strategi ini adalah KESABARAN. Sangat menggoda untuk melompat masuk saat harga bergerak liar di awal sesi London. Tahan diri Anda! Tunggu sampai likuiditas (Asian High/Low) dibersihkan, dan tunggu sampai Market Structure Shift (MSS) terbentuk dengan jelas. Jika tidak ada MSS, berarti harga mungkin bukan sekadar manipulasi, melainkan memang benar-benar *breakout* ke arah tersebut. MSS adalah konfirmasi mutlak Anda.
 
 ## Kesimpulan Fase Manipulasi
-
-![[chart_liquidity_f07f426f.svg]]
-
 
 Dengan memahami [[London Manipulation]], Anda tidak akan lagi tersesat di tengah hiruk-pikuk dan kepanikan awal sesi Eropa. Saat retail trader kebingungan dan terkena *Stop Loss*, Anda justru tersenyum karena Anda tahu algoritma sedang menyiapkan pengaturan (setup) probabilitas tinggi untuk Anda.
 

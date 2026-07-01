@@ -4,17 +4,11 @@ Bagian 18 — [[Order Block]] Masterclass
 
 # [[OB Valid vs OB Palsu]]
 
-![[chart_order_block_9563fd3f.svg]]
-
-
 Halo, selamat datang di **[[Order Block]] Masterclass**! Pada materi ini, kita akan masuk ke dalam pembahasan yang sangat krusial bagi siapa saja yang menggunakan konsep Smart Money Concepts (SMC) atau Inner Circle Trader (ICT) dalam trading-nya. Topik kali ini adalah **[[OB Valid vs OB Palsu]] (Fake [[Order Block]])**.
 
 Salah satu kesalahan paling umum yang dilakukan trader saat baru mempelajari konsep [[Order Block]] (OB) adalah menandai *setiap* candle berlawanan arah sebelum pergerakan impulsif sebagai OB. Mereka berpikir, "Ah, ini ada candle merah sebelum harga naik kencang, pasti ini [[Order Block]]!" Kenyataannya, market tidak bekerja sesederhana itu. Bank dan institusi besar (Smart Money) sengaja menciptakan pola-pola yang tampak seperti "area pantulan sempurna" padahal itu hanyalah jebakan likuiditas *(liquidity trap)* untuk memancing para trader pemula.
 
 ## Apa Itu Sebenarnya [[Order Block]]?
-
-![[chart_order_block_60bbc954.svg]]
-
 
 Sebelum kita bisa membedakan mana yang asli dan mana yang palsu, kita harus benar-benar paham akar dari [[Order Block]]. [[Order Block]] **bukanlah sekadar pola candlestick**. [[Order Block]] adalah zona harga di mana institusi finansial berskala masif (bank sentral, hedge fund) menempatkan pesanan *(orders)* mereka dalam jumlah yang sangat besar.
 
@@ -25,9 +19,6 @@ Dalam chart trading, aksi "menjual untuk membeli" atau "membeli untuk menjual" i
 **Catatan Amy:** Jika Anda melihat sebuah OB di chart, selalu tanyakan pada diri sendiri, "Apakah masuk akal bagi bank besar untuk melakukan transaksi di area harga ini?" Trading bukan sekadar mencari bentuk candle, tapi mencari alasan *mengapa* harga bergerak dari titik tersebut.
 
 ## Karakteristik [[Order Block]] Valid (High Probability)
-
-![[chart_order_block_bfb3468e.svg]]
-
 
 Untuk memisahkan OB yang valid (asli) dari OB yang palsu, ada beberapa kriteria ketat yang harus dipenuhi. Sebuah [[Order Block]] hanya bisa disebut **High Probability (A+ Setup)** jika memiliki ciri-ciri berikut:
 
@@ -51,9 +42,6 @@ Ketika institusi membeli atau menjual dalam jumlah masif, pergerakan harganya be
 
 ## Mengenali [[Order Block]] Palsu (Fake OB / SMT)
 
-![[chart_order_block_7b166dc0.svg]]
-
-
 Lalu, bagaimana rupa dari OB palsu? Dalam komunitas SMC, ini sering disebut sebagai **Smart Money Trap (SMT)**. Ini adalah area yang terlihat "sempurna" bagi trader pemula untuk melakukan entry, namun sebenarnya dirancang oleh market maker sebagai umpan.
 
 Berikut adalah ciri-ciri [[Order Block]] Palsu yang harus Anda waspadai:
@@ -64,9 +52,6 @@ Berikut adalah ciri-ciri [[Order Block]] Palsu yang harus Anda waspadai:
 
 ## Analogi OB Valid vs Palsu
 
-![[chart_order_block_aea35b70.svg]]
-
-
 Mari kita pakai analogi restoran populer. Bayangkan ada sebuah restoran steak eksklusif (Institusi/Smart Money). Restoran ini sangat ramai dan hanya menerima pesanan khusus.
 
 **OB Valid:** Anda langsung pergi ke dapur restoran tersebut menemui koki utama. Di sana ada meja besar tempat bahan mentah terbaik dipersiapkan (likuiditas disapu), lalu koki memasak dengan cepat (BOS), dan baunya menyebar ke seluruh ruangan (FVG). Jika Anda menunggu di sana (Entry di OB Valid), Anda pasti mendapatkan porsi steak terbaik.
@@ -74,9 +59,6 @@ Mari kita pakai analogi restoran populer. Bayangkan ada sebuah restoran steak ek
 **OB Palsu:** Di depan restoran, ada orang tak dikenal membagikan brosur diskon steak di pinggir jalan. Tampaknya menggiurkan (terlihat seperti OB), tetapi sebenarnya itu adalah perangkap *([[Inducement]])* agar Anda masuk ke restoran abal-abal di sebelahnya. Tidak ada bahan berkualitas di sana (tidak ada FVG/Sweep), dan Anda hanya membuang uang. Anda terjebak Smart Money Trap.
 
 ## Cara Praktis Menyaring [[Order Block]]
-
-![[chart_order_block_a8e5c0a0.svg]]
-
 
 Untuk melatih mata Anda menghindari OB palsu, cobalah rutinitas ini setiap kali Anda menganalisa chart:
 

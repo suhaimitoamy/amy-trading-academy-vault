@@ -4,26 +4,17 @@ Bagian 09 — Entry Model
 
 # [[Entry di Order Block]]
 
-![[chart_order_block_65fc9224.svg]]
-
-
 Selain [[Fair Value Gap]] (FVG), zona entry favorit lainnya dalam konsep Smart Money Concepts (SMC) adalah **[[Order Block]] (OB)**. Jika FVG ibarat jalan tol tempat institusi ngebut meninggalkan jejak kecepatan, maka [[Order Block]] adalah "garasi" atau markas tempat Uang Besar (Smart Money) memarkirkan order raksasanya sebelum berangkat.
 
 Bayangkan kamu adalah bos grosir besar. Kamu tidak bisa membeli barang dalam jumlah jutaan di harga eceran tertinggi. Kamu harus menekan harga turun dulu, memborong barang dari orang-orang yang panik menjual (retail trader yang terkena Stop Loss), barulah kamu membawa harga naik. Candle terakhir tempat kamu *menekan harga* sebelum membalikkannya itulah yang kita sebut sebagai [[Order Block]].
 
 ## Apa Itu [[Order Block]] Sebenarnya?
 
-![[chart_order_block_8837c6ec.svg]]
-
-
 Secara sederhana, **Bullish [[Order Block]]** adalah candle beruang (merah/turun) terakhir sebelum pergerakan banteng (hijau/naik) yang besar dan impulsif hingga mematahkan struktur market. Sebaliknya, **Bearish [[Order Block]]** adalah candle banteng (hijau/naik) terakhir sebelum pergerakan turun besar yang menjebol struktur bawah.
 
 Mengapa candle terakhir ini penting? Karena di candle tersebutlah institusi *dengan sengaja* melakukan transaksi berlawanan arah untuk memancing likuiditas. Saat mereka ingin harga naik, mereka *menjual* (sell) dulu dengan lot besar. Transaksi *sell* ini akan dibiarkan "menggantung" (drawdown) saat harga naik. Ketika harga suatu saat kembali ke area itu, institusi akan menutup posisi *sell* mereka di titik impas (break-even), dan menambahkan posisi *buy* baru. Aksi menutup posisi dan menambah *buy* inilah yang membuat harga memantul sangat keras dari [[Order Block]].
 
 ## Syarat [[Order Block]] yang Valid (High Probability)
-
-![[chart_order_block_6649443e.svg]]
-
 
 Kesalahan terbesar pemula adalah menganggap *semua* candle berlawanan arah sebelum pergerakan sebagai [[Order Block]]. Tidak semua OB diciptakan sama! Agar sebuah [[Order Block]] layak digunakan untuk entry, ia **wajib** memenuhi syarat ketat berikut:
 
@@ -34,9 +25,6 @@ Kesalahan terbesar pemula adalah menganggap *semua* candle berlawanan arah sebel
 Jika sebuah candle memenuhi ketiga syarat di atas, selamat, kamu menemukan [[Order Block]] kualitas premium (High Probability).
 
 ## Cara Entry pada [[Order Block]]
-
-![[chart_order_block_13c72de5.svg]]
-
 
 Ketika harga perlahan kembali (pullback) mendekati OB yang sudah terkonfirmasi, di situlah kita menyiapkan jaring. Ada dua titik entry spesifik dan presisi yang bisa kamu gunakan pada [[Order Block]]:
 

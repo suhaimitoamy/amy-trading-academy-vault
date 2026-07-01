@@ -4,15 +4,9 @@ Bagian 21 — IFVG / Inversion Model
 
 # [[IFVG + Breaker]]
 
-![[chart_order_block_cbc2a290.svg]]
-
-
 Selamat datang di materi **[[IFVG + Breaker]]**. Pembahasan ini adalah puncak dari seri eksekusi tingkat lanjut dalam **IFVG / Inversion Model**. Jika Anda sudah menguasai cara mengidentifikasi IFVG dan mengetahui di mana harus melakukan *entry*, sekarang saatnya kita menambahkan satu lapisan konfirmasi lagi yang sangat mematikan. Kita akan memadukan Inversion [[Fair Value Gap]] dengan salah satu institusional *[[Order Block]]* paling kuat: **[[Breaker Block]]**. Penggabungan ini sering kali disebut sebagai *setup* "Unicorn" di kalangan *trader* ICT karena tingkat akurasi dan momentum ledakannya yang sangat luar biasa.
 
 ## Mengingat Kembali: Apa Itu [[Breaker Block]]?
-
-![[chart_order_block_53578ced.svg]]
-
 
 Sebelum kita meramu kedua konsep ini, mari kita segarkan sedikit ingatan kita mengenai [[Breaker Block]]. [[Breaker Block]] pada dasarnya adalah *[[Order Block]]* (OB) yang gagal, yang kemudian memicu terjadinya sapuan likuiditas (*[[Liquidity Sweep]]*) dan akhirnya menjebol struktur pasar ke arah yang berlawanan.
 
@@ -22,9 +16,6 @@ Sebelum kita meramu kedua konsep ini, mari kita segarkan sedikit ingatan kita me
 [[Breaker Block]] adalah area mitigasi. Institusi perbankan yang sebelumnya terjebak dengan posisi salah arah (saat melakukan manipulasi *stop hunt*), akan menggunakan area Breaker ini untuk menutup posisi merugi mereka (*mitigation*) pada titik impas (*breakeven*), dan bersamaan dengan itu mereka membuka posisi raksasa baru searah dengan tren yang baru terbentuk.
 
 ## Pertemuan Dua Raksasa: Konfluensi IFVG dan Breaker
-
-![[chart_order_block_d0b7a7f5.svg]]
-
 
 Satu elemen dari \*Smart Money Concepts\* (SMC) sudah cukup kuat, tetapi keajaiban sesungguhnya terjadi ketika Anda menemukan pertemuan (*Confluence*) dari beberapa elemen di titik harga yang sama persis. Di sinilah letak kedahsyatan formasi **[[IFVG + Breaker]]**.
 
@@ -39,9 +30,6 @@ Mengapa tumpukan (*overlap*) ini begitu spesial?
 **Catatan Amy:** Banyak trader menyebut formasi [[IFVG + Breaker]] Block ini sebagai "Unicorn Setup". Seperti namanya, *setup* ini sangat langka namun luar biasa indah dan *profitable* saat ditemukan. Jika Anda hanya \*trading\* dengan model ini saja seumur hidup, Anda sudah memiliki keunggulan statistik (*edge*) yang tak tertandingi di pasar.
 
 ## Cara Eksekusi Presisi Setup [[IFVG + Breaker]]
-
-![[chart_order_block_23d1e9d4.svg]]
-
 
 Mengeksekusi *setup* lapis ganda ini memerlukan ketenangan tingkat tinggi. Karena momentum yang terlibat di sini sangat besar, harga sering kali bergerak dengan kecepatan ekstrem yang memicu emosi FOMO. Berikut adalah langkah terstrukturnya:
 
@@ -68,9 +56,6 @@ Targetkan Kolam Likuiditas (*Liquidity Pools*) utama dari \*Higher Timeframe\*. 
 **Penting:** Ingat prinsip prioritas waktu! [[IFVG + Breaker]] **terbaru** yang baru saja terbentuk akan jauh lebih sensitif dan dihormati oleh algoritma dibandingkan dengan zona yang sama tetapi terbentuk berminggu-minggu yang lalu di TF kecil. Segar lebih baik! Pastikan juga untuk melihat apakah sesi \*trading\* Anda selaras (seperti memburu *setup* ini saat London Open atau New York Open Session).
 
 ## Kesimpulan Modul IFVG
-
-![[chart_fvg_e115f1f2.svg]]
-
 
 Inversion Model bukanlah sekadar teknik membalik-balikkan grafik atau menebak arah saat \*trading\* Anda meleset. Ia adalah jendela yang mengizinkan Anda melihat bagaimana narasi pasar sedang ditulis ulang oleh uang-uang besar (*Smart Money*). Ketika Anda menggabungkan logika IFVG yang dinamis dengan kekuatan struktural dari [[Breaker Block]], Anda berhenti menebak dan mulai mengamati. Anda mengubah status Anda dari *retail trader* yang menjadi mangsa likuiditas, menjadi predator tajam yang menunggangi gelombang perbankan. Latihlah mata Anda terus menerus untuk menemukan konfluensi ajaib ini, *backtest* dengan data historis, dan nikmati transformasi *trading* Anda!
 

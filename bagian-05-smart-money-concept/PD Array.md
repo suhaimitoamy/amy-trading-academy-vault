@@ -4,9 +4,6 @@ Bagian 05 — Smart Money Concept
 
 # [[PD Array]]
 
-![[chart_default_44caaa6a.svg]]
-
-
 Singkatan **[[PD Array]]** adalah kepanjangan dari *Premium/Discount Array*. Jika di bab sebelumnya kita sudah belajar membagi [[Dealing Range]] menjadi zona Premium (Mahal) dan Discount (Murah), maka [[PD Array]] adalah "perkakas" atau level-level spesifik yang ada di dalam zona-zona tersebut.
 
 Ibarat sebuah rumah, [[Premium dan Discount]] adalah lantai atas dan lantai bawahnya. Sedangkan [[PD Array]] adalah perabotan-perabotan yang ada di dalam lantai tersebut, seperti kursi, meja, atau kasur, tempat di mana harga bisa "duduk" atau "memantul".
@@ -14,9 +11,6 @@ Ibarat sebuah rumah, [[Premium dan Discount]] adalah lantai atas dan lantai bawa
 Dalam Smart Money Concept (SMC) dan Inner Circle Trader (ICT), kita tidak menggunakan [[Support dan Resistance]] klasik, melainkan menggunakan elemen-elemen dari [[PD Array]] ini sebagai Point of Interest (POI) untuk mencari peluang entry.
 
 ## Hierarki [[PD Array]]
-
-![[chart_default_1a979e98.svg]]
-
 
 Market tidak bergerak secara acak. Algoritma pergerakan harga memiliki hierarki atau urutan prioritas level mana yang akan dihormati lebih dulu. Memahami susunan [[PD Array]] akan sangat membantu kamu memilih area entry terbaik dan menghindari *noise* (kebisingan) di chart.
 
@@ -35,9 +29,6 @@ Berikut adalah urutan elemen [[PD Array]], dari yang paling luar (ujung pergerak
 
 ## Bagaimana Cara Menggunakan [[PD Array]]?
 
-![[chart_default_1f2ae555.svg]]
-
-
 Elemen-elemen [[PD Array]] ini tidak boleh digunakan sembarangan. Aturan utamanya selalu terikat pada **[[Premium dan Discount]]**.
 
 * **Di Zona Premium (Di atas 50% [[Dealing Range]]):**  
@@ -49,9 +40,6 @@ Elemen-elemen [[PD Array]] ini tidak boleh digunakan sembarangan. Aturan utamany
 
 ## Sinkronisasi Array
 
-![[chart_default_a1870d54.svg]]
-
-
 Kadang-kadang, dalam satu rentang harga, kamu akan menemukan beberapa [[PD Array]] sekaligus. Misalnya, di zona Discount ada sebuah FVG, dan tepat di bawahnya ada [[Order Block]]. Mana yang harus dipilih?
 
 Fenomena ini sering terjadi dan jawabannya adalah: **Tunggu Reaksi Harga**.
@@ -62,9 +50,6 @@ Fenomena ini sering terjadi dan jawabannya adalah: **Tunggu Reaksi Harga**.
 Trader yang cerdas tidak akan memasang *limit order* buta di setiap [[PD Array]]. Mereka akan membiarkan harga turun menyentuh [[PD Array]] (seperti FVG atau OB di zona diskon), lalu berpindah ke Timeframe yang lebih kecil (misal dari H1 ke M5) untuk melihat apakah ada konfirmasi perubahan arah di area tersebut.
 
 ## Kesimpulan
-
-![[chart_default_bc7384d1.svg]]
-
 
 [[PD Array]] adalah peta harta karun bagi trader SMC. Dengan mengidentifikasi [[Dealing Range]], membaginya dengan batas Premium/Discount, dan menemukan [[PD Array]] yang tepat di zona yang benar, kamu telah memfilter 80% jebakan market yang sering memakan korban trader ritel.
 

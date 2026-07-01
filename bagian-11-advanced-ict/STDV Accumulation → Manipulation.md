@@ -4,17 +4,11 @@ Bagian 11 — Advanced ICT
 
 # STDV: Accumulation → Manipulation
 
-![[chart_default_70732ab7.svg]]
-
-
 Setelah kamu tahu cara *setting* Fibonacci untuk Standard Deviation (STDV), sekarang kita akan mempraktikkannya untuk membaca fase pasar. Dalam ICT, siklus harian pasar biasanya bergerak dalam tiga fase: **Accumulation (Akumulasi), Manipulation (Manipulasi), dan Distribution (Distribusi)** atau disingkat AMD.
 
 Di bab ini, kita akan fokus pada pertanyaan: *"Saat pasar melakukan Manipulasi (fakeout/[[Judas Swing]]), sampai sejauh mana harga akan bergerak menjebak ritel sebelum akhirnya berbalik arah?"*
 
 ## Mengukur Jarak Tipuan Market Maker
-
-![[chart_default_5a9660e0.svg]]
-
 
 Manipulasi (seperti gerakan palsu saat Sesi London dibuka) tidak terjadi secara acak. Algoritma sudah mengkalkulasi seberapa jauh harga harus didorong untuk mengaktifkan *Stop Loss* mayoritas ritel trader dan menyentuh area likuiditas tanpa menghabiskan terlalu banyak "bensin".
 
@@ -29,9 +23,6 @@ Kita bisa memprediksi area berhentinya manipulasi ini dengan menggunakan kotak A
 3. **Lihat Proyeksinya:** Perhatikan level **1 STDV** hingga **2 STDV** (atau -1 hingga -2 di settinganmu) dari luar kotak tersebut.
 
 ## Area Reversal yang Presisi
-
-![[chart_default_32efe61e.svg]]
-
 
 Level STDV 1 hingga 2 dari kotak Akumulasi adalah area di mana manipulasi biasanya kehabisan tenaga. Di zona inilah Smart Money mulai membalikkan posisi (Smart Money Reversal).
 

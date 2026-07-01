@@ -4,17 +4,11 @@ Bagian 11 — Advanced ICT
 
 # [[Smart Money Reversal (SMR)]]
 
-![[chart_default_5e1987c8.svg]]
-
-
 Di bab sebelumnya, kita sudah membahas struktur lengkap dari [[Buy Model dan Sell Model]]. Keduanya memiliki satu titik kritis yang menjadi penentu arah: **[[Smart Money Reversal (SMR)]]**.
 
 SMR adalah titik di mana tren "palsu" (sisi kiri kurva) berakhir, dan tren "sebenarnya" (sisi kanan kurva) dimulai. Ini adalah momen saat "Uang Pintar" (Institusi/Algoritma) masuk ke pasar secara masif untuk membalikkan arah.
 
 ## Syarat Mutlak SMR
-
-![[chart_default_c7efbe7b.svg]]
-
 
 Banyak trader melihat harga berbalik arah (reversal) dan langsung berteriak, "Ini SMR!". Padahal, 90% dari reversal di chart hanyalah *pullback* biasa, bukan Smart Money Reversal.
 
@@ -31,9 +25,6 @@ Apa saja yang termasuk HTF [[PD Array]] yang kuat untuk memicu SMR?
 
 ## Anatomi Sebuah SMR
 
-![[chart_default_1aae169e.svg]]
-
-
 SMR tidak terjadi dalam satu kedipan mata. Ada proses atau "jejak" yang ditinggalkan oleh Smart Money saat mereka membalikkan harga. Prosesnya biasanya terlihat seperti ini di Timeframe yang lebih kecil (misalnya M5 atau M15):
 
 1. **Stop Run ([[Judas Swing]]):** Harga melakukan dorongan terakhir ke arah tren lama. Gerakan ini dirancang sangat agresif untuk memancing ritel trader agar *breakout trading* dan sekaligus menyapu *Stop Loss* (Liquidity) di area tersebut. Dorongan terakhir inilah yang menyentuh HTF POI.
@@ -42,9 +33,6 @@ SMR tidak terjadi dalam satu kedipan mata. Ada proses atau "jejak" yang ditingga
 4. **Market Structure Shift (MSS):** Dorongan kuat tadi berhasil menembus *Higher Low* atau *Lower High* terakhir, mengubah struktur market secara resmi.
 
 ## Cara Entry di Area SMR
-
-![[chart_default_2f270279.svg]]
-
 
 Kesalahan fatal pemula adalah mencoba menjadi pahlawan dengan menebak titik SMR **sebelum** konfirmasi muncul. Mereka memasang *Buy Limit* tepat di garis HTF POI, berharap menangkap harga tepat di ujung jarum. Ini disebut "menangkap pisau jatuh" (*catching falling knives*) dan sangat berisiko.
 

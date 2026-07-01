@@ -4,15 +4,9 @@ Bagian 16 — Advanced Market Structure Reading
 
 # IRL & ERL Advance
 
-![[chart_default_22f02b65.svg]]
-
-
 **Analogi Amy:** "Pasar tidak hanya bergerak dari atas ke bawah atau dari bawah ke atas. Ia bergerak dari liquidity internal ke liquidity eksternal, lalu kembali lagi ke internal untuk menyeimbangkan diri. Siapa pun yang memahami tarian ini tidak lagi melihat chart sebagai kumpulan candle, tetapi sebagai proses distribusi harga yang sangat terstruktur."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_74dad830.svg]]
-
 
 Bab 7 sudah membahas fondasi **Internal Liquidity** dan **External Liquidity** secara sederhana: target kecil di dalam range dan target besar di luar range. Namun dalam pembacaan yang lebih advance, konsep ini berkembang menjadi **IRL (Internal Range Liquidity)** dan **ERL (External Range Liquidity)**.
 
@@ -49,9 +43,6 @@ Kalau bab 7 adalah pengenalan dasar, maka bab ini adalah cara **menggunakan** IR
 
 ## 1. Apa Itu Dealing Range?
 
-![[chart_consolidation_0626a5f2.svg]]
-
-
 Sebelum membahas IRL dan ERL, kamu harus memahami dulu **Dealing Range**.
 
 **Dealing Range** adalah rentang harga aktif yang dibatasi oleh dua titik utama:
@@ -75,9 +66,6 @@ Tanpa menentukan dealing range, kamu akan sulit membedakan:
 * mana target utama
 
 ## 2. Apa Itu IRL (Internal Range Liquidity)?
-
-![[chart_consolidation_8e575255.svg]]
-
 
 **Internal Range Liquidity (IRL)** adalah liquidity yang berada **di dalam Dealing Range**.
 
@@ -104,9 +92,6 @@ IRL sering menjadi:
 
 ## 3. Apa Itu ERL (External Range Liquidity)?
 
-![[chart_consolidation_c9c6e61c.svg]]
-
-
 **External Range Liquidity (ERL)** adalah liquidity yang berada **di luar Dealing Range** atau di tepi ekstrem range aktif.
 
 ERL biasanya berbentuk:
@@ -131,9 +116,6 @@ ERL sering menjadi:
 
 ## Patokan Cepat Saat Melihat Area
 
-![[chart_default_edfaa9c3.svg]]
-
-
 **Patokan singkat:**
 
 * ****Lokasi**** — **IRL (Internal Range Liquidity):** Di dalam Dealing Range | **ERL (External Range Liquidity):** Di luar atau di ujung Dealing Range
@@ -146,9 +128,6 @@ ERL sering menjadi:
 Tabel ini memperjelas bahwa IRL dan ERL bukan sekadar nama berbeda untuk internal/external liquidity biasa, tetapi cara baca yang lebih spesifik **di dalam dealing range**.
 
 ## 5. Hubungan IRL/ERL dengan Premium, Discount, dan Equilibrium
-
-![[chart_default_9d309d3f.svg]]
-
 
 Setelah dealing range ditentukan, market bisa dibagi menjadi tiga zona:
 
@@ -193,9 +172,6 @@ Di sinilah IRL dan ERL menjadi sangat kuat sebagai alat baca narasi harga.
 
 ## 6. Siklus Advance: ERL → IRL → ERL
 
-![[chart_default_0be2b316.svg]]
-
-
 Salah satu pola paling berguna dalam pembacaan advance adalah ini:
 
 1. **Harga mengambil ERL**
@@ -221,9 +197,6 @@ Jadi dalam pembacaan advance:
 * keduanya saling bergantian dalam siklus delivery market
 
 ## 7. Siklus Advance: IRL → ERL
-
-![[chart_default_b012a64e.svg]]
-
 
 Kadang market belum mengambil ERL, tetapi lebih dulu menyapu atau mengisi IRL.
 
@@ -251,9 +224,6 @@ Ini sangat penting untuk menghindari entry terlalu cepat sebelum IRL selesai dis
 
 ## 8. Hubungan IRL/ERL dengan BOS dan MSS
 
-![[chart_default_eccb3734.svg]]
-
-
 IRL dan ERL tidak berdiri sendiri. Mereka sangat terkait dengan **BOS** dan **MSS**.
 
 ### a. BOS
@@ -280,9 +250,6 @@ Jadi:
 Inilah salah satu cara paling berguna memakai IRL/ERL dalam narasi market.
 
 ## 9. Liquidity Objective dan Liquidity Objective Shift
-
-![[chart_liquidity_43f5547f.svg]]
-
 
 Di glosarium utama, ada istilah:
 
@@ -313,9 +280,6 @@ Jadi trader yang matang harus terus bertanya:
 * objective itu masih sama atau sudah bergeser?
 
 ## 10. Hubungan dengan Displacement dan Delivery
-
-![[chart_default_9592523d.svg]]
-
 
 IRL dan ERL sangat erat dengan:
 
@@ -350,9 +314,6 @@ Jadi secara sederhana:
 
 ## 11. Cara Menggunakan IRL/ERL untuk Daily Bias
 
-![[chart_default_fb3d5edf.svg]]
-
-
 Ini bagian paling praktis.
 
 Saat membuka chart, tanyakan:
@@ -377,9 +338,6 @@ Dengan cara baca ini, **daily bias** menjadi jauh lebih logis dan tidak lagi han
 
 ## 12. Cara Menggunakan IRL/ERL untuk Target Bertingkat
 
-![[chart_default_223c25b4.svg]]
-
-
 IRL dan ERL sangat berguna untuk membangun target yang lebih realistis.
 
 ### a. Partial Target
@@ -402,9 +360,6 @@ Dengan cara ini, trader tidak lagi menaruh target asal-asalan.
 Target mulai disusun berdasarkan bobot liquidity.
 
 ## 13. Contoh Narasi Advance
-
-![[chart_default_db38f76e.svg]]
-
 
 ### Skenario Bullish
 
@@ -433,9 +388,6 @@ Karena sekarang trader mulai membaca **siklusnya**.
 
 ## 14. Kesalahan Umum Trader
 
-![[chart_default_20d0859a.svg]]
-
-
 ### 1) Mengulang Bab 7 tanpa naik level
 
 Trader tahu internal/external liquidity, tetapi belum memakainya dalam dealing range.
@@ -458,9 +410,6 @@ Padahal IRL dan ERL memberi cara baca target yang jauh lebih objektif.
 
 ## 15. Glosarium Bab 16
 
-![[chart_default_dfbe363e.svg]]
-
-
 * **Dealing Range:** Rentang harga antara swing high dan swing low utama yang sedang dianalisis.
 * **IRL (Internal Range Liquidity):** liquidity di dalam Dealing Range.
 * **ERL (External Range Liquidity):** liquidity di luar atau di ujung Dealing Range.
@@ -472,9 +421,6 @@ Padahal IRL dan ERL memberi cara baca target yang jauh lebih objektif.
 
 ## 16. Ringkasan Bab
 
-![[chart_default_619a6678.svg]]
-
-
 * IRL dan ERL adalah versi lebih advance dari internal dan external liquidity karena dibaca di dalam **dealing range**.
 * **IRL** sering menjadi area rebalancing, entry refinement, dan partial target.
 * **ERL** sering menjadi objective utama dan final target.
@@ -485,15 +431,9 @@ Padahal IRL dan ERL memberi cara baca target yang jauh lebih objektif.
 
 ## Penutup
 
-![[chart_default_bdfca5f2.svg]]
-
-
 Bab ini adalah versi pendalaman dari konsep internal dan external liquidity. Jika Bab 7 mengajarkan kamu membedakan target kecil dan target besar, maka Bab 16 mengajarkan kamu membaca **bagaimana market bernapas di dalam dealing range**. Dari sinilah panduan market naik kelas: bukan lagi hanya tahu ke mana harga mungkin bergerak, tetapi juga memahami **siklus, konteks, dan objektif** di balik pergerakannya.
 
 ## Catatan
-
-![[chart_default_42d0d908.svg]]
-
 
 *Materi ini cocok diposisikan sebagai bab advance agar tidak mengulang Bab 7. Fokus utamanya bukan definisi ulang, melainkan penggunaan IRL dan ERL untuk membaca dealing range, objective market, daily bias, serta hubungan antara delivery dan rebalancing secara lebih matang.*
 

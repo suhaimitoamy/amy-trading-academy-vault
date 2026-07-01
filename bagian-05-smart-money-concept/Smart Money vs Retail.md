@@ -4,9 +4,6 @@ Bagian 05 — Smart Money Concept
 
 # [[Smart Money vs Retail]]
 
-![[chart_default_c62835f7.svg]]
-
-
 Pernah nggak kamu ngerasa, "Wah, support-nya udah break, saatnya sell nih!" eh tapi tiba-tiba harga berbalik arah dengan kencang dan ngenain Stop Loss kamu? Atau, "Wah resistance tembus, buy buy buy!" tapi kemudian market malah drop gila-gilaan? Kalau kamu sering ngalamin ini, selamat datang di dunia **[[Smart Money vs Retail]]**.
 
 Di materi Smart Money Concept (SMC), kita diajak untuk melihat market dengan kacamata yang berbeda. Bukan dari kacamata *Retail Trader* (seperti kita kebanyakan yang trading pakai uang kecil), tapi dari kacamata *Smart Money* atau institusi besar (bank, hedge fund, institusi finansial raksasa) yang punya dana triliunan.
@@ -15,9 +12,6 @@ Mengapa kita harus repot-repot memahami cara pandang Smart Money? Sederhana saja
 
 ## Siapa Itu Retail Trader?
 
-![[chart_default_c1529683.svg]]
-
-
 Retail trader adalah kita. Trader perorangan, yang buka akun di broker, deposit pakai uang pribadi, dan trading berdasarkan indikator, pola chart klasik (head and shoulders, double top, double bottom), atau garis [[Support dan Resistance]].
 
 Retail trader cenderung berpikir secara komunal, maksudnya, apa yang diajarkan di buku-buku trading klasik, itulah yang diyakini. "Buy di support, sell di resistance", "Buy kalau harga breakout resistance", "Pasang Stop Loss di bawah support". Semuanya terstruktur dan mudah ditebak.
@@ -25,9 +19,6 @@ Retail trader cenderung berpikir secara komunal, maksudnya, apa yang diajarkan d
 Masalahnya, karena pola pikir retail ini sangat mudah ditebak, posisi uang mereka (liquidity) juga sangat mudah dilacak oleh pemain besar.
 
 ## Siapa Itu Smart Money?
-
-![[chart_default_88af3f48.svg]]
-
 
 Smart Money adalah entitas raksasa di market. Mereka tidak trading pakai MetaTrader di HP sambil ngopi di kafe. Mereka menggunakan algoritma canggih dan order yang super besar.
 
@@ -39,9 +30,6 @@ Jawabannya: **Dari Stop Loss para Retail Trader!**
 
 ## Bagaimana Smart Money Bekerja (Analoginya)
 
-![[chart_default_1e8800ad.svg]]
-
-
 Coba bayangkan kamu adalah seorang tengkulak beras besar (Smart Money) yang mau beli 100 ton beras murah. Di pasar, harga beras normal. Tapi kamu tahu, banyak pedagang kecil (Retail) yang akan panik dan menjual berasnya kalau harga tiba-tiba anjlok sedikit melewati batas-batas psikologis mereka.
 
 Jadi, kamu (tengkulak) sengaja menjual sedikit berasmu dengan harga murah untuk menjatuhkan harga sesaat. Para pedagang kecil panik melihat harga drop. "Wah jebol nih harga, jual jual!" teriak mereka. Mereka semua menjual berasnya karena takut rugi lebih besar (terkena Stop Loss).
@@ -52,9 +40,6 @@ Itulah persisnya yang terjadi di chart!
 
 ## Ciri Khas Setup Retail vs Setup Smart Money
 
-![[chart_default_6ceda23a.svg]]
-
-
 Dalam chart, pola retail biasanya sangat "rapi" dan menggoda.
 
 * **Retail melihat:** Sebuah support kuat yang sudah disentuh 3 kali. Mereka pasang buy limit di support itu, dan menaruh Stop Loss tepat di bawahnya.
@@ -64,9 +49,6 @@ Dalam chart, pola retail biasanya sangat "rapi" dan menggoda.
 
 ## Apakah Analisa Teknikal Retail Itu Salah?
 
-![[chart_default_7a07ff1d.svg]]
-
-
 Bukan berarti support, resistance, atau trendline itu salah total dan harus dibuang. Konsep-konsep itu tetap ada gunanya. Namun, di SMC, kita tidak menggunakan level-level itu sebagai tempat entry buta.
 
 Kita menggunakan level-level "klasik" tersebut untuk menandai **di mana para retail trader menaruh uang/Stop Loss mereka**. Kita menunggu sampai harga menembus level tersebut (mengambil uang retail), dan barulah kita mencari peluang untuk ikut bersama Smart Money.
@@ -74,9 +56,6 @@ Kita menggunakan level-level "klasik" tersebut untuk menandai **di mana para ret
 **Mindset Shift:** Mulai sekarang, setiap kali kamu melihat area support/resistance yang sangat jelas dan rapi di chart, jangan langsung berpikir "Wah ini tempat yang bagus buat entry". Mulailah berpikir, "Di mana kira-kira retail trader pada nyimpen Stop Loss mereka? Oh, di bawah garis ini. Berarti kemungkinan harga akan disapu dulu ke bawah sebelum naik."
 
 ## Ringkasan Konsep
-
-![[chart_default_bdebcd7c.svg]]
-
 
 Untuk bisa survive di market, kamu harus berhenti berpikir seperti mayoritas (Retail).
 

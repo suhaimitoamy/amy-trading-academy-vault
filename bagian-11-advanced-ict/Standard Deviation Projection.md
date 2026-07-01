@@ -4,17 +4,11 @@ Bagian 11 — Advanced ICT
 
 # [[Standard Deviation Projection]]
 
-![[chart_default_853867d9.svg]]
-
-
 Pernah bingung menentukan di mana harga akan berhenti berlari setelah terjadi *breakout* atau *reversal*? Di sinilah konsep matematika algoritma masuk. Dalam ICT, kita menggunakan **Standard Deviation (STDV)** untuk memproyeksikan target pergerakan harga.
 
 Kita akan menggunakan alat ukur yang sudah sangat populer: **Fibonacci Retracement**. TAPI, kita tidak menggunakannya seperti trader ritel pada umumnya yang mencari pantulan di level 61.8% atau 78.6%. Kita memodifikasinya khusus untuk memproyeksikan ekstensi harga (proyeksi).
 
 ## Setting Fibonacci untuk STDV ICT
-
-![[chart_default_7e1dd288.svg]]
-
 
 Buka *setting* Fibonacci Retracement kamu di TradingView atau MT4/MT5. Hapus semua level bawaan (seperti 0.236, 0.382, dsb). Masukkan angka-angka berikut ini saja:
 
@@ -28,9 +22,6 @@ Buka *setting* Fibonacci Retracement kamu di TradingView atau MT4/MT5. Hapus sem
 *Catatan: Kamu juga bisa menggunakan angka positif seperti 2, 2.5, 4 jika kamu menarik fibo secara terbalik. Intinya, kita butuh kelipatan -1, -1.5, -2, -2.5, dan -4 dari rentang awal yang kita ukur.*
 
 ## Cara Menarik Fibo STDV
-
-![[chart_default_2539de5b.svg]]
-
 
 Kunci utama dari [[STDV Projection]] adalah: **Apa yang diukur?** Jika kamu salah menarik kotak pengukurannya (titik 0 ke 1), maka semua proyeksimu akan salah.
 
@@ -55,9 +46,6 @@ Ini sering dipakai pada strategi *Asian Range* atau *London [[Killzone]]*.
 
 ## Konfluensi (Gabungan) adalah Segalanya
 
-![[chart_default_23a3fb4d.svg]]
-
-
 Jangan pernah menaruh posisi Sell atau Buy Limit HANYA karena harga menyentuh garis -2 STDV! Angka-angka ini adalah alat bantu matematika, bukan tembok beton.
 
 **Cara Terbaik Menggunakannya:** Proyeksi STDV paling akurat jika level fibo tersebut "bertumpuk" (overlap) dengan HTF [[PD Array]] lainnya.
@@ -65,9 +53,6 @@ Jangan pernah menaruh posisi Sell atau Buy Limit HANYA karena harga menyentuh ga
 Contoh: Kamu memproyeksikan target naik dari sebuah MMBM. Garis level **-2.5 STDV** ternyata sejajar (berada di harga yang sama persis) dengan **Daily Bearish FVG** dan **Previous Week High ([[Liquidity Pool]])**. Ini adalah konfluensi tingkat dewa! Area tersebut menjadi target Take Profit yang sangat logis dan memiliki probabilitas tinggi untuk memicu pembalikan harga (reversal) berikutnya.
 
 ## Target Umum
-
-![[chart_default_7d076ae2.svg]]
-
 
 * **-2 hingga -2.5 STDV:** Ini adalah area target paling normal di mana harga sering mengambil nafas atau membalik arah dalam satu hari (Intraday). Ambil sebagian besar profitmu di sini.
 * **-4 STDV:** Ini adalah target akhir. Hanya tercapai jika hari itu adalah hari *Trending* yang sangat kuat (One-sided market) atau saat ada rilis berita berdampak besar (High Impact News).

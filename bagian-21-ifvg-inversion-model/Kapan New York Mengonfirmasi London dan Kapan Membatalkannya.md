@@ -4,15 +4,9 @@ Bagian 21 — Session Timing Advanced
 
 # [[Kapan New York Mengonfirmasi London dan Kapan Membatalkannya]]?
 
-![[chart_default_f38fabea.svg]]
-
-
 **Analogi Amy:** "London sering memberi arah awal harian, tetapi New York sering menjadi sesi yang menguji apakah arah itu benar-benar sehat. Jika London membuka cerita, maka New York sering menjadi hakim yang memutuskan apakah cerita itu dilanjutkan atau dibatalkan."
 
 ## Market Punya Jam Ramai dan Jam Menipu
-
-![[chart_default_3845d7c1.svg]]
-
 
 Banyak trader merasa sangat percaya diri saat London bergerak searah dengan bias mereka. Begitu London membentuk ekspansi, mereka langsung menganggap arah hari itu sudah final. Namun tidak jarang, tepat saat New York mulai aktif, market justru berbalik tajam dan menghapus sebagian atau seluruh pergerakan London. Bagi trader yang tidak siap, situasi ini terasa seperti market "mengkhianati" analisis mereka.
 
@@ -34,9 +28,6 @@ Tanpa pemahaman ini, trader sering membuat dua kesalahan besar:
 Dengan memahami kapan New York mengonfirmasi dan kapan membatalkan London, trader bisa jauh lebih tenang, fleksibel, dan tidak fanatik pada satu arah hanya karena sesi London sempat terlihat kuat.
 
 ## 1. Apa Arti New York Mengonfirmasi London?
-
-![[chart_default_10f52340.svg]]
-
 
 **Konfirmasi** berarti New York datang dan menunjukkan bahwa arah yang dibentuk London masih valid untuk dilanjutkan.
 
@@ -70,9 +61,6 @@ Secara fungsi, konfirmasi berarti:
 Dalam contoh ini, New York tidak mengubah cerita London. Ia justru mengesahkan dan melanjutkannya.
 
 ## 2. Apa Arti New York Membatalkan London?
-
-![[chart_default_7fde188b.svg]]
-
 
 **Pembatalan** berarti New York datang dan menunjukkan bahwa pergerakan London tidak lagi layak dihormati, atau sudah selesai fungsinya.
 
@@ -109,9 +97,6 @@ Dalam contoh ini, New York tidak menghormati bullish London. Ia membatalkan nara
 
 ## 3. Konfirmasi dan Pembatalan Harus Dibaca dari Target liquidity
 
-![[chart_liquidity_e9bb5b5c.svg]]
-
-
 Salah satu kunci terpenting untuk membedakan konfirmasi dan pembatalan adalah melihat **target liquidity**.
 
 Pertanyaan utamanya:
@@ -133,9 +118,6 @@ Artinya, trader tidak boleh hanya melihat bentuk harga. Trader harus tahu:
 Dengan begitu, pembacaan konfirmasi dan pembatalan menjadi jauh lebih objektif.
 
 ## 4. Peran Struktur London dalam Menentukan Validitas
-
-![[chart_default_e9d6c966.svg]]
-
 
 Tidak semua gerakan London punya kualitas yang sama. Karena itu, sebelum menilai New York, trader harus lebih dulu menilai kualitas struktur London.
 
@@ -170,9 +152,6 @@ Jadi, sebelum bertanya "New York akan continuation atau reversal?", trader perlu
 
 ## 5. Tanda-Tanda New York Sedang Mengonfirmasi London
 
-![[chart_default_ea1b0148.svg]]
-
-
 Beberapa tanda yang sering menunjukkan New York sedang mendukung London adalah:
 
 ### 1. Retrace masih sehat
@@ -196,9 +175,6 @@ Setelah retrace, market kembali bergerak searah London. Ini bisa terlihat dari B
 Selama [[Draw on Liquidity]] yang searah London masih jelas, konfirmasi menjadi lebih logis.
 
 ## 6. Tanda-Tanda New York Sedang Membatalkan London
-
-![[chart_default_1359ca0c.svg]]
-
 
 Sebaliknya, beberapa tanda yang sering menunjukkan pembatalan adalah:
 
@@ -224,9 +200,6 @@ Kalau target utama sudah tercapai, continuation sering kehilangan alasan. Di tit
 
 ## Patokan Cepat Saat Membaca Session
 
-![[chart_default_9d2c2b3e.svg]]
-
-
 **Patokan singkat:**
 
 * ****Struktur London**** — **New York Mengonfirmasi London:** Masih sehat dan cukup rapi | **New York Membatalkan London:** Sudah terlalu cepat, rapuh, atau terlalu extended
@@ -237,9 +210,6 @@ Kalau target utama sudah tercapai, continuation sering kehilangan alasan. Di tit
 * ****Kondisi ideal**** — **New York Mengonfirmasi London:** Bias harian masih kuat dan [[Draw on Liquidity]] masih jelas | **New York Membatalkan London:** Harga jenuh, target selesai, atau ada katalis news yang menolak arah London
 
 ## 8. Jangan Langsung Percaya Move London Sebelum New York Dilewati
-
-![[chart_default_c3f0c43e.svg]]
-
 
 Ini salah satu prinsip penting dalam intraday.
 
@@ -261,9 +231,6 @@ Ini bukan berarti setiap hari New York akan membatalkan London. Maksudnya adalah
 
 ## 9. Partial Profit dan Break Even dalam Konteks Ini
 
-![[chart_default_4f067a84.svg]]
-
-
 Bab ini bukan bab manajemen risiko penuh, tetapi secara praktis konsep **konfirmasi vs pembatalan** sangat terkait dengan pengelolaan posisi.
 
 Jika trader sudah berada dalam posisi searah London dan New York belum aktif, maka pendekatan yang lebih sehat sering kali adalah:
@@ -277,9 +244,6 @@ Alasannya sederhana: jika New York ternyata membatalkan London, trader tidak per
 Ini membantu psikologi tetap stabil dan membuat trader lebih mudah tetap objektif saat sesi berikutnya dibuka.
 
 ## 10. Mengapa New York Sering Menjadi "Hakim Akhir"?
-
-![[chart_fvg_87790879.svg]]
-
 
 New York sering menjadi "hakim akhir" karena pada fase *overlap*, market memiliki liquidity yang sangat besar. Pada jam-jam ini, institusi dari London dan New York sama-sama aktif. Volume yang tinggi membuat market punya tenaga untuk:
 
@@ -297,9 +261,6 @@ Karena itu, New York sering memiliki cukup tenaga untuk membuat market berkata:
 Inilah sebabnya membaca sesi New York sangat penting. Ia bukan hanya sesi tambahan, tetapi sering menjadi sesi validasi akhir atas narasi harian.
 
 ## 11. Kesalahan Umum
-
-![[chart_default_772da939.svg]]
-
 
 ### 1. Mengira London pasti benar
 
@@ -326,9 +287,6 @@ Trader yang sudah profit sering enggan menerima bahwa market bisa berubah. Akiba
 Padahal katalis news bisa mempercepat konfirmasi maupun pembatalan.
 
 ## 12. Framework Praktis Membaca Konfirmasi vs Pembatalan
-
-![[chart_default_19812489.svg]]
-
 
 Pendekatan sederhana yang bisa dipakai:
 
@@ -375,9 +333,6 @@ Jangan fanatik pada satu arah. Biarkan New York menunjukkan apakah London sah at
 
 ## 13. Glosarium Bab 15
 
-![[chart_default_c35da11e.svg]]
-
-
 * **Confirmation**: kondisi ketika New York memvalidasi dan melanjutkan narasi yang dibentuk London
 * **Cancellation**: kondisi ketika New York menolak atau membalikkan narasi yang dibentuk London
 * **Partial Profit**: mengambil sebagian keuntungan untuk mengamankan hasil yang sudah didapat
@@ -389,9 +344,6 @@ Jangan fanatik pada satu arah. Biarkan New York menunjukkan apakah London sah at
 * **[[Draw on Liquidity]]**: target liquidity yang sedang dituju harga
 
 ## 14. Ringkasan Bab
-
-![[chart_default_8813c5ae.svg]]
-
 
 Inti bab ini adalah:
 
@@ -405,9 +357,6 @@ Inti bab ini adalah:
 
 ## Penutup
 
-![[chart_default_b3bf7b85.svg]]
-
-
 Memahami hubungan antara London dan New York akan membuat trader jauh lebih dewasa. Ia tidak lagi langsung jatuh cinta pada arah yang dibangun sesi London. Sebaliknya, ia mulai menunggu apakah New York akan mengesahkan arah itu atau justru membatalkannya.
 
 Di titik ini, trader belajar bahwa market bukan hanya soal menemukan arah, tetapi juga soal memahami **validitas arah**. Dan sering kali, validitas itu baru benar-benar terlihat setelah New York mulai memberi keputusan.
@@ -415,9 +364,6 @@ Di titik ini, trader belajar bahwa market bukan hanya soal menemukan arah, tetap
 Di bab berikutnya, pembahasan bisa bergerak ke perbandingan **[[Judas Swing]] London vs [[Judas Swing]] New York**, agar kemampuan membaca manipulasi lintas sesi menjadi lebih tajam.
 
 ## Catatan
-
-![[chart_default_cce1e579.svg]]
-
 
 *Tugas praktik: amati beberapa hari terakhir lalu catat berapa kali New York mengonfirmasi London dan berapa kali ia membatalkannya. Tandai apakah target liquidity utama London sudah tercapai sebelum pembatalan terjadi, lalu lihat apakah ada sweep terhadap high atau low London sebelum MSS lawan arah muncul.*
 

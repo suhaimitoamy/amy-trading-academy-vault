@@ -1,15 +1,10 @@
 # Killzones dan True Day Open
 
-![[chart_default_8ddcea10.svg]]
-
-
 Algoritma pergerakan harga (*Interbank Price Delivery Algorithm* / IPDA) tidak berjalan secara acak sepanjang waktu. Dalam konsep ICT, waktu dan harga (*Time & Price*) adalah raja, namun **Waktu selalu mendahului Harga**. Sebagus apa pun setup [[Order Block]] atau [[Fair Value Gap]] yang Anda temukan, jika itu terjadi di zona waktu yang salah, probabilitasnya akan sangat rendah.
 
 Di sinilah konsep **Killzones** dan **True Day Open** bermain. Konsep ini membagi waktu dalam sehari ke dalam jendela-jendela operasi spesifik tempat institusi menyuntikkan volume besar.
 
 ## True Day Open (Harga Buka Harian)
-
-![[chart_default_0f08b360.svg]]
 
 Meskipun sesi harian Forex secara teknikal dihitung berdasarkan waktu Sydney/Wellington, ICT memiliki dua garis waktu "Open" yang menjadi tolok ukur utama (berpatokan pada Waktu New York / EST):
 
@@ -22,8 +17,6 @@ Meskipun sesi harian Forex secara teknikal dihitung berdasarkan waktu Sydney/Wel
    Waktu ini sangat sakral karena bertepatan dengan rilis sebagian besar berita ekonomi penting AS (NFP, CPI, PPI). Seringkali, manipulasi pembukaan sesi New York (Judas Swing) diukur dari garis 8:30 AM EST ini.
 
 ## ICT Killzones
-
-![[chart_default_0d66f0ef.svg]]
 
 *Killzones* adalah jendela waktu volatilitas tinggi tempat *Smart Money* mengeksekusi volume. Setup yang muncul di dalam jendela ini adalah setup probabilitas tinggi. (*Semua waktu dalam EST / Waktu New York*).
 
@@ -44,8 +37,6 @@ Meskipun sesi harian Forex secara teknikal dihitung berdasarkan waktu Sydney/Wel
 - **Fungsi:** Sering memberikan *setup reversal* kecil untuk mengambil *Take Profit* sebagian dari tren pagi, di mana harga akan bergerak retracement melawan tren utama hari itu.
 
 ## Menggabungkan Waktu dan Harga
-
-![[chart_default_f7b58ab0.svg]]
 
 Selalu tanyakan pada diri Anda sebelum masuk ke pasar:
 - *"Apakah kita sedang berada di dalam Killzone?"*

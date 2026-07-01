@@ -4,15 +4,9 @@ Bagian 13 — Psikologi Trading
 
 # [[Membangun Mental Trader (Menjadi Profesional Sejati)]]
 
-![[chart_default_c8b11807.svg]]
-
-
 Setelah membahas dan mendiagnosis berbagai penyakit psikologis kronis di bab-bab sebelumnya (mulai dari FOMO, *Revenge Trading*, *Overtrade*, hingga ketidakmampuan menerima kerugian), sekarang saatnya kita masuk ke fase penyembuhan. Di bab penutup psikologi ini, kita akan membahas bagaimana cara membangun ulang fondasi mentalitasmu, mengubah *mindset* dari seorang "penjudi amatir yang emosional" menjadi "pengusaha trading yang profesional dan dingin".
 
 ## Pondasi Utama: Trading Adalah Bisnis, Bukan Mesin ATM
-
-![[chart_default_57e5ccde.svg]]
-
 
 Kalau kamu datang ke *market* dan melihat *trading* sebagai tempat mencari uang cepat untuk membayar hutang pinjaman *online* bulan depan, percayalah, kamu akan selalu stres dan berakhir hancur. Tapi kalau kamu melihat *trading* murni sebagai sebuah bisnis jangka panjang, caramu bertindak akan berubah drastis secara otomatis.
 
@@ -22,9 +16,6 @@ Kalau kamu datang ke *market* dan melihat *trading* sebagai tempat mencari uang 
 Mengapa? Karena dia tahu bahwa dalam jangka panjang (siklus bulanan), profit dari hari Sabtu-Minggu yang sangat ramai akan dengan mudah menutupi kerugian dari "piring pecah" di hari Selasa. Di trading, kamu wajib berpikir seperti ini. Evaluasi hasilnya dalam skala 50 hingga 100 kali *trade*, bukan dari 1 atau 2 kali *trade* yang kebetulan sedang *loss*.
 
 ## 3 Aturan Emas Membangun Mentalitas Baja
-
-![[chart_default_cadf522b.svg]]
-
 
 ### 1. Gunakan Uang Dingin (Money You Can Afford to Lose)
 
@@ -45,9 +36,6 @@ Sifat dasar manusia adalah sangat membenci ketidakpastian. Kita selalu ingin tah
 Kamu bisa memiliki *setup* yang paling cantik, paling sempurna, dikonfirmasi oleh 10 indikator berbeda, dan *market* masih bisa dengan mudah menyentuh *Stop Loss*-mu hanya karena ada satu institusi yang tiba-tiba melikuidasi asetnya. Cara terbaik merawat mental di sini adalah dengan sering-sering merapalkan mantra dari Mark Douglas: *"Segalanya bisa terjadi di market, dan saya tidak perlu tahu apa yang akan terjadi selanjutnya untuk bisa menghasilkan uang."*
 
 ## Rutinitas Harian (Habits) Trader Profesional
-
-![[chart_default_cbc8d8fd.svg]]
-
 
 Mental yang kuat tidak jatuh dari langit, ia dibentuk dari rutinitas harian yang membosankan namun disiplin:
 

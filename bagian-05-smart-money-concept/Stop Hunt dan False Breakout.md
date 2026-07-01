@@ -4,9 +4,6 @@ Bagian 05 — Smart Money Concept
 
 # [[Stop Hunt dan False Breakout]]
 
-![[chart_liquidity_5f49418f.svg]]
-
-
 Di bab sebelumnya, kita sudah bahas bagaimana Smart Money membutuhkan "bensin" alias likuiditas untuk menggerakkan harga. Nah, bensin terbesar di market itu ada di mana? Betul, di kumpulan Stop Loss para retail trader. Proses Smart Money menjemput atau menyapu bersih Stop Loss ini sering kita sebut dengan istilah **Stop Hunt**.
 
 Bagi retail trader, fenomena ini sering dikira sebagai **False Breakout** (Breakout Palsu). Dua istilah ini merujuk pada kejadian yang sama di chart, tapi dilihat dari dua sudut pandang yang berbeda.
@@ -14,9 +11,6 @@ Bagi retail trader, fenomena ini sering dikira sebagai **False Breakout** (Break
 Mari kita bedah pelan-pelan agar kamu tidak lagi jadi korban yang "ditipu" oleh market.
 
 ## Apa itu Stop Hunt?
-
-![[chart_liquidity_d6d5671d.svg]]
-
 
 Bayangkan kamu sedang memancing. Kamu butuh umpan, kan? Nah, di market finansial, Smart Money sedang memancing likuiditas, dan umpannya adalah pergerakan harga yang seolah-olah "menjanjikan".
 
@@ -35,9 +29,6 @@ Jadi, Smart Money akan "menekan" harga turun sedikit, menembus area Support yang
 
 ## Apa itu False Breakout?
 
-![[chart_default_c4350cad.svg]]
-
-
 Sekarang kita lihat dari kacamata trader ritel yang trading pakai ilmu klasik.
 
 Ketika harga mendekati level Resistance yang kuat, trader ritel bersiap. Buku-buku trading klasik mengajarkan: "Jika harga berhasil menembus Resistance (Breakout), itu tanda trend akan berlanjut naik. Siap-siap Buy!"
@@ -52,9 +43,6 @@ Mereka akan bilang: "Wah, sialan, ternyata itu cuma **False Breakout** (Breakout
 
 ## Ciri-ciri Stop Hunt / False Breakout di Chart
 
-![[chart_liquidity_b43116ea.svg]]
-
-
 Lalu bagaimana cara kita mengenali pergerakan manipulatif ini? Ada beberapa tanda khas yang bisa kamu latih mata kamu untuk melihatnya:
 
 1. **Pergerakan Sangat Cepat (Spike/Wick)**  
@@ -65,9 +53,6 @@ Lalu bagaimana cara kita mengenali pergerakan manipulatif ini? Ada beberapa tand
    Setelah harga menyapu level tersebut, pergerakan balik arahnya biasanya sangat kuat dan meyakinkan (ada momentum besar). Harga tidak ragu-ragu untuk lari menjauh dari area manipulasi tadi.
 
 ## Bagaimana Cara Menghindarinya? (Atau Malah Memanfaatkannya)
-
-![[chart_default_ea174ddc.svg]]
-
 
 Kamu tidak bisa menghentikan Stop Hunt, karena itu hukum alam di market. Tapi kamu bisa merubah strategi kamu agar tidak terus-terusan jadi korban.
 

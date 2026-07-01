@@ -4,15 +4,9 @@ Bagian 20 — FVG, OB, CE & IFVG Decision Model
 
 # [[Fair Value Gap]] (FVG): Celah Imbalance
 
-![[chart_fvg_b707090b.svg]]
-
-
 **Analogi Amy:** "Pasar adalah mesin yang mencari efisiensi. FVG adalah bukti bahwa pasar sedang tidak efisien, dan ia akan kembali untuk memperbaikinya."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_3e470a4b.svg]]
-
 
 Banyak trader ritel merasa bingung ketika harga tiba-tiba melesat tanpa menyentuh *Support* atau *Resistance* yang mereka gambar. Mereka merasa ketinggalan gerakan, lalu mencoba mengejar harga dalam kondisi yang sudah terlalu jauh. Padahal, pergerakan impulsif seperti itu biasanya meninggalkan jejak yang sangat jelas, yaitu **[[Fair Value Gap]] (FVG)**.
 
@@ -26,9 +20,6 @@ Karena itu, memahami FVG sangat penting. Kamu tidak lagi melihat impuls sebagai 
 
 ## 1. Apa Itu [[Fair Value Gap]] (FVG)?
 
-![[chart_fvg_3e998b00.svg]]
-
-
 **[[Fair Value Gap]] (FVG)** adalah celah imbalance harga yang terbentuk saat market bergerak terlalu cepat dalam sebuah formasi 3-candle, sehingga area tertentu tidak diperdagangkan secara seimbang.
 
 Dalam bahasa yang lebih sederhana, FVG muncul ketika market melesat begitu kuat sehingga ada “ruang” di chart yang belum sempat diperdagangkan secara normal. Karena market cenderung mencari efisiensi, harga sering kembali ke area itu untuk melakukan **rebalancing** sebelum melanjutkan arah berikutnya.
@@ -41,9 +32,6 @@ Itulah sebabnya FVG sangat penting. Ia bukan hanya bekas impuls, tetapi juga ser
 * atau area tanda bahwa market masih menghormati arah delivery yang aktif
 
 ## 2. Aturan 3-Candle: Cara Mengidentifikasi FVG
-
-![[chart_fvg_f76daca9.svg]]
-
 
 FVG dibaca menggunakan formasi 3-candle.
 
@@ -71,9 +59,6 @@ Jadi, inti FVG bukan pada ukuran candle semata, tetapi pada adanya **imbalance y
 
 ## 3. Mengapa FVG Terbentuk?
 
-![[chart_fvg_4cc69554.svg]]
-
-
 FVG terbentuk karena market baru saja bergerak dengan tekanan satu arah yang sangat dominan.
 
 Biasanya ini terjadi saat:
@@ -90,9 +75,6 @@ Dengan kata lain:
 **Intinya:** FVG adalah jejak visual dari dorongan harga yang terlalu cepat.
 
 ## 4. Jenis-Jenis FVG
-
-![[chart_fvg_cbfd5225.svg]]
-
 
 ### A. Bullish FVG (BISI)
 
@@ -140,9 +122,6 @@ Bearish FVG biasanya lebih kuat jika:
 
 ## 5. Hubungan FVG dengan Displacement
 
-![[chart_fvg_b402036a.svg]]
-
-
 FVG hampir selalu punya hubungan yang sangat dekat dengan **Displacement**.
 
 Kalau tidak ada displacement yang jelas, biasanya kualitas FVG juga menurun.
@@ -167,9 +146,6 @@ Jadi, saat melihat FVG, selalu tanyakan:
 
 ## 6. Hubungan FVG dengan Delivery
 
-![[chart_fvg_a4aca83b.svg]]
-
-
 FVG tidak berdiri sendiri. Ia adalah bagian dari proses market mengirim harga.
 
 Urutan sederhananya sering seperti ini:
@@ -185,9 +161,6 @@ Karena itu, FVG sangat penting dalam membaca alur market. Ia membantu trader mem
 Di sinilah banyak trader pemula salah paham. Mereka melihat harga kembali turun setelah bullish impuls, lalu mengira bullish sudah gagal. Padahal bisa saja market hanya sedang mengisi FVG sebelum lanjut naik lagi.
 
 ## 7. Tiga Cara Harga Merespons FVG
-
-![[chart_fvg_79b84079.svg]]
-
 
 Harga tidak selalu merespons FVG dengan cara yang sama. Ada tiga reaksi umum yang paling penting diperhatikan.
 
@@ -227,9 +200,6 @@ Kalau harga menembus FVG terlalu dalam dan gagal menunjukkan reaksi, maka FVG te
 
 ## 8. Kualitas FVG: Kuat vs Lemah
 
-![[chart_fvg_2955249c.svg]]
-
-
 Tidak semua FVG layak dipakai sebagai area entry.
 
 **Patokan singkat:**
@@ -246,9 +216,6 @@ Dari tabel ini terlihat bahwa FVG yang baik bukan hanya “ada gap”, tetapi ga
 
 ## 9. FVG di Area [[Premium dan Discount]]
 
-![[chart_fvg_db81cac0.svg]]
-
-
 FVG menjadi jauh lebih menarik jika dibaca bersama **[[Dealing Range]]**, **Premium**, dan **Discount**.
 
 Contohnya:
@@ -263,9 +230,6 @@ Karena lokasi memperkuat fungsi FVG. FVG bullish di discount lebih logis untuk c
 Kalau FVG muncul di tengah range tanpa konteks yang jelas, kualitasnya biasanya menurun.
 
 ## 10. Kombinasi FVG dengan [[Order Block]]
-
-![[chart_order_block_3d248ca3.svg]]
-
 
 Salah satu kombinasi paling kuat adalah saat **[[Order Block]]** dan **FVG** berada dalam satu area yang berdekatan.
 
@@ -287,9 +251,6 @@ Kombinasi ini sering dianggap kuat karena memberi konfluensi:
 * ada konteks delivery
 
 ## 11. Kapan FVG Gagal?
-
-![[chart_fvg_5855f8df.svg]]
-
 
 FVG bisa gagal, dan itu normal.
 
@@ -321,9 +282,6 @@ Kalau arah delivery sudah berubah, FVG lama bisa kehilangan fungsi awalnya atau 
 
 ## 12. Cara Membaca FVG di Chart
 
-![[chart_fvg_78baeac2.svg]]
-
-
 Saat melihat FVG, jangan langsung menganggap semua gap itu layak dipakai. Gunakan pertanyaan berikut:
 
 * apakah FVG ini lahir dari **Displacement** yang jelas?
@@ -338,9 +296,6 @@ Semakin banyak jawaban yang jelas, semakin layak FVG tersebut dipakai.
 
 ## 13. Glosarium Bab 2
 
-![[chart_default_629d59be.svg]]
-
-
 * **[[Fair Value Gap]] (FVG)**: celah imbalance harga dalam formasi 3-candle
 * **BISI**: Bullish FVG, yaitu *Buyside Imbalance Sellside Inefficiency*
 * **SIBI**: Bearish FVG, yaitu *Sellside Imbalance Buyside Inefficiency*
@@ -353,9 +308,6 @@ Semakin banyak jawaban yang jelas, semakin layak FVG tersebut dipakai.
 
 ## 14. Ringkasan Bab
 
-![[chart_default_e80dbd56.svg]]
-
-
 * FVG adalah bukti bahwa market baru saja bergerak tidak efisien.
 * FVG terbentuk dalam formasi 3-candle saat wick candle 1 dan candle 3 tidak saling bersentuhan.
 * Bullish FVG disebut **BISI**, sedangkan Bearish FVG disebut **SIBI**.
@@ -366,17 +318,11 @@ Semakin banyak jawaban yang jelas, semakin layak FVG tersebut dipakai.
 
 ## Penutup
 
-![[chart_default_db940b22.svg]]
-
-
 Dengan memahami FVG, kamu tidak lagi merasa harus mengejar harga saat market sedang melesat. Kamu mulai belajar menunggu harga kembali ke area yang lebih efisien, yaitu area di mana imbalance sedang dirapikan sebelum delivery dilanjutkan.
 
 Di bab berikutnya, kita akan membahas **[[Breaker Block]]**, yaitu area transisi yang menjadi sangat penting setelah perubahan struktur dan pergeseran fungsi market.
 
 ## Catatan
-
-![[chart_default_dbfd1053.svg]]
-
 
 Latihan: cari 5 contoh FVG di chart kamu, lalu tandai:
 
@@ -386,9 +332,6 @@ Latihan: cari 5 contoh FVG di chart kamu, lalu tandai:
 * apakah setelah reaksi itu delivery berlanjut ke target liquidity berikutnya
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_588906cf.svg]]
-
 
 Entry hanya karena melihat OB atau FVG, tanpa mengecek bias, premium-discount, session, dan target liquidity.
 

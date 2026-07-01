@@ -4,15 +4,9 @@ Bagian 25 — Session Entry Model
 
 # [[New York Distribution]]
 
-![[chart_default_e791447f.svg]]
-
-
 Selamat datang di materi terakhir dari Bagian 25: **[[New York Distribution]]**. Jika Anda telah mengikuti pelajaran kita dengan saksama, Anda kini memahami bagaimana sebuah siklus harian dibangun. Kita mulai dari fase *Accumulation* di Sesi Asia yang mengumpulkan pesanan. Kemudian kita melihat fase *Manipulation* ([[Judas Swing]]) di Sesi London yang menjebak trader dan memicu *Stop Loss*. Kini, saatnya kita membahas babak pamungkas: Ke mana harga akan pergi selanjutnya? Jawabannya ada pada fase **Distribution**.
 
 ## Apa itu Fase Distribusi?
-
-![[chart_default_9e6c5218.svg]]
-
 
 Dalam ilmu ekonomi murni, distribusi berarti menyalurkan barang dari produsen ke konsumen. Dalam bahasa Smart Money Concepts (SMC), distribusi memiliki makna yang sangat mirip: ini adalah fase di mana "Uang Pintar" atau Institusi mulai **merealisasikan keuntungan mereka** dengan melepaskan (mendistribusikan) posisi yang telah mereka kumpulkan di harga murah selama sesi London.
 
@@ -22,17 +16,11 @@ Tujuan akhir pengiriman ini selalu berupa target likuiditas besar (*[[Draw on Li
 
 ## New York Open [[Killzone]]
 
-![[chart_default_7b21a85a.svg]]
-
-
 Sama seperti London, Sesi New York memiliki jendela waktu eksekusi dengan probabilitas dan volatilitas tertinggi. Kita menyebutnya **New York Open [[Killzone]]**. Jendela waktu ini biasanya berlangsung antara pukul **07:00 pagi hingga 10:00 pagi waktu New York (EST/EDT)**, atau sekitar pukul 19:00 hingga 22:00 WIB malam hari.
 
 Sesi New York adalah sesi dengan volume terbesar dalam sehari karena di jam-jam inilah terjadi "tumpang tindih" (*overlap*) antara bursa London yang masih buka dan bursa New York yang baru mulai beroperasi. Tidak hanya itu, laporan berita ekonomi berdampak tinggi dari Amerika Serikat (seperti inflasi CPI, Non-Farm Payrolls/NFP, atau tingkat pengangguran) hampir selalu dirilis di dalam atau tepat sebelum jendela [[Killzone]] ini.
 
 ## Dua Skenario Utama Sesi New York
-
-![[chart_default_39a63c64.svg]]
-
 
 Tidak seperti Sesi London yang hampir selalu membuat pergerakan tipuan awal, Sesi New York umumnya bertindak sebagai penyelesai tugas. Ada dua profil utama yang sering dibentuk oleh Sesi New York:
 
@@ -52,9 +40,6 @@ Akibatnya, saat Sesi New York dibuka, alih-alih meneruskan tren, Smart Money aka
 
 ## Cara Menyatukan Siklus AMD untuk Entry
 
-![[chart_default_d41c30dc.svg]]
-
-
 Bagaimana kita mengaplikasikan semua pengetahuan dari tiga pelajaran terakhir ini ke dalam rutinitas harian Anda? Berikut adalah kerangka kerjanya:
 
 1. **Sesi Asia (Accumulation):** Anda memantau chart dari jam 20:00 hingga 00:00 EST. Harga bergerak *sideways*. Anda menggambar kotak dan menandai Asian High (BSL) dan Asian Low (SSL). Anda tidak melakukan transaksi apa pun.
@@ -64,9 +49,6 @@ Bagaimana kita mengaplikasikan semua pengetahuan dari tiga pelajaran terakhir in
 **Catatan Amy:** Anda tidak perlu, dan bahkan **tidak seharusnya**, mencoba men-tradingkan semua sesi setiap harinya. Menatap layar selama 12 jam hanya akan merusak psikologi Anda. Pilihlah satu jendela waktu yang paling cocok dengan jadwal hidup Anda. Jika Anda tidur nyenyak di malam hari dan melewatkan Sesi London, fokuslah mencari *setup* New York Continuation di pagi hari waktu setempat Anda. Konsistensi dalam satu [[Killzone]] jauh lebih menguntungkan daripada berspekulasi di sepanjang hari.
 
 ## Kesimpulan Bagian 25
-
-![[chart_default_3c25d803.svg]]
-
 
 Siklus AMD (*Accumulation, Manipulation, Distribution*) yang terjadi melintasi Sesi Asia, London, dan New York adalah cetak biru pergerakan pasar yang dikendalikan algoritma antarbank. Setelah Anda melatih mata Anda untuk melihat pola waktu dan harga ini secara berulang-ulang, grafik yang dulunya tampak acak dan membingungkan akan mulai terlihat seperti sebuah naskah drama yang sudah ditulis dengan sangat rapi.
 

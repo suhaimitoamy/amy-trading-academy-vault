@@ -1,13 +1,8 @@
 # IPDA Data Ranges dan Daily Profiles
 
-![[chart_consolidation_fe0783d8.svg]]
-
-
 Untuk menangkap tren besar dan terhindar dari *choppy market* (pasar membingungkan) pada *timeframe* kecil, seorang *trader* tingkat lanjut wajib melihat kalender algoritma dari lensa sudut lebar. ICT mengenalkan dua elemen prediktif dalam *top-down analysis*: **IPDA Data Ranges** (Rentang Data Algoritma) dan **Daily Profiles** (Model Profil Harian).
 
 ## 1. IPDA Data Ranges (Lookback Periods)
-
-![[chart_consolidation_bcbe9c5c.svg]]
 
 Algoritma antar bank tidak melihat chart dalam rentang 1 tahun atau 5 tahun seperti *swing trader* teknikal. Algoritma (IPDA) diprogram pada matriks *lookback* tetap. Mereka melihat kembali riwayat harga pada hitungan mundur 20 hari, 40 hari, dan 60 hari dari hari kalender saat ini (tidak termasuk akhir pekan).
 
@@ -19,8 +14,6 @@ Algoritma antar bank tidak melihat chart dalam rentang 1 tahun atau 5 tahun sepe
 Setiap kali Anda menganalisis *Daily Timeframe* (D1), hitunglah mundur 20 *candle* ke belakang dan tandai titik *Highest High* dan *Lowest Low*-nya. Algoritma saat ini hampir dipastikan tertarik secara magnetis pada salah satu sisi likuiditas dari 20 hari terakhir (tergantung dari konteks [[Market Maker Models (MMXM) Peta Besar Pengiriman Harga]]).
 
 ## 2. Daily Profiles (Model Profil Pembentukan Harga Harian)
-
-![[chart_default_7d5a92dc.svg]]
 
 Hari pergerakan harga tidak terbentuk secara acak. ICT memetakan beberapa pola profil yang berulang setiap harinya berdasar bias struktur.
 

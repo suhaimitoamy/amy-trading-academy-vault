@@ -4,17 +4,11 @@ Bagian 07 — Bias dan Top Down
 
 # [[Daily Candle OHLC dan OLHC]]
 
-![[chart_default_de340d06.svg]]
-
-
 Jika kamu pernah belajar *candlestick* dasar, kamu pasti tahu bahwa setiap *candle* terbentuk dari 4 komponen: **Open** (Harga Buka), **High** (Harga Tertinggi), **Low** (Harga Terendah), dan **Close** (Harga Tutup). Atau sering disingkat OHLC.
 
 Tapi tahukah kamu, bahwa urutan terbentuknya 4 titik tersebut dalam *Daily Candle* (Candle Harian) adalah **rahasia terbesar bagaimana Smart Money menggerakkan harga (Power of Three / AMD)**? Kalau kamu paham rahasia ini, kamu tidak akan mudah ditipu oleh gerakan "palsu" di pagi hari.
 
 ## Konsep Power of Three (AMD)
-
-![[chart_default_ccfa991d.svg]]
-
 
 Smart Money menggerakkan harga harian dalam tiga fase utama:
 
@@ -25,9 +19,6 @@ Smart Money menggerakkan harga harian dalam tiga fase utama:
 Konsep AMD ini terlihat jelas pada bentuk harian dari anatomi *Candle* Bullish (OLHC) dan Bearish (OHLC).
 
 ## Anatomi Candle Bullish Harian: O - L - H - C
-
-![[chart_bullish_4ace44f0.svg]]
-
 
 Jika **Daily Bias-mu hari ini adalah Bullish (Naik)**, maka kamu mengharapkan bentuk candle harian akan menjadi **Open -> Low -> High -> Close (OLHC)**.
 
@@ -42,9 +33,6 @@ Kronologinya seperti ini:
 
 ## Anatomi Candle Bearish Harian: O - H - L - C
 
-![[chart_bearish_4d65f75f.svg]]
-
-
 Sebaliknya, jika **Daily Bias-mu hari ini adalah Bearish (Turun)**, kamu mengharapkan bentuk candle menjadi **Open -> High -> Low -> Close (OHLC)**.
 
 Kronologinya berkebalikan:
@@ -57,9 +45,6 @@ Kronologinya berkebalikan:
 **Rahasia Bearish:** Jika biasmu Bearish, **jangan Sell saat harga DI BAWAH Midnight Open!** Jual-lah hanya setelah harga naik (membentuk ekor atas/High) DI ATAS garis Midnight Open (area Premium).
 
 ## Kesimpulan dan Cara Pakai
-
-![[chart_default_984c47f3.svg]]
-
 
 Mengerti urutan [[OHLC dan OLHC]] membuatmu menjadi trader yang **sabar**. Saat kamu bangun pagi, melihat bias Bearish, tapi harga di Sesi London malah meroket naik... kamu tidak akan panik. Kamu akan tersenyum dan berkata, *"Bagus, Smart Money sedang membentuk titik High (H). Aku akan tunggu sampai manipulasi selesai, lalu aku Sell di atas Midnight Open untuk ikut fase Low (L) ke bawah."*
 

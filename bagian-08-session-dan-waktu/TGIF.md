@@ -4,13 +4,7 @@ Bagian 08 — Session dan Waktu
 
 # [[TGIF]]
 
-![[chart_default_22de3629.svg]]
-
-
 ## [[TGIF]]: Waktunya Tutup Buku dan Amankan Profit
-
-![[chart_default_4e5b6a32.svg]]
-
 
 **[[TGIF]]** adalah singkatan dari *Thank God It's Friday*. Dalam kalender kerja konvensional, Jumat adalah hari terakhir sebelum akhir pekan. Di pasar finansial, psikologi ini juga berlaku sangat kuat. Hari Jumat memiliki profil pergerakan yang sangat berbeda dibandingkan hari Selasa, Rabu, atau Kamis.
 

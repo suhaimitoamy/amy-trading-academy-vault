@@ -4,15 +4,9 @@ Bagian 19 — POI Selection Masterclass
 
 # [[Kapan POI Diabaikan]]? Seni Memilih yang Terbaik
 
-![[chart_default_8e6e9c7c.svg]]
-
-
 **Analogi Amy:** "Bukanlah setiap sinyal yang harus kamu ikuti, melainkan kemampuan untuk membedakan antara bisikan pasar yang penting dan kebisingan yang menyesatkan. Trader yang bijak tahu kapan harus bertindak, dan yang lebih penting, kapan harus diam."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_89aaff20.svg]]
-
 
 Setelah belajar **[[Order Block]]**, **[[Fair Value Gap]]**, **[[Breaker Block]]**, **[[Mitigation Block]]**, **IFVG**, sampai **[[Propulsion Block]]**, banyak trader justru masuk ke masalah baru: chart mereka penuh dengan area. Hampir semua terlihat menarik. Hampir semua tampak punya alasan. Akibatnya, keputusan menjadi kabur.
 
@@ -30,9 +24,6 @@ Dalam praktik trading yang matang, kemampuan membaca area bagus harus diimbangi 
 Bab ini membantu kamu membangun satu keterampilan penting: **seleksi**. Kamu belajar bahwa market tidak memberi nilai yang sama pada semua area. Ada area yang layak ditunggu. Ada area yang hanya tampak menarik di permukaan. Ada area yang secara bentuk benar, tetapi secara konteks sudah lemah.
 
 ## 1. Tidak Semua POI Diciptakan Sama
-
-![[chart_default_d2700a4e.svg]]
-
 
 Ini adalah prinsip dasar yang harus benar-benar dipahami:
 
@@ -58,9 +49,6 @@ Yang jauh lebih penting adalah:
 Karena itu, tugas trader bukan sekadar menamai area, tetapi menilai **apakah area itu masih punya nilai**.
 
 ## 2. Mengapa Trader Harus Belajar Mengabaikan POI?
-
-![[chart_fvg_ebdaf55c.svg]]
-
 
 Banyak trader pemula berpikir bahwa semakin banyak area yang ditandai, semakin siap mereka menghadapi market. Kenyataannya justru kebalikannya. Terlalu banyak area membuat:
 
@@ -91,9 +79,6 @@ Jadi, mengabaikan POI bukan berarti kehilangan peluang. Justru sebaliknya, itu a
 
 ## 3. POI yang Sudah Terlalu Sering Diuji
 
-![[chart_default_b6b77a18.svg]]
-
-
 Salah satu alasan paling kuat untuk mengabaikan sebuah POI adalah ketika area tersebut sudah terlalu sering disentuh.
 
 Dalam pembacaan ICT/SMC, area yang **fresh** biasanya lebih bernilai dibanding area yang sudah **mitigated** berkali-kali. Ini berlaku untuk:
@@ -119,9 +104,6 @@ Jadi, jika sebuah POI sudah terlalu sering disentuh tanpa memberikan continuatio
 
 ## 4. POI yang Melawan Bias Higher Timeframe
 
-![[chart_default_fe321191.svg]]
-
-
 Ini adalah kesalahan yang sangat umum.
 
 Trader melihat satu area yang tampak rapi di timeframe kecil, lalu langsung mencoba entry meskipun area itu bertentangan dengan bias timeframe besar.
@@ -142,9 +124,6 @@ Prinsip sederhananya:
 * jika HTF bearish, prioritaskan **Bearish POI**
 
 ## 5. POI yang Berada di Lokasi Buruk
-
-![[chart_default_3f462789.svg]]
-
 
 Lokasi sangat menentukan kualitas sebuah area.
 
@@ -177,9 +156,6 @@ Kalau lokasinya buruk, bentuk area yang bagus saja tidak cukup.
 
 ## 6. POI yang Lahir Tanpa Cerita Order Flow yang Jelas
 
-![[chart_default_0cbd0fd9.svg]]
-
-
 POI yang paling menarik biasanya lahir dari peristiwa market yang penting, seperti:
 
 * **[[Liquidity Sweep]]**
@@ -205,9 +181,6 @@ Prinsipnya sederhana:
 
 ## 7. POI yang Sudah Tidak Relevan dengan Delivery Saat Ini
 
-![[chart_default_8ef2dfcd.svg]]
-
-
 Kadang sebuah POI awalnya valid, tetapi seiring waktu area itu kehilangan relevansi.
 
 Ini bisa terjadi karena:
@@ -229,9 +202,6 @@ Dalam situasi seperti ini, bullish area lama mungkin masih terlihat di chart, te
 Ini penting dipahami karena banyak trader terlalu setia pada area lama, padahal market sudah berpindah narasi.
 
 ## 8. POI yang Sudah Lewat Masanya
-
-![[chart_default_53dc217b.svg]]
-
 
 Selain struktur, waktu juga memengaruhi relevansi area.
 
@@ -255,9 +225,6 @@ Karena itu, trader juga perlu membaca:
 Semakin lama sebuah area tidak tersentuh sementara market sudah membangun konteks baru, biasanya semakin besar alasan untuk menurunkan nilainya.
 
 ## 9. Terlalu Banyak POI yang Bertumpuk Tanpa Prioritas
-
-![[chart_default_4c8a64ce.svg]]
-
 
 Kadang masalahnya bukan satu area lemah, tetapi terlalu banyak area yang bertumpuk di chart. Trader lalu merasa semua area itu layak diperhatikan.
 
@@ -284,9 +251,6 @@ Kalau kamu tidak bisa menentukan prioritas, lebih baik sebagian area itu **diaba
 
 ## Patokan Cepat Saat Melihat Area
 
-![[chart_default_d964f951.svg]]
-
-
 **Patokan singkat:**
 
 * ****Sudah terlalu sering disentuh**** — **Alasan Mengabaikan:** kualitas area menurun, order banyak terserap | **Sikap Trader:** cari area yang lebih fresh
@@ -298,9 +262,6 @@ Kalau kamu tidak bisa menentukan prioritas, lebih baik sebagian area itu **diaba
 * ****Terlalu banyak area bertumpuk**** — **Alasan Mengabaikan:** memicu bingung dan overtrading | **Sikap Trader:** pilih area prioritas, abaikan sisanya
 
 ## 11. Mengabaikan Bukan Berarti Takut Masuk
-
-![[chart_default_3199feab.svg]]
-
 
 Ini juga penting dipahami.
 
@@ -316,9 +277,6 @@ Kemampuan untuk berkata “tidak” pada area yang lemah adalah salah satu bentu
 
 ## 12. Cara Praktis Menyaring POI
 
-![[chart_default_b9e58b7a.svg]]
-
-
 Saat melihat sebuah area, gunakan pertanyaan berikut:
 
 * apakah area ini masih fresh?
@@ -332,9 +290,6 @@ Saat melihat sebuah area, gunakan pertanyaan berikut:
 Kalau banyak jawaban mengarah ke kelemahan, area itu sebaiknya **diabaikan**.
 
 ## 13. Belajar Mengabaikan = Belajar Menjadi Selektif
-
-![[chart_default_d860c6c1.svg]]
-
 
 Semakin matang seorang trader, biasanya semakin sedikit area yang benar-benar dia tunggu. Ini bukan karena dia malas menganalisis, tetapi karena dia tahu bahwa:
 
@@ -351,9 +306,6 @@ Jadi, belajar mengabaikan POI yang lemah sebenarnya adalah bagian dari belajar m
 
 ## 14. Glosarium Bab 12
 
-![[chart_default_1165874e.svg]]
-
-
 * **POI (Point of Interest)**: area harga yang layak diamati karena berpotensi memicu reaksi market
 * **Mitigated POI**: area yang sudah pernah disentuh atau diuji kembali sehingga kekuatannya menurun
 * **Fresh POI**: area yang belum pernah diuji kembali sejak terbentuk
@@ -366,9 +318,6 @@ Jadi, belajar mengabaikan POI yang lemah sebenarnya adalah bagian dari belajar m
 
 ## 15. Ringkasan Bab
 
-![[chart_default_f05f7e29.svg]]
-
-
 * Tidak semua POI layak ditradingkan.
 * Area sebaiknya diabaikan jika sudah terlalu sering disentuh, melawan HTF, berada di lokasi buruk, atau lahir tanpa cerita order flow yang jelas.
 * POI juga bisa kehilangan nilai jika delivery market sudah berubah atau area itu sudah lewat masanya.
@@ -377,17 +326,11 @@ Jadi, belajar mengabaikan POI yang lemah sebenarnya adalah bagian dari belajar m
 
 ## Penutup
 
-![[chart_default_9856d197.svg]]
-
-
 Menguasai seni mengabaikan sama pentingnya dengan menguasai seni mengidentifikasi. Saat kamu mulai bisa membedakan mana area yang layak ditunggu dan mana area yang hanya menambah noise, pembacaan chart akan terasa jauh lebih ringan. Keputusan menjadi lebih jernih, eksekusi menjadi lebih disiplin, dan modal lebih terlindungi.
 
 Di bab berikutnya, kita akan membahas **[[POI Utama vs POI Sekunder]]**, agar kamu semakin terampil menyusun prioritas area di chart, bukan hanya memilih area yang bagus, tetapi juga tahu mana yang paling utama dan mana yang hanya pendukung.
 
 ## Catatan
-
-![[chart_default_30de9a4e.svg]]
-
 
 Latihan: buka chart kamu lalu tandai 10 POI. Setelah itu, paksa diri kamu membuang setidaknya 5 area dengan alasan yang jelas:
 
@@ -400,9 +343,6 @@ Latihan: buka chart kamu lalu tandai 10 POI. Setelah itu, paksa diri kamu membua
 Latihan ini akan membantu kamu membangun kebiasaan memilih hanya area terbaik.
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_87f72847.svg]]
-
 
 Entry hanya karena melihat OB atau FVG, tanpa mengecek bias, premium-discount, session, dan target liquidity.
 

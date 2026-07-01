@@ -4,17 +4,11 @@ Bagian 14 — Backtesting dan Jurnal
 
 # [[Menentukan Apakah Strategi Layak]]
 
-![[chart_default_20b03d14.svg]]
-
-
 Setelah melakukan backtesting ratusan kali, mencatat di jurnal, dan menghitung Winrate serta RR, tiba saatnya untuk mengambil keputusan final: **Apakah strategi ini layak dipakai untuk mempertaruhkan uang sungguhan?**
 
 Banyak trader yang ragu-ragu di tahap ini. Mereka terus mencari "kesempurnaan" dan merevisi strategi setiap kali menemukan kelemahan kecil, hingga akhirnya mengalami *Analysis Paralysis* (kelumpuhan analisa). Padahal, tidak ada strategi yang 100% sempurna. Yang ada hanyalah strategi yang memiliki *Positive Expectancy* (Harapan Keuntungan Positif).
 
 ## Apa Itu Positive Expectancy (Ekspektasi Positif)?
-
-![[chart_default_d1cbe1f5.svg]]
-
 
 Sebuah strategi dikatakan layak **BUKAN** karena dia tidak pernah loss, melainkan karena secara matematis, jika diulang ratusan kali, sistem tersebut akan menghasilkan uang lebih banyak daripada uang yang hilang. Inilah yang disebut *Positive Expectancy*.
 
@@ -37,9 +31,6 @@ Artinya, secara matematis, **setiap kali kamu klik entry, kamu "dibayar" $20**, 
 
 ## Tanda-tanda Strategi Harus Dibuang (Atau Direvisi)
 
-![[chart_default_cac07bbe.svg]]
-
-
 Lalu, kapan kita harus membuang sebuah strategi? Jika perhitungan *Expectancy*-mu menghasilkan angka negatif (misal -$5 per trade), maka sistem itu akan menghancurkan akunmu secara perlahan. Selain itu, perhatikan tanda-tanda "Red Flag" berikut:
 
 ### 1. Drawdown Terlalu Besar untuk Mentalmu
@@ -56,17 +47,11 @@ Jika saat membaca jurnal, kamu sering berkata, *"Di sini aku buy karena perasaan
 
 ## Jangan Terjebak dalam "Curve Fitting"
 
-![[chart_default_dd976da4.svg]]
-
-
 Satu kesalahan besar saat merevisi strategi adalah **Curve Fitting** (mencocok-cocokkan data). Saat kamu melihat hasil backtest-mu jelek di bulan Maret, kamu tiba-tiba menambahkan aturan: *"Oke, jangan trading di hari Selasa minggu ketiga."*
 
 Ini adalah kebohongan statistik! Kamu mengubah aturan hanya untuk menghindari loss di masa lalu yang sudah terjadi. Padahal di masa depan, kondisi market akan selalu berbeda. Strategi yang baik harus cukup fleksibel untuk bertahan di berbagai kondisi market, bukan strategi yang diedit secara paksa agar terlihat sempurna di masa lalu.
 
 ## Kesimpulan Akhir
-
-![[chart_default_46f650b8.svg]]
-
 
 Menentukan kelayakan strategi adalah tentang menemukan keseimbangan antara **Angka (Matematika) dan Kenyamanan Diri (Psikologi)**. Jika angkanya positif, drawdown-nya bisa kamu terima tanpa kehilangan tidur di malam hari, dan aturan entry-nya jelas (mekanis), maka selamat: **Kamu sudah memiliki "Mesin Uang" (Edge) milikmu sendiri!** Langkah selanjutnya hanyalah disiplin mengeksekusinya tanpa ragu.
 

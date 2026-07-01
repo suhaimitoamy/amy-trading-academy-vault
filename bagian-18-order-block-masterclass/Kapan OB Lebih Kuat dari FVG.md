@@ -4,17 +4,11 @@ Bagian 18 — [[Order Block]] Masterclass
 
 # [[Kapan OB Lebih Kuat dari FVG]]
 
-![[chart_order_block_0ef904f3.svg]]
-
-
 Selamat datang di sesi pamungkas **[[Order Block]] Masterclass**. Kali ini kita akan membedah sebuah dilema klasik yang selalu membuat trader SMC (Smart Money Concepts) dan ICT kebingungan: **"Ketika harga membuat pergerakan impulsif ke bawah, saya melihat ada [[Order Block]] (OB) yang bagus, tapi persis di atas OB itu ada [[Fair Value Gap]] (FVG) yang lebar. Di mana saya harus meletakkan entry? Apakah harga akan memantul di FVG, atau akan turun lebih dalam untuk menjemput OB?"**
 
 Salah dalam mengambil keputusan di sini berarti dua hal: Anda tertinggal kereta (harga memantul di FVG tapi Anda antre di OB), atau Anda terkena *floating loss/stop out* (Anda entry agresif di FVG, padahal harga sedang menuju OB). Di materi ini, kita akan mempelajari kapan sebuah OB menjadi zona pertahanan yang lebih kuat, dan kapan FVG menjadi magnet utama eksekusi.
 
 ## Memahami Karakter FVG dan OB Secara Mendasar
-
-![[chart_order_block_b513abf9.svg]]
-
 
 Mari kita kembali ke definisi fundamental dari kedua konsep ini sebelum membandingkannya.
 
@@ -25,9 +19,6 @@ Sebaliknya, **[[Fair Value Gap]] (FVG)** adalah area ketidakseimbangan harga (im
 **Catatan Amy:** [[Order Block]] adalah titik "Sebab" (tempat institusi memulai akumulasi). Sedangkan FVG adalah "Akibat" (jejak percepatan harga yang ditinggalkan). Keduanya penting, tapi cara harga merespons keduanya sangat bergantung pada kondisi momentum pasar.
 
 ## Kapan [[Fair Value Gap]] (FVG) Lebih Kuat untuk Entry?
-
-![[chart_fvg_58db3872.svg]]
-
 
 Seringkali, trader menunggu harga kembali menyentuh [[Order Block]] dengan sabar, tapi harga hanya masuk mencium batas FVG lalu terbang melesat pergi tanpa sempat menyentuh OB. Kapan hal ini terjadi? FVG akan menjadi titik entry yang jauh lebih kuat (dan harga kemungkinan *tidak* akan mencapai OB) dalam kondisi berikut:
 
@@ -42,9 +33,6 @@ Ketika Anda melihat dua atau tiga FVG terbentuk secara beruntun tanpa diselingi 
 **Penting:** Jika Anda menggunakan FVG sebagai zona entry, pastikan posisi FVG tersebut berada sejajar dengan zona Discount (untuk buy) atau Premium (untuk sell). FVG yang berada di area keseimbangan (Equilibrium 50%) sangat rentan ditembus.
 
 ## Kapan [[Order Block]] (OB) Jauh Lebih Kuat dari FVG?
-
-![[chart_order_block_a00b042f.svg]]
-
 
 Sekarang mari kita balik situasinya. Banyak trader pemula asal menaruh limit order setiap kali melihat FVG. Namun, harga justru menembus FVG tersebut dengan brutal, menembus stop loss mereka, masuk memantul ke OB di bawahnya, lalu berbalik arah sesuai analisa awal. Ini sangat menyakitkan! OB akan menjadi pelindung yang jauh lebih kuat dari FVG pada skenario berikut:
 
@@ -62,9 +50,6 @@ Ini adalah setup terkuat di mana Anda tidak perlu pusing memilih. Jika Anda memi
 
 ## Analogi OB vs FVG: Fondasi vs Lubang Jalan
 
-![[chart_order_block_7f4cbfa1.svg]]
-
-
 Mari kita visualisasikan. Bayangkan Anda sedang membangun sebuah gedung.
 
 **[[Order Block]]** adalah fondasi pilar beton yang ditanam kuat ke dalam tanah. Ini butuh persiapan lama dan material masif.
@@ -74,9 +59,6 @@ Mari kita visualisasikan. Bayangkan Anda sedang membangun sebuah gedung.
 Jika pemerintah (Market) ingin memperbaiki lingkungan tersebut, mereka mungkin hanya akan sekadar menambal lubang jalan aspal dengan cepat (Harga masuk mengisi FVG lalu pergi). Namun, jika gedung tersebut butuh renovasi struktural besar-besaran (perubahan arah tren jangka panjang), menambal lubang aspal tidak cukup. Pekerja harus menggali kembali hingga mencapai fondasi pilar beton (Harga turun tajam menembus FVG untuk menyentuh [[Order Block]]) sebelum bisa mendirikan bangunan ke atas.
 
 ## Kesimpulan Strategi Eksekusi
-
-![[chart_default_f5fdb703.svg]]
-
 
 Jadi, mana yang harus Anda pilih di live market? Terapkan strategi adaptif ini:
 

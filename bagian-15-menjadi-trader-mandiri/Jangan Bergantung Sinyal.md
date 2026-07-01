@@ -4,17 +4,11 @@ Bagian 15 — Menjadi Trader Mandiri
 
 # [[Jangan Bergantung Sinyal]]
 
-![[chart_default_6403c9d4.svg]]
-
-
 Di era Telegram dan WhatsApp, mendapatkan "Sinyal Trading" sangatlah mudah. Banyak grup yang menawarkan instruksi instan: *"BUY GOLD NOW 2340, SL 2335, TP 2350."* Bagi pemula, ini terlihat seperti jalan pintas menuju kekayaan tanpa perlu pusing menganalisa *chart*.
 
 Namun, mari bicara fakta pahit: **Belum pernah ada satu pun trader yang menjadi miliarder, atau sekadar bisa hidup dari trading (full-time), dengan cara membebek (mengekor) sinyal orang lain.** Bergantung pada sinyal adalah cara tercepat untuk menghancurkan mental dan akun tradingmu.
 
 ## Kenapa Sinyal Itu Berbahaya?
-
-![[chart_default_b3f61faf.svg]]
-
 
 Ada beberapa alasan logis mengapa kamu harus segera "memecat" penyedia sinyalmu dan mulai berdiri di atas kaki sendiri:
 
@@ -33,9 +27,6 @@ Sinyal membuatmu malas. Kamu merasa sudah "trading", padahal kamu hanya menjadi 
 **Beri Orang Ikan vs Ajari Memancing:** Mengikuti sinyal adalah meminta ikan matang setiap hari. Tujuan utama kamu berada di *[[Amy FX Academy]]* adalah untuk belajar merakit kail, membaca arah arus sungai, dan menangkap ikanmu sendiri seumur hidup.
 
 ## Bagaimana Jika Tetap Ingin Ikut Grup Sinyal?
-
-![[chart_default_ddf088dc.svg]]
-
 
 Jika kamu tergabung dalam grup komunitas (bukan grup sinyal buta), ubah cara pandangmu. Gunakan *setup* yang dibagikan orang lain sebagai **bahan perbandingan (Confluence)**, bukan perintah mutlak.
 

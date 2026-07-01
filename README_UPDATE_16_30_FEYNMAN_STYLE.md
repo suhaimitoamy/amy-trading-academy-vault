@@ -1,8 +1,5 @@
 # Revisi 16–30 — Feynman Style / Gaya 1–15
 
-![[chart_default_ec8fc509.svg]]
-
-
 Isi revisi ini memperbaiki rasa template pada bagian 16–30.
 
 Perubahan utama:

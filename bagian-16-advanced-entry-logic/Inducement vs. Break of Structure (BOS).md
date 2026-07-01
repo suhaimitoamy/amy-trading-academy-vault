@@ -4,15 +4,9 @@ Bagian 16 — Advanced Market Structure Reading
 
 # [[Inducement vs. Break of Structure (BOS)]]
 
-![[chart_default_9fef7211.svg]]
-
-
 **Analogi Amy:** "Pasar tidak bergerak dalam garis lurus; ia bergerak dalam siklus manipulasi dan ekspansi. [[Inducement]] adalah umpan yang ditebar untuk menjebak mereka yang terburu-buru, sementara BOS adalah bukti nyata bahwa arus besar sedang bergerak."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_bf011fa1.svg]]
-
 
 Dalam analisis struktur pasar, dua konsep yang sering membingungkan trader pemula adalah **[[Inducement]] (IDM)** dan **Break of Structure (BOS)**. Keduanya sama-sama terlihat seperti penembusan level harga tertentu, tetapi fungsi dan maknanya sangat berbeda.
 
@@ -44,9 +38,6 @@ Bab ini juga sangat erat hubungannya dengan istilah glosarium utama seperti:
 * **[[Draw on Liquidity]]**
 
 ## 1. Apa Itu Break of Structure (BOS)?
-
-![[chart_default_f1ef2e05.svg]]
-
 
 **Break of Structure (BOS)** adalah penembusan struktur yang **searah dengan tren utama yang sedang berjalan**.
 
@@ -82,9 +73,6 @@ Artinya BOS lebih dekat dengan:
 
 ## 2. Apa Itu [[Inducement]]?
 
-![[chart_default_9ee982ac.svg]]
-
-
 **[[Inducement]]** adalah pergerakan harga yang dirancang untuk menggoda trader masuk terlalu cepat sebelum market bergerak ke arah sebenarnya.
 
 Sederhananya:
@@ -108,9 +96,6 @@ Jadi [[Inducement]] bukan sekadar level.
 
 ## 3. Bedanya BOS dan [[Inducement]]
 
-![[chart_default_fa8c3c81.svg]]
-
-
 Inilah inti bab ini.
 
 ### BOS
@@ -131,9 +116,6 @@ Jadi walaupun dua-duanya sama-sama terlihat seperti “break”, niat market di 
 
 ## Patokan Cepat Saat Melihat Area
 
-![[chart_default_f46ef974.svg]]
-
-
 **Patokan singkat:**
 
 * ****Tujuan**** — **[[Inducement]] (IDM):** Mengambil liquidity / menjebak trader | **Break of Structure (BOS):** Melanjutkan tren
@@ -146,9 +128,6 @@ Jadi walaupun dua-duanya sama-sama terlihat seperti “break”, niat market di 
 Tabel ini penting karena banyak trader pemula hanya fokus ke bentuk visual “break”, padahal market selalu punya konteks di balik penembusan itu.
 
 ## 5. BOS yang Valid Itu Seperti Apa?
-
-![[chart_default_9db488ac.svg]]
-
 
 Agar BOS tidak tertukar dengan [[Inducement]], trader perlu tahu ciri BOS yang lebih sehat.
 
@@ -178,9 +157,6 @@ BOS yang valid adalah penembusan yang **masuk akal di dalam narasi tren**.
 
 ## 6. [[Inducement]] Sering Terjadi di Internal Structure
 
-![[chart_default_dfadfb41.svg]]
-
-
 Ini poin yang sangat penting.
 
 [[Inducement]] sangat sering muncul di:
@@ -208,9 +184,6 @@ Di sini high kecil tadi berfungsi sebagai:
 
 ## 7. Mekanisme Kerja [[Inducement]]
 
-![[chart_default_1fedf674.svg]]
-
-
 Agar lebih mudah dipahami, lihat [[Inducement]] sebagai bagian dari urutan ini:
 
 1. market masih punya target yang lebih besar
@@ -233,9 +206,6 @@ Walaupun istilah-istilah itu tidak harus selalu dipakai sekaligus, semangatnya s
 market tidak selalu menunjukkan niat aslinya sejak awal.
 
 ## 8. Hubungan [[Inducement]] dengan [[Internal dan External Liquidity]]
-
-![[chart_liquidity_04e49ac9.svg]]
-
 
 Bab sebelumnya membahas:
 
@@ -272,9 +242,6 @@ Jadi trader yang tidak paham ini akan tertipu dua kali:
 
 ## 9. BOS dan Protected High / Protected Low
 
-![[chart_default_a7d0f019.svg]]
-
-
 BOS yang berkualitas biasanya lebih berkaitan dengan struktur yang memang relevan.
 
 Dalam bullish trend:
@@ -290,9 +257,6 @@ Dalam bearish trend:
 Artinya, BOS bukan sekadar break acak, tetapi bagian dari struktur yang memang masih dijaga.
 
 ## 10. Cara Membedakan: Ini [[Inducement]] atau BOS?
-
-![[chart_default_dba09b01.svg]]
-
 
 Agar lebih rapi, gunakan pertanyaan berikut:
 
@@ -318,9 +282,6 @@ Kalau iya, break kecil tadi mungkin hanya umpan.
 
 ## 11. Contoh Skenario Bullish
 
-![[chart_bullish_f094da9d.svg]]
-
-
 ### Skenario BOS Bullish
 
 * market bullish
@@ -344,9 +305,6 @@ Kalau iya, break kecil tadi mungkin hanya umpan.
 **Kesimpulan:** break kecil tadi lebih dekat ke [[Inducement]], bukan BOS utama.
 
 ## 12. Contoh Skenario Bearish
-
-![[chart_bearish_b6bd3a04.svg]]
-
 
 ### Skenario BOS Bearish
 
@@ -372,9 +330,6 @@ Kalau iya, break kecil tadi mungkin hanya umpan.
 
 ## 13. [[Inducement]] dan FOMO
 
-![[chart_default_f807c35e.svg]]
-
-
 Secara psikologis, [[Inducement]] sangat erat dengan **FOMO**.
 
 Trader melihat:
@@ -393,9 +348,6 @@ Karena itu memahami [[Inducement]] bukan hanya soal struktur, tetapi juga soal d
 * kadang yang paling aman justru menunggu market selesai menunjukkan umpannya
 
 ## 14. Kesalahan Umum Trader
-
-![[chart_default_8e871a44.svg]]
-
 
 ### 1) Menganggap semua break adalah BOS
 
@@ -419,9 +371,6 @@ Padahal sering kali entry terbaik justru muncul setelah market selesai menjebak.
 
 ## 15. Glosarium Bab 11
 
-![[chart_default_b42ffb26.svg]]
-
-
 * **[[Inducement]] (IDM):** Pergerakan harga manipulatif untuk memancing trader masuk terlalu cepat.
 * **BOS (Break of Structure):** Penembusan struktur yang searah dengan tren utama.
 * **Internal Structure:** Struktur kecil yang berada di dalam rentang atau leg yang lebih besar.
@@ -433,9 +382,6 @@ Padahal sering kali entry terbaik justru muncul setelah market selesai menjebak.
 
 ## 16. Ringkasan Bab
 
-![[chart_default_23afe53f.svg]]
-
-
 * Tidak semua penembusan level adalah sinyal continuation.
 * **[[Inducement]]** adalah umpan untuk mengambil liquidity.
 * **BOS** adalah konfirmasi bahwa tren masih berlanjut.
@@ -445,15 +391,9 @@ Padahal sering kali entry terbaik justru muncul setelah market selesai menjebak.
 
 ## Penutup
 
-![[chart_default_61f9cab5.svg]]
-
-
 Dengan menguasai perbedaan antara [[Inducement]] dan BOS, kamu tidak lagi menjadi "makanan" bagi market. Kamu mulai melihat pergerakan harga sebagai permainan strategi, bukan sekadar garis yang ditembus. Dari sinilah trader mulai berubah: dari pemburu break kecil menjadi kamu struktur yang lebih tenang, sabar, dan objektif.
 
 ## Catatan
-
-![[chart_default_8bd73b7a.svg]]
-
 
 *Materi ini sangat berkaitan dengan pembacaan struktur kompleks di bab berikutnya. Memahami mana yang merupakan umpan akan memudahkan kamu memetakan market yang terlihat rumit menjadi jauh lebih sederhana dan logis.*
 

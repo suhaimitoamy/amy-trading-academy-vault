@@ -1,13 +1,8 @@
 # Macro Times dan Algorithmic Time
 
-![[chart_default_cefa529f.svg]]
-
-
 Meskipun kita sudah memahami sesi utama menggunakan [[Killzones dan True Day Open]], pergerakan algoritma institusional (*Interbank Price Delivery Algorithm* / IPDA) sebetulnya berjalan pada tingkat presisi yang jauh lebih mikroskopis. Salah satu rahasia paling mematikan dari kalender harian *Smart Money* adalah konsep **Macro Times**.
 
 ## Apa Itu Macro?
-
-![[chart_default_8c76d1e9.svg]]
 
 *Macro* adalah jendela waktu yang sangat spesifik dan berulang (biasanya berdurasi 20 menit) setiap hari. Dalam rentang waktu 20 menit ini, IPDA diprogram secara sistematis untuk menjalankan tugas utamanya: 
 1. Mencari likuiditas (memburu *Stop Loss* / [[Liquidity Sweep]]).
@@ -16,8 +11,6 @@ Meskipun kita sudah memahami sesi utama menggunakan [[Killzones dan True Day Ope
 Selama jendela Macro ini berlangsung, pergerakan harga sering bertentangan dengan gravitasi normal, bergerak tajam dan tak masuk akal dengan tujuan murni menyapu area target yang belum terselesaikan.
 
 ## Daftar Waktu Macro Utama ICT
-
-![[chart_default_8a24aa45.svg]]
 
 *(Semua dalam Waktu New York / EST)*
 
@@ -37,8 +30,6 @@ Setiap sesi besar memiliki jendela eksekusi algoritmiknya sendiri:
    - **15:15 - 15:45 EST** (Macro penutupan pasar, sering terjadi lonjakan gila di indeks saham)
 
 ## Cara Menggunakan Macros dalam Trading
-
-![[chart_default_40cecd23.svg]]
 
 1. **Antisipasi, Bukan Reaksi Spontan:** Jangan mulai menganalisis chart persis di detik Macro dimulai. Anda harus sudah melakukan top-down analysis, menandai *Draw on Liquidity* (DOL) atau sasaran harga terdekat SEBELUM jam 09:50 EST.
 2. **Katalis Pergerakan:** Jika harga sedang bergerak lambat (*consolidation*) pada jam 09:30 EST, ketahuilah bahwa saat jam menyentuh 09:50 EST, algoritma akan "dibangunkan" dan langsung menembak ke area likuiditas (membuat [[Market Structure Shift]] palsu).

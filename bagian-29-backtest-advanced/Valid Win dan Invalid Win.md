@@ -4,17 +4,11 @@ Bagian 29 — Backtest Advanced
 
 # [[Valid Win dan Invalid Win]]
 
-![[chart_default_addc4e71.svg]]
-
-
 Selamat datang di materi **[[Valid Win dan Invalid Win]]**. Dalam perjalanan Anda menguasai \*Smart Money Concepts\* (SMC) dan \*Inner Circle Trader\* (ICT), evaluasi eksekusi adalah hal yang sama pentingnya dengan analisa itu sendiri. Kebanyakan \*retail trader\* hanya membagi hasil trading ke dalam dua kategori sederhana: **Win** (Menang/Profit) dan **Loss** (Kalah/Rugi). Mereka menganggap semua profit adalah hal yang baik dan semua loss adalah hal yang buruk. Ini adalah pemikiran dangkal yang akan menghancurkan karir trading jangka panjang Anda.
 
 Di *[[Amy FX Academy]]*, sebagai bagian dari **Backtest Advanced** dan eksekusi level profesional, kita mengkategorikan hasil trading menjadi empat kuadran utama: *Valid Win, Invalid Win, Valid Loss*, dan *Invalid Loss*. Mari kita bedah mengapa pemahaman konsep ini akan secara drastis mengubah psikologi dan objektivitas Anda dalam mengevaluasi [[Jurnal Trading]] harian.
 
 ## Valid Win (Kemenangan yang Sah)
-
-![[chart_default_f8a0a9d9.svg]]
-
 
 Sebuah **Valid Win** terjadi ketika Anda mengeksekusi sebuah \*trade\* secara sempurna sesuai dengan SOP (Standard Operating Procedure) dan Trading Plan Anda, dan harga bergerak mengenai \*Take Profit\* (TP) Anda. Dalam skenario ini:
 
@@ -28,9 +22,6 @@ Ini adalah kondisi ideal. Valid Win akan membangun kepercayaan diri yang sehat k
 
 ## Invalid Win (Kemenangan Beracun)
 
-![[chart_default_0ffee4be.svg]]
-
-
 Ini adalah bahaya laten terbesar bagi \*trader\* pemula. **Invalid Win** (sering juga disebut *Bad Win*) terjadi ketika Anda mendapatkan profit, **tetapi Anda melanggar aturan trading Anda sendiri**. Ini bisa terjadi dalam berbagai bentuk:
 
 * Mengejar harga (\*FOMO - Fear Of Missing Out\*) saat harga sudah berjalan jauh dari area \*entry\* yang ideal.
@@ -43,9 +34,6 @@ Ini adalah bahaya laten terbesar bagi \*trader\* pemula. **Invalid Win** (sering
 
 ## Valid Loss (Kerugian yang Baik)
 
-![[chart_default_571537eb.svg]]
-
-
 Konsep yang paling sulit diterima oleh ego manusia adalah **Valid Loss** (atau *Good Loss*). Valid loss terjadi ketika Anda sudah melakukan **semua hal dengan benar**. Setup Anda memenuhi kriteria A+, ada FVG yang cantik, ada sweep liquidity, [[Killzone]]-nya pas, risk management terjaga... tetapi harga tetap berbalik dan menyentuh Stop Loss Anda.
 
 Mengapa ini bisa terjadi? Karena trading adalah bisnis probabilitas. Sehebat apa pun konsep SMC/ICT, \*win rate\* Anda tidak akan pernah 100%. Algoritma pasar kadang melakukan rekayasa harga (manipulasi) ekstra untuk memburu likuiditas lebih dalam, atau ada rilis berita makroekonomi tak terduga yang merusak struktur teknikal.
@@ -56,17 +44,11 @@ Jika Anda mengalami Valid Loss, **jangan merasa bersalah atau mengubah strategi 
 
 ## Invalid Loss (Kerugian Murni Kebodohan)
 
-![[chart_default_6f40dfea.svg]]
-
-
 **Invalid Loss** (atau *Bad Loss*) adalah kerugian yang terjadi **karena Anda melanggar aturan**. Ini adalah kombinasi terburuk. Anda tidak disiplin, Anda \*overtrade\*, Anda masuk di tengah pasar yang sedang \*choppy\* (sideways tidak jelas), Anda menggeser-geser SL karena panik, dan akhirnya Anda rugi.
 
 Ini adalah sumber utama frustrasi dan stres dalam trading. Saat Anda mengevaluasi jurnal Anda di akhir minggu dan menemukan banyak \*Invalid Loss\*, itu berarti masalahnya bukan pada \*Smart Money Concepts\* atau \*ICT\*, melainkan pada **psikologi dan kedisiplinan Anda sendiri**.
 
 ## Fokus pada Kepatuhan, Bukan Hasil Akhir
-
-![[chart_default_652d0366.svg]]
-
 
 Tujuan utama dari memahami kuadran ini adalah mengubah metrik kesuksesan Anda. \*Trader\* amatir menilai kesuksesannya dari nominal Dolar atau PnL (Profit and Loss) yang mereka hasilkan hari itu. Sedangkan \*Trader\* Profesional menilai kesuksesannya dari **tingkat kepatuhan (compliance rate)** mereka terhadap Trading Plan.
 

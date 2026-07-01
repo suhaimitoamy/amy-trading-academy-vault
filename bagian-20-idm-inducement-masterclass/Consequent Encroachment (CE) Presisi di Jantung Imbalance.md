@@ -4,15 +4,9 @@ Bagian 20 — FVG, OB, CE & IFVG Decision Model
 
 # Consequent Encroachment (CE): Presisi di Jantung Imbalance
 
-![[chart_fvg_2da1af70.svg]]
-
-
 **Analogi Amy:** "Market tidak selalu harus mengisi penuh setiap kekosongan. Kadang, ia hanya perlu menyentuh titik keseimbangan untuk menegaskan kembali arahnya. Consequent Encroachment adalah bisikan presisi dari market."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_629e0505.svg]]
-
 
 Setelah kamu mulai memahami **Fair Value Gap (FVG)** dan **Order Block (OB)**, pertanyaan berikutnya biasanya menjadi jauh lebih praktis:
 
@@ -30,9 +24,6 @@ CE membantu kamu memahami bahwa market tidak selalu perlu mengisi seluruh area i
 Masalah yang sering terjadi adalah menambah lapisan presisi pada pembacaan POI. Kamu tidak lagi hanya melihat satu area besar, tetapi mulai memahami bahwa di dalam area itu ada titik yang sering menjadi pusat reaksi market.
 
 ## 1. Apa Itu Consequent Encroachment?
-
-![[chart_default_5f04d7db.svg]]
-
 
 **Consequent Encroachment (CE)** adalah titik tengah atau **50%** dari sebuah area **Fair Value Gap (FVG)** atau area yang relevan di dalam **Order Block**.
 
@@ -53,9 +44,6 @@ CE membantu kamu menjawab pertanyaan:
 Jadi CE bukan sekadar garis tengah. Ia adalah alat untuk membaca **seberapa efisien market melakukan rebalancing**.
 
 ## 2. Cara Menghitung CE
-
-![[chart_default_ddcb2e14.svg]]
-
 
 Cara menghitung CE sangat sederhana.
 
@@ -89,9 +77,6 @@ Jadi, baik pada FVG maupun OB, CE membantu memberi titik referensi yang lebih pr
 
 ## 3. Mengapa CE Penting?
 
-![[chart_fvg_c1a4f2e8.svg]]
-
-
 CE penting karena market tidak selalu harus masuk penuh ke dalam sebuah area untuk memberi reaksi.
 
 Kadang:
@@ -123,9 +108,6 @@ Jika harga langsung bereaksi dari CE, itu bisa menandakan continuation yang seha
 
 ## 4. CE Bukan Level Sakti, tetapi Referensi Kritis
 
-![[chart_default_3ac209be.svg]]
-
-
 Ini bagian yang sangat penting.
 
 CE bukan angka ajaib. Bukan level yang pasti akan memantulkan harga setiap saat. Sama seperti POI lain, CE harus dibaca dalam konteks market yang lebih besar.
@@ -152,9 +134,6 @@ Tetapi:
 
 ## 5. Hubungan CE dengan FVG
 
-![[chart_fvg_f7dc7e37.svg]]
-
-
 CE paling sering dibahas dalam konteks **Fair Value Gap**.
 
 FVG menunjukkan adanya **imbalance**. CE menunjukkan titik tengah imbalance itu. Karena market sering mencari keseimbangan, maka CE menjadi salah satu titik yang sangat penting untuk diamati.
@@ -179,9 +158,6 @@ Jadi CE memberi kamu tingkat detail yang lebih halus di dalam FVG.
 
 ## 6. Hubungan CE dengan Order Block
 
-![[chart_order_block_fa8ee74c.svg]]
-
-
 Dalam **Order Block**, konsep CE sangat dekat dengan **Mean Threshold**.
 
 Titik 50% dari sebuah Order Block sering menjadi area mitigasi yang sangat penting karena:
@@ -196,9 +172,6 @@ Kalau market bereaksi di titik tengah OB, itu menunjukkan bahwa area tersebut ma
 Karena itu, CE membantu kamu melihat bahwa di dalam satu OB, tidak semua bagian punya bobot reaksi yang sama. Titik tengah sering menjadi area “adil” tempat market memutuskan apakah continuation masih sehat atau tidak.
 
 ## 7. Reaksi Harga di Sekitar CE
-
-![[chart_default_b9836abb.svg]]
-
 
 Harga biasanya memberi tiga jenis reaksi umum di sekitar FVG atau OB, dan CE sangat membantu membaca perbedaannya.
 
@@ -242,9 +215,6 @@ Kalau CE ditembus dan akhirnya seluruh FVG atau OB juga dilewati dengan jelas, m
 
 ## Patokan Cepat Saat Melihat Area
 
-![[chart_default_25f0a242.svg]]
-
-
 **Patokan singkat:**
 
 * ****Berbalik sebelum CE**** — **Interpretasi:** Arah sangat kuat | **Peran CE:** CE tidak tersentuh, menunjukkan dominasi tinggi
@@ -255,9 +225,6 @@ Kalau CE ditembus dan akhirnya seluruh FVG atau OB juga dilewati dengan jelas, m
 Tabel ini penting karena membantu kamu memahami bahwa CE bukan satu-satunya kemungkinan, tetapi salah satu titik referensi yang paling berguna.
 
 ## 9. Contoh Sederhana Bullish CE
-
-![[chart_bullish_1751c29f.svg]]
-
 
 Misalnya setelah **Displacement** naik terbentuk Bullish FVG antara **2398** dan **2404**.
 
@@ -286,9 +253,6 @@ Interpretasinya:
 
 ## 10. Contoh Sederhana Bearish CE
 
-![[chart_bearish_7e222c09.svg]]
-
-
 Misalnya setelah displacement turun terbentuk Bearish FVG antara **2430** dan **2436**.
 
 Berarti:
@@ -314,9 +278,6 @@ Interpretasinya:
 * continuation bearish tetap sehat
 
 ## 11. Hubungan CE dengan Premium dan Discount
-
-![[chart_default_30def658.svg]]
-
 
 CE menjadi jauh lebih kuat jika lokasinya sejalan dengan **Premium** dan **Discount**.
 
@@ -344,9 +305,6 @@ Dengan kata lain, CE menjadi lebih bernilai jika:
 
 ## 12. Hubungan CE dengan Market Structure dan Delivery
 
-![[chart_default_65204046.svg]]
-
-
 CE tidak boleh dipisahkan dari **struktur** dan **Delivery**.
 
 Jika market masih bullish dan mengejar **BSL** di atas, maka CE pada Bullish FVG atau Bullish OB menjadi lebih menarik.
@@ -363,9 +321,6 @@ Tanpa jawaban ini, CE hanya menjadi angka 50% yang berdiri sendiri.
 
 ## 13. Kapan CE Menjadi Sangat Berguna?
 
-![[chart_default_25a16eea.svg]]
-
-
 CE sangat berguna saat:
 
 * market sudah punya arah yang cukup jelas
@@ -378,9 +333,6 @@ CE sangat berguna saat:
 CE menjadi sangat berguna terutama untuk trader yang ingin meningkatkan presisi, bukan sekadar menandai area besar.
 
 ## 14. Kesalahan Umum dalam Menggunakan CE
-
-![[chart_default_595156f0.svg]]
-
 
 ### 1. Menganggap CE sebagai level magis
 
@@ -404,9 +356,6 @@ Kalau FVG atau OB awalnya lemah, maka CE-nya juga tidak terlalu berarti.
 
 ## 15. Cara Membaca CE di Chart
 
-![[chart_default_043fb8a9.svg]]
-
-
 Saat melihat CE, gunakan pertanyaan berikut:
 
 * area ini berasal dari FVG atau OB yang valid?
@@ -421,9 +370,6 @@ Kalau pertanyaan-pertanyaan ini bisa dijawab dengan baik, CE menjadi alat yang s
 
 ## 16. Glosarium Bab 10
 
-![[chart_default_4a27c4fc.svg]]
-
-
 * **Consequent Encroachment (CE)**: titik tengah atau 50% dari sebuah FVG atau area relevan di dalam OB
 * **Fair Value Gap (FVG)**: celah imbalance harga dalam formasi 3-candle
 * **Order Block (OB)**: area candle terakhir sebelum pergerakan impulsif yang menunjukkan jejak order institusional
@@ -436,9 +382,6 @@ Kalau pertanyaan-pertanyaan ini bisa dijawab dengan baik, CE menjadi alat yang s
 
 ## 17. Ringkasan Bab
 
-![[chart_default_5ab43442.svg]]
-
-
 * CE adalah titik 50% dari FVG atau area relevan di dalam OB.
 * CE membantu membaca seberapa dalam market melakukan mitigasi.
 * Market tidak selalu harus full fill; kadang reaksi di CE sudah cukup.
@@ -448,17 +391,11 @@ Kalau pertanyaan-pertanyaan ini bisa dijawab dengan baik, CE menjadi alat yang s
 
 ## Penutup
 
-![[chart_default_096380a5.svg]]
-
-
 Dengan memahami **Consequent Encroachment**, kamu menambahkan satu lapisan presisi yang sangat penting dalam membaca POI. Kamu tidak lagi hanya melihat “kotak area”, tetapi mulai memahami titik kritis di dalam area itu. Ini membantu entry menjadi lebih efisien, panduan market menjadi lebih halus, dan pengelolaan risiko menjadi lebih masuk akal.
 
 Di bab berikutnya, kita akan membahas **Order Block yang High Probability**, yaitu bagaimana menggabungkan semua elemen yang sudah dipelajari untuk memilih OB dengan kualitas terbaik.
 
 ## Catatan
-
-![[chart_default_8e323e85.svg]]
-
 
 Latihan: pilih 5 FVG atau OB di chart kamu, lalu:
 

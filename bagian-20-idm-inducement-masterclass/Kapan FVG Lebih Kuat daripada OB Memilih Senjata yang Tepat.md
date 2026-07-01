@@ -4,15 +4,9 @@ Bagian 20 — FVG, OB, CE & IFVG Decision Model
 
 # Kapan FVG Lebih Kuat daripada OB? Memilih Senjata yang Tepat
 
-![[chart_order_block_234243ca.svg]]
-
-
 **Analogi Amy:** "Dalam pertempuran, kamu tidak selalu menggunakan senjata yang sama. Terkadang, kecepatan dan presisi lebih penting daripada kekuatan mentah. FVG adalah pedang tajam, sementara OB adalah perisai kokoh—keduanya penting, tetapi penggunaannya tergantung pada situasi."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_8f96ac01.svg]]
-
 
 Setelah mempelajari **Order Block (OB)** dan **Fair Value Gap (FVG)** secara terpisah, banyak trader mulai masuk ke pertanyaan yang lebih sulit dan lebih praktis:
 
@@ -33,9 +27,6 @@ Artinya, tidak ada jawaban mutlak bahwa FVG selalu lebih kuat daripada OB, atau 
 Di sini, kamu belajar memahami **hubungan halus antara FVG dan OB**, bukan sekadar memilih salah satu secara buta.
 
 ## 1. FVG dan OB Tidak Sama Fungsinya
-
-![[chart_order_block_e79b91a8.svg]]
-
 
 Sebelum membandingkan mana yang lebih kuat, kamu harus memahami dulu bahwa **FVG** dan **OB** memang tidak punya fungsi yang persis sama.
 
@@ -70,9 +61,6 @@ FVG lebih dekat ke “jejak dorongan yang terlalu cepat”.
 
 ## 2. Kenapa Kadang FVG Lebih Kuat?
 
-![[chart_fvg_e6539c0a.svg]]
-
-
 FVG bisa terlihat lebih kuat daripada OB bukan karena OB menjadi tidak penting, tetapi karena dalam kondisi tertentu market **tidak perlu kembali terlalu dalam**.
 
 Kadang market sedang sangat kuat, sangat efisien, dan sangat jelas arah delivery-nya. Dalam kondisi seperti ini, market cukup kembali ke area **imbalance** untuk menyeimbangkan sebagian dorongan, lalu langsung melanjutkan arah.
@@ -91,9 +79,6 @@ Jadi saat kita mengatakan “FVG lebih kuat”, maksudnya sering adalah:
 
 ## 3. Kondisi Utama Saat FVG Bisa Lebih Kuat daripada OB
 
-![[chart_order_block_07c431d2.svg]]
-
-
 ### A. Displacement Sangat Kuat dan Efisien
 
 Ini adalah kondisi paling penting.
@@ -111,9 +96,6 @@ Ciri-cirinya:
 Dalam kondisi seperti ini, FVG sering lebih relevan daripada OB karena market tidak sedang mencari harga yang sangat dalam. Market sedang bergerak efisien.
 
 ## 4. FVG Masih Fresh, Sedangkan OB Sudah Tersentuh
-
-![[chart_order_block_b823e3f2.svg]]
-
 
 **Freshness** juga sangat menentukan.
 
@@ -138,9 +120,6 @@ Jadi dalam kasus seperti ini, FVG bisa lebih kuat bukan karena bentuknya lebih b
 
 ## 5. FVG Berada di Lokasi yang Lebih Sehat
 
-![[chart_fvg_5fb1787b.svg]]
-
-
 Kadang FVG dan OB sama-sama valid, tetapi lokasinya berbeda.
 
 Misalnya:
@@ -159,9 +138,6 @@ Hal yang sama berlaku untuk bearish:
 Artinya, dalam konteks **Premium/Discount**, kadang FVG lebih sehat lokasinya daripada OB.
 
 ## 6. Market Sedang Mendesak Menuju Target liquidity
-
-![[chart_liquidity_bea8e35e.svg]]
-
 
 Ada kondisi ketika market terlihat sangat jelas sedang mengejar target tertentu.
 
@@ -186,9 +162,6 @@ Karena fungsi FVG sangat cocok dengan market yang sedang:
 Kalau market seperti ini dipaksa harus selalu kembali ke OB, trader sering tertinggal.
 
 ## 7. OB Terlalu Lebar, FVG Lebih Presisi
-
-![[chart_order_block_19848bad.svg]]
-
 
 Kadang masalahnya bukan kualitas OB, tetapi bentuknya terlalu lebar.
 
@@ -217,9 +190,6 @@ Jadi kadang FVG lebih kuat secara praktis, bukan karena OB salah, tetapi karena 
 
 ## 8. FVG Lahir dari Displacement Murni yang Sangat Jelas
 
-![[chart_fvg_bad4c9b3.svg]]
-
-
 Ada FVG yang lahir dari displacement sangat murni. Area seperti ini sering punya karakter kuat karena market benar-benar meninggalkan imbalance yang jelas.
 
 Kalau FVG seperti ini terbentuk dalam kondisi:
@@ -240,9 +210,6 @@ Itulah salah satu kondisi paling jelas ketika FVG bisa lebih kuat.
 
 ## Patokan Cepat Saat Melihat Area
 
-![[chart_default_36f0e198.svg]]
-
-
 **Patokan singkat:**
 
 * ****Displacement**** — **FVG Lebih Kuat:** Sangat kuat, cepat, efisien | **OB Lebih Kuat:** Kuat tetapi market masih butuh retrace lebih dalam
@@ -258,9 +225,6 @@ Tabel ini menunjukkan bahwa pertanyaannya bukan “mana yang terbaik selamanya�
 **Intinya:** market saat ini lebih cocok menghormati FVG atau OB?
 
 ## 10. Contoh Skenario: FVG Lebih Kuat
-
-![[chart_fvg_6d240c88.svg]]
-
 
 Bayangkan market bullish kuat.
 
@@ -282,9 +246,6 @@ Dalam kasus ini, FVG lebih kuat karena:
 Ini contoh klasik ketika market hanya membutuhkan rebalancing dangkal.
 
 ## 11. Hubungan FVG dengan Consequent Encroachment (CE)
-
-![[chart_fvg_05f73276.svg]]
-
 
 FVG menjadi semakin menarik saat kamu memakai **Consequent Encroachment (CE)**.
 
@@ -309,9 +270,6 @@ bisa jauh lebih berguna daripada menunggu OB yang lebih dalam.
 
 ## 12. Hubungan dengan Market Efficiency
 
-![[chart_default_9435ed00.svg]]
-
-
 FVG sangat dekat dengan konsep **market efficiency**.
 
 Saat market bergerak efisien:
@@ -335,9 +293,6 @@ maka FVG sering lebih kuat daripada OB.
 
 ## 13. Kesalahan Umum Saat Membandingkan FVG dan OB
 
-![[chart_order_block_acba6206.svg]]
-
-
 ### 1. Menganggap FVG selalu lebih cepat dan selalu lebih baik
 
 Tidak selalu. Kadang market memang harus masuk ke OB.
@@ -360,9 +315,6 @@ Kalau arah delivery tidak jelas, memilih FVG daripada OB hanya jadi tebakan.
 
 ## 14. Cara Praktis Menilai Apakah FVG Lebih Layak Diprioritaskan
 
-![[chart_fvg_0ff6128a.svg]]
-
-
 Saat melihat FVG dan OB yang berdekatan, tanyakan:
 
 * apakah displacement yang membentuk FVG sangat kuat?
@@ -377,9 +329,6 @@ Kalau banyak jawaban “ya”, maka FVG lebih layak diprioritaskan.
 
 ## 15. Glosarium Bab 15
 
-![[chart_default_110d08cf.svg]]
-
-
 * **Fair Value Gap (FVG)**: area imbalance harga yang terbentuk akibat displacement cepat
 * **Order Block (OB)**: area candle terakhir sebelum pergerakan impulsif yang menunjukkan jejak order institusional
 * **Displacement**: dorongan harga yang kuat, cepat, dan tegas
@@ -391,9 +340,6 @@ Kalau banyak jawaban “ya”, maka FVG lebih layak diprioritaskan.
 
 ## 16. Ringkasan Bab
 
-![[chart_default_6d6d6b37.svg]]
-
-
 * FVG dan OB punya fungsi yang berbeda, sehingga tidak bisa dibandingkan secara kaku.
 * FVG bisa lebih kuat daripada OB saat displacement sangat kuat, retracement cenderung dangkal, market mendesak ke target liquidity, dan FVG berada di lokasi yang sehat.
 * Freshness dan presisi area sangat memengaruhi pilihan antara FVG dan OB.
@@ -402,17 +348,11 @@ Kalau banyak jawaban “ya”, maka FVG lebih layak diprioritaskan.
 
 ## Penutup
 
-![[chart_default_f9f1f660.svg]]
-
-
 Memahami kapan **FVG lebih kuat daripada OB** akan membuat pembacaan kamu jauh lebih fleksibel. Kamu tidak lagi memaksakan market untuk selalu kembali ke area yang lebih dalam. Kamu mulai memahami bahwa kadang market hanya ingin menyeimbangkan sedikit imbalance, lalu langsung melanjutkan arah. Di situlah FVG menjadi senjata yang lebih tepat.
 
 Di bab berikutnya, kita akan membahas kebalikannya, yaitu **kapan OB lebih kuat daripada FVG**, agar pembacaan antara dua POI penting ini menjadi benar-benar seimbang dan matang.
 
 ## Catatan
-
-![[chart_default_208ee17c.svg]]
-
 
 Latihan: cari 3 contoh di chart kamu saat harga:
 

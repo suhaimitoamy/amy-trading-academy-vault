@@ -4,9 +4,6 @@ Bagian 28 — Trade Management Advanced
 
 # [[Partial TP dan Break Even]]
 
-![[chart_default_ec07378c.svg]]
-
-
 Halo, selamat datang di materi **Partial TP (Take Profit) dan Break Even (BE)**! Sampai di titik ini, kamu sudah memahami banyak sekali teori tentang struktur pasar (Market Structure), likuiditas, [[Order Block]], hingga [[Fair Value Gap]]. Namun, mari kita bicara jujur: seberapa sering kamu mendapatkan *setup* yang sempurna, profit sudah berjalan lumayan, tapi pada akhirnya berbalik arah dan menyentuh Stop Loss (SL)? Sakit, kan?
 
 Itulah mengapa kita memasuki ranah **Trade Management Advanced**. Bagian ini bukan lagi soal *"di mana saya harus masuk (entry)?"* melainkan *"apa yang harus saya lakukan setelah saya berada di dalam pasar?"*. Trade management adalah nyawa dari seorang trader profesional. Strategi entry terbaik sekalipun tidak akan menghasilkan akun yang bertumbuh jika tidak dibarengi dengan kemampuan manajemen posisi yang baik.
@@ -14,9 +11,6 @@ Itulah mengapa kita memasuki ranah **Trade Management Advanced**. Bagian ini buk
 Pada bab ini, kita akan mengupas dua senjata utama untuk melindungi modal dan memastikan kamu tetap membawa pulang uang dari market: **[[Partial Take Profit]] (Partial TP)** dan **Break Even (BE)** dalam perspektif Smart Money Concepts (SMC) dan Inner Circle Trader (ICT).
 
 ## 1. Apa Itu [[Partial Take Profit]] (Partial TP)?
-
-![[chart_default_161c4ac5.svg]]
-
 
 Partial TP adalah tindakan menutup sebagian dari ukuran posisi trading (lot/size) yang sedang profit, sementara sisa posisi dibiarkan berjalan menuju target akhir (Final TP). Tujuan utamanya adalah untuk **membayar diri sendiri (pay yourself)** atas risiko yang telah diambil dan mengamankan sebagian keuntungan, apapun yang akan terjadi pada sisa posisi tersebut.
 
@@ -31,9 +25,6 @@ Di setiap ayunan inilah ada risiko market bisa berbalik total. Dengan mengambil 
 **Catatan Amy:** Banyak trader terjebak pada ego ingin memamerkan hasil RR 1:10 penuh. Jangan biarkan ego menghancurkan akunmu. "Pecundang akan fokus pada seberapa banyak uang yang bisa mereka menangkan, pemenang fokus pada seberapa banyak uang yang bisa mereka lindungi." Selalu amankan sebagian keuntunganmu!
 
 ## 2. Di Mana Kita Harus Melakukan Partial TP?
-
-![[chart_default_760d1b35.svg]]
-
 
 Dalam konsep ICT/SMC, kita tidak melakukan Partial TP secara asal atau hanya berdasarkan *feeling*. Kita menggunakan area yang memiliki probabilitas tinggi untuk menyebabkan harga bereaksi atau berbalik. Berikut adalah titik-titik krusial untuk mengambil sebagian profit:
 
@@ -53,9 +44,6 @@ Dalam ICT, waktu sangat penting. Jika kamu *hold* posisi buy dari *[[London Sess
 
 ## 3. Seni Memindahkan Stop Loss ke Break Even (BE)
 
-![[chart_liquidity_850c707b.svg]]
-
-
 Konsep kedua adalah memindahkan level Stop Loss (SL) kamu ke titik masuk (Entry Price) atau sedikit di atasnya untuk menutupi biaya spread dan komisi. Ini dikenal dengan istilah *Break Even* atau mengamankan trade menjadi *Risk-Free*.
 
 Analoginya mirip seperti memakai sabuk pengaman setelah mobil melaju di jalan tol. Kalau terjadi tabrakan (harga berbalik), kamu tidak akan cedera parah (tidak ada modal yang hilang).
@@ -67,9 +55,6 @@ Kesalahan fatal yang sering dilakukan *retail trader* adalah memindahkan SL ke B
 Dalam SMC, kita paham bahwa market sering kali kembali ke area origin (seperti *[[Fair Value Gap]]* di dalam *[[Order Block]]*) sebelum benar-benar ekspansi. Jika kamu BE terlalu cepat, kamu akan sering tersingkir (stopped out) oleh pergerakan wajar ini.
 
 ## 4. Aturan Kapan Harus Memindahkan SL ke Break Even
-
-![[chart_default_0df2e38a.svg]]
-
 
 Lalu, kapan waktu yang tepat untuk memindahkan SL ke BE? Berikut panduan berbasis *Market Structure*:
 
@@ -86,9 +71,6 @@ Banyak trader profesional menggabungkan kedua strategi ini. Ketika harga mencapa
 Jika kamu entry di timeframe M5, gunakan *swing low/high* di M15 sebagai panduan. Jika *swing* di timeframe yang lebih besar sudah terbentuk untuk mendukung pergerakan harga, maka itu adalah lampu hijau untuk memindahkan SL.
 
 ## 5. Skenario Penggabungan: Partial TP + BE dalam Satu Trade
-
-![[chart_default_d6593b6c.svg]]
-
 
 Mari kita lihat bagaimana proses ini berjalan dalam satu skenario lengkap.
 

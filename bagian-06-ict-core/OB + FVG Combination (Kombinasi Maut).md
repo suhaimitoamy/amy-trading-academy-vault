@@ -4,24 +4,15 @@ Bagian 06 — ICT Core
 
 # [[OB + FVG Combination (Kombinasi Maut)]]
 
-![[chart_order_block_74293389.svg]]
-
-
 Di dunia ICT, mencari FVG untuk Entry itu bagus. Mencari [[Order Block]] (OB) untuk Entry juga bagus. Tapi, tahukah kamu apa yang jauh lebih bagus? Ketika [[Order Block]] (OB) dan [[Fair Value Gap]] (FVG) muncul secara bersamaan di tempat yang sama! Kombinasi inilah yang sering disebut sebagai setup "Kombinasi Maut" probabilitas tinggi.
 
 ## Mengingat [[Order Block]] (OB)
-
-![[chart_order_block_25650e0a.svg]]
-
 
 [[Order Block]] adalah candle berlawanan arah terakhir sebelum terjadinya pergerakan harga yang kuat (Displacement) yang menyebabkan struktur pasar pecah (MSS). [[Order Block]] menyimpan banyak pesanan (orders) institusi yang tertinggal.
 
 Banyak trader yang mengeluh: *"Aku pasang Limit di [[Order Block]], tapi harganya nggak pernah nyampe situ. Malah mantul duluan!"* atau sebaliknya, *"Aku pasang di [[Order Block]], malah ditembus bablas sampai Stop Loss."*
 
 ## Kekuatan Gabungan: OB + FVG
-
-![[chart_order_block_bc9ee077.svg]]
-
 
 Untuk menghindari masalah di atas, para trader ICT profesional biasanya memfilter [[Order Block]] mereka. Mereka **HANYA** memilih [[Order Block]] yang diikuti langsung oleh [[Fair Value Gap]] (FVG).
 
@@ -30,9 +21,6 @@ Jika setelah [[Order Block]] tercipta sebuah FVG, ini menandakan bahwa tekanan i
 **Feynman Analogy:** Bayangkan sebuah trampolin. FVG adalah gravitasi yang menarikmu jatuh kembali setelah melompat. Sedangkan [[Order Block]] adalah jaring trampolin yang tebal di bawah sana. Begitu gravitasi (FVG) menarikmu ke bawah dan kakimu menyentuh jaring trampolin ([[Order Block]]), kamu akan langsung memantul tinggi ke atas. Keduanya bekerja sama dengan sempurna.
 
 ## Cara Menggunakan Kombinasi Ini
-
-![[chart_default_887d80fa.svg]]
-
 
 1. **Konfirmasi Tren:** Pastikan kamu sudah berada di dalam POI Timeframe Besar dan sudah terjadi Sweep + MSS.
 2. **Temukan OB yang Valid:** Cari candle terakhir (Bearish untuk setup Buy, Bullish untuk setup Sell) sebelum terjadinya Displacement kuat.

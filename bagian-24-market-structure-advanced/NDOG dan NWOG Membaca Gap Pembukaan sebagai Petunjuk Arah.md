@@ -4,15 +4,9 @@ Bagian 24 — Opening Gap Model
 
 # [[NDOG]] dan [[NWOG]]: Membaca Gap Pembukaan sebagai Petunjuk Arah
 
-![[chart_fvg_a565d67f.svg]]
-
-
 **Analogi Amy:** "Pembukaan hari atau minggu baru bukan sekadar pergantian waktu. Kadang justru di sanalah market meninggalkan petunjuk penting lewat gap. [[NDOG]] dan [[NWOG]] bisa berfungsi sebagai magnet harga, area reaksi, atau petunjuk bahwa market sedang melakukan *repricing* sebelum delivery berikutnya."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_388410b0.svg]]
-
 
 Banyak trader melihat *gap* pembukaan lalu langsung menganggapnya sebagai anomali yang tidak terlalu penting. Ada juga yang terlalu sederhana membaca gap dengan asumsi bahwa semua gap pasti harus ditutup. Dua-duanya kurang tepat.
 
@@ -35,9 +29,6 @@ Kalau trader mengabaikan gap pembukaan, ia bisa kehilangan konteks penting, teru
 Di sini, trader belajar melihat bahwa pembukaan hari dan minggu baru sering meninggalkan jejak yang bisa dipakai sebagai bagian dari panduan market. Gap bukan sinyal entry mandiri, tetapi gap bisa menjadi **alat konteks** yang sangat berguna jika dibaca bersama struktur, liquidity, dan timing sesi.
 
 ## 1. Apa Itu [[NDOG]]?
-
-![[chart_default_4b3a948f.svg]]
-
 
 **[[NDOG]]** adalah singkatan dari **New Day Opening Gap**.
 
@@ -72,9 +63,6 @@ Area ini lalu bisa berfungsi sebagai:
 
 ## 2. Apa Itu [[NWOG]]?
 
-![[chart_default_e240eccd.svg]]
-
-
 **[[NWOG]]** adalah singkatan dari **New Week Opening Gap**.
 
 [[NWOG]] adalah celah harga yang terbentuk antara penutupan minggu sebelumnya dan pembukaan minggu baru. Karena melibatkan transisi akhir pekan, [[NWOG]] sering punya bobot lebih besar dibanding [[NDOG]].
@@ -107,9 +95,6 @@ Area ini kemudian bisa menjadi:
 
 ## 3. [[NDOG]] dan [[NWOG]] Bukan Sekadar Gap Kosong
 
-![[chart_fvg_7542e845.svg]]
-
-
 Kesalahan umum trader adalah mengira gap hanya berarti ruang kosong di chart. Padahal yang lebih penting bukan sekadar ada celah atau tidak, tetapi **fungsi** celah itu dalam narasi market.
 
 Gap bisa menunjukkan:
@@ -134,9 +119,6 @@ Di situlah kualitas pembacaan naik.
 
 ## 4. Perbedaan [[NDOG]] dan [[NWOG]]
 
-![[chart_default_52502831.svg]]
-
-
 **Patokan singkat:**
 
 * ****Nama**** — **[[NDOG]]:** New Day Opening Gap | **[[NWOG]]:** New Week Opening Gap
@@ -149,9 +131,6 @@ Di situlah kualitas pembacaan naik.
 Tabel ini membantu trader melihat bahwa keduanya sama-sama gap pembukaan, tetapi bobot dan konteks penggunaannya berbeda.
 
 ## 5. Bagaimana Harga Biasanya Berinteraksi dengan Gap?
-
-![[chart_fvg_e00782bb.svg]]
-
 
 Secara umum, harga bisa berinteraksi dengan [[NDOG]] atau [[NWOG]] dalam tiga cara utama.
 
@@ -199,9 +178,6 @@ Jadi, tidak semua gap harus diisi. Yang lebih penting adalah membaca **bagaimana
 
 ## 6. [[NDOG]] dalam Pembacaan Intraday
 
-![[chart_default_c20d6e6d.svg]]
-
-
 [[NDOG]] paling berguna untuk memperhalus pembacaan intraday.
 
 Beberapa fungsi yang sering muncul:
@@ -225,9 +201,6 @@ Jika market membuka jauh di atas penutupan sebelumnya dan tetap menjaga gap itu 
 Jadi, [[NDOG]] paling berguna ketika dipakai sebagai **alat konteks intraday**, bukan sebagai sinyal entry berdiri sendiri.
 
 ## 7. [[NWOG]] dalam Pembacaan Mingguan
-
-![[chart_default_c58c9793.svg]]
-
 
 [[NWOG]] punya bobot lebih besar karena ia berhubungan dengan pembukaan minggu baru.
 
@@ -259,9 +232,6 @@ Sebaliknya:
 
 ## 8. Gap Sebagai Magnet, Bukan Kewajiban
 
-![[chart_fvg_31f330c7.svg]]
-
-
 Ini poin yang sangat penting.
 
 Banyak trader terlalu kaku dengan asumsi:
@@ -287,9 +257,6 @@ Karena itu, trader tidak boleh menjadikan gap sebagai argumen tunggal untuk entr
 Dengan cara ini, trader tidak terjebak oleh asumsi mekanis.
 
 ## 9. Hubungan [[NDOG]] dan [[NWOG]] dengan Daily Bias
-
-![[chart_default_73657756.svg]]
-
 
 [[NDOG]] dan [[NWOG]] sangat berguna untuk memperhalus **daily bias** dan **weekly bias**.
 
@@ -318,9 +285,6 @@ Namun sekali lagi, gap hanya salah satu bagian dari konteks. Ia harus dibaca ber
 * objective market
 
 ## 10. Cara Menggunakan [[NDOG]] dan [[NWOG]] Secara Lebih Sehat
-
-![[chart_default_84b2ff9a.svg]]
-
 
 Pendekatan yang lebih sehat adalah seperti ini:
 
@@ -367,9 +331,6 @@ Dengan urutan ini, [[NDOG]] dan [[NWOG]] menjadi alat konteks yang matang, bukan
 
 ## 11. Kesalahan Umum Trader
 
-![[chart_default_40261a1b.svg]]
-
-
 ### 1. Menganggap semua gap harus diisi
 
 Padahal tidak semua gap akan ditutup. Beberapa gap justru dihormati atau diabaikan.
@@ -392,9 +353,6 @@ Gap naik tidak otomatis bullish, dan gap turun tidak otomatis bearish. Fungsi ga
 
 ## 12. Hubungan Gap dengan Repricing
 
-![[chart_fvg_913b6161.svg]]
-
-
 Salah satu fungsi terpenting [[NDOG]] dan [[NWOG]] adalah memberi petunjuk tentang **repricing**.
 
 Repricing adalah proses ketika market menyesuaikan harga ke area yang dianggap lebih efisien atau lebih logis. Gap bisa menjadi tanda bahwa pembukaan waktu baru datang dengan valuasi yang berbeda, dan market mungkin perlu:
@@ -406,9 +364,6 @@ Repricing adalah proses ketika market menyesuaikan harga ke area yang dianggap l
 Di sinilah gap menjadi menarik. Ia memberi informasi tentang hubungan antara harga lama dan harga baru.
 
 ## 13. Glosarium Bab 21
-
-![[chart_default_b4100ef8.svg]]
-
 
 * **[[NDOG]] (New Day Opening Gap)**: gap antara penutupan hari sebelumnya dan pembukaan hari baru
 * **[[NWOG]] (New Week Opening Gap)**: gap antara penutupan minggu sebelumnya dan pembukaan minggu baru
@@ -422,9 +377,6 @@ Di sinilah gap menjadi menarik. Ia memberi informasi tentang hubungan antara har
 
 ## 14. Ringkasan Bab
 
-![[chart_default_800b25fb.svg]]
-
-
 Inti bab ini adalah:
 
 * [[NDOG]] dan [[NWOG]] adalah gap pembukaan harian dan mingguan yang memberi konteks penting
@@ -436,9 +388,6 @@ Inti bab ini adalah:
 * [[NDOG]] dan [[NWOG]] paling berguna jika digabung dengan bias, struktur, liquidity, dan timing sesi
 
 ## Penutup
-
-![[chart_default_5fcd3059.svg]]
-
 
 Dengan memahami [[NDOG]] dan [[NWOG]], trader mulai melihat bahwa pembukaan hari dan minggu baru bukan sekadar pergantian waktu. Kadang justru di sanalah market meninggalkan petunjuk yang sangat penting.
 
@@ -455,9 +404,6 @@ Tetapi mulai bertanya:
 Di titik itulah panduan market menjadi jauh lebih utuh.
 
 ## Catatan
-
-![[chart_default_ea6deb3b.svg]]
-
 
 *Tugas praktik: amati chart setiap pagi dan awal minggu. Tandai [[NDOG]] dan [[NWOG]] yang terbentuk, lalu catat bagaimana market bereaksi terhadap area itu. Perhatikan apakah gap diisi, dihormati, atau diabaikan, lalu hubungkan reaksi tersebut dengan bias, liquidity, dan session timing yang sedang aktif.*
 

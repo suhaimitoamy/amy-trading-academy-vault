@@ -4,15 +4,9 @@ Bagian 25 — Turtle Soup & Smart Money Reversal
 
 # Turtle Soup Model A dan Model B (Memanfaatkan Jebakan Liquidity)
 
-![[chart_liquidity_f7c7851d.svg]]
-
-
 **Analogi Amy:** "Turtle Soup bukan tentang melawan pasar, tetapi tentang memahami siapa yang sedang dijebak. Ketika breakout trader masuk, liquidity terbentuk—dan di situlah peluang muncul."
 
 ## Reversal yang Bagus Tidak Muncul Sembarangan
-
-![[chart_default_61e669f5.svg]]
-
 
 Banyak trader diajarkan untuk mengikuti *breakout*: beli saat harga menembus high, dan jual saat harga menembus low. Namun, dalam banyak kondisi, penembusan tersebut justru menjadi awal dari pembalikan.
 
@@ -31,9 +25,6 @@ Masalah yang sering terjadi adalah :
 * menghubungkan konsep **Sweep, Displacement, MSS, dan Reversal**
 
 ## 1. Logika Dasar Turtle Soup
-
-![[chart_liquidity_08448201.svg]]
-
 
 Market membutuhkan lawan transaksi.
 
@@ -62,9 +53,6 @@ Inilah inti dari **Liquidity Sweep → Reversal**.
 
 ## 2. Apa Itu Turtle Soup?
 
-![[chart_liquidity_ada9e9c9.svg]]
-
-
 **Turtle Soup** adalah strategi yang:
 
 * menunggu harga menembus level liquidity
@@ -76,9 +64,6 @@ Dengan kata lain:
 **Intinya:** bukan entry saat break, tetapi setelah break gagal
 
 ## 3. Turtle Soup Model A (Agresif)
-
-![[chart_liquidity_86205e6d.svg]]
-
 
 Model A adalah pendekatan cepat dan langsung setelah sweep.
 
@@ -114,9 +99,6 @@ Model A adalah pendekatan cepat dan langsung setelah sweep.
 * tidak ada konfirmasi struktur
 
 ## 4. Turtle Soup Model B (Konservatif)
-
-![[chart_liquidity_74022bac.svg]]
-
 
 Model B menunggu konfirmasi sebelum entry.
 
@@ -154,9 +136,6 @@ Model B menunggu konfirmasi sebelum entry.
 
 ## 5. Perbandingan Model A vs Model B
 
-![[chart_default_bf186d99.svg]]
-
-
 **Patokan singkat:**
 
 * ****Pendekatan**** — **Model A:** Agresif | **Model B:** Konservatif
@@ -167,9 +146,6 @@ Model B menunggu konfirmasi sebelum entry.
 * ****Konteks**** — **Model A:** Situasi tertentu | **Model B:** Kondisi normal
 
 ## 6. Level yang Cocok untuk Turtle Soup
-
-![[chart_liquidity_c7c08f8c.svg]]
-
 
 Tidak semua level layak digunakan.
 
@@ -186,9 +162,6 @@ Semakin jelas liquiditynya, semakin besar potensi reaksi.
 
 ## 7. Hubungan dengan Liquidity dan Sweep
 
-![[chart_liquidity_8d2dfec8.svg]]
-
-
 Turtle Soup adalah implementasi langsung dari:
 
 * **Liquidity Sweep**
@@ -201,9 +174,6 @@ Artinya:
 * tanpa liquidity → tidak ada alasan reversal
 
 ## 8. Hubungan dengan SMR Model
-
-![[chart_default_dfd20dd4.svg]]
-
 
 Turtle Soup Model B sangat dekat dengan **SMR Model**:
 
@@ -220,9 +190,6 @@ Perbedaannya:
 
 ## 9. Peran Displacement
 
-![[chart_default_dfe830f9.svg]]
-
-
 Dalam Model B, displacement sangat penting:
 
 * menunjukkan niat market
@@ -232,9 +199,6 @@ Dalam Model B, displacement sangat penting:
 Tanpa displacement, setup lebih lemah.
 
 ## 10. Peran Timing (Killzone)
-
-![[chart_default_e454f512.svg]]
-
 
 Waktu sangat mempengaruhi kualitas setup.
 
@@ -252,9 +216,6 @@ Kurang valid saat:
 
 ## 11. Kapan Setup Layak Diambil?
 
-![[chart_default_0ad9621a.svg]]
-
-
 Setup lebih layak jika:
 
 * ada level liquidity jelas
@@ -265,9 +226,6 @@ Setup lebih layak jika:
 * sejalan dengan HTF
 
 ## 12. Kapan Harus Dihindari?
-
-![[chart_default_f56a7a0b.svg]]
-
 
 Hindari jika:
 
@@ -280,9 +238,6 @@ Hindari jika:
 
 ## 13. Glosarium Bab 12
 
-![[chart_default_c1701b43.svg]]
-
-
 * **Turtle Soup**: strategi memanfaatkan kegagalan breakout
 * **Liquidity Sweep**: pengambilan liquidity
 * **Rejection**: penolakan harga cepat
@@ -294,9 +249,6 @@ Hindari jika:
 
 ## 14. Ringkasan Bab
 
-![[chart_default_42f1fd6b.svg]]
-
-
 * Turtle Soup memanfaatkan kegagalan breakout
 * Model A lebih agresif, Model B lebih konfirmatif
 * Kunci utama adalah menunggu sweep, bukan menebak
@@ -305,17 +257,11 @@ Hindari jika:
 
 ## Penutup
 
-![[chart_default_107972b6.svg]]
-
-
 Dengan memahami **Turtle Soup**, kamu tidak lagi bereaksi terhadap breakout. Kamu mulai menunggu jebakan terbentuk, lalu memanfaatkannya. Ini membuat kamu berpindah dari trader reaktif menjadi trader yang membaca fungsi market.
 
 Di bab berikutnya, kita akan merangkum seluruh konsep dalam **CISD (Change in State of Delivery)** untuk melihat perubahan arah market secara lebih menyeluruh.
 
 ## Catatan
-
-![[chart_default_bcc3e4fd.svg]]
-
 
 Buka chart kamu dan tandai **PDH** dan **PDL**. Perhatikan bagaimana harga bereaksi saat menyentuh level tersebut. Cari:
 
@@ -326,9 +272,6 @@ Buka chart kamu dan tandai **PDH** dan **PDL**. Perhatikan bagaimana harga berea
 Dari situ kamu akan mulai melihat pola Turtle Soup secara langsung.
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_9a6b3ac8.svg]]
-
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
 

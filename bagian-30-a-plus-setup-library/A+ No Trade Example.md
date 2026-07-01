@@ -4,15 +4,9 @@ Bagian 30 — A+ Setup Library
 
 # [[A+ No Trade Example]]
 
-![[chart_default_2152e2f8.svg]]
-
-
 Selamat datang di materi **[[A+ No Trade Example]]**. Pembahasan ini adalah bagian paling krusial—namun sering kali diabaikan—dalam eksekusi tingkat lanjut di **A+ Setup Library**. Jika di materi sebelumnya kita diajarkan kapan harus menarik pelatuk dan masuk ke pasar, di sini kita akan mengupas tuntas seni dan mekanika psikologis di balik keputusan untuk *tidak* menekan tombol apa pun. Dalam dunia trading institusional, kemampuan untuk mengenali kapan harus diam sering kali menyelamatkan lebih banyak uang daripada kemampuan mengenali setup terbaik.
 
 ## Seni Tidak Melakukan Apa-apa (The Art of Doing Nothing)
-
-![[chart_default_6d41a0aa.svg]]
-
 
 Ada sebuah ungkapan klasik dalam dunia bisnis dan trading profesional: *"A penny saved is a penny earned"* (Satu sen yang dihemat adalah satu sen yang dihasilkan). Jika Anda memiliki akun dengan saldo $10,000 dan Anda berhasil menghindari kerugian sebesar $100 karena Anda disiplin tidak mengambil setup yang kualitasnya meragukan, secara matematis akun Anda tetap berada pada posisi yang jauh lebih kuat dibandingkan jika Anda memaksakan diri masuk lalu terkena *Stop Loss*. Tidak masuk pasar (*No Trade*) adalah sebuah posisi trading itu sendiri, dan itu adalah satu-satunya posisi yang seratus persen bebas dari risiko finansial.
 
@@ -21,9 +15,6 @@ Banyak trader pemula, terutama mereka yang baru saja beralih dari sistem indikat
 **Penting:** Tugas Anda sebagai trader independen profesional bukanlah mencari alasan untuk melakukan transaksi setiap hari. Tugas fundamental Anda adalah **melindungi modal** yang Anda miliki, dan hanya memaparkannya pada risiko (*risk exposure*) ketika probabilitas kemenangan benar-benar berpihak kepada Anda secara sistematis dan matematis.
 
 ## Kondisi yang Membatalkan Setup (The Deal Breakers)
-
-![[chart_order_block_380d735b.svg]]
-
 
 Untuk melatih insting "No Trade" Anda menjadi setajam pisau bedah, mari kita bedah beberapa contoh kondisi market spesifik di mana sebuah setup yang awalnya terlihat sempurna dan menggiurkan di layar chart, seketika berubah menjadi jebakan mematikan (*C-grade* atau *D-grade setup*), sehingga Anda wajib membatalkan niat untuk melakukan *entry*:
 
@@ -49,9 +40,6 @@ Sebuah setup bisa jadi sangat sempurna secara struktur *Price Action* dan narasi
 
 ## Checklist A+ No Trade (Batal Eksekusi)
 
-![[chart_default_99a89142.svg]]
-
-
 Sebelum Anda menekan tombol eksekusi (Buy atau Sell), luangkan waktu beberapa detik untuk melakukan validasi mental cepat dengan mendaftar pertanyaan-pertanyaan anti-tesis berikut ini. Jadikan daftar ini sebagai perisai penjaga modal Anda. Jika ada **satu saja** dari pertanyaan di bawah ini yang jawabannya "Ya", maka segera pindahkan tangan Anda, tutup *platform trading* Anda, dan selamat—Anda baru saja menyelamatkan uang Anda:
 
 * Apakah saya sedang memaksakan diri berenang melawan arus utama (*Higher Timeframe Narrative*) dengan menargetkan pembalikan arah di zona sembarangan?
@@ -63,9 +51,6 @@ Sebelum Anda menekan tombol eksekusi (Buy atau Sell), luangkan waktu beberapa de
 **Rule of Thumb (Aturan Emas):** *Less is More*. Menunggu satu A+ Setup murni yang baru datang seminggu sekali sesungguhnya akan jauh lebih mendatangkan keuntungan finansial (*profitable*) dan ketenangan pikiran, daripada Anda memaksakan diri untuk mengambil lima setup berskala C setiap harinya yang pada akhirnya hanya akan berujung pada kelelahan mental, bayar komisi *broker* berlebih, dan rentetan Stop Loss.
 
 ## Kesimpulan Akhir
-
-![[chart_default_7aed78a3.svg]]
-
 
 Mengklasifikasikan sebuah pergerakan harga yang seolah-olah menggiurkan sebagai "No Trade Example" memerlukan tingkat kedewasaan dan ketangguhan psikologis yang jauh melampaui kemampuan analisis teknikal dasar. Hal ini secara langsung menuntut Anda untuk menekan ego primitif Anda yang selalu merasa harus "benar" memprediksi pasar dan selalu gatal ingin "berada di dalam pasar" (*overtrading*). Ingatlah selalu bahwa pasar valuta asing dan komoditas global beroperasi hampir 24 jam penuh dalam sehari dan 5 hari penuh dalam seminggu. Akan selalu ada aliran *setup* baru, baik itu besok, lusa, minggu depan, maupun bulan depan. Kesempatan akan selalu datang tak terbatas. Namun sebaliknya, amunisi atau modal trading di akun Anda sangatlah terbatas.
 

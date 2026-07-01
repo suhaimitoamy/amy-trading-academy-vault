@@ -4,9 +4,6 @@ Bagian 13 — Psikologi Trading
 
 # [[Menerima Loss (Seni Kalah Secara Terhormat)]]
 
-![[chart_default_2273c6a5.svg]]
-
-
 Di internet, hampir semua mentor atau "guru *trading*" hanya fokus mengajarkan kamu bagaimana caranya untuk menang dan mencari profit. Namun, sangat sedikit yang berani mengajarkan **bagaimana caranya untuk kalah (Loss) dengan benar**. Padahal, *trading* adalah satu-satunya bisnis di dunia ini di mana kekalahan adalah sebuah garansi yang tidak bisa dihindari. Tidak ada satupun trader di Wall Street yang memiliki *win rate* 100%. Mampu menerima kekalahan dengan anggun (*gracefully*) adalah kunci utama menjaga kewarasanmu di industri ini.
 
 **Analogi Petinju Profesional:** Bayangkan seorang petinju kelas dunia naik ke atas ring. Apakah dia masuk dengan harapan tidak akan terkena pukulan sama sekali? Tentu tidak. Dia tahu pasti wajahnya akan dipukul, pelipisnya mungkin akan robek, dan tubuhnya akan memar. Tapi dia melatih dirinya bagaimana cara menerima pukulan itu *agar tidak KO*, menahan rasa sakitnya, dan membalas dengan lebih efektif.  
@@ -14,9 +11,6 @@ Di internet, hampir semua mentor atau "guru *trading*" hanya fokus mengajarkan k
 Trader pemula yang tidak bisa menerima *loss* ibarat orang awam yang nekat masuk ke ring tinju, lalu menangis, marah-marah, dan lapor polisi saat terkena pukulan pertama. Mereka tidak sadar bahwa "terkena pukulan" (Loss) adalah aturan main alami dari *game* ini.
 
 ## Mengubah Sudut Pandang (Paradigma) Tentang Loss
-
-![[chart_default_55bd1add.svg]]
-
 
 Selama kamu masih melihat *Stop Loss* yang tersentuh sebagai sebuah tragedi, kamu tidak akan pernah bisa *trading* dengan tenang. Ubah cara pandangmu menjadi seperti ini:
 
@@ -30,18 +24,12 @@ Anggaplah uang yang hilang saat SL tersentuh sebagai biaya riset dan pengembanga
 
 ## Good Loss (Rugi Baik) vs Bad Loss (Rugi Buruk)
 
-![[chart_default_16dc1606.svg]]
-
-
 Di kalangan profesional, kerugian dibagi menjadi dua kategori besar berdasarkan proses eksekusinya:
 
 * **Good Loss (Rugi yang Terhormat):** Kamu sudah merencanakan *trade* dengan matang. Kamu masuk di zona konfirmasi yang tepat. Kamu membatasi risiko maksimal 1% dari modal. Kamu memasang *Stop Loss* dan tidak menggesernya. Namun, sebuah berita rilis mengejutkan dan *market* berbalik menghantam SL-mu. **Ini adalah loss yang bagus dan layak dibanggakan!** Mengapa? Karena secara operasional, kamu sudah bertindak sempurna. Hasil akhirnya hanyalah masalah probabilitas yang apes.
 * **Bad Loss (Rugi yang Bodoh):** Kamu tidak punya *plan*. Kamu klik *Buy* di pucuk karena *FOMO* melihat harga terbang. Kamu tidak pasang SL karena yakin harga pasti turun. Saat minus, kamu balas dendam dengan menaikkan lot (Martingale). Akhirnya akunmu hancur. Meskipun awalnya kerugiannya kecil, ini adalah "Rugi Buruk" karena prosesnya mencerminkan mentalitas penjudi yang hancur.
 
 ## Latihan: Terapi Desensitisasi (Mati Rasa)
-
-![[chart_default_acfcd7c2.svg]]
-
 
 Jika setiap kali kena *loss* jantungmu berdebar kencang dan kamu merasa sesak napas, itu tandanya kamu bertransaksi menggunakan uang yang **tidak siap kamu hilangkan**. Obatnya adalah terapi desensitisasi (membuat diri menjadi mati rasa).
 

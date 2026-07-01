@@ -4,13 +4,7 @@ Bagian 08 — Session dan Waktu
 
 # [[NY Midnight Open]]
 
-![[chart_default_b6c7b50d.svg]]
-
-
 ## Harga Pembuka Sejati: [[NY Midnight Open]] (NYMO)
-
-![[chart_default_d750ad1b.svg]]
-
 
 Dalam platform trading seperti MetaTrader, pergantian hari (candle harian baru) biasanya terjadi pada pukul 17:00 waktu New York (atau pukul 04:00/05:00 WIB). Banyak trader retail menggunakan harga pembukaan candle ini sebagai patokan hari tersebut.
 

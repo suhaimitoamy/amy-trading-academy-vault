@@ -4,17 +4,11 @@ Bagian 05 — Smart Money Concept
 
 # [[Order Block]]
 
-![[chart_order_block_68c69547.svg]]
-
-
 Dari semua konsep yang ada di dalam SMC, **[[Order Block]] (OB)** mungkin adalah salah satu yang paling populer dan paling sering disalahpahami. Banyak trader pemula yang menganggap bahwa *setiap* candle dengan warna yang berlawanan sebelum pergerakan besar adalah [[Order Block]] yang valid. Akibatnya, mereka menandai terlalu banyak area di chart dan bingung sendiri.
 
 Di bab ini, kita akan meluruskan pemahaman tentang apa itu [[Order Block]] sebenarnya, bagaimana Smart Money membentuknya, dan bagaimana kita bisa menggunakannya dengan presisi.
 
 ## Apa Itu [[Order Block]]?
-
-![[chart_order_block_a41866ea.svg]]
-
 
 Secara sederhana, **[[Order Block]]** adalah area spesifik di chart di mana Smart Money atau institusi besar menempatkan pesanan (order) mereka dalam jumlah raksasa.
 
@@ -29,9 +23,6 @@ Jadi, [[Order Block]] adalah jejak dari tindakan manipulasi tersebut.
 
 ## Logika Mengapa Harga Memantul di [[Order Block]]
 
-![[chart_order_block_e26f4a27.svg]]
-
-
 Pertanyaannya, kenapa harga suka kembali ke [[Order Block]] dan kemudian memantul?
 
 Saat Smart Money sengaja menjual untuk menekan harga ke bawah (membentuk Bullish [[Order Block]]), mereka menggunakan uang sungguhan. Begitu harga berbalik arah dan meroket naik, posisi "jual" awal mereka tersebut sebenarnya sedang dalam keadaan rugi (floating loss).
@@ -41,9 +32,6 @@ Karena mereka adalah institusi raksasa yang tidak suka rugi, mereka akan membawa
 Proses "menyelamatkan" posisi rugi inilah yang dinamakan **Mitigasi**. Itulah mengapa ketika harga kembali ke [[Order Block]], harga sering kali bereaksi dan memantul kuat. Kita, sebagai retail trader cerdas, menunggu momen mitigasi ini untuk ikut masuk (entry) bersama mereka.
 
 ## Kriteria [[Order Block]] yang Valid (High Probability)
-
-![[chart_order_block_c1fd804e.svg]]
-
 
 Ini yang paling penting. Jangan menandai sembarang candle sebagai [[Order Block]]. Sebuah OB baru punya bobot kuat jika memenuhi syarat berikut:
 
@@ -58,18 +46,12 @@ Ini yang paling penting. Jangan menandai sembarang candle sebagai [[Order Block]
 
 ## Cara Menggambar [[Order Block]] di Chart
 
-![[chart_order_block_adc02ccb.svg]]
-
-
 * **Untuk Bullish OB:** Tandai keseluruhan candle turun terakhir, mulai dari ujung ekor atas (High) sampai ujung ekor bawah (Low). Area kotak ini adalah zona entry kamu.
 * **Untuk Bearish OB:** Tandai keseluruhan candle naik terakhir, mulai dari ujung ekor atas (High) sampai ujung ekor bawah (Low).
 
 **Tips Akurasi:** Terkadang, satu candle memiliki badan yang kecil tapi ekor yang sangat panjang. Dalam kasus seperti ini, banyak trader profesional ICT hanya menandai bagian badan candle (body) ke pembukaannya (open), karena sebagian besar volume transaksi berkumpul di area badan tersebut.
 
 ## Kapan Kita Boleh Entry?
-
-![[chart_default_ff0f2215.svg]]
-
 
 Jangan pernah pasang limit order di setiap [[Order Block]] yang kamu temukan!  
 Gunakan filter utama kita: **[[Premium dan Discount]]**.

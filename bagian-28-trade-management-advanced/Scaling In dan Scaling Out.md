@@ -4,17 +4,11 @@ Bagian 28 — Trade Management Advanced
 
 # [[Scaling In dan Scaling Out]]
 
-![[chart_default_66008cd6.svg]]
-
-
 Selamat datang di puncak pembelajaran **Trade Management Advanced**! Pada materi sebelumnya, kita telah membahas seni mengambil *Partial TP* dan memutuskan kapan harus *Hold* atau *Close Manual*. Sekarang, kita akan belajar bagaimana cara trader institusional dan *hedge fund* memanipulasi ukuran lot mereka untuk memaksimalkan keuntungan dan meminimalisir risiko. Teknik ini disebut **Scaling In** dan **Scaling Out**.
 
 Sebagai peringatan awal: Teknik ini sangat *advanced*. Jangan mencoba melakukan *Scaling In* jika kamu belum konsisten menghasilkan profit dengan satu lot *fixed* (ukuran tetap) dan belum menguasai pembacaan struktur pasar (Market Structure) dengan tajam. Kesalahan dalam *Scaling In* bisa menghancurkan akunmu lebih cepat dari apapun.
 
 ## 1. Apa Itu Scaling Out?
-
-![[chart_default_e4a1a1d6.svg]]
-
 
 Kita mulai dari yang paling mudah dan paling aman terlebih dahulu: **Scaling Out**. Secara sederhana, *Scaling Out* adalah bentuk lain dari *Partial TP* yang dilakukan secara bertahap. Alih-alih menutup satu kali 50% lot di tengah jalan, kamu mencicil penutupan posisi seiring harga bergerak semakin dekat ke target akhir.
 
@@ -27,9 +21,6 @@ Daripada menaruh semua harapan pada satu garis target final, kita "memanen" keun
 **Kelebihan Scaling Out:** Menghilangkan tekanan mental, menjamin profit masuk ke kantong, dan melindungi dari penolakan (rejection) tak terduga di area target.
 
 ## 2. Apa Itu Scaling In? (Pyramiding)
-
-![[chart_default_2068f5c9.svg]]
-
 
 Inilah teknik rahasia yang membedakan trader biasa dengan trader legendaris. **Scaling In** (juga dikenal sebagai *Pyramiding*) adalah tindakan **MENAMBAH ukuran posisi (lot) pada trade yang SEDANG PROFIT**.
 
@@ -49,9 +40,6 @@ Bagaimana cara menambah posisi dengan aman? Syarat mutlaknya adalah: **Risiko to
 5. **Kenapa ini aman?** Jika harga tiba-tiba berbalik turun dan menyentuh kedua SL kamu, posisi pertama rugi 0% (karena sudah BE), dan posisi kedua rugi 1%. Total kerugianmu HANYA 1%, sama persis dengan risiko awalmu sebelum *Scaling In*! Namun, jika harga terus naik, kamu sekarang memiliki DUA posisi yang berjalan searah. Keuntunganmu akan meledak (eksponensial).
 
 ## 3. Kapan Waktu Terbaik untuk Scaling In?
-
-![[chart_default_1a5f6467.svg]]
-
 
 Tidak setiap pergerakan harga cocok untuk di-*Scale In*. Kita membutuhkan kondisi pasar yang sangat spesifik, yaitu kondisi **High Probability Expansion** atau tren yang sangat kuat.
 
@@ -75,9 +63,6 @@ Jika kamu membuat entry atas lebih besar (misal 2.0 Lot), maka koreksi kecil saj
 
 ## 4. Menggabungkan [[Scaling In dan Scaling Out]]
 
-![[chart_default_cbd13aaf.svg]]
-
-
 Trader tingkat dewa menggabungkan kedua teknik ini secara bersamaan. Mari kita lihat simulasinya:
 
 **Langkah 1:** Buy 1 Lot EURUSD. Harga naik (Profit). Pindahkan SL ke BE.  
@@ -88,9 +73,6 @@ Trader tingkat dewa menggabungkan kedua teknik ini secara bersamaan. Mari kita l
 **Catatan Amy:** Jangan terburu-buru menerapkan teknik ini. *Scaling In* membutuhkan kemampuan psikologi baja karena kamu akan sering melihat harga "pullback" mendekati titik *break even*-mu sebelum melanjutkan kenaikan. Jika mentalmu belum siap melihat fluktuasi profit yang besar (swinging PNL), fokuslah pada *Scaling Out* terlebih dahulu.
 
 ## Kesimpulan Bagian Trade Management Advanced
-
-![[chart_default_958b6ed3.svg]]
-
 
 Selamat! Kamu telah menyelesaikan salah satu bagian tersulit dan paling krusial dalam trading profesional. Kita telah belajar bahwa masuk ke pasar (Entry) hanyalah 10% dari pekerjaan. 90% sisanya adalah bagaimana kamu mengelola trade tersebut: Mengamankan modal dengan *Partial TP* dan *Break Even*, bersikap objektif kapan harus *Hold* atau *Close Manual*, dan meledakkan potensi keuntungan menggunakan strategi *Scaling In & Out*.
 

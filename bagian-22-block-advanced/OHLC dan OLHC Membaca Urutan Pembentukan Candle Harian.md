@@ -4,15 +4,9 @@ Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced
 
 # [[OHLC dan OLHC]]: Membaca Urutan Pembentukan Candle Harian
 
-![[chart_default_b6299b32.svg]]
-
-
 **Analogi Amy:** "Dalam trading, memahami arah akhir hari saja tidak cukup. [[OHLC dan OLHC]] membantu kita membaca bagaimana hari itu dibangun: sisi mana yang lebih dulu disapu, kapan manipulasi awal terjadi, dan kapan delivery yang sebenarnya mulai berjalan."
 
 ## Market Punya Jam Ramai dan Jam Menipu
-
-![[chart_default_ea522433.svg]]
-
 
 Banyak trader sudah punya **daily bias**, tetapi tetap sering salah *timing* saat masuk di intraday. Mereka tahu market hari itu lebih masuk akal bullish atau bearish, tetapi tidak memahami **urutan pembentukan high dan low harian**.
 
@@ -35,9 +29,6 @@ Konsep ini membantu trader membaca bukan hanya *ke mana* harga kemungkinan akan 
 Jadi, [[OHLC dan OLHC]] bukan pola hafalan. Keduanya adalah **cara baca naratif** untuk membaca urutan pembentukan hari.
 
 ## 1. Apa Itu [[OHLC dan OLHC]]?
-
-![[chart_default_15c381aa.svg]]
-
 
 [[OHLC dan OLHC]] adalah dua cara baca dasar untuk membaca **urutan pembentukan candle harian**.
 
@@ -76,9 +67,6 @@ Jadi, [[OHLC dan OLHC]] membantu trader memahami urutan, bukan sekadar hasil akh
 
 ## 2. Kenapa Urutan Ini Penting?
 
-![[chart_default_d379c75c.svg]]
-
-
 Urutan pembentukan hari sangat penting karena market jarang langsung bergerak ke arah utamanya tanpa lebih dulu mengambil liquidity.
 
 Kalau trader hanya tahu bias hari itu bullish, itu belum cukup. Ia masih perlu tahu:
@@ -106,9 +94,6 @@ Atau:
 Jadi, [[OHLC dan OLHC]] membantu trader menempatkan bias besar ke dalam **urutan intraday yang lebih masuk akal**.
 
 ## 3. OHLC Lebih Dekat ke Narasi Bearish
-
-![[chart_bearish_32ab16e1.svg]]
-
 
 Secara umum, **OHLC** sering lebih dekat dengan hari yang cenderung bearish atau hari yang lebih dulu menyapu atas sebelum turun.
 
@@ -151,9 +136,6 @@ Di sini, sapuan atas bukan tanda bullish kuat, tetapi bagian dari urutan **OHLC*
 
 ## 4. OLHC Lebih Dekat ke Narasi Bullish
 
-![[chart_bullish_105f5450.svg]]
-
-
 Sebaliknya, **OLHC** sering lebih dekat dengan hari yang cenderung bullish atau hari yang lebih dulu menyapu bawah sebelum naik.
 
 Urutannya seperti ini:
@@ -195,9 +177,6 @@ Di sini, sapuan bawah bukan tanda bearish final, tetapi bagian dari urutan **OLH
 
 ## 5. [[OHLC dan OLHC]] Tidak Boleh Dibaca Sebagai Pola Kaku
 
-![[chart_default_9a40ab44.svg]]
-
-
 Ini poin yang sangat penting.
 
 [[OHLC dan OLHC]] **bukan rumus tetap** yang harus selalu terbentuk sempurna. Market tidak selalu membangun hari dengan bentuk yang bersih.
@@ -218,9 +197,6 @@ Karena itu, yang lebih sehat adalah membaca [[OHLC dan OLHC]] sebagai:
 Bukan sebagai pola mekanis yang harus persis sama setiap hari.
 
 ## 6. Hubungan [[OHLC dan OLHC]] dengan Daily Bias
-
-![[chart_default_3e214b83.svg]]
-
 
 [[OHLC dan OLHC]] menjadi jauh lebih berguna jika dibaca bersama **daily bias**.
 
@@ -247,9 +223,6 @@ Ini membantu trader tidak buy terlalu cepat di atas, lalu justru terkena sapuan 
 Jadi, bias memberi arah besarnya, sementara OHLC/OLHC membantu membaca **urutan jalan menuju arah itu**.
 
 ## 7. Hubungan [[OHLC dan OLHC]] dengan Liquidity Objective
-
-![[chart_liquidity_ea651ed7.svg]]
-
 
 [[OHLC dan OLHC]] tidak akan punya makna jika dilepas dari **liquidity**.
 
@@ -278,9 +251,6 @@ Itulah sebabnya [[OHLC dan OLHC]] tidak boleh dibaca hanya dari susunan huruf. H
 
 ## 8. Hubungan [[OHLC dan OLHC]] dengan PO3 atau AMD Harian
 
-![[chart_default_30da2170.svg]]
-
-
 [[OHLC dan OLHC]] sangat dekat dengan konsep **PO3** atau **AMD** harian.
 
 ### Dalam OLHC bullish
@@ -306,9 +276,6 @@ Narasinya sering terlihat seperti ini:
 Jadi, [[OHLC dan OLHC]] membantu memperjelas **urutan intraday** dari logika AMD atau PO3.
 
 ## 9. Di Sesi Mana High atau Low Itu Sering Dibentuk?
-
-![[chart_default_b8b3699d.svg]]
-
 
 Secara praktik, [[OHLC dan OLHC]] sangat berguna jika dikaitkan dengan **session timing**.
 
@@ -339,9 +306,6 @@ Tetapi juga:
 Di titik inilah [[OHLC dan OLHC]] mulai sangat praktis untuk intraday.
 
 ## 10. Cara Membaca [[OHLC dan OLHC]] Secara Sehat
-
-![[chart_default_80cc3956.svg]]
-
 
 Gunakan urutan berpikir berikut:
 
@@ -390,9 +354,6 @@ Dengan cara ini, [[OHLC dan OLHC]] dipakai sebagai cara baca narasi, bukan entry
 
 ## 11. Kesalahan Umum Trader
 
-![[chart_default_f08584fe.svg]]
-
-
 ### 1. Menganggap pola harus selalu sempurna
 
 Padahal market sering membentuk OHLC atau OLHC dengan bentuk yang tidak rapi.
@@ -415,9 +376,6 @@ Ini salah satu kegunaan terbesar OHLC/OLHC: membantu trader menghindari jebakan 
 
 ## 12. Glosarium Bab 22
 
-![[chart_default_b501d1b3.svg]]
-
-
 * **OHLC**: urutan harian ketika market membentuk Open, lalu High, lalu Low, lalu Close
 * **OLHC**: urutan harian ketika market membentuk Open, lalu Low, lalu High, lalu Close
 * **Daily Bias**: kecenderungan arah yang lebih masuk akal untuk hari itu
@@ -431,9 +389,6 @@ Ini salah satu kegunaan terbesar OHLC/OLHC: membantu trader menghindari jebakan 
 
 ## 13. Ringkasan Bab
 
-![[chart_default_64d4f9c8.svg]]
-
-
 Inti bab ini adalah:
 
 * [[OHLC dan OLHC]] membantu membaca urutan pembentukan hari
@@ -445,9 +400,6 @@ Inti bab ini adalah:
 
 ## Penutup
 
-![[chart_default_6a2844c6.svg]]
-
-
 Dengan memahami [[OHLC dan OLHC]], trader tidak lagi hanya tahu ke mana harga lebih mungkin bergerak. Ia mulai memahami **bagaimana** harga kemungkinan membangun perjalanannya.
 
 Di titik ini, chart terasa jauh lebih logis. Sweep awal sesi tidak lagi selalu terlihat seperti ancaman, tetapi mulai terbaca sebagai bagian dari urutan yang lebih besar. Dan dari situ, *timing entry* menjadi jauh lebih matang karena trader tidak lagi asal mengikuti gerakan pertama yang terlihat kuat.
@@ -455,9 +407,6 @@ Di titik ini, chart terasa jauh lebih logis. Sweep awal sesi tidak lagi selalu t
 Di bab berikutnya, pembahasan bisa ditutup dengan **PDH dan PDL**, dua level liquidity harian yang sangat penting untuk memperjelas bias, objective, dan urutan delivery market.
 
 ## Catatan
-
-![[chart_default_a15cb297.svg]]
-
 
 *Tugas praktik: selama beberapa hari ke depan, amati pembentukan hari pada chart kamu. Catat apakah hari itu lebih dekat ke OHLC atau OLHC. Tandai sesi ketika high atau low harian terbentuk, lalu lihat apakah sebelumnya terjadi sweep yang sesuai dengan bias dan target liquidity hari itu.*
 

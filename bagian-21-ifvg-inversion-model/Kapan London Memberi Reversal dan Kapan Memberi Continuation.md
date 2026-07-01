@@ -4,15 +4,9 @@ Bagian 21 — Session Timing Advanced
 
 # [[Kapan London Memberi Reversal dan Kapan Memberi Continuation]]
 
-![[chart_default_efbcb49e.svg]]
-
-
 **Analogi Amy:** "London adalah sesi yang sangat aktif, tetapi juga sangat mudah disalahpahami. Banyak trader melihat gerakan cepat di awal London lalu mengira arah hari itu sudah jelas, padahal market bisa saja baru menyelesaikan manipulasi sebelum delivery yang sebenarnya dimulai."
 
 ## Market Punya Jam Ramai dan Jam Menipu
-
-![[chart_default_f46f04c8.svg]]
-
 
 Banyak trader merasa sesi London adalah sesi yang paling membingungkan. Begitu London aktif, harga mulai bergerak cepat, candle membesar, dan market tampak seolah sudah memilih arah. Namun di sinilah jebakan paling sering terjadi. Trader yang terlalu cepat sering masuk ke arah gerakan pertama, lalu justru tersapu saat market berbalik. Sebaliknya, ada juga trader yang terlalu menunggu reversal padahal London sebenarnya sedang memberi continuation yang bersih.
 
@@ -37,9 +31,6 @@ Dengan memahami perbedaan ini, trader bisa jauh lebih selektif dan tidak mudah t
 
 ## 1. London Harus Selalu Dibaca dari Konteks Asia
 
-![[chart_default_f7389c0a.svg]]
-
-
 Sesi London tidak pernah berdiri sendiri. Ia selalu merespons apa yang sudah dibangun market sebelumnya, dan dalam banyak hari, fondasi itu dibentuk oleh sesi Asia.
 
 Sebelum London aktif, trader sebaiknya sudah menjawab beberapa pertanyaan dasar:
@@ -61,9 +52,6 @@ Jadi, sebelum bertanya apakah London reversal atau continuation, trader harus le
 * arah harian lebih sehat ke mana?
 
 ## 2. Apa Itu London Reversal?
-
-![[chart_default_d7c4a0df.svg]]
-
 
 **London Reversal** adalah kondisi ketika London lebih dulu menyapu salah satu sisi liquidity, lalu berbalik arah dengan tegas ke sisi sebaliknya.
 
@@ -100,9 +88,6 @@ Dalam contoh ini, penurunan awal London bukan awal bearish day, tetapi fase mani
 
 ## 3. Apa Itu London Continuation?
 
-![[chart_default_8f632ed5.svg]]
-
-
 **London Continuation** adalah kondisi ketika London tidak perlu melakukan manipulasi besar ke sisi lawan, lalu melanjutkan arah yang memang sudah sejalan dengan konteks harian atau struktur yang lebih besar.
 
 Continuation terjadi ketika market sudah cukup siap bergerak ke arah targetnya. Ini biasanya lebih mungkin terjadi jika:
@@ -136,9 +121,6 @@ Dalam contoh ini, London tidak perlu menyapu low Asia lebih dulu. Market sudah c
 
 ## 4. Perbedaan Inti Reversal dan Continuation di London
 
-![[chart_default_f7f45400.svg]]
-
-
 Secara kasat mata, keduanya sama-sama bisa dimulai dengan candle cepat dan range yang pecah. Tetapi fungsinya berbeda.
 
 ### London Reversal lebih dekat dengan:
@@ -168,9 +150,6 @@ Tetapi lebih tepat bertanya:
 * apakah market memberi **MSS** lawan arah, atau justru **BOS** searah?
 
 ## 5. Reversal Harus Selalu Dicari dari Tiga Hal
-
-![[chart_default_e8016a44.svg]]
-
 
 Agar tidak terlalu cepat menyebut gerakan London sebagai reversal, trader sebaiknya mencari tiga hal ini:
 
@@ -205,9 +184,6 @@ Kalau sweep terjadi tetapi market tidak memberi shift yang jelas, trader sebaikn
 
 ## 6. Continuation Harus Tetap Diuji, Bukan Diasumsikan
 
-![[chart_default_e4caab9a.svg]]
-
-
 Banyak trader melihat London break high Asia lalu langsung yakin bahwa market continuation bullish. Ini berbahaya karena tidak semua break adalah continuation yang sehat.
 
 Agar continuation lebih layak dipercaya, trader perlu melihat:
@@ -224,9 +200,6 @@ Kalau tidak, trader harus tetap curiga bahwa break awal London bisa saja hanya b
 
 ## Patokan Cepat Saat Membaca Session
 
-![[chart_default_79bc7436.svg]]
-
-
 **Patokan singkat:**
 
 * ****Interaksi dengan Asia**** — **London Reversal:** Menyapu high atau low Asia lebih dulu | **London Continuation:** Menembus salah satu sisi Asia dengan lebih bersih
@@ -240,9 +213,6 @@ Kalau tidak, trader harus tetap curiga bahwa break awal London bisa saja hanya b
 Tabel ini membantu trader melihat bahwa reversal dan continuation sama-sama bisa terlihat kuat di awal, tetapi struktur lanjutannya berbeda.
 
 ## 8. Peran Daily Bias dalam Membaca London
-
-![[chart_default_71397455.svg]]
-
 
 **Daily bias** sangat penting untuk membedakan reversal dan continuation.
 
@@ -269,9 +239,6 @@ Artinya, daily bias membantu trader memahami arah mana yang lebih sehat untuk di
 Yang penting, bias tidak berarti London harus langsung bergerak searah. Bias justru membantu trader memahami **ke mana reversal atau continuation yang sehat lebih mungkin berakhir**.
 
 ## 9. Peran Asia Range dalam Membaca London
-
-![[chart_consolidation_f4f98166.svg]]
-
 
 **Asia Range** adalah salah satu alat baca paling penting untuk sesi London.
 
@@ -303,9 +270,6 @@ Perlu lebih hati-hati karena:
 Jadi, kualitas Asia Range ikut memengaruhi apakah London lebih mungkin memberi reversal yang jelas atau continuation yang sehat.
 
 ## 10. MSS dan BOS: Kapan Dipakai?
-
-![[chart_default_6fbc2b9d.svg]]
-
 
 Banyak trader sering mencampuradukkan **MSS** dan **BOS** saat membaca London.
 
@@ -339,9 +303,6 @@ Jadi, MSS sering membantu membaca reversal, sedangkan BOS lebih membantu membaca
 
 ## 11. Kapan Trader Harus Lebih Hati-Hati?
 
-![[chart_default_446f9c99.svg]]
-
-
 Trader perlu lebih hati-hati jika:
 
 * Asia Range terlalu lebar
@@ -355,9 +316,6 @@ Trader perlu lebih hati-hati jika:
 Kondisi seperti ini sering membuat London terasa sangat menipu. Sebenarnya bukan London yang menipu secara acak, tetapi trader yang terlalu cepat memberi label pada market sebelum ceritanya lengkap.
 
 ## 12. Kesalahan Umum
-
-![[chart_default_5ca3abd6.svg]]
-
 
 ### 1. Menganggap setiap candle besar London adalah awal tren
 
@@ -384,9 +342,6 @@ Break saja belum cukup. Market harus mampu mempertahankan arah dan memberi deliv
 Padahal di fase ini market justru paling sering membersihkan liquidity.
 
 ## 13. Framework Praktis Membaca London
-
-![[chart_default_e2f9cd63.svg]]
-
 
 Pendekatan sederhana yang bisa dipakai:
 
@@ -429,9 +384,6 @@ Dengan urutan ini, trader tidak lagi sekadar menebak dari candle pertama London.
 
 ## 14. Glosarium Bab 13
 
-![[chart_default_24771043.svg]]
-
-
 * **London Reversal**: pembalikan arah di sesi London setelah market lebih dulu menyapu liquidity
 * **London Continuation**: kelanjutan arah di sesi London ketika market melanjutkan delivery tanpa manipulasi besar ke sisi lawan
 * **Asia Range**: range yang dibentuk sesi Asia dan sering menjadi sumber liquidity awal London
@@ -445,9 +397,6 @@ Dengan urutan ini, trader tidak lagi sekadar menebak dari candle pertama London.
 
 ## 15. Ringkasan Bab
 
-![[chart_default_6cc67f18.svg]]
-
-
 Inti bab ini adalah:
 
 * London harus selalu dibaca dari konteks Asia dan bias harian
@@ -460,9 +409,6 @@ Inti bab ini adalah:
 
 ## Penutup
 
-![[chart_default_534aed81.svg]]
-
-
 Memahami [[Kapan London Memberi Reversal dan Kapan Memberi Continuation]] akan memberikan keunggulan besar dalam intraday trading. Trader tidak lagi panik saat melihat gerakan cepat di awal sesi. Sebaliknya, ia mulai bertanya: market sedang menyapu, atau sedang mendeliver?
 
 Dari situ panduan market menjadi jauh lebih matang. Trader tidak lagi sekadar bereaksi terhadap candle besar, tetapi mulai membaca cerita yang sedang dibangun London dari konteks Asia, liquidity, dan bias harian.
@@ -470,9 +416,6 @@ Dari situ panduan market menjadi jauh lebih matang. Trader tidak lagi sekadar be
 Di bab berikutnya, pembahasan bisa bergeser ke bagaimana **New York** merespons apa yang sudah dilakukan London, apakah ia melanjutkan delivery, mengoreksi, atau justru membalik narasi yang terbentuk lebih awal.
 
 ## Catatan
-
-![[chart_default_efc1d317.svg]]
-
 
 *Tugas praktik: amati sesi London selama beberapa hari. Catat apakah harga lebih dulu menyapu high Asia atau low Asia. Lalu lihat apakah setelah itu muncul MSS atau justru continuation structure. Tandai mana yang benar-benar reversal dan mana yang continuation, lalu hubungkan dengan daily bias serta [[Draw on Liquidity]] hari itu.*
 

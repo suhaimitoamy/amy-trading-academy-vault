@@ -4,15 +4,9 @@ Bagian 29 — Trade Management Advanced
 
 # [[Cara Mengelola Trade yang Sudah Masuk Profit]]
 
-![[chart_default_83101bc3.svg]]
-
-
 **Analogi Amy:** "Banyak trader berpikir bagian tersulit ada sebelum entry. Padahal sering kali bagian yang paling sulit justru terjadi **setelah trade mulai profit**. Kenapa? Karena saat posisi sudah hijau, emosi berubah bentuk: bukan lagi takut rugi, tetapi takut profit hilang. Mengelola profit adalah tentang menjaga keseimbangan antara memberi ruang bagi market untuk bernapas dan mengunci hasil yang sudah diperjuangkan."
 
 ## Setelah Entry, Tugasmu Bukan Lagi Menebak
-
-![[chart_default_3c095339.svg]]
-
 
 Banyak trader melakukan salah satu dari dua kesalahan fatal saat posisi mereka sudah dalam kondisi *floating profit*: mereka menutup posisi terlalu cepat karena takut keuntungan tersebut hilang (*fear of giving back*), atau mereka menahan terlalu lama karena keserakahan (*greed*) hingga akhirnya market berbalik arah dan menghapus semua keuntungan. Masalahnya bukan pada pergerakan market semata, melainkan pada ketidakmampuan trader untuk tetap objektif saat angka di layar sudah berwarna hijau.
 
@@ -20,17 +14,11 @@ Memahami cara mengelola posisi yang sedang profit adalah kunci untuk meningkatka
 
 ## 1. Profit Bukan Berarti Trade Sudah Selesai
 
-![[chart_default_bc4f39c5.svg]]
-
-
 Pelajaran pertama yang harus ditanamkan adalah bahwa warna hijau pada layar bukan merupakan instruksi otomatis untuk keluar. Saat trade sudah masuk profit, pertanyaan yang harus diajukan bukan "Berapa banyak uang yang saya dapatkan sekarang?", melainkan "Apakah cerita market yang mendasari *entry* saya masih valid?".
 
 Profit awal seringkali hanyalah awal dari pergerakan yang lebih besar. Jika kamu selalu keluar saat profit baru mencapai beberapa pips, kamu tidak akan pernah bisa menangkap pergerakan besar (*big runs*) yang sebenarnya merupakan sumber utama pertumbuhan akun dalam jangka panjang.
 
 ## 2. Kembali ke Rencana Awal (The Anchor)
-
-![[chart_default_72032a4c.svg]]
-
 
 Begitu trade masuk profit, langkah terbaik adalah kembali melihat rencana awal yang kamu buat sebelum menekan tombol *entry*. Rencana tersebut adalah jangkar kamu agar tidak terseret arus emosi.
 
@@ -39,9 +27,6 @@ Begitu trade masuk profit, langkah terbaik adalah kembali melihat rencana awal y
 * **Invalidasi:** Apakah level invalidasi saya perlu disesuaikan atau tetap di tempat semula?
 
 ## Patokan Cepat Saat Mengambil Keputusan
-
-![[chart_default_394b8da2.svg]]
-
 
 **Patokan singkat:**
 
@@ -53,9 +38,6 @@ Begitu trade masuk profit, langkah terbaik adalah kembali melihat rencana awal y
 
 ## 4. Strategi [[Partial Take Profit]] (PTP)
 
-![[chart_default_b3fcec0a.svg]]
-
-
 *[[Partial Take Profit]]* adalah teknik menutup sebagian posisi (misalnya 50% atau 75%) saat harga mencapai target tertentu, sementara sisanya dibiarkan berjalan.
 
 * **Kapan Melakukan PTP:** Saat harga mencapai *[[Internal Liquidity]]* (seperti FVG atau Swing High/Low terdekat) namun target utama (*[[External Liquidity]]*) masih jauh.
@@ -63,9 +45,6 @@ Begitu trade masuk profit, langkah terbaik adalah kembali melihat rencana awal y
 * **Risiko PTP:** Jika dilakukan terlalu sering atau terlalu besar di awal, total profit akhir mungkin tidak akan maksimal jika market bergerak sangat jauh.
 
 ## 5. Kapan Harus Hold Full?
-
-![[chart_default_8ac63b51.svg]]
-
 
 Menahan posisi secara penuh (*Hold Full*) hingga target utama masuk akal jika:
 
@@ -75,15 +54,9 @@ Menahan posisi secara penuh (*Hold Full*) hingga target utama masuk akal jika:
 
 ## 6. Bahaya Mengubah Profit Menjadi Trade Acak
 
-![[chart_default_cb12373c.svg]]
-
-
 Kesalahan fatal yang sering terjadi adalah ketika trader mulai berimprovisasi saat sedang profit. Mereka mungkin menambah posisi di lokasi yang buruk karena merasa "sedang menang", atau memindahkan target lebih jauh tanpa alasan teknis hanya karena serakah. Ingat, trade yang dimulai dengan rencana harus diakhiri dengan rencana. Jangan biarkan euforia merusak disiplin yang sudah kamu bangun.
 
 ## 7. Glosarium Bab 18
-
-![[chart_default_733bf3f5.svg]]
-
 
 * **Floating Profit:** Keuntungan yang belum terealisasi karena posisi masih terbuka.
 * **[[Partial Take Profit]] (PTP):** Menutup sebagian dari total ukuran posisi untuk mengunci keuntungan.
@@ -94,9 +67,6 @@ Kesalahan fatal yang sering terjadi adalah ketika trader mulai berimprovisasi sa
 
 ## 8. Ringkasan Bab
 
-![[chart_default_9b91c8e8.svg]]
-
-
 * Mengelola profit seringkali lebih sulit secara psikologis daripada mengelola kerugian.
 * Selalu gunakan rencana awal sebagai panduan utama saat posisi sedang berjalan.
 * Gunakan *Partial TP* untuk mengamankan hasil di level liquidity internal.
@@ -106,22 +76,13 @@ Kesalahan fatal yang sering terjadi adalah ketika trader mulai berimprovisasi sa
 
 ## Penutup
 
-![[chart_default_d8491023.svg]]
-
-
 Kemampuan untuk mengelola trade yang sedang profit dengan tenang adalah tanda kedewasaan seorang trader. Kamu tidak lagi menjadi budak dari rasa takut atau serakah, melainkan seorang manajer risiko yang profesional. Dengan menguasai teknik ini, kamu akan melihat kurva ekuitas kamu tumbuh lebih stabil. Di bab berikutnya, kita akan membahas secara spesifik tentang **Kapan Memindahkan Stop Loss dan Kapan Tidak**, untuk memberikan perlindungan ekstra pada modal kamu.
 
 ## Catatan
 
-![[chart_default_90e33222.svg]]
-
-
 *Tugas Praktik: Tinjau 5 trade terakhir kamu yang berakhir profit. Apakah kamu menutupnya sesuai rencana, atau kamu keluar lebih awal karena takut? Hitung berapa banyak potensi profit yang hilang jika kamu keluar terlalu cepat, dan berapa banyak kerugian yang bisa dihindari jika kamu melakukan partial TP. Tuliskan satu aturan baru untuk manajemen profit kamu berdasarkan temuan ini.*
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_ad5e255c.svg]]
-
 
 Mencari trigger lebih dulu lalu mencari alasan setelah posisi terbuka. Urutan yang sehat adalah validasi dulu, trigger kemudian.
 

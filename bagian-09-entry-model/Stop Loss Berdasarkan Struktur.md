@@ -4,17 +4,11 @@ Bagian 09 — Entry Model
 
 # [[Stop Loss Berdasarkan Struktur]]
 
-![[chart_liquidity_e5bb4df4.svg]]
-
-
 Banyak trader pemula menganggap Stop Loss (SL) sebagai musuh utama mereka. Di grup-grup WA sering kita dengar keluhan: *"Aduh, baru aja kena SL, eh harganya malah terbang ke arah TP. Broker curang nih, sengaja ngincer SL-ku!"* Akhirnya, saking jengkelnya sering kena "jilat" SL, mereka memutuskan untuk **tidak pakai SL sama sekali**. Dan bisa ditebak ujungnya: akun mereka berakhir dengan *Margin Call (MC)* atau ludes tak tersisa.
 
 Mari kita ubah *mindset* itu sekarang juga. Bayangkan kamu sedang mengendarai motor berkecepatan tinggi. Apakah kamu menganggap **rem** dan **helm** sebagai musuhmu? Tentu tidak! Rem dan helm adalah pelindung nyawamu saat terjadi hal yang tidak terduga. Di dunia *trading*, Stop Loss adalah rem dan helm kamu. Pertanyaannya bukan "Apakah kita harus pakai SL?", tapi **"Di mana kita harus meletakkan SL yang benar agar tidak mudah tersenggol tanpa alasan?"**
 
 ## Kesalahan Fatal: Menentukan SL dengan Pips Tetap
-
-![[chart_default_bc22963f.svg]]
-
 
 Satu ajaran usang yang masih sering dipakai di luaran sana adalah: *"Selalu pasang SL 30 pips dari titik entry, apapun kondisinya."*
 
@@ -25,9 +19,6 @@ Kalau kamu menaruh SL secara sembarangan di tengah-tengah area pergerakan harga 
 **Konsep Dasar:** Letakkan pelindungmu di balik benteng, bukan di tengah medan perang yang terbuka. Di *chart*, "benteng" itu adalah *Swing High* atau *Swing Low* yang membentuk struktur market.
 
 ## Mencari Titik Batal (Invalidation Point)
-
-![[chart_default_a15bd861.svg]]
-
 
 Cara profesional untuk menempatkan SL adalah dengan bertanya pada diri sendiri sebelum kamu memencet tombol entry: **"Jika harga menyentuh level X, apakah ide analisaku ini masih masuk akal?"**
 
@@ -49,9 +40,6 @@ Sebaliknya, saat kamu mengambil posisi Sell dalam keadaan pasar sedang turun (be
 
 ## Wajib Memberikan Jarak Aman (Buffer)
 
-![[chart_default_04dcb3be.svg]]
-
-
 Satu hal yang sangat krusial: **Jangan pernah meletakkan garis SL pas persis di ujung titik High atau Low.**
 
 Market sering kali membentuk ekor *candle (wick)* yang sedikit lebih panjang untuk mengambil sisa likuiditas di area ujung tersebut sebelum berbalik arah. Selain itu, kamu juga berhadapan dengan *spread* (selisih harga beli dan jual dari *broker*) yang sifatnya dinamis, terutama pada jam-jam pergantian sesi atau saat ada berita ekonomi.
@@ -59,9 +47,6 @@ Market sering kali membentuk ekor *candle (wick)* yang sedikit lebih panjang unt
 Sebagai aturan emas *(rule of thumb)*: Tambahkan **1-3 pips** (atau sekitar 10-30 poin di pair Gold/XAUUSD) di luar *Swing High* atau *Swing Low* tersebut sebagai jarak aman (buffer).
 
 ## Menghitung Lot Berdasarkan Jarak SL
-
-![[chart_default_dbdcf51d.svg]]
-
 
 Nah, karena sekarang SL-mu selalu mengikuti struktur *(bukan pips tetap)*, maka jarak SL (dalam satuan pips) pada setiap posisi yang kamu buka akan berbeda-beda. Kadang jaraknya dekat (misal 15 pips), kadang sangat lebar (misal 45 pips).
 

@@ -4,9 +4,6 @@ Bagian 05 — Smart Money Concept
 
 # [[Premium dan Discount]]
 
-![[chart_default_2019e5b9.svg]]
-
-
 Pernahkah kamu pergi ke toko untuk membeli sepatu yang sangat kamu inginkan, tapi saat melihat harganya yang selangit, kamu memutuskan, "Ah, kemahalan. Mending nunggu diskon aja deh"?
 
 Nah, prinsip yang sama persis berlaku di pasar finansial, termasuk trading forex dan gold. Institusi finansial besar (Smart Money) sama seperti ibu-ibu yang sedang belanja di mall: **Mereka tidak mau beli barang kalau harganya sedang mahal (Premium), dan mereka tidak mau jual barang kalau harganya sedang murah (Discount).**
@@ -15,9 +12,6 @@ Di bab ini, kita akan membahas salah satu konsep paling logis dan mendasar di SM
 
 ## Logika Dasar [[Premium dan Discount]]
 
-![[chart_default_5d111a13.svg]]
-
-
 Market bergerak dalam bentuk ayunan (swing) yang membentuk tren. Ketika harga sedang dalam tren naik (Bullish), kita tentu ingin mencari peluang untuk **Buy**. Namun, kesalahan terbesar retail trader adalah mereka membeli saat harga sudah melambung terlalu tinggi, hanya karena takut ketinggalan kereta (FOMO).
 
 Bagi Smart Money, harga yang sudah melambung tinggi itu berada di zona **Premium** (Mahal). Mereka justru sedang mencari kesempatan untuk merealisasikan profit (taking profit) atau bahkan bersiap untuk nge-sell (short). Kalau kamu Buy di area Premium, kamu pada dasarnya sedang membeli barang mahal yang baru saja dibuang oleh Smart Money!
@@ -25,9 +19,6 @@ Bagi Smart Money, harga yang sudah melambung tinggi itu berada di zona **Premium
 Sebaliknya, Smart Money baru akan mulai memborong kembali aset tersebut ketika harganya sudah terkoreksi turun masuk ke zona **Discount** (Murah).
 
 ## Cara Menentukan Zona [[Premium dan Discount]]
-
-![[chart_default_d3c0adce.svg]]
-
 
 Untuk menentukan mana harga yang mahal dan mana yang murah, kita tidak mengira-ngira pakai perasaan. Kita menggunakan alat ukur yang sangat sederhana namun kuat: **Fibonacci Retracement**.
 
@@ -47,9 +38,6 @@ Kita tidak butuh level Fibonacci yang rumit-rumit seperti 0.382 atau 0.618 dulu.
 
 ## Aturan Baku Entry SMC Berdasarkan Premium/Discount
 
-![[chart_default_4415bb8a.svg]]
-
-
 Konsep ini memberikan kita filter yang sangat kaku (strict) untuk mencegah entry yang emosional. Berikut aturannya:
 
 * **Jika Setup kamu adalah BUY (Long):**  
@@ -60,9 +48,6 @@ Konsep ini memberikan kita filter yang sangat kaku (strict) untuk mencegah entry
 **Level 50% (Equilibrium):** Level 50% ini batas netral. Kadang harga hanya menyentuh tepat 50% lalu kembali melanjutkan trennya. Tapi probabilitas terbaik selalu ada ketika harga masuk lebih dalam ke area Discount (untuk Buy) atau Premium (untuk Sell).
 
 ## Menggabungkan Premium/Discount dengan POI (Point of Interest)
-
-![[chart_default_77495614.svg]]
-
 
 Di bab-bab selanjutnya, kita akan belajar tentang Point of Interest (POI) seperti [[Order Block]], [[Fair Value Gap]] (FVG), atau [[Breaker Block]].
 
@@ -77,9 +62,6 @@ Di sinilah matriks Premium/Discount menyelamatkan hidupmu:
 * Fokuslah hanya pada [[Order Block]] yang berada **di bawah level 50%** (di zona Discount). Itulah area High Probability di mana Smart Money kemungkinan besar akan kembali masuk ke market.
 
 ## Kesimpulan
-
-![[chart_default_4f0a82ba.svg]]
-
 
 Konsep [[Premium dan Discount]] memaksa kamu untuk bersabar. Kamu tidak akan lagi asal kejar harga saat candle sedang lari kencang. Kamu akan belajar menunggu (seperti sniper) sampai harga masuk ke "zona harga yang masuk akal".
 

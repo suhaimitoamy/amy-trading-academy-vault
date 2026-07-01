@@ -4,15 +4,9 @@ Bagian 26 — OTE & Standard Deviation Targeting
 
 # Target dan Partial Take Profit: Mengelola Hasil Secara Objektif
 
-![[chart_order_block_8242f5a6.svg]]
-
-
 **Analogi Amy:** "Entry yang sehat adalah awal dari sebuah peluang, tetapi exit yang sehat adalah akhir dari sebuah keberhasilan. Banyak trader gagal bukan karena tidak bisa masuk ke pasar, melainkan karena tidak tahu kapan harus keluar. Target harus lahir dari narasi market, bukan dari rasa takut atau serakah."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_cc177e16.svg]]
-
 
 Banyak trader bisa menemukan entry yang bagus, tetapi tetap sulit bertumbuh secara konsisten karena manajemen keluarnya lemah. Posisi sempat profit, tetapi tidak ada rencana target yang jelas. Akhirnya trader menahan terlalu lama, harga berbalik, lalu profit yang tadinya sudah ada habis kembali. Di sisi lain, ada juga trader yang terlalu cepat keluar hanya karena takut kehilangan profit kecil, padahal market masih punya ruang *delivery* yang jelas ke target berikutnya.
 
@@ -29,9 +23,6 @@ Dalam pendekatan ICT, target tidak seharusnya dipasang secara acak, misalnya han
 Di sini, trader belajar mengelola hasil secara objektif. Dengan target yang jelas dan rencana *partial take profit* yang rapi, trader akan jauh lebih tenang, lebih disiplin, dan tidak mudah dikuasai oleh euforia atau ketakutan saat posisi sedang berjalan.
 
 ## 1. Kenapa Target Tidak Boleh Acak?
-
-![[chart_default_8b6a60dc.svg]]
-
 
 Salah satu kebiasaan yang paling merusak dalam trading adalah menentukan target berdasarkan keinginan pribadi, bukan berdasarkan apa yang sedang dilakukan market.
 
@@ -53,9 +44,6 @@ Karena itu, target yang lebih sehat harus lahir dari pertanyaan seperti:
 Dengan cara ini, target menjadi bagian dari narasi market, bukan sekadar angka yang dibuat asal.
 
 ## 2. Menentukan Target Berdasarkan liquidity
-
-![[chart_liquidity_4d8ecbdb.svg]]
-
 
 Dalam konsep ICT, harga cenderung bergerak dari satu area liquidity ke area liquidity lain. Karena itu, target sebaiknya dibangun dari level-level yang memang punya alasan teknis untuk dikunjungi.
 
@@ -107,9 +95,6 @@ Jadi, secara sederhana:
 
 ## 3. Target Harus Selaras dengan Draw on Liquidity
 
-![[chart_liquidity_d377741f.svg]]
-
-
 Target yang sehat harus selalu sejalan dengan **Draw on Liquidity (DoL)**.
 
 Misalnya:
@@ -131,9 +116,6 @@ Maka target seharusnya mengarah ke bawah, bukan asal menutup posisi hanya karena
 Ini penting karena banyak trader sebenarnya benar soal arah, tetapi salah soal exit. Mereka keluar terlalu cepat di tengah jalan, padahal market masih punya objective yang belum selesai.
 
 ## 4. Apa Itu Partial Take Profit?
-
-![[chart_default_b301f51d.svg]]
-
 
 **Partial Take Profit** adalah tindakan menutup sebagian posisi di target tertentu, sambil membiarkan sisa posisi tetap terbuka menuju target berikutnya.
 
@@ -165,9 +147,6 @@ Trader tidak lagi terjebak di dua pilihan ekstrem: keluar semua terlalu cepat, a
 
 ## 5. Full Exit vs Partial Exit
 
-![[chart_default_72438258.svg]]
-
-
 Keduanya punya tempat masing-masing. Yang penting adalah tahu kapan satu pendekatan lebih masuk akal daripada yang lain.
 
 **Patokan singkat:**
@@ -181,9 +160,6 @@ Keduanya punya tempat masing-masing. Yang penting adalah tahu kapan satu pendeka
 Tidak ada yang mutlak lebih baik. Yang lebih penting adalah kesesuaian dengan konteks market.
 
 ## 6. Kapan Partial Take Profit Lebih Masuk Akal?
-
-![[chart_default_b5b0dbbf.svg]]
-
 
 Partial TP lebih masuk akal ketika:
 
@@ -202,9 +178,6 @@ Dalam kondisi seperti ini, partial membantu kamu tetap disiplin dan tidak panik 
 
 ## 7. Kapan Full Exit Lebih Masuk Akal?
 
-![[chart_default_04459f48.svg]]
-
-
 Full exit bisa lebih masuk akal ketika:
 
 * target kamu memang dekat
@@ -218,9 +191,6 @@ Misalnya, kalau kamu masuk hanya untuk mengambil reaksi ke internal liquidity ya
 Jadi, keputusan antara full exit dan partial bukan soal mana yang lebih keren, tetapi mana yang lebih sesuai dengan objective trade itu sendiri.
 
 ## 8. Contoh Logika Target pada XAU/Gold
-
-![[chart_default_2b93727f.svg]]
-
 
 Misalnya kamu melakukan **buy** XAU di harga **2350** dengan narasi bullish.
 
@@ -252,9 +222,6 @@ Dengan struktur seperti ini, jika harga menyentuh **2365** lalu retrace dalam, k
 
 ## 9. Menyusun Target Sebelum Entry
 
-![[chart_default_87ddeb65.svg]]
-
-
 Salah satu kebiasaan trader yang lebih matang adalah menentukan rencana keluar **sebelum** entry dilakukan.
 
 Urutannya bisa seperti ini:
@@ -284,9 +251,6 @@ Di sinilah disiplin sangat penting. Trader yang terus mengubah target karena emo
 
 ## 10. Hubungan Target dengan Psikologi Trading
 
-![[chart_default_084d1ce7.svg]]
-
-
 Masalah exit sangat erat dengan psikologi.
 
 Banyak trader:
@@ -308,9 +272,6 @@ Saat trader sudah tahu:
 maka tekanan emosional akan berkurang drastis. Trader tidak lagi harus membuat keputusan besar di tengah pergerakan harga yang cepat.
 
 ## 11. Kesalahan Umum dalam Mengambil Profit
-
-![[chart_default_b3fb7e4b.svg]]
-
 
 ### 1. Exit berdasarkan nominal uang
 
@@ -338,9 +299,6 @@ Ini mungkin kesalahan terbesar. Entry dilakukan dengan detail, tetapi exit dibia
 
 ## 12. Hubungan Target dengan Kualitas Trade
 
-![[chart_default_86a75994.svg]]
-
-
 Perlu dipahami bahwa kualitas trade tidak hanya ditentukan oleh entry. Trade yang terlihat bagus bisa tetap menghasilkan performa buruk jika exit-nya kacau.
 
 Trade yang sehat biasanya punya:
@@ -354,9 +312,6 @@ Jadi, target bukan bagian tambahan. Target adalah bagian inti dari keseluruhan e
 
 ## 13. Glosarium Bab 3
 
-![[chart_default_2e0cf3a3.svg]]
-
-
 * **Take Profit (TP):** titik harga untuk menutup posisi dan mengambil keuntungan
 * **Partial Take Profit:** menutup sebagian posisi di target tertentu, sementara sisanya dibiarkan berjalan
 * **Internal Liquidity:** liquidity di dalam range aktif, seperti FVG, swing internal, atau equal highs/lows kecil
@@ -366,9 +321,6 @@ Jadi, target bukan bagian tambahan. Target adalah bagian inti dari keseluruhan e
 * **Delivery:** proses market bergerak menuju target liquidity tertentu
 
 ## 14. Ringkasan Bab
-
-![[chart_default_45d0809a.svg]]
-
 
 Inti bab ini adalah:
 
@@ -382,9 +334,6 @@ Inti bab ini adalah:
 
 ## Penutup
 
-![[chart_default_5d4607e4.svg]]
-
-
 Menguasai cara keluar dari market adalah tanda kedewasaan seorang trader. Saat kamu tidak lagi keluar karena panik, tidak lagi memindahkan target karena serakah, dan tidak lagi menebak-nebak kapan harus menutup posisi, kualitas trading kamu akan naik jauh lebih stabil.
 
 Trader yang matang tidak hanya tahu cara masuk. Ia juga tahu bagaimana mengelola hasil. Dan justru dari manajemen exit yang sehat inilah pertumbuhan akun menjadi lebih konsisten.
@@ -392,9 +341,6 @@ Trader yang matang tidak hanya tahu cara masuk. Ia juga tahu bagaimana mengelola
 Di bab berikutnya, kita akan membahas **Do Not Chase**, agar kamu tidak masuk ke market di lokasi yang buruk hanya karena takut tertinggal pergerakan.
 
 ## Catatan
-
-![[chart_default_cd17d3cc.svg]]
-
 
 *Tugas praktik: lihat 5 trade terakhir kamu. Apakah kamu sudah punya target yang jelas sebelum entry? Apakah target itu didasarkan pada internal atau external liquidity? Lalu coba simulasikan satu skenario sederhana: tentukan TP1 di internal liquidity dan TP2 di external liquidity. Catat apakah pendekatan itu membuat kamu lebih tenang saat posisi sedang berjalan.*
 

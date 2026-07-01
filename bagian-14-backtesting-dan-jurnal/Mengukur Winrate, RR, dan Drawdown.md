@@ -4,17 +4,11 @@ Bagian 14 — Backtesting dan Jurnal
 
 # [[Mengukur Winrate, RR, dan Drawdown]]
 
-![[chart_default_3780f304.svg]]
-
-
 Setelah kamu memiliki 100 data *trade* dari hasil backtesting atau [[Forward Testing]], apa yang harus dilakukan dengan data tersebut? Angka-angka mentah itu tidak akan berarti apa-apa sampai kamu menerjemahkannya menjadi tiga indikator kesehatan sistem trading: **Winrate, Risk-to-Reward (RR), dan Drawdown**. Ketiga elemen ini adalah "rapor" dari strategimu.
 
 Sebagian besar pemula biasanya hanya peduli pada "Winrate" (seberapa sering mereka menang), lalu membuang strategi tersebut jika sering loss. Ini adalah pemikiran yang salah kaprah. Mari kita bongkar satu per satu cara mengukurnya dan mengapa ketiganya saling berhubungan erat.
 
 ## 1. Winrate (Tingkat Kemenangan)
-
-![[chart_default_b2e390d6.svg]]
-
 
 **Winrate** adalah persentase jumlah trade yang profit dibandingkan total trade. Cara menghitungnya sangat mudah:
   
@@ -25,9 +19,6 @@ Misalnya, dari 100 kali trade, kamu menang 40 kali dan kalah 60 kali. Maka Winra
 **Mitos Terbesar:** "Saya butuh winrate 80%-90% untuk bisa untung." Ini SALAH BESAR! Banyak trader institusional sangat sukses hanya dengan winrate 35% - 45%. Mengapa? Jawabannya ada pada elemen kedua, yaitu RR.
 
 ## 2. Risk-to-Reward Ratio (RR)
-
-![[chart_default_302c6781.svg]]
-
 
 **Risk-to-Reward Ratio (RR)** adalah perbandingan antara jumlah uang yang kamu pertaruhkan (Risk) dengan jumlah uang yang kamu targetkan untuk dimenangkan (Reward).
 
@@ -48,9 +39,6 @@ Di sinilah keajaiban matematika trading terjadi (*Edge*). Mari kita kombinasikan
 
 ## 3. Drawdown (Penurunan Modal Maksimal)
 
-![[chart_default_f67e6d44.svg]]
-
-
 Ini adalah metrik yang paling sering diabaikan pemula, padahal ini yang menentukan apakah kamu akan stres atau santai saat trading. **Drawdown (DD)** adalah penurunan terdalam dari titik puncak saldo (balance) tertinggimu sebelum akhirnya naik kembali. Drawdown biasanya dinyatakan dalam persentase.
 
 Misal, kamu mulai dengan saldo $1,000. Lalu kamu profit hingga $1,200. Tiba-tiba kamu mengalami kekalahan beruntun (*losing streak*) dan saldo turun menjadi $1,050, sebelum akhirnya profit lagi menjadi $1,300.
@@ -68,9 +56,6 @@ Jika dari data sejarah sistemmu pernah mengalami 8 kali SL berturut-turut, kamu 
 Tetapi jika kamu merisikokan 1% per trade, fase terburuk itu hanya akan memberimu 8% Drawdown. Kamu akan tetap tenang, dan membiarkan sisi probabilitas menangmu (Edge) bekerja di trade-trade selanjutnya.
 
 ## Kesimpulan
-
-![[chart_default_1659aef5.svg]]
-
 
 Jangan pernah menilai sebuah strategi hanya dari seberapa sering dia menebak harga dengan benar (Winrate). Nilailah dari seberapa banyak uang yang dihasilkan saat benar dibandingkan saat salah (RR), dan seberapa dalam sistem itu bisa menjatuhkan modalmu di masa-masa sulit (Drawdown). Jika ketiga pilar ini sudah kamu kuasai secara matematis, kamu secara resmi telah lulus dari fase "berjudi" dan masuk ke fase "berbisnis".
 

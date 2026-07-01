@@ -4,15 +4,9 @@ Bagian 25 — Turtle Soup & Smart Money Reversal
 
 # [[False Displacement dan Cara Membedakannya (Menghindari Jebakan Momentum)]]
 
-![[chart_default_e21fb207.svg]]
-
-
 **Analogi Amy:** "Tidak semua ledakan harga adalah awal dari sebuah perjalanan. Kadang, itu hanya gerakan cepat untuk menarik perhatian sebelum market bergerak ke arah sebaliknya."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_e8fbb70f.svg]]
-
 
 Pada Bab 6, kita memahami bahwa **Displacement** adalah tanda kuat bahwa market sedang bergerak dengan niat. Namun, tidak semua pergerakan impulsif adalah valid. Ada kondisi di mana harga terlihat sangat kuat, tetapi ternyata tidak memiliki kelanjutan. Inilah yang disebut **[[False Displacement]]**.
 
@@ -24,9 +18,6 @@ Di sini, kamu belajar membedakan antara:
 * dorongan yang hanya jebakan sebelum reversal atau konsolidasi
 
 ## 1. Apa Itu [[False Displacement]]?
-
-![[chart_default_f92c9d63.svg]]
-
 
 **[[False Displacement]]** adalah pergerakan harga yang terlihat kuat kalau dilihat sekilas (cepat, candle besar), tetapi:
 
@@ -46,9 +37,6 @@ Pergerakan ini sering muncul sebagai bagian dari:
 * reaksi sesaat terhadap kondisi tertentu
 
 ## 2. Mengapa [[False Displacement]] Terjadi?
-
-![[chart_fvg_1512adcc.svg]]
-
 
 Beberapa penyebab umum:
 
@@ -70,9 +58,6 @@ Pergerakan cepat yang tidak didukung struktur atau liquidity yang jelas.
 
 ## 3. Displacement Sehat vs [[False Displacement]]
 
-![[chart_default_8f97074f.svg]]
-
-
 **Patokan singkat:**
 
 * ****Konteks**** — **Displacement Valid:** Setelah sweep / shift | **[[False Displacement]]:** Muncul tanpa konteks jelas
@@ -85,9 +70,6 @@ Pergerakan cepat yang tidak didukung struktur atau liquidity yang jelas.
 
 ## 4. Filter Utama: Konteks Pergerakan
 
-![[chart_default_fe9147aa.svg]]
-
-
 Sebelum percaya pada candle besar, tanyakan:
 
 * apakah sebelumnya ada **[[Liquidity Sweep]]**?
@@ -98,9 +80,6 @@ Sebelum percaya pada candle besar, tanyakan:
 Jika tidak ada konteks, maka pergerakan tersebut berisiko menjadi [[False Displacement]].
 
 ## 5. Lokasi Sangat Menentukan
-
-![[chart_default_c510debe.svg]]
-
 
 Lokasi adalah salah satu filter paling kuat.
 
@@ -126,9 +105,6 @@ Pergerakan di lokasi yang salah sering tidak memiliki kelanjutan.
 
 ## 6. Tanda Kuat: Instant Reclaim
 
-![[chart_default_48247346.svg]]
-
-
 Salah satu tanda paling jelas dari [[False Displacement]] adalah **Instant Reclaim**.
 
 Ciri:
@@ -145,9 +121,6 @@ Artinya:
 Dalam displacement valid, harga biasanya **bertahan di luar level**, bukan langsung kembali.
 
 ## 7. Peran [[Fair Value Gap]] (FVG)
-
-![[chart_fvg_74283a92.svg]]
-
 
 FVG membantu membaca kualitas displacement.
 
@@ -167,9 +140,6 @@ Ini menunjukkan bahwa dorongan tadi tidak benar-benar kuat.
 
 ## 8. Hubungan dengan Liquidity
 
-![[chart_liquidity_89ca996b.svg]]
-
-
 Displacement yang valid biasanya memiliki hubungan jelas dengan liquidity:
 
 * terjadi setelah **BSL / SSL** diambil
@@ -188,9 +158,6 @@ Karena itu, selalu tanyakan:
 
 ## 9. Hubungan dengan [[Delivery Sequence]]
 
-![[chart_default_6124745b.svg]]
-
-
 Dalam **[[Delivery Sequence]]**, displacement muncul setelah:
 
 * Build
@@ -206,9 +173,6 @@ Jika displacement muncul tanpa urutan ini, maka validitasnya perlu dipertanyakan
 
 ## 10. Kapan Harus Waspada?
 
-![[chart_default_07f7a81b.svg]]
-
-
 Waspadai displacement jika:
 
 * muncul tanpa sweep sebelumnya
@@ -223,9 +187,6 @@ Semakin banyak tanda ini muncul, semakin besar kemungkinan itu [[False Displacem
 
 ## 11. Cara Praktis Menghindari [[False Displacement]]
 
-![[chart_default_281175b8.svg]]
-
-
 Gunakan pendekatan sederhana:
 
 1. tunggu candle close
@@ -238,9 +199,6 @@ Gunakan pendekatan sederhana:
 Jangan entry hanya karena satu candle besar.
 
 ## 12. Hubungan dengan FOMO
-
-![[chart_default_0d52391b.svg]]
-
 
 [[False Displacement]] sering memicu **FOMO**.
 
@@ -262,9 +220,6 @@ Menghindari [[False Displacement]] berarti juga menghindari FOMO.
 
 ## 13. Glosarium Bab 10
 
-![[chart_default_5ad80ad3.svg]]
-
-
 * **[[False Displacement]]**: dorongan harga impulsif tanpa kelanjutan
 * **[[Inducement]]**: jebakan untuk memancing entry trader
 * **Exhaustion**: kelelahan tren di akhir pergerakan
@@ -275,9 +230,6 @@ Menghindari [[False Displacement]] berarti juga menghindari FOMO.
 
 ## 14. Ringkasan Bab
 
-![[chart_default_37b3e48a.svg]]
-
-
 * Tidak semua candle besar adalah displacement yang valid
 * [[False Displacement]] terlihat kuat tetapi tidak memiliki continuation
 * Lokasi dan konteks lebih penting daripada ukuran candle
@@ -287,24 +239,15 @@ Menghindari [[False Displacement]] berarti juga menghindari FOMO.
 
 ## Penutup
 
-![[chart_default_0c6f40de.svg]]
-
-
 Memahami **[[False Displacement]]** membuat kamu tidak lagi bereaksi terhadap setiap pergerakan cepat. Kamu mulai membaca apakah pergerakan tersebut benar-benar memiliki fungsi dalam market atau hanya jebakan sementara.
 
 Di bab berikutnya, kita akan membahas **SMR (Smart Money Reversal) Model**, yang menggabungkan banyak konsep sebelumnya menjadi satu model pembalikan yang lebih terstruktur.
 
 ## Catatan
 
-![[chart_default_fb24cb00.svg]]
-
-
 Perhatikan chart kamu. Cari satu candle besar yang langsung diikuti reversal. Bandingkan dengan candle besar yang benar-benar berlanjut. Dari situ kamu akan melihat bahwa tidak semua momentum memiliki kualitas yang sama.
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_f39085e5.svg]]
-
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
 

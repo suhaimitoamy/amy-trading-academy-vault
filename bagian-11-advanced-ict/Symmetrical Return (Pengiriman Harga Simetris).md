@@ -4,17 +4,11 @@ Bagian 11 — Advanced ICT
 
 # [[Symmetrical Return (Pengiriman Harga Simetris)]]
 
-![[chart_default_d9136edb.svg]]
-
-
 Pernahkah kamu melipat sebuah kertas yang ada coretan tintanya, lalu saat dibuka, coretan itu menjiplak persis di sisi sebelahnya? Dalam konsep ICT, market sering kali berperilaku seperti kertas yang dilipat tersebut. Inilah yang disebut dengan **Symmetrical Return** atau *Symmetrical [[Price Delivery]]*.
 
 Symmetrical Return adalah prinsip bahwa cara harga turun (di sisi kiri kurva) akan menjadi "cetakan" bagi cara harga naik (di sisi kanan kurva), dan sebaliknya.
 
 ## Bagaimana Simetri Bekerja di Chart?
-
-![[chart_default_57163fb4.svg]]
-
 
 Algoritma tidak suka membuang-buang energi. Saat mereka menggerakkan harga kembali ke titik awal (Original Consolidation), mereka akan melihat "peta" yang sudah mereka buat sebelumnya di sisi kiri kurva. Mari kita lihat dua skenario utamanya:
 
@@ -36,9 +30,6 @@ Saat harga berbalik naik di sisi kanan kurva dan menabrak area konsolidasi terse
 
 ## Cara Memanfaatkan Symmetrical Return
 
-![[chart_default_e7e2f87d.svg]]
-
-
 Banyak trader yang bingung kapan harus *Take Profit* (TP) atau kapan harus membiarkan profitnya berjalan (*Hold*). Symmetrical Return memberi kamu panduan yang sangat jelas untuk **Trade Management**:
 
 * **Kapan harus menahan posisi (Hold):** Jika kamu sedang profit dan melihat ke sebelah kiri (masa lalu) ada pergerakan turun yang sangat tajam (candle besar/FVG lebar), tahan posisimu! Harga akan dengan mudah melewati area hampa tersebut. Jangan buru-buru tutup posisi.
@@ -48,9 +39,6 @@ Banyak trader yang bingung kapan harus *Take Profit* (TP) atau kapan harus membi
 **Jangan Terjebak FVG Lawan:** Saat harga naik cepat melalui ruang kosong dari sisi kiri, FVG yang terbentuk saat turun dulu (Bearish FVG) akan menjadi *target*, bukan penghalang. Jangan gunakan Bearish FVG tersebut untuk mencari peluang Sell jika kamu tahu kamu sedang berada di "sisi kanan kurva" menuju Original Consolidation.
 
 ## Kesimpulan
-
-![[chart_default_ef9ecae9.svg]]
-
 
 Symmetrical Return mengajarkan kita untuk selalu **melihat ke kiri**. Sebelum kamu entry atau menentukan target TP, lihat bagaimana cara harga melewati area tersebut sebelumnya. Chart yang bersih di kiri akan menghasilkan pergerakan yang bersih di kanan.
 

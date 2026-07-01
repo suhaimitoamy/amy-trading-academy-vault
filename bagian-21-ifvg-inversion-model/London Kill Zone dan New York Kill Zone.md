@@ -4,15 +4,9 @@ Bagian 21 — Session Timing Advanced
 
 # London Kill Zone dan New York Kill Zone
 
-![[chart_default_670dd81e.svg]]
-
-
 **Analogi Amy:** Setelah memahami bahwa tidak semua jam market punya kualitas yang sama, sekarang kita masuk ke dua jendela waktu paling penting dalam intraday trading ala ICT: **London Kill Zone** dan **New York Kill Zone**. Dua waktu ini sangat sering menjadi tempat lahirnya sweep, displacement, continuation, dan entry berkualitas.
 
 ## Market Punya Jam Ramai dan Jam Menipu
-
-![[chart_default_06ad388a.svg]]
-
 
 Banyak trader tahu bahwa sesi London dan New York adalah sesi aktif. Namun, tidak semua trader memahami kenapa **jam tertentu di dalam sesi itu jauh lebih penting** daripada jam aktif biasa.
 
@@ -37,9 +31,6 @@ Dalam cara baca ICT, dua jendela waktu ini bukan sekadar jam sibuk. Keduanya ada
 Karena itu, kill zone membantu trader berhenti trading secara merata sepanjang hari. Trader mulai belajar bahwa kualitas entry bukan hanya soal area, tetapi juga soal **kapan** area itu disentuh.
 
 ## 1. Apa Itu Kill Zone?
-
-![[chart_default_80a498ca.svg]]
-
 
 **Kill Zone** adalah jendela waktu tertentu ketika market cenderung lebih aktif, lebih likuid, dan lebih berpotensi membentuk gerakan yang benar-benar bermakna.
 
@@ -67,9 +58,6 @@ Tetapi lebih tepat untuk membantu trader berkata:
 Jadi, kill zone mempersempit perhatian trader ke waktu yang lebih efisien.
 
 ## 2. Kenapa London Kill Zone Sangat Penting?
-
-![[chart_default_317298bf.svg]]
-
 
 London Kill Zone sangat penting karena dalam banyak hari, inilah fase ketika market mulai berpindah dari **build** ke **action**.
 
@@ -102,9 +90,6 @@ Dengan kata lain, London Kill Zone sering menjadi tempat market **memakai liquid
 Kalau kamu peka, ia akan melihat bahwa London Kill Zone bukan sekadar jam ramai. Ini adalah momen ketika market mulai mengubah konteks menjadi lebih jelas.
 
 ## 3. Kenapa New York Kill Zone Sangat Penting?
-
-![[chart_default_b2afc931.svg]]
-
 
 Jika London Kill Zone sering penting untuk **sweep awal** dan perubahan tempo, maka **New York Kill Zone** sering penting untuk membaca apakah narasi yang dibentuk London akan:
 
@@ -139,9 +124,6 @@ Dalam contoh ini, New York Kill Zone menjadi tempat continuation yang lebih mata
 
 ## 4. Perbedaan Fungsi Umum London dan New York Kill Zone
 
-![[chart_default_8a9007bc.svg]]
-
-
 Ini bukan aturan mutlak, tetapi sangat berguna sebagai cara baca baca.
 
 ### London Kill Zone sering lebih dekat dengan:
@@ -168,9 +150,6 @@ Trader tidak lagi memperlakukan semua jam aktif secara sama. Ia mulai paham bahw
 
 ## 5. London Kill Zone Lebih Sering Menyerang liquidity Dekat
 
-![[chart_liquidity_49d01f0f.svg]]
-
-
 Salah satu alasan London Kill Zone sangat penting adalah karena ia sering datang untuk menyerang liquidity yang sudah terlihat jelas sejak Asia.
 
 Biasanya target dekatnya berupa:
@@ -192,9 +171,6 @@ Dengan pertanyaan ini, trader tidak lagi hanya melihat candle cepat. Ia mulai me
 
 ## 6. New York Kill Zone Lebih Sering Menguji Kematangan Delivery
 
-![[chart_default_6bd7c2f4.svg]]
-
-
 New York Kill Zone sangat penting karena sering datang setelah London sudah melakukan sebagian pekerjaan.
 
 Di sinilah trader bisa membaca:
@@ -214,9 +190,6 @@ Karena itu, New York Kill Zone bukan hanya sesi lanjutan. Ia sering menjadi sesi
 * validasi bahwa delivery harian masih hidup atau sudah selesai
 
 ## 7. Kill Zone Bukan Tombol Entry
-
-![[chart_default_1cc07cf6.svg]]
-
 
 Ini sangat penting.
 
@@ -249,9 +222,6 @@ Trader tetap harus melihat:
 Waktu yang bagus tidak bisa menyelamatkan setup yang jelek.
 
 ## 8. Hubungan Kill Zone dengan POI, Sweep, dan MSS
-
-![[chart_liquidity_b7191f55.svg]]
-
 
 Kill zone paling kuat jika bertemu dengan **lokasi** dan **struktur**.
 
@@ -291,9 +261,6 @@ Jadi, kombinasi yang kuat biasanya berisi:
 
 ## 9. Kill Zone dan Draw on Liquidity
 
-![[chart_liquidity_ff662cb7.svg]]
-
-
 Kill zone menjadi jauh lebih berguna saat trader juga memahami **draw on liquidity**.
 
 Pertanyaan pentingnya:
@@ -314,9 +281,6 @@ Dengan begitu, kill zone tidak berdiri sendiri. Ia membantu trader membaca **kap
 
 ## 10. Kapan Trader Harus Lebih Hati-Hati?
 
-![[chart_default_8662147c.svg]]
-
-
 Trader perlu lebih hati-hati jika:
 
 * kill zone sudah berjalan cukup jauh dan harga sudah sangat *extended*
@@ -329,9 +293,6 @@ Trader perlu lebih hati-hati jika:
 Artinya, waktu yang bagus tetap perlu dibaca bersama lokasi dan konteks. Kill zone meningkatkan peluang, tetapi tidak menghapus kebutuhan akan disiplin membaca market.
 
 ## 11. Kesalahan Umum
-
-![[chart_default_b303c056.svg]]
-
 
 ### 1. Menganggap kill zone otomatis berarti entry
 
@@ -358,9 +319,6 @@ Padahal sweep dan MSS akan jauh lebih bermakna jika trader tahu market sedang di
 Padahal ada hari ketika market tetap tidak memberi konteks yang layak walaupun jam aktif sudah datang.
 
 ## 12. Framework Praktis Membaca Kill Zone
-
-![[chart_default_901a222a.svg]]
-
 
 Pendekatan sederhana yang bisa dipakai sebelum masuk kill zone:
 
@@ -403,9 +361,6 @@ Dengan urutan ini, trader memakai kill zone secara fungsional, bukan emosional.
 
 ## 13. Ringkasan Bab
 
-![[chart_default_a192ba65.svg]]
-
-
 Inti bab ini adalah:
 
 * London Kill Zone dan New York Kill Zone adalah jendela waktu intraday yang sangat penting
@@ -417,9 +372,6 @@ Inti bab ini adalah:
 
 ## Penutup
 
-![[chart_default_24240ade.svg]]
-
-
 Saat kamu mulai menghormati London Kill Zone dan New York Kill Zone, ia akan jauh lebih jarang memaksakan setup di waktu yang salah. Ia mulai memahami bahwa entry bagus bukan hanya soal area, tetapi juga soal kapan area itu disentuh.
 
 Dari sinilah kualitas intraday trading meningkat besar. Trader tidak lagi sekadar menunggu harga masuk ke level, tetapi juga menunggu **waktu** ketika market benar-benar punya alasan untuk bereaksi dari level tersebut.
@@ -427,9 +379,6 @@ Dari sinilah kualitas intraday trading meningkat besar. Trader tidak lagi sekada
 Dan justru dari kombinasi **lokasi**, **liquidity**, dan **waktu** itulah setup berkualitas tinggi lebih sering lahir.
 
 ## Catatan
-
-![[chart_default_d4cad4c5.svg]]
-
 
 Materi ini bersifat edukatif dan bukan rekomendasi finansial. Gunakan sebagai cara baca untuk menyaring waktu entry yang lebih berkualitas, lalu gabungkan kill zone dengan bias harian, POI, sweep, MSS, dan draw on liquidity agar keputusan eksekusi menjadi lebih matang.
 

@@ -4,15 +4,9 @@ Bagian 18 — Advanced Sweep & Delivery Model
 
 # Mengapa Breakout Sering Menipu? (Membongkar Logika Manipulasi Level)
 
-![[chart_liquidity_4f7ff0b1.svg]]
-
-
 **Analogi Amy:** "Breakout yang terlihat paling meyakinkan di mata trader ritel sering kali justru menjadi jebakan yang paling menguntungkan bagi pelaku besar. Pasar tidak menembus level untuk membuat semua orang untung. Pasar menembus level karena di sanalah liquidity berkumpul."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_62f9819f.svg]]
-
 
 Salah satu pengalaman paling membuat frustrasi dalam trading adalah melihat harga menembus level penting dengan sangat meyakinkan, lalu tidak lama kemudian berbalik arah dengan tajam. Banyak trader merasa seolah-olah pasar “sengaja” menargetkan posisi mereka. Dalam sudut pandang ICT/SMC, kejadian seperti ini bukan kebetulan. Ini adalah proses yang sangat logis.
 
@@ -21,9 +15,6 @@ Trader ritel biasanya diajarkan aturan sederhana: resistance tembus berarti buy,
 Memahami mengapa breakout sering menipu akan mengubah cara pandang kamu. Kamu tidak lagi hanya melihat candle yang menembus level, tetapi mulai membaca fungsi dari penembusan itu: apakah harga sedang **mengambil liquidity**, **menjebak partisipan**, atau benar-benar sedang **melanjutkan delivery** ke target berikutnya.
 
 ## 1. Mengapa Breakout Terlihat Begitu Meyakinkan?
-
-![[chart_fvg_f7315d5c.svg]]
-
 
 Breakout terlihat meyakinkan karena ia menyerang level yang dilihat oleh banyak orang pada saat yang sama. Ketika harga akhirnya menembus level yang sudah lama bertahan, reaksi pasar biasanya langsung emosional.
 
@@ -41,9 +32,6 @@ Beberapa alasan mengapa breakout tampak begitu kuat:
 Masalahnya, justru karena semua orang melihat level yang sama, area itu menjadi **[[Liquidity Pool]]**. Di sanalah **Stop Loss Liquidity** menumpuk. Bagi market, itu adalah bahan bakar.
 
 ## 2. Apa yang Sebenarnya Berkumpul di Area Breakout?
-
-![[chart_default_d7869fe2.svg]]
-
 
 Di balik level breakout, yang dilihat pelaku besar bukan sekadar garis support atau resistance. Yang mereka lihat adalah order.
 
@@ -75,9 +63,6 @@ Karena itu, area breakout pada dasarnya adalah area yang penuh order. Bagi insti
 
 ## 3. Mengapa Market Sering Menembus Level Terlebih Dahulu?
 
-![[chart_fvg_46131595.svg]]
-
-
 Market sering menembus level bukan karena level itu sudah “dikalahkan” secara jujur, tetapi karena di balik level tersebut ada liquidity yang dibutuhkan untuk memproses order besar.
 
 Logikanya:
@@ -93,9 +78,6 @@ Hubungannya dengan bab sebelumnya:
 * jika setelah liquidity diambil harga lanjut kuat → **[[Liquidity Run]]**
 
 ## 4. Breakout, Sweep, Grab, dan Run
-
-![[chart_liquidity_f2df0c6c.svg]]
-
 
 ### Breakout menipu
 
@@ -120,9 +102,6 @@ Ciri:
 
 ## Patokan Cepat Saat Melihat Area
 
-![[chart_default_e4066a54.svg]]
-
-
 **Patokan singkat:**
 
 * ****Fungsi Utama**** — **Breakout Menipu:** Mengambil liquidity | **Breakout Valid:** Melanjutkan delivery
@@ -138,18 +117,12 @@ Ciri:
 
 ## 6. Perangkap Psikologis
 
-![[chart_default_521515b5.svg]]
-
-
 * **FOMO** → masuk di harga terburuk
 * **Overconfidence** → percaya candle besar pasti lanjut
 * **Tidak mau cut loss** → terjebak lebih dalam
 * **Fokus visual** → tidak membaca liquidity
 
 ## 7. Cara Membaca Breakout
-
-![[chart_default_1002bc6b.svg]]
-
 
 Ganti cara berpikir:
 
@@ -175,9 +148,6 @@ Sebaliknya:
 
 ## 8. Filter Institusional
 
-![[chart_default_8786d762.svg]]
-
-
 * **Context Check** → sesuai HTF?
 * **Liquidity Check** → sudah ambil sisi lawan?
 * **Displacement Check** → ada dorongan jelas?
@@ -187,9 +157,6 @@ Sebaliknya:
 
 ## 9. Kapan Breakout Perlu Dicurigai
 
-![[chart_default_bd052436.svg]]
-
-
 * level terlalu obvious
 * langsung ke BSL/SSL
 * tidak ada follow-through
@@ -198,9 +165,6 @@ Sebaliknya:
 * melawan HTF
 
 ## 10. Glosarium Bab 4
-
-![[chart_default_f63c39a0.svg]]
-
 
 * **Breakout**: penembusan level
 * **Fakeout**: breakout gagal
@@ -217,9 +181,6 @@ Sebaliknya:
 
 ## 11. Ringkasan
 
-![[chart_default_4be23069.svg]]
-
-
 * Breakout sering menipu karena area liquidity
 * Market menembus level untuk ambil order
 * Tidak semua breakout = continuation
@@ -228,17 +189,11 @@ Sebaliknya:
 
 ## Penutup
 
-![[chart_default_238a2369.svg]]
-
-
 Memahami logika ini membuat kamu tidak lagi bereaksi terhadap breakout, tetapi membaca niat di baliknya. Kamu mulai menunggu konfirmasi, bukan mengejar gerakan awal.
 
 Bab berikutnya: **[[Delivery Sequence]]**
 
 ## Catatan
-
-![[chart_default_695834fe.svg]]
-
 
 Latih dengan melihat chart:
 
@@ -250,9 +205,6 @@ Latih dengan melihat chart:
 kamu akan mulai melihat pola yang sama berulang.
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_7b9f12bd.svg]]
-
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
 

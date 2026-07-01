@@ -4,15 +4,9 @@ Bagian 18 — Advanced Sweep & Delivery Model
 
 # Change in State of Delivery (CISD) (Memahami Perubahan Algoritma Pasar)
 
-![[chart_default_a3a6bf62.svg]]
-
-
 **Analogi Amy:** "Pasar tidak hanya berubah arah; ia berubah cara bergeraknya. CISD adalah tanda bahwa market berhenti mencari liquidity di satu sisi dan mulai mengirim harga ke sisi lainnya."
 
 ## Gerakan Besar Belum Tentu Gerakan Benar
-
-![[chart_default_5c382df8.svg]]
-
 
 Banyak trader kesulitan membedakan antara *retracement* dan *reversal*. Mereka melihat harga bergerak berlawanan arah sedikit, lalu menganggap tren sudah berubah, padahal market sebenarnya masih dalam delivery yang sama.
 
@@ -28,9 +22,6 @@ Masalah yang sering terjadi adalah :
 * meningkatkan akurasi dalam membaca niat market
 
 ## 1. Apa Itu Change in State of Delivery (CISD)?
-
-![[chart_default_dec3336d.svg]]
-
 
 **CISD (Change in State of Delivery)** adalah kondisi ketika market berubah dari satu arah delivery ke arah yang berlawanan.
 
@@ -58,9 +49,6 @@ CISD adalah perubahan **niat market**, bukan hanya perubahan arah sementara.
 
 ## 2. Perbedaan CISD dan MSS
 
-![[chart_default_35a96077.svg]]
-
-
 Keduanya sering muncul bersama, tetapi memiliki fungsi berbeda.
 
 ### MSS (Market Structure Shift)
@@ -85,9 +73,6 @@ Keduanya sering muncul bersama, tetapi memiliki fungsi berbeda.
 Artinya, CISD sering menjadi tanda awal sebelum struktur benar-benar berubah.
 
 ## 3. Tanda-Tanda Terjadinya CISD
-
-![[chart_default_f4f4b68a.svg]]
-
 
 Perubahan state bisa dilihat dari beberapa perubahan perilaku berikut:
 
@@ -137,9 +122,6 @@ Setelah CISD:
 
 ## Patokan Cepat Saat Membaca Gerakan Harga
 
-![[chart_default_1353cb92.svg]]
-
-
 **Patokan singkat:**
 
 * ****Arah Delivery**** — **State Lama:** Satu arah | **Setelah CISD:** Berubah arah
@@ -150,9 +132,6 @@ Setelah CISD:
 * ****Reaksi Harga**** — **State Lama:** Konsisten | **Setelah CISD:** Berubah
 
 ## 5. Visual Sederhana di Chart
-
-![[chart_default_0cda5ecd.svg]]
-
 
 Contoh bearish ke bullish:
 
@@ -170,9 +149,6 @@ Ini adalah tanda bahwa:
 
 ## 6. Hubungan dengan Sweep
 
-![[chart_liquidity_c92e2ead.svg]]
-
-
 CISD hampir selalu didahului oleh:
 
 * **Liquidity Sweep**
@@ -189,9 +165,6 @@ Jadi urutan logis:
 
 ## 7. Hubungan dengan Displacement
 
-![[chart_default_6eded9fd.svg]]
-
-
 Displacement membantu mengonfirmasi CISD.
 
 * displacement berlawanan arah → tanda kuat perubahan
@@ -200,9 +173,6 @@ Displacement membantu mengonfirmasi CISD.
 CISD tanpa displacement biasanya tidak cukup kuat untuk diandalkan.
 
 ## 8. Hubungan dengan SMR Model
-
-![[chart_default_241e0fd9.svg]]
-
 
 CISD adalah bagian awal dari **SMR Model**.
 
@@ -217,9 +187,6 @@ Dalam SMR:
 Jadi CISD adalah titik transisi dalam model reversal.
 
 ## 9. Peran FVG dalam CISD
-
-![[chart_fvg_1595469a.svg]]
-
 
 FVG menjadi alat utama membaca perubahan.
 
@@ -236,9 +203,6 @@ Ini adalah tanda bahwa market tidak lagi mengikuti pola lama.
 
 ## 10. Aplikasi Praktis
 
-![[chart_default_76a6b7ee.svg]]
-
-
 Untuk menggunakan CISD:
 
 1. tentukan arah delivery saat ini
@@ -254,9 +218,6 @@ CISD digunakan sebagai filter sebelum entry, bukan sinyal tunggal.
 
 ## 11. Kapan CISD Valid?
 
-![[chart_default_fe0ab983.svg]]
-
-
 CISD lebih valid jika:
 
 * ada sweep sebelumnya
@@ -267,9 +228,6 @@ CISD lebih valid jika:
 * ada target liquidity baru
 
 ## 12. Kapan CISD Lemah?
-
-![[chart_default_dd2dc520.svg]]
-
 
 CISD kurang valid jika:
 
@@ -282,9 +240,6 @@ CISD kurang valid jika:
 
 ## 13. Glosarium Bab 13
 
-![[chart_default_b4942ce8.svg]]
-
-
 * **CISD**: perubahan arah delivery market
 * **State of Delivery**: arah market saat ini
 * **MSS**: perubahan struktur
@@ -295,9 +250,6 @@ CISD kurang valid jika:
 
 ## 14. Ringkasan Bab
 
-![[chart_default_3d78af48.svg]]
-
-
 * CISD adalah perubahan arah delivery market
 * Fokus utama adalah perubahan perilaku harga
 * CISD sering muncul sebelum MSS
@@ -307,17 +259,11 @@ CISD kurang valid jika:
 
 ## Penutup
 
-![[chart_default_b319a828.svg]]
-
-
 Dengan memahami **CISD**, kamu tidak lagi hanya melihat struktur, tetapi mulai membaca perubahan perilaku market. Ini membantu kamu mengenali kapan arah benar-benar berubah dan kapan market hanya melakukan koreksi.
 
 Materi ini menjadi penutup dari folder **Sweep, Grab, Run, dan Delivery**, dan menjadi fondasi untuk membaca pergerakan market secara utuh.
 
 ## Catatan Akhir Folder 03
-
-![[chart_default_34f8ac38.svg]]
-
 
 Gunakan konsep CISD untuk melihat chart secara keseluruhan:
 
@@ -329,9 +275,6 @@ Gunakan konsep CISD untuk melihat chart secara keseluruhan:
 Dengan latihan, kamu akan mulai melihat bahwa market bergerak dengan pola yang berulang dan terstruktur.
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_47e697db.svg]]
-
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
 

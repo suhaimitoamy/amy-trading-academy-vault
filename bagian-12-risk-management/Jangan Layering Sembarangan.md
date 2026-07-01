@@ -4,17 +4,11 @@ Bagian 12 — Risk Management
 
 # [[Jangan Layering Sembarangan]]
 
-![[chart_default_086b91de.svg]]
-
-
 Pernah melihat *screenshot* profit di grup-grup Telegram di mana layarnya penuh dengan rentetan posisi Buy (warna biru) dari atas sampai bawah? Terlihat keren, bukan? Sayangnya, banyak pemula yang mencoba meniru gaya tersebut tanpa mengerti konsep risikonya, yang pada akhirnya berujung pada kebangkrutan seketika.
 
 Praktik menumpuk posisi berkali-kali di arah yang sama ini disebut dengan **Layering** (atau Averaging). Di bab ini, kita akan membahas kenapa Layering sembarangan—terutama saat posisi sedang merugi (Averaging Down/Martingale)—adalah jalan tol menuju *Margin Call* (MC).
 
 ## Kenapa Pemula Suka Melakukan Layering?
-
-![[chart_default_950e2024.svg]]
-
 
 Penyebab utamanya adalah **Ego (tidak mau mengakui bahwa analisanya salah)**.
 
@@ -32,9 +26,6 @@ Benar bahwa jika harga memantul, kamu akan cepat balik modal. TAPI, bagaimana ji
 
 ## Beda Averaging Amatir vs Scaling In Profesional
 
-![[chart_default_cf26560a.svg]]
-
-
 *"Tapi Kak, trader pro di YouTube banyak yang layering juga kok?"*
 
 Hati-hati, yang dilakukan trader pro itu berbeda. Mereka melakukan teknik yang disebut **Scaling In** atau **Pyramiding**. Apa bedanya?
@@ -43,9 +34,6 @@ Hati-hati, yang dilakukan trader pro itu berbeda. Mereka melakukan teknik yang d
 * **Profesional (Scaling In):** Menambah posisi (Layer) **HANYA ketika posisi sebelumnya SUDAH PROFIT** dan Stop Loss-nya sudah digeser ke titik aman (BEP/Break Even Point). Jadi, kalaupun harga berbalik tiba-tiba, risiko posisi pertama sudah 0%. Mereka hanya menambah muatan pada keputusan yang terbukti benar.
 
 ## Aturan Keras di [[Amy FX Academy]]
-
-![[chart_default_df34e3b3.svg]]
-
 
 Untuk pemula, sangat disarankan untuk disiplin dengan aturan ini:
 
@@ -56,9 +44,6 @@ Boleh. Misal, kamu melihat ada 2 area [[Order Block]] yang berdekatan dan kamu r
 Kalau batas rugimu adalah 1% per trade, maka Limit Order pertama risikonya 0.5%, dan Limit Order kedua risikonya 0.5%. Bukan masing-masing 1%. Ini namanya manajemen lot yang cerdas, bukan layering sembarangan.
 
 ## Kesimpulan
-
-![[chart_default_7dec90af.svg]]
-
 
 Layering saat *floating minus* adalah cara paling efisien dan cepat untuk menghanguskan hasil profitmu selama berbulan-bulan hanya dalam satu malam. Terima kerugian kecilmu. Salah analisa itu biasa. Tapi menggandakan uang pada analisa yang salah adalah kebodohan finansial.
 

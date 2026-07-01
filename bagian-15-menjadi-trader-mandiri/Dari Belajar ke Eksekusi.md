@@ -4,17 +4,11 @@ Bagian 15 — Menjadi Trader Mandiri
 
 # [[Dari Belajar ke Eksekusi]]
 
-![[chart_default_a14a871f.svg]]
-
-
 Banyak trader terjebak dalam siklus belajar tanpa akhir. Mereka paham teori *[[Order Block]]*, tahu apa itu *Liquidity*, dan jago menganalisa market secara *hindsight* (setelah kejadian). Tapi begitu dihadapkan pada *live market* di mana candle masih bergerak naik-turun, tangan mendadak kaku untuk menekan tombol *Buy* atau *Sell*.
 
 Fase transisi **[[Dari Belajar ke Eksekusi]]** seringkali menjadi tembok besar bagi para pemula. Di sinilah mental diuji, karena teori yang indah di atas kertas bisa terasa berantakan saat dipraktikkan langsung. Mari kita bedah bagaimana cara menjembatani gap antara teori dan praktik agar kamu berani dan siap mengeksekusi *trading plan* kamu.
 
 ## Kenapa Eksekusi Itu Sulit?
-
-![[chart_default_8c3e8038.svg]]
-
 
 Analogi sederhananya: belajar trading itu seperti membaca buku panduan menyetir mobil. Di buku tertulis, "injak kopling, masuk gigi satu, lalu lepas kopling perlahan sambil injak gas." Gampang, kan? Tapi saat kamu benar-benar duduk di belakang kemudi, mesin malah mati berulang kali karena *feeling* kamu belum terkalibrasi.
 
@@ -25,9 +19,6 @@ Begitu juga di trading. Di teori, *setup* terlihat sangat mulus. Tapi saat *live
 * **Keraguan (Hesitation):** Setup sudah muncul persis seperti di teori, tapi kamu masih menunggu "konfirmasi ekstra" yang akhirnya bikin kamu telat masuk.
 
 ## Fase Transisi yang Benar
-
-![[chart_default_57666ffc.svg]]
-
 
 Jangan langsung terjun ke akun *Real* dengan modal besar hanya karena kamu merasa sudah paham teori. Lakukan transisi ini secara bertahap:
 
@@ -46,9 +37,6 @@ Saat pindah ke akun riil, gunakan modal sekecil mungkin. Tujuan di fase ini **bu
 **Catatan Penting:** Kesalahan pemula adalah ingin cepat kaya. Baru belajar seminggu, langsung deposit jutaan rupiah, lalu *margin call*. Nikmati prosesnya.
 
 ## Fokus pada Proses, Bukan Hasil Akhir
-
-![[chart_default_dfc28010.svg]]
-
 
 Saat mulai mengeksekusi, berhentilah terobsesi dengan uang ($). Otak kita terlalu sensitif dengan angka kerugian. Ganti fokusmu dari "Berapa dolar yang akan kudapat/hilang?" menjadi "Apakah aku sudah mengeksekusi *trading plan*-ku dengan sempurna?"
 

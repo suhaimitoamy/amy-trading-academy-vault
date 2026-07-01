@@ -4,17 +4,11 @@ Bagian 15 — Menjadi Trader Mandiri
 
 # [[Roadmap Live Trading]]
 
-![[chart_default_97430715.svg]]
-
-
 Selamat! Kamu telah mencapai akhir dari rangkaian materi inti *[[Amy FX Academy]]*. Kamu sudah belajar cara membaca struktur pasar, mencari area likuiditas, menentukan manajemen risiko, hingga menjaga rutinitas harian. Tapi, perjalanan aslimu baru saja akan dimulai.
 
 Menjadi trader mandiri bukanlah proses semalam. Ini adalah profesi sungguhan yang membutuhkan waktu berbulan-bulan (bahkan bertahun-tahun) untuk dikuasai. Agar kamu tidak tersesat atau kehabisan modal di tengah jalan, ikuti **[[Roadmap Live Trading]]** berikut ini secara berurutan.
 
 ## Fase 1: Pelajar (The Student)
-
-![[chart_default_cf302f86.svg]]
-
 
 Fokus di fase ini murni **Edukasi & Data Collection**.
 
@@ -24,9 +18,6 @@ Fokus di fase ini murni **Edukasi & Data Collection**.
 
 ## Fase 2: Survivor (Bertahan Hidup)
 
-![[chart_default_3f1d66a0.svg]]
-
-
 Fokus di fase ini adalah **Psikologi Eksekusi & Melindungi Modal**.
 
 * **Tindakan:** Terjun ke pasar asli menggunakan *Real Account*, tapi dengan modal yang sangat kecil (Akun Cent/Micro).
@@ -35,9 +26,6 @@ Fokus di fase ini adalah **Psikologi Eksekusi & Melindungi Modal**.
 
 ## Fase 3: Pemain Konsisten (The Consistent)
 
-![[chart_default_6794f3d4.svg]]
-
-
 Fokus di fase ini adalah **Pertumbuhan Stabil (Compounding)**.
 
 * **Tindakan:** Beralih ke *Standard Account* dengan modal yang layak, menggunakan manajemen risiko ketat (1% per trade).
@@ -45,9 +33,6 @@ Fokus di fase ini adalah **Pertumbuhan Stabil (Compounding)**.
 * **Goal:** Menghasilkan *win rate* dan keuntungan bersih (net profit) yang konsisten selama 3 hingga 6 bulan berturut-turut. Di tahap ini, rasa takut atau serakah saat *entry* sudah hampir hilang. Trading terasa membosankan (itu hal bagus!).
 
 ## Fase 4: The Scaler (Bermain Skala Besar)
-
-![[chart_default_ac3b54a6.svg]]
-
 
 Fokus di fase ini adalah **Mendapatkan Akses ke Modal Besar**.
 

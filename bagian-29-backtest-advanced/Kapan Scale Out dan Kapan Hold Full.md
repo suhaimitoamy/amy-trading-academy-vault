@@ -4,24 +4,15 @@ Bagian 29 — Trade Management Advanced
 
 # [[Kapan Scale Out dan Kapan Hold Full]]
 
-![[chart_default_44a40c88.svg]]
-
-
 **Analogi Amy:** "Salah satu keputusan paling sulit setelah trade berjalan bagus adalah ini: **apakah saya ambil sebagian dulu, atau saya tahan semua posisi sampai target besar?** Inilah yang biasa masuk ke keputusan antara **scale out** dan **hold full**. Keputusan ini tidak boleh dibuat dari rasa takut atau serakah, tetapi dari logika market dan profil risiko kamu."
 
 ## Setelah Entry, Tugasmu Bukan Lagi Menebak
-
-![[chart_default_5d05932e.svg]]
-
 
 Banyak trader melakukan salah satu dari dua ekstrem: mereka selalu *scale out* terlalu cepat sehingga sulit menangkap pergerakan besar (*big runs*), atau mereka selalu *hold full* sehingga hasil yang sudah bagus seringkali berbalik mengecil atau bahkan hilang sama sekali. Masalahnya bukan pada pilihan *scale out* atau *hold full* itu sendiri, melainkan pada **kenapa** pilihan itu diambil.
 
 Memahami kapan masing-masing pendekatan lebih masuk akal adalah kunci untuk mengoptimalkan profitabilitas jangka panjang. Trader perlu tahu kapan cerita market mendukung penahanan posisi secara penuh dan kapan market sedang memberikan sinyal untuk segera mengamankan sebagian hasil. Bab ini akan membedah kedua strategi tersebut agar kamu bisa membuat keputusan exit yang lebih tenang, terstruktur, dan objektif.
 
 ## 1. Apa Itu Scale Out? (The Safety First Approach)
-
-![[chart_default_f42f377d.svg]]
-
 
 *Scale out* berarti mengambil profit sebagian di satu atau beberapa target antara, lalu membiarkan sisa posisi tetap berjalan untuk mengejar target yang lebih jauh.
 
@@ -30,18 +21,12 @@ Memahami kapan masing-masing pendekatan lebih masuk akal adalah kunci untuk meng
 
 ## 2. Apa Itu Hold Full? (The Maximum Efficiency Approach)
 
-![[chart_default_d70e659a.svg]]
-
-
 *Hold full* berarti trader tidak mengambil sebagian posisi di tengah jalan, tetapi menahan seluruh ukuran posisi sampai target akhir yang dipilih tercapai atau sampai alasan trade berubah.
 
 * **Tujuan Utama:** Memaksimalkan keuntungan dari satu pergerakan harga yang bersih tanpa mengurangi ukuran posisi di tengah jalan.
 * **Contoh:** Buy XAU di **2412**, target penuh di **2428**, tanpa melakukan *partial* di level mana pun.
 
 ## Patokan Cepat Saat Mengambil Keputusan
-
-![[chart_default_3320ee64.svg]]
-
 
 **Patokan singkat:**
 
@@ -53,9 +38,6 @@ Memahami kapan masing-masing pendekatan lebih masuk akal adalah kunci untuk meng
 
 ## 4. Kapan Scale Out Lebih Masuk Akal?
 
-![[chart_default_3dddb524.svg]]
-
-
 *Scale out* biasanya menjadi pilihan terbaik jika:
 
 1. **Ada Target Internal yang Jelas:** Harga mencapai level liquidity penting namun target utama masih cukup jauh.
@@ -64,9 +46,6 @@ Memahami kapan masing-masing pendekatan lebih masuk akal adalah kunci untuk meng
 4. **Menjelang Area Reversal:** Harga mendekati area POI lawan arah yang kuat di *timeframe* tinggi.
 
 ## 5. Kapan Hold Full Lebih Masuk Akal?
-
-![[chart_default_4faeb813.svg]]
-
 
 *Hold full* lebih masuk akal jika:
 
@@ -77,15 +56,9 @@ Memahami kapan masing-masing pendekatan lebih masuk akal adalah kunci untuk meng
 
 ## 6. Jangan Pilih Hanya Karena Emosi
 
-![[chart_default_f1548ed6.svg]]
-
-
 Ini adalah inti terpenting. Jika kamu melakukan *scale out* hanya karena panik melihat satu *candle* merah kecil, itu bukan manajemen yang sehat. Sebaliknya, jika kamu melakukan *hold full* hanya karena tidak mau mengambil hasil padahal target besar sudah hampir selesai, itu adalah keserakahan. Keputusan terbaik harus lahir dari logika market: "Market sedang butuh pendekatan yang mana?", bukan "Saya sedang takut atau sedang serakah?".
 
 ## 7. Glosarium Bab 20
-
-![[chart_default_6e70184a.svg]]
-
 
 * **Scale Out:** Menutup sebagian posisi secara bertahap di level harga yang berbeda.
 * **Hold Full:** Menahan seluruh posisi hingga target akhir tercapai.
@@ -96,9 +69,6 @@ Ini adalah inti terpenting. Jika kamu melakukan *scale out* hanya karena panik m
 
 ## 8. Ringkasan Bab
 
-![[chart_default_1d7116fb.svg]]
-
-
 * *Scale out* membantu mengunci profit dan mengurangi tekanan mental.
 * *Hold full* memaksimalkan efisiensi profit pada pergerakan yang bersih.
 * Gunakan *scale out* saat market masih perlu mengonfirmasi kelanjutan tren di sesi berikutnya.
@@ -108,22 +78,13 @@ Ini adalah inti terpenting. Jika kamu melakukan *scale out* hanya karena panik m
 
 ## Penutup
 
-![[chart_default_3e434df7.svg]]
-
-
 Memahami kapan harus *scale out* dan kapan harus *hold full* akan memberikan kamu fleksibilitas yang luar biasa dalam menghadapi berbagai kondisi market. Kamu tidak lagi terjebak dalam satu cara kaku, melainkan bisa menyesuaikan diri dengan dinamika harga yang sedang berlangsung. Dengan ketenangan dalam mengeksekusi rencana exit, kamu akan melihat kualitas trading kamu meningkat secara signifikan. Di bab berikutnya, kita akan membahas **[[Bedanya Exit Objektif vs Exit Emosional]]**, untuk mempertajam kemampuan pengambilan keputusan kamu.
 
 ## Catatan
 
-![[chart_default_42cb5f46.svg]]
-
-
 *Tugas Praktik: Tinjau kembali 10 trade terakhir kamu. Berapa banyak trade yang sebenarnya bisa menghasilkan lebih banyak jika kamu melakukan hold full? Dan berapa banyak trade yang berakhir rugi (setelah sempat profit) karena kamu tidak melakukan scale out? Tentukan satu kriteria sederhana (misal: "Selalu scale out 50% di TP1") dan uji coba pada 5 trade berikutnya. Catat bagaimana hal itu mempengaruhi psikologi dan hasil kamu.*
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_0482d711.svg]]
-
 
 Mencari trigger lebih dulu lalu mencari alasan setelah posisi terbuka. Urutan yang sehat adalah validasi dulu, trigger kemudian.
 

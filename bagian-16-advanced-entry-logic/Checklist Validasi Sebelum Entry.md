@@ -4,17 +4,11 @@ Bagian 16 — Advanced Entry Logic
 
 # [[Checklist Validasi Sebelum Entry]]
 
-![[chart_default_5ab666e0.svg]]
-
-
 Selamat datang di materi **[[Checklist Validasi Sebelum Entry]]**. Di dunia penerbangan komersial, seorang pilot yang sudah memiliki ribuan jam terbang sekalipun tidak akan pernah lepas landas tanpa membaca *Pre-Flight Checklist*. Mengapa? Karena mengandalkan ingatan belaka di saat-saat krusial adalah resep menuju malapetaka. Prinsip yang sama berlaku dalam *trading* profesional. Pembahasan ini adalah bagian akhir dari **Advanced Entry Logic** yang akan mengubah Anda dari trader yang reaktif (bertindak berdasarkan emosi) menjadi trader yang objektif dan mekanis.
 
 Tanpa daftar periksa (*checklist*) yang baku, pikiran Anda akan mudah tertipu oleh ilusi pergerakan harga. Lilin (candle) besar yang bergerak cepat dapat memicu hormon adrenalin dan mendorong Anda untuk *Fear of Missing Out* (FOMO), melupakan semua analisis yang telah Anda buat. Dengan adanya *checklist* yang harus dipenuhi, Anda bertindak seperti *sniper* yang hanya menarik pelatuk jika semua parameter angin, jarak, dan sasaran sudah selaras dan sempurna.
 
 ## 5 Pilar Checklist Validasi Eksekusi
-
-![[chart_default_cb0b8b88.svg]]
-
 
 Berikut adalah parameter wajib yang harus Anda tanyakan pada diri sendiri sebelum tangan Anda menekan tombol Buy atau Sell. Jika ada satu saja kriteria inti yang tidak terpenuhi, maka tindakan terbaik adalah **tidak mengambil posisi (No Trade)**.
 
@@ -57,9 +51,6 @@ Tugas utama Anda bukanlah memprediksi harga secara sempurna, melainkan mengelola
 * **Posisi dan Lot Size:** Apakah Anda telah menghitung ukuran lot (*Position Sizing*) dengan benar, sehingga jika terkena SL, kerugian Anda maksimal hanya 1% (atau persentase toleransi risiko Anda) dari total modal?
 
 ## Menerapkan Disiplin Eksekusi
-
-![[chart_default_c094871d.svg]]
-
 
 Dalam *Advanced Execution*, kita tidak sekadar mencari \*setup\*, tetapi menunggu konfirmasi yang selaras antara \*Higher Timeframe\* (HTF) sebagai arah utama (Bias) dan \*Lower Timeframe\* (LTF) sebagai pemicu (Trigger). Lakukan validasi berlapis pada kelima poin di atas.
 

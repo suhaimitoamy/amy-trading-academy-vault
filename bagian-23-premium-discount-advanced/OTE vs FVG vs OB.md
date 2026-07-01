@@ -4,17 +4,11 @@ Bagian 23 — Premium Discount Advanced
 
 # [[OTE vs FVG vs OB]]
 
-![[chart_order_block_9a7db19c.svg]]
-
-
 Selamat datang di materi **[[OTE vs FVG vs OB]]**. Di dua pelajaran sebelumnya, kita telah belajar bagaimana menentukan *[[Dealing Range]]* yang valid dan bagaimana menyelaraskan dimensi *Higher Timeframe* (HTF) dengan *Lower Timeframe* (LTF). Pertanyaan terbesarnya sekarang adalah: Ketika harga akhirnya memasuki zona *Discount* (untuk Buy) atau *Premium* (untuk Sell), di titik spesifik manakah kita harus meletakkan pelatuk eksekusi (*Entry*)?
 
 Dalam metodologi Smart Money Concepts (SMC) dan Inner Circle Trader (ICT), ada tiga "senjata" utama yang sering digunakan sebagai \*Point of Interest\* (POI): **[[Optimal Trade Entry]] (OTE)**, **[[Fair Value Gap]] (FVG)**, dan **[[Order Block]] (OB)**. Ketiganya memiliki fungsi masing-masing, namun kekuatan terbesarnya justru muncul ketika ketiganya bergabung menjadi satu kesatuan (*Confluence*).
 
 ## 1. [[Optimal Trade Entry]] (OTE): Peta Zona Pertempuran
-
-![[chart_default_ca510105.svg]]
-
 
 **OTE** pada dasarnya adalah zona perburuan yang bersifat matematis. Ketika Anda menarik garis Fibonacci dari *Swing Low* ke *Swing High*, zona antara **62% hingga 79%** (beberapa menggunakan 78.6% atau 70.5%) adalah apa yang disebut dengan *[[Optimal Trade Entry]]*.
 
@@ -22,26 +16,17 @@ Mengapa zona ini penting? Karena di sinilah institusi besar mendapatkan harga "g
 
 ## 2. [[Fair Value Gap]] (FVG): Magnet Penghisap Harga
 
-![[chart_fvg_f3ee2de4.svg]]
-
-
 **[[Fair Value Gap]] (FVG)**, atau yang sering disebut sebagai *Imbalance* atau *Inefficiency*, terjadi ketika harga bergerak terlalu cepat ke satu arah, meninggalkan kekosongan pesanan. Secara visual, ini terlihat sebagai celah (*gap*) antara sumbu (*wick*) candle pertama dan sumbu candle ketiga, di mana candle kedua memiliki badan (*body*) yang panjang tak berbalas.
 
 Dalam hierarki pergerakan harga institusional, FVG bertindak sebagai **magnet**. Alam membenci kekosongan, begitu pula algoritma harga (IPDA). Cepat atau lambat, harga akan ditarik kembali untuk mengisi FVG ini guna menyeimbangkan kembali order beli dan jual (*re-balancing*). FVG adalah alasan *mengapa* harga kembali ke zona Premium/Discount. Jika ada FVG besar di zona *Discount*, bisa dipastikan harga akan turun untuk mengisinya sebelum melanjutkan kenaikan.
 
 ## 3. [[Order Block]] (OB): Tapak Kaki Institusi
 
-![[chart_order_block_c7aa9a4f.svg]]
-
-
 **[[Order Block]] (OB)** adalah manifestasi fisik dari posisi institusional. Untuk tren naik, OB yang valid didefinisikan sebagai *candle turun (bearish) terakhir* sebelum terjadinya pergerakan naik impulsif yang menembus struktur (BOS). Ini adalah tempat di mana *Smart Money* memanipulasi harga ke bawah untuk memancing penjual retail, mengambil likuiditas mereka, lalu langsung memompa harga ke atas.
 
 Ketika harga nantinya kembali turun ke area [[Order Block]] ini (proses mitigasi), institusi akan melindungi pesanan awal mereka dengan memompa lebih banyak uang, yang memicu reaksi pantulan harga (*bounce*) yang tajam. OB ibarat benteng pertahanan terakhir sebuah tren.
 
 ## Konfluensi: Menemukan "The Holy Grail" Setup
-
-![[chart_default_1e24c5a5.svg]]
-
 
 Kesalahan fatal banyak trader SMC pemula adalah memperdagangkan ketiga elemen ini secara terpisah. Mereka melihat [[Order Block]] di tengah *chart*, langsung *buy*. Melihat FVG kecil, langsung *sell*. Cara ini hanya akan membuat Anda sering terkena *Stop Loss*.
 
@@ -55,9 +40,6 @@ Eksekusi \*Advanced\* mengharuskan Anda menggabungkan ketiganya. Setup dengan pr
 Mari kita analogikan. **OTE** adalah wilayah perairannya. **[[Order Block]]** adalah sarang tempat ikan besar berkumpul. Dan **FVG** adalah arus bawah air yang menyeret perahu Anda (harga) langsung menuju sarang tersebut. Ketika harga turun untuk menutupi FVG, momentum tersebut akan membawa harga menabrak [[Order Block]] yang berada di zona OTE. Begitu menyentuh OB, algoritma bereaksi keras dan harga langsung melesat naik (ekspansi).
 
 ## Dilema: Memilih Antara Beberapa POI
-
-![[chart_default_bd199822.svg]]
-
 
 Sering kali, di dalam satu *[[Dealing Range]]*, Anda akan menemukan beberapa POI. Misalnya, ada FVG di level 50% (*Equilibrium*) dan ada [[Order Block]] + FVG di level 79% (*Deep Discount*). Mana yang harus dipilih?
 

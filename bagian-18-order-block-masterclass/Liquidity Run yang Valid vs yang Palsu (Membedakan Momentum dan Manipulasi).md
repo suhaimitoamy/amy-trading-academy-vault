@@ -4,15 +4,9 @@ Bagian 18 — Advanced Sweep & Delivery Model
 
 # [[Liquidity Run yang Valid vs yang Palsu (Membedakan Momentum dan Manipulasi)]]
 
-![[chart_liquidity_5874eff5.svg]]
-
-
 **Analogi Amy:** "Kecepatan sering menipu. Pergerakan yang terlihat kuat belum tentu valid. Yang penting bukan seberapa cepat harga bergerak, tetapi apakah pergerakan itu benar-benar melanjutkan *Delivery* atau hanya mengambil liquidity lalu berbalik."
 
 ## Gerakan Besar Belum Tentu Gerakan Benar
-
-![[chart_default_635a0e1c.svg]]
-
 
 Banyak trader terjebak saat melihat harga bergerak cepat. Mereka mengira setiap dorongan kuat adalah awal tren besar, lalu masuk di saat yang justru paling berisiko. Tidak lama kemudian, harga berbalik dan mereka terkena *Stop Loss*.
 
@@ -21,9 +15,6 @@ Masalahnya bukan pada kecepatan, tetapi pada **kualitas pergerakan**. Dalam bany
 Memahami perbedaan antara **[[Liquidity Run yang Valid]]** dan **[[Liquidity Run]] yang Palsu** akan membantu kamu menghindari entry yang buruk dan hanya mengikuti pergerakan yang benar-benar memiliki kelanjutan.
 
 ## 1. Apa Itu [[Liquidity Run yang Valid]]?
-
-![[chart_liquidity_b21b35f6.svg]]
-
 
 **[[Liquidity Run yang Valid]]** adalah pergerakan harga yang:
 
@@ -46,9 +37,6 @@ Artinya, market tidak hanya mengambil liquidity, tetapi benar-benar menggunakan 
 
 ## 2. [[Apa Itu Liquidity]] Run yang Palsu?
 
-![[chart_liquidity_0c87c662.svg]]
-
-
 **[[Liquidity Run]] yang Palsu** adalah pergerakan yang terlihat seperti breakout kuat, tetapi sebenarnya hanya bertujuan mengambil liquidity sebelum berbalik arah.
 
 Dalam banyak kasus, ini adalah:
@@ -70,9 +58,6 @@ Run seperti ini sering menjebak trader breakout.
 
 ## 3. Perbedaan Inti: Apa yang Terjadi Setelah Break
 
-![[chart_default_bdb296c1.svg]]
-
-
 Perbedaan utama antara run valid dan run palsu bukan pada saat break, tetapi **setelah break**.
 
 * Run valid → harga **tetap di luar level dan lanjut**
@@ -83,9 +68,6 @@ Karena itu, fokus utama bukan “apakah level ditembus”, tetapi:
 **Intinya:** apakah market menerima harga di luar level tersebut atau tidak
 
 ## Patokan Cepat Saat Membaca Gerakan Harga
-
-![[chart_default_afceb5e1.svg]]
-
 
 **Patokan singkat:**
 
@@ -99,9 +81,6 @@ Karena itu, fokus utama bukan “apakah level ditembus”, tetapi:
 * ****Fungsi**** — **Valid [[Liquidity Run]]:** Delivery | **False [[Liquidity Run]]:** Sweep / Manipulasi
 
 ## 5. Peran Displacement dalam Validasi Run
-
-![[chart_default_04ae1cb8.svg]]
-
 
 **Displacement adalah salah satu filter utama.**
 
@@ -123,9 +102,6 @@ Tanpa displacement, run lebih berisiko menjadi jebakan.
 
 ## 6. Peran [[Fair Value Gap]] (FVG)
 
-![[chart_fvg_e9ea21f5.svg]]
-
-
 FVG membantu mengonfirmasi apakah pergerakan itu impulsif atau tidak.
 
 Pada run valid:
@@ -143,9 +119,6 @@ Pada run palsu:
 FVG bukan syarat wajib, tetapi sering menjadi bukti tambahan bahwa run tersebut berkualitas.
 
 ## 7. Hubungan dengan Liquidity dan [[Draw on Liquidity]]
-
-![[chart_liquidity_0bc73ed6.svg]]
-
 
 Run yang valid biasanya memiliki tujuan yang jelas.
 
@@ -166,9 +139,6 @@ Karena itu, selalu tanyakan:
 **Intinya:** harga sedang menuju liquidity mana?
 
 ## 8. Filter Utama: Tunggu Konfirmasi
-
-![[chart_default_69cc08fd.svg]]
-
 
 Untuk menghindari false run, gunakan pendekatan sederhana:
 
@@ -194,9 +164,6 @@ Jika harga kembali ke dalam level dengan cepat, kemungkinan itu false run.
 
 ## 9. Peran Timing ([[Killzone]])
 
-![[chart_default_7d4a0d9f.svg]]
-
-
 Waktu sangat mempengaruhi kualitas pergerakan.
 
 Run yang lebih valid biasanya terjadi saat:
@@ -215,9 +182,6 @@ Artinya, pergerakan yang sama bisa memiliki makna berbeda tergantung waktu terja
 
 ## 10. Hubungan dengan Bab Sebelumnya
 
-![[chart_default_4e89b714.svg]]
-
-
 Agar tidak terpisah, hubungkan dengan konsep sebelumnya:
 
 * **Sweep / Grab** → sering terlihat seperti run, tetapi sebenarnya manipulasi
@@ -229,9 +193,6 @@ Agar tidak terpisah, hubungkan dengan konsep sebelumnya:
 Jadi, bab ini bukan konsep baru, tetapi penyaringan dari konsep sebelumnya.
 
 ## 11. Kapan Run Layak Diikuti?
-
-![[chart_default_8619d823.svg]]
-
 
 Run layak diikuti jika:
 
@@ -247,9 +208,6 @@ Semakin banyak poin terpenuhi, semakin tinggi kualitasnya.
 
 ## 12. Kapan Run Harus Dihindari?
 
-![[chart_default_e0be0cc1.svg]]
-
-
 Hindari jika:
 
 * hanya wick breakout
@@ -264,9 +222,6 @@ Dalam kondisi ini, kemungkinan besar itu hanya sweep atau grab.
 
 ## 13. Glosarium Bab 9
 
-![[chart_default_92a043da.svg]]
-
-
 * **[[Liquidity Run]]**: pergerakan harga menuju target liquidity
 * **Valid Run**: run yang memiliki continuation
 * **False Run**: run yang gagal dan berbalik
@@ -279,9 +234,6 @@ Dalam kondisi ini, kemungkinan besar itu hanya sweep atau grab.
 
 ## 14. Ringkasan Bab
 
-![[chart_default_55d82f32.svg]]
-
-
 * Tidak semua pergerakan cepat adalah run yang valid
 * Run yang valid memiliki displacement dan follow-through
 * Run palsu biasanya hanya mengambil liquidity lalu berbalik
@@ -290,17 +242,11 @@ Dalam kondisi ini, kemungkinan besar itu hanya sweep atau grab.
 
 ## Penutup
 
-![[chart_default_98eeea96.svg]]
-
-
 Dengan memahami perbedaan antara *[[Liquidity Run]]* yang valid dan yang palsu, kamu tidak lagi mudah terbawa oleh kecepatan harga. Kamu mulai membaca kualitas gerakan, bukan hanya bentuknya. Ini membuat kamu lebih selektif dan lebih terlindungi dari jebakan market.
 
 Di bab berikutnya, pembahasan akan lebih dalam mengenai **[[False Displacement]] dan Cara Membedakannya**, untuk menyempurnakan filter terhadap pergerakan impulsif.
 
 ## Catatan
-
-![[chart_default_fd6f1458.svg]]
-
 
 Amati chart kamu. Cari satu contoh run yang benar-benar berlanjut, dan satu yang langsung berbalik. Bandingkan:
 
@@ -311,9 +257,6 @@ Amati chart kamu. Cari satu contoh run yang benar-benar berlanjut, dan satu yang
 Dari situ kamu akan melihat bahwa tidak semua momentum itu sama.
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_b0c56254.svg]]
-
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
 

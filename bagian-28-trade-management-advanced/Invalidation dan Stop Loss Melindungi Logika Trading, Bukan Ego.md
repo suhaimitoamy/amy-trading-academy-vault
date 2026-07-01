@@ -4,15 +4,9 @@ Bagian 28 — Advanced Entry Workflow
 
 # Invalidation dan Stop Loss: Melindungi Logika Trading, Bukan Ego
 
-![[chart_liquidity_3edc695a.svg]]
-
-
 **Analogi Amy:** "Salah satu ciri trader yang belum matang adalah menempatkan batas risiko hanya berdasarkan rasa nyaman. Salah satu ciri trader yang mulai dewasa adalah menempatkan batas risiko berdasarkan invalidasi ide. Batas risiko yang sehat harus lahir dari logika, bukan dari harapan."
 
 ## Entry Itu Urutan, Bukan Reaksi Panik
-
-![[chart_default_243e2e0d.svg]]
-
 
 Banyak kerugian besar dalam trading sebenarnya tidak dimulai dari entry yang salah total, tetapi dari ketidakmampuan trader menerima bahwa ide awalnya sudah gagal. Saat harga bergerak melawan posisi, banyak orang mulai goyah. Ada yang memindahkan Stop Loss agar tidak cepat kena. Ada yang menghapus batas risiko sama sekali. Ada juga yang menambah posisi tanpa alasan yang sehat, hanya karena berharap harga akan berbalik.
 
@@ -25,9 +19,6 @@ Dari sinilah fungsi Stop Loss menjadi jelas. Stop Loss bukan sekadar angka untuk
 Masalah yang sering terjadi adalah banyak trader tahu cara entry, tetapi belum benar-benar tahu cara salah dengan rapi. Padahal dalam trading, kemampuan menerima salah dengan cepat dan terukur adalah bagian inti dari bertahan hidup. Kamu tidak perlu selalu benar, tetapi kamu harus tahu kapan ide kamu sudah tidak layak dipertahankan.
 
 ## 1. Apa Itu Invalidation?
-
-![[chart_default_0324a5bc.svg]]
-
 
 Invalidation adalah titik harga di mana ide trading kamu dianggap sudah tidak berlaku lagi.
 
@@ -57,9 +48,6 @@ Itulah sebabnya invalidasi harus dipahami sebelum entry, bukan setelah posisi mu
 
 ## 2. Kenapa Stop Loss Harus Berasal dari Invalidation?
 
-![[chart_liquidity_07eaa14d.svg]]
-
-
 Banyak trader menaruh Stop Loss hanya berdasarkan jumlah pip, nominal uang, atau rasa nyaman. Cara ini terlihat rapi di permukaan, tetapi sering tidak selaras dengan logika market.
 
 Masalahnya, market tidak peduli kamu nyaman rugi berapa pip. Market bergerak berdasarkan liquidity, struktur, volatilitas, dan delivery. Karena itu, batas risiko yang sehat harus mengikuti logika market, bukan emosi trader.
@@ -77,9 +65,6 @@ Stop Loss yang berasal dari invalidasi akan jauh lebih sehat daripada Stop Loss 
 
 ## 3. Hubungan Antara Invalidation dan Stop Loss
 
-![[chart_liquidity_40b2bfdc.svg]]
-
-
 Hubungan keduanya sangat penting:
 
 * invalidasi adalah titik logis di mana ide trading dibatalkan
@@ -96,9 +81,6 @@ Dalam praktiknya, Stop Loss sering ditempatkan tepat di titik invalidasi, atau s
 
 ## Patokan Cepat Saat Mengambil Keputusan
 
-![[chart_default_16f6806d.svg]]
-
-
 **Patokan singkat:**
 
 * **Fokus utama** — **Invalidation:** Titik di mana ide trading dianggap gagal | **Stop Loss:** Alat untuk menutup posisi saat ide gagal
@@ -109,9 +91,6 @@ Dalam praktiknya, Stop Loss sering ditempatkan tepat di titik invalidasi, atau s
 * **Risiko jika salah** — **Invalidation:** Bertahan di ide yang sudah hancur | **Stop Loss:** Terkena stop terlalu cepat atau terlalu lambat
 
 ## 5. Bentuk Invalidation yang Umum dalam Pendekatan SMC/ICT
-
-![[chart_default_6d9b4e9a.svg]]
-
 
 Dalam pendekatan berbasis struktur dan liquidity, invalidasi biasanya tidak diletakkan secara acak. Ia muncul dari level-level yang punya fungsi jelas.
 
@@ -173,9 +152,6 @@ Dalam kasus seperti ini, invalidasi muncul saat market menunjukkan bahwa arah de
 
 ## 6. Stop Loss Bukan Sekadar Angka Kecil
 
-![[chart_liquidity_540c6c89.svg]]
-
-
 Banyak trader terlalu terobsesi pada Stop Loss sempit karena ingin mendapatkan Risk-Reward (RR) yang terlihat bagus. Mereka ingin rugi kecil, untung besar. Secara teori itu terdengar ideal. Tetapi dalam praktik, Stop Loss yang terlalu kecil sering justru tidak menghormati logika market.
 
 Yang perlu dipahami adalah:
@@ -210,9 +186,6 @@ Stop Loss yang sehat adalah level yang membuat kamu berkata:
 
 ## 7. Melindungi Logika Trading, Bukan Ego
 
-![[chart_default_93d1bf7c.svg]]
-
-
 Ini inti psikologis dari bab ini.
 
 Saat trader memindahkan Stop Loss tanpa alasan logis, biasanya yang sedang ia lindungi bukan analisanya, tetapi egonya. Ia tidak siap menerima bahwa ide trading-nya gagal.
@@ -231,9 +204,6 @@ Trader yang matang memahami beberapa hal berikut:
 Karena itu, Stop Loss bukan musuh. Stop Loss adalah pagar yang menjaga modal dan menjaga kualitas keputusan kamu.
 
 ## 8. Kesalahan Umum Trader dalam Menentukan Stop Loss
-
-![[chart_liquidity_8fb24008.svg]]
-
 
 Berikut beberapa kesalahan yang sangat umum.
 
@@ -271,35 +241,17 @@ Menambah posisi saat harga melawan bisa sangat berbahaya jika hanya dilakukan ka
 
 ## 9. Cara Berpikir Sehat Sebelum Menempatkan Stop Loss
 
-![[chart_liquidity_ffca0fb4.svg]]
-
-
 Sebelum entry, biasakan bertanya:
 
 ## 1. Apa alasan saya masuk?
 
-![[chart_default_8aca7245.svg]]
-
-
 ## 2. Level mana yang menjadi dasar ide ini?
-
-![[chart_default_12bd37e1.svg]]
-
 
 ## 3. Jika level itu ditembus, apakah narasinya masih masuk akal?
 
-![[chart_default_b3376e5e.svg]]
-
-
 ## 4. Apakah Stop Loss saya mengikuti titik invalidasi itu?
 
-![[chart_liquidity_e2a02ee3.svg]]
-
-
 ## 5. Apakah ukuran posisi saya sudah disesuaikan dengan jarak Stop Loss yang logis?
-
-![[chart_liquidity_bf2aa7a2.svg]]
-
 
 Urutan ini penting karena trader yang matang tidak mulai dari:
 
@@ -312,9 +264,6 @@ Tetapi dari:
 Baru setelah itu ia menghitung ukuran posisi dan risiko yang sesuai.
 
 ## 10. Prinsip Penting yang Harus Diingat
-
-![[chart_default_2ee56473.svg]]
-
 
 Beberapa prinsip berikut perlu tertanam kuat:
 
@@ -374,30 +323,15 @@ Tugas Praktik: Lihat kembali 3 trade terakhir kamu yang terkena Stop Loss, lalu 
 
 ## 1. Apakah Stop Loss diletakkan di titik invalidasi yang logis, atau hanya berdasarkan angka pip?
 
-![[chart_liquidity_d20d1759.svg]]
-
-
 ## 2. Saat Stop Loss tersentuh, apakah ide trading memang benar-benar sudah gagal?
-
-![[chart_liquidity_d1c2c4ce.svg]]
-
 
 ## 3. Apakah kamu pernah memindahkan Stop Loss karena takut rugi?
 
-![[chart_liquidity_1ffeb07c.svg]]
-
-
 ## 4. Apakah ada trade yang seharusnya keluar lebih cepat karena narasinya sudah rusak?
-
-![[chart_default_f637f6cc.svg]]
-
 
 Catat hasil evaluasi kamu. Fokuskan pada hubungan antara invalidasi, Stop Loss, dan kejujuran terhadap logika trading.
 
 ## Kesimpulan Bab
-
-![[chart_default_b2de18da.svg]]
-
 
 Eksekusi yang baik bukan hanya entry tepat, tetapi juga risiko jelas, target objektif, dan disiplin saat market tidak sesuai rencana.
 

@@ -4,15 +4,9 @@ Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced
 
 # [[ICT Weekly Profiles]]
 
-![[chart_default_ffc63d26.svg]]
-
-
 **Analogi Amy:** Setelah memahami session harian, sekarang kita naik ke ritme yang lebih besar: **mingguan**. Dalam pembelajaran ICT, ada gagasan bahwa tiap hari dalam seminggu sering punya karakter yang berbeda. Inilah yang biasa disebut sebagai **Weekly Profiles**.
 
 ## Market Punya Jam Ramai dan Jam Menipu
-
-![[chart_default_c956e1f0.svg]]
-
 
 Banyak trader memperlakukan semua hari trading seolah sama. Padahal dalam praktiknya, market sering tidak memberikan fungsi yang sama pada setiap hari.
 
@@ -37,9 +31,6 @@ Dengan kata lain, [[Weekly Profile]] membantu trader melihat minggu sebagai satu
 
 ## 1. Apa Itu Weekly Profiles?
 
-![[chart_default_4269e4f2.svg]]
-
-
 **[[ICT Weekly Profiles]]** adalah cara membaca minggu trading sebagai urutan perilaku market yang sering berulang.
 
 Secara sederhana, market dalam satu minggu sering menunjukkan pola fungsi seperti ini:
@@ -54,9 +45,6 @@ Ini bukan aturan mutlak. [[Weekly Profile]] lebih tepat dipahami sebagai **cara 
 Tujuan cara baca ini bukan untuk menebak masa depan secara kaku, tetapi untuk membantu trader memahami fungsi setiap hari di dalam struktur minggu yang sedang berjalan.
 
 ## 2. Kenapa Konteks Mingguan Penting?
-
-![[chart_default_fcf98b54.svg]]
-
 
 Karena banyak pergerakan intraday sebenarnya hanya potongan kecil dari cerita mingguan yang lebih besar.
 
@@ -73,9 +61,6 @@ Tanpa konteks mingguan, trader akan lebih mudah:
 [[Weekly Profile]] membuat trader lebih sadar bahwa hari ini bukan hanya soal apa yang sedang terjadi sekarang, tetapi juga soal **apa yang sudah dikerjakan market sejak awal minggu**.
 
 ## 3. [[Weekly Profile]] sebagai Cerita AMD
-
-![[chart_default_9d5b5a5c.svg]]
-
 
 Sama seperti satu hari bisa dibaca dengan cara baca **Accumulation, Manipulation, Distribution**, satu minggu pun sering bisa dibaca dengan logika yang mirip.
 
@@ -94,9 +79,6 @@ Dengan cara pandang ini, tiap hari menjadi lebih mudah dibaca fungsinya:
 * apakah hari ini market sedang menyelesaikan objective minggu?
 
 ## 4. Gambaran Umum Karakter Harian
-
-![[chart_default_91e876d0.svg]]
-
 
 Secara umum, berikut gambaran sederhana fungsi tiap hari dalam banyak [[Weekly Profile]].
 
@@ -124,9 +106,6 @@ Sekali lagi, ini bukan pola mekanis. Ini adalah cara baca untuk membaca **fungsi
 
 ## 5. Monday sebagai Build Day
 
-![[chart_default_aca7d7c8.svg]]
-
-
 Senin sering lebih sehat dibaca sebagai hari untuk:
 
 * membentuk range awal minggu
@@ -145,9 +124,6 @@ Karena itu, banyak trader memilih untuk:
 Dari sudut pandang ini, Senin sering bukan hari untuk mengejar *delivery* besar, tetapi hari untuk memahami medan minggu.
 
 ## 6. Tuesday Low / Tuesday High of the Week
-
-![[chart_default_4bc016ed.svg]]
-
 
 Salah satu ide [[Weekly Profile]] yang paling populer adalah:
 
@@ -186,9 +162,6 @@ Trader yang lebih sehat berkata:
 
 ## 7. Wednesday sebagai Expansion atau Confirmation Day
 
-![[chart_default_9fc27db3.svg]]
-
-
 Rabu sering menjadi hari yang sangat penting karena market biasanya sudah punya cukup data dari awal minggu.
 
 Pada titik ini:
@@ -210,9 +183,6 @@ Rabu sering menjadi titik pembeda antara minggu yang akan continuation dan mingg
 Kalau market pada hari Rabu menunjukkan **Displacement** yang bersih setelah sweep di awal minggu, maka arah mingguan mulai terlihat jauh lebih jelas.
 
 ## 8. Kamis sebagai Continuation atau Reversal
-
-![[chart_default_b3453af0.svg]]
-
 
 Kamis sering disalahpahami. Ada yang menganggap Kamis selalu continuation, ada juga yang menganggap Kamis selalu reversal. Keduanya terlalu kaku.
 
@@ -242,9 +212,6 @@ Jadi, Kamis tidak punya fungsi tetap. Fungsi Kamis selalu bergantung pada **sebe
 
 ## 9. Jumat sebagai Final Delivery atau Profit Taking
 
-![[chart_default_e81e96a5.svg]]
-
-
 Jumat sering menjadi hari yang paling tricky karena beberapa alasan:
 
 * objective mingguan kadang sudah selesai
@@ -267,9 +234,6 @@ Dalam konteks [[Weekly Profile]], Jumat lebih cocok dibaca sebagai hari untuk be
 * atau minggu ini sebenarnya sudah selesai dan sisanya hanya penyesuaian posisi?
 
 ## 10. Tiga Model Mingguan yang Paling Umum
-
-![[chart_default_4e7365a8.svg]]
-
 
 ### A. Continuation Week
 
@@ -327,9 +291,6 @@ Dalam kondisi seperti ini, trader harus menjaga ekspektasi. Tidak semua minggu m
 
 ## 11. Weekly Profiles dan LOW / HOW
 
-![[chart_default_e02db5e7.svg]]
-
-
 Salah satu penggunaan paling praktis dari [[Weekly Profile]] adalah membantu membaca:
 
 * **LOW** = *Low of the Week*
@@ -349,9 +310,6 @@ Tetapi ini tetap harus dibaca bersama konteks:
 Jadi [[Weekly Profile]] membantu trader lebih peka terhadap kemungkinan kapan extreme minggu mulai terbentuk, tetapi tetap tidak menggantikan pembacaan struktur dan liquidity.
 
 ## 12. Weekly Profiles dan Daily Bias
-
-![[chart_default_9b108d4b.svg]]
-
 
 Weekly profiles sangat berguna untuk memperkuat **daily bias**.
 
@@ -374,9 +332,6 @@ Pertanyaan yang lebih sehat setiap hari adalah:
 Ini membuat bias harian menjadi lebih stabil dan tidak mudah berubah tanpa alasan.
 
 ## 13. Weekly Profiles dan Liquidity Mingguan
-
-![[chart_liquidity_1bfb3698.svg]]
-
 
 [[Weekly Profile]] tidak bisa dipisahkan dari liquidity mingguan.
 
@@ -403,9 +358,6 @@ Jadi inti [[Weekly Profile]] tetap kembali ke hal yang sama: **[[Draw on Liquidi
 
 ## 14. Weekly Profiles dan News
 
-![[chart_default_7fc1522e.svg]]
-
-
 News besar sering berfungsi sebagai katalisator di dalam [[Weekly Profile]].
 
 Contoh:
@@ -424,9 +376,6 @@ Karena itu, [[Weekly Profile]] akan jauh lebih berguna jika trader juga sadar:
 * apakah news itu memicu continuation atau justru reversal
 
 ## 15. Contoh Sederhana [[Weekly Profile]] Bullish
-
-![[chart_bullish_c93ed3d0.svg]]
-
 
 Misalnya pada XAU:
 
@@ -449,9 +398,6 @@ Pembacaan seperti ini membuat trader tidak terlalu agresif mengejar buy di akhir
 
 ## 16. Contoh Sederhana [[Weekly Profile]] Bearish
 
-![[chart_bearish_87c718b9.svg]]
-
-
 Misalnya:
 
 * Senin range di **2440–2452**
@@ -472,9 +418,6 @@ Pembacaan yang lebih sehat:
 Dari sini trader belajar bahwa tidak semua sell di Jumat punya kualitas yang sama seperti sell di Rabu setelah weekly high terbentuk.
 
 ## 17. Weekly Profiles Bukan Ramalan Kaku
-
-![[chart_default_eec37089.svg]]
-
 
 Ini poin yang sangat penting.
 
@@ -497,9 +440,6 @@ Trader tetap harus membaca price action nyata, liquidity nyata, lokasi harga nya
 
 ## 18. Kapan [[Weekly Profile]] Menjadi Lemah?
 
-![[chart_default_332f6bcf.svg]]
-
-
 [[Weekly Profile]] menjadi lemah jika:
 
 * market sangat transisional
@@ -518,9 +458,6 @@ Dalam kondisi seperti itu, lebih sehat mengatakan:
 Mengakui profile yang lemah jauh lebih baik daripada memaksakan narasi yang sebenarnya belum didukung market.
 
 ## 19. Kesalahan Umum
-
-![[chart_default_bcac9c6e.svg]]
-
 
 ### 1. Menghafal [[Weekly Profile]] secara kaku
 
@@ -548,9 +485,6 @@ Akibatnya trader menggunakan ekspektasi yang salah terhadap hari-hari berikutnya
 
 ## 20. Ringkasan Bab
 
-![[chart_default_ccac4ada.svg]]
-
-
 Inti bab ini adalah:
 
 * weekly profiles membantu membaca minggu sebagai satu cerita
@@ -562,9 +496,6 @@ Inti bab ini adalah:
 * [[Weekly Profile]] adalah alat probabilitas, bukan aturan mutlak
 
 ## Penutup
-
-![[chart_default_186068aa.svg]]
-
 
 Saat kamu mulai memahami **[[ICT Weekly Profiles]]**, ia tidak lagi melihat chart sebagai kumpulan hari yang terpisah. Ia mulai melihat minggu sebagai satu narasi besar, dan tiap hari sebagai bab kecil di dalamnya.
 
@@ -578,9 +509,6 @@ Dengan cara ini, trader tidak lagi merasa harus trading setiap hari dengan agres
 Dari situlah panduan market menjadi jauh lebih utuh. Trader tidak hanya membaca candle per candle, tetapi juga memahami ritme delivery yang sedang dibangun sepanjang minggu.
 
 ## Catatan
-
-![[chart_default_72399e1a.svg]]
-
 
 Materi ini bersifat edukatif dan bukan rekomendasi finansial. Gunakan sebagai cara baca untuk membaca perilaku market dalam satu minggu secara lebih terstruktur, lalu hubungkan [[Weekly Profile]] dengan liquidity mingguan, bias harian, dan timing intraday sebelum mencari eksekusi.
 

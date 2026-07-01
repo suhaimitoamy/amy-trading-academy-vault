@@ -4,9 +4,6 @@ Bagian 17 — FVG Masterclass
 
 # [[FVG Kuat vs FVG Lemah]]
 
-![[chart_fvg_78b0ed3c.svg]]
-
-
 Selamat datang di **Masterclass FVG**, trader! Jika kamu sudah sampai di materi ini, saya asumsikan kamu sudah paham betul apa itu [[Fair Value Gap]] (FVG). Kamu sudah tahu bahwa FVG adalah celah yang terjadi ketika harga bergerak dengan sangat impulsif, meninggalkan ketidakseimbangan antara \*buyers\* dan \*sellers\* di pasar. Namun, ada satu masalah besar yang sering menjebak trader pemula yang baru belajar Smart Money Concepts (SMC) atau Inner Circle Trader (ICT): **"Mengapa FVG saya sering kali ditembus begitu saja, seolah-olah pasar tidak peduli?"**
 
 Jawabannya sederhana namun fundamental: **Tidak semua FVG diciptakan sama**. Di pasar, ada yang namanya FVG Kuat (High Probability) dan FVG Lemah (Low Probability). Menganggap semua FVG sebagai area \*entry\* yang valid adalah resep paling cepat untuk menguras isi \*balance\* akun tradingmu.
@@ -15,9 +12,6 @@ Jawabannya sederhana namun fundamental: **Tidak semua FVG diciptakan sama**. Di 
 
 ## Analogi Jejak Ban Mobil Balap
 
-![[chart_order_block_88b2200d.svg]]
-
-
 Mari kita gunakan sebuah analogi agar konsep ini menancap di kepalamu. Bayangkan sebuah mobil balap berakselerasi mendadak. Gesekan ban dengan aspal akan meninggalkan jejak hitam pekat yang tebal. Jejak hitam inilah yang kita sebut sebagai \*[[Fair Value Gap]]\*.
 
 Sekarang bayangkan ada dua situasi. Situasi pertama: Mobil tersebut meninggalkan jejak ban di arena balapan resmi, setelah mendapat lampu hijau untuk tancap gas, menuju garis \*finish\* tanpa halangan. Situasi kedua: Mobil tersebut meninggalkan jejak ban di tengah jalan macet kota Jakarta, hanya bergerak maju 5 meter lalu harus rem mendadak karena lampu merah.
@@ -25,9 +19,6 @@ Sekarang bayangkan ada dua situasi. Situasi pertama: Mobil tersebut meninggalkan
 Jejak ban mana yang menunjukkan bahwa mobil tersebut benar-benar melaju kencang ke tujuannya? Tentu saja yang pertama! Di market pun begitu. FVG Kuat adalah FVG yang terbentuk dengan "alasan" yang jelas dan dukungan \*context\* yang logis. FVG Lemah hanyalah jejak rem mendadak dalam kemacetan (konsolidasi pasar) yang tidak berarti apa-apa.
 
 ## Anatomi FVG Kuat (High Probability FVG)
-
-![[chart_order_block_c784bdc5.svg]]
-
 
 Untuk mengidentifikasi FVG yang memiliki probabilitas tinggi untuk menahan harga, kita perlu melihat elemen konfirmasi atau "Narasi Pasar". Jika FVG tersebut memiliki ciri-ciri di bawah ini, bersiaplah, karena \*Smart Money\* sedang meninggalkan jejaknya.
 
@@ -47,9 +38,6 @@ Institusi tidak membeli harga di atas (mahal) dan tidak menjual di bawah (murah)
 
 ## Ciri-Ciri FVG Lemah (Low Probability FVG)
 
-![[chart_order_block_f8ffed7f.svg]]
-
-
 Sekarang, kapan kamu harus mengabaikan FVG dan membiarkannya lewat begitu saja? Berikut adalah karakteristik FVG Lemah yang sebaiknya kamu hindari untuk melindungi modal tradingmu:
 
 ### 1. Terbentuk di Dalam Rentang Konsolidasi (Chop Zone)
@@ -65,9 +53,6 @@ Bayangkan \*Higher Timeframe\* (HTF) sedang dalam kondisi super \*Bearish\*. Tib
 Walaupun kadang pasar mengingat FVG yang berhari-hari atau berminggu-minggu umurnya (sering kali ditandai sebagai \*[[Draw on Liquidity]]\*), FVG yang baru terbentuk (\*fresh\*) biasanya jauh lebih reaktif. Jika sebuah FVG sudah berulang kali dites (dikunjungi sebagian), ia mulai melemah. FVG yang paling bagus adalah FVG yang harga baru pertama kali menyentuhnya (\*First Tap\*).
 
 ## Bagaimana Cara Mengeksekusi FVG Kuat?
-
-![[chart_fvg_19d7805c.svg]]
-
 
 Banyak trader yang ragu-ragu: *"Apakah saya harus \*entry\* tepat di batas awal FVG (ujung candle 1)? Di tengah-tengahnya? Atau menunggu sampai seluruh \*gap\* tertutup?"*
 

@@ -4,9 +4,6 @@ Bagian 13 — Psikologi Trading
 
 # [[Disiplin Eksekusi (Mengeksekusi Plan Tanpa Ragu)]]
 
-![[chart_default_e3b0db97.svg]]
-
-
 Memiliki *Trading Plan* (rencana trading) yang sangat detail dan sempurna di atas kertas sama sekali tidak ada gunanya jika kamu tidak memiliki kedisiplinan tingkat tinggi untuk mengeksekusinya di dunia nyata. **Disiplin Eksekusi** adalah satu-satunya jembatan yang menghubungkan antara "teori analisa" dengan "hasil profit" di akun bankmu.
 
 Fenomena yang paling sering terjadi pada pemula adalah: mereka sangat jago dan jenius saat menganalisa *chart* di akhir pekan ketika *market* sedang tutup. Tapi begitu hari Senin tiba, market buka, dan *candle* mulai bergerak-gerak agresif naik-turun, semua analisanya menguap begitu saja. Rencana dibuang ke tempat sampah, dan mereka kembali *trading* menggunakan emosi, kepanikan, dan tebak-tebakan.
@@ -17,9 +14,6 @@ Di *market*, "peluru berdesingan" itu adalah pergerakan harga yang tiba-tiba *vo
 
 ## Kenapa Eksekusi yang Benar Terasa Sangat Sulit?
 
-![[chart_default_ed9093f2.svg]]
-
-
 Otak manusia didesain untuk mencari kenyamanan. Sayangnya, untuk mengeksekusi sistem *trading* dengan benar, sering kali kita diwajibkan melakukan hal-hal yang sangat tidak nyaman secara psikologis (*counter-intuitive*), seperti:
 
 * **Membeli (Buy)** justru di saat harga sedang terjun bebas seolah mau kiamat (karena harga baru saja memasuki area *Demand / [[Order Block]]*).
@@ -28,9 +22,6 @@ Otak manusia didesain untuk mencari kenyamanan. Sayangnya, untuk mengeksekusi si
 * **Mengklik 'Close Loss' manual** dan mengakui kekalahan tanpa sedikitpun rasa marah.
 
 ## Cara Membangun Mental Disiplin Tingkat Besi
-
-![[chart_default_08de5f6f.svg]]
-
 
 Untuk mengubah dirimu dari amatir yang emosional menjadi profesional yang dingin dalam mengeksekusi *plan*, terapkan tiga pilar ini:
 

@@ -4,15 +4,9 @@ Bagian 26 — OTE & Standard Deviation Targeting
 
 # [[Dealing Range, Premium, dan Discount]]
 
-![[chart_consolidation_b01b8d81.svg]]
-
-
 **Analogi Amy:** "Bukan hanya *apa* yang kamu beli, tetapi *di mana* kamu membelinya. Lokasi entry adalah perbedaan antara trader yang cerdas dan trader yang emosional."
 
 ## Masalah yang Sering Menjebak Trader
-
-![[chart_default_80b171cd.svg]]
-
 
 Banyak trader melihat sinyal yang tampak bagus, seperti **[[Order Block]]**, **[[Fair Value Gap]]**, atau reaksi impulsif di chart, lalu langsung melakukan *entry* tanpa bertanya satu hal yang sangat penting:
 
@@ -37,9 +31,6 @@ Dengan memahami bab ini, kamu mulai masuk ke inti pemilihan lokasi entry yang ma
 
 ## 1. Apa Itu [[Dealing Range]]?
 
-![[chart_consolidation_f6bc9222.svg]]
-
-
 **[[Dealing Range]]** adalah rentang harga aktif yang dipakai untuk membaca posisi harga dalam konteks tertentu. Secara sederhana, [[Dealing Range]] dibentuk dari:
 
 * satu **Swing High**
@@ -53,9 +44,6 @@ Tanpa [[Dealing Range]], trader sering hanya melihat market secara acak. Mereka 
 Jadi, [[Dealing Range]] bukan sekadar garis dari atas ke bawah. Ia adalah alat untuk memberi konteks lokasi.
 
 ## 2. Mengapa [[Dealing Range]] Penting?
-
-![[chart_consolidation_40aff750.svg]]
-
 
 [[Dealing Range]] penting karena market tidak dibaca hanya dari arah, tetapi juga dari lokasi.
 
@@ -74,9 +62,6 @@ Inilah inti bab ini:
 [[Dealing Range]] membantu kamu menyaring POI. Jadi kamu tidak hanya mencari area reaksi, tetapi juga memastikan area itu berada di lokasi yang mendukung logika entry.
 
 ## 3. Premium, Discount, dan Equilibrium
-
-![[chart_default_6a2628ec.svg]]
-
 
 Setelah [[Dealing Range]] ditentukan, range itu dibagi menjadi tiga bagian utama:
 
@@ -114,9 +99,6 @@ Area ini dianggap relatif netral. Bukan berarti tidak bisa dipakai, tetapi biasa
 
 ## 4. Logika Dasar: Beli Murah, Jual Mahal
 
-![[chart_default_4111ba9c.svg]]
-
-
 Konsep [[Premium dan Discount]] sebenarnya sangat sederhana. Ini adalah logika dasar ekonomi:
 
 * jika ingin **buy**, cari harga murah
@@ -127,9 +109,6 @@ Dalam trading, “murah” dan “mahal” bukan berarti harga absolut. Yang dim
 Karena itu, trader yang paham lokasi akan lebih disiplin. Mereka tidak mudah tergoda candle impulsif, karena mereka tahu bahwa entry yang terlalu tinggi untuk buy atau terlalu rendah untuk sell sering membuat posisi menjadi tidak efisien.
 
 ## 5. Cara Menentukan [[Dealing Range]] yang Relevan
-
-![[chart_consolidation_9eaa4453.svg]]
-
 
 Ini bagian yang sangat penting. Banyak trader paham premium-discount secara teori, tetapi salah dalam menentukan range.
 
@@ -150,9 +129,6 @@ Artinya, kamu tidak boleh asal menarik Fibonacci dari sembarang high dan low. Ra
 
 ## 6. Cara Praktis Membaca [[Premium dan Discount]]
 
-![[chart_default_1d95cbf5.svg]]
-
-
 Setelah [[Swing High dan Swing Low]] yang relevan dipilih, kamu bisa membagi range dengan cara paling sederhana:
 
 * tarik dari **high ke low**
@@ -169,9 +145,6 @@ Dari sini kamu mulai membaca market dengan lebih objektif:
 * apakah POI ini berada di lokasi yang logis?
 
 ## 7. Hubungan [[Premium dan Discount]] dengan POI
-
-![[chart_default_d4f31e1b.svg]]
-
 
 Konsep premium-discount menjadi sangat penting saat membaca **POI (Point of Interest)** seperti:
 
@@ -202,9 +175,6 @@ Inilah sebabnya POI yang terlihat bagus secara bentuk bisa menjadi lemah jika lo
 
 ## 8. Contoh Logika Praktis
 
-![[chart_default_1803c924.svg]]
-
-
 Misalnya market sedang bullish dan kamu melihat **Bullish [[Order Block]]**.
 
 Pertanyaannya bukan hanya:
@@ -225,9 +195,6 @@ Hal yang sama berlaku untuk bearish setup.
 
 ## Patokan Cepatnya
 
-![[chart_default_2aa54daf.svg]]
-
-
 **Patokan singkat:**
 
 * ****Premium**** — **Status Harga:** Relatif mahal | **Fokus Trader:** Cari peluang sell | **Kualitas Setup:** Tinggi untuk sell, rendah untuk buy
@@ -237,9 +204,6 @@ Hal yang sama berlaku untuk bearish setup.
 Tabel ini terlihat sederhana, tetapi sangat penting. Banyak kesalahan entry terjadi justru karena trader mengabaikan lokasi seperti ini.
 
 ## 10. Kapan [[Premium dan Discount]] Menjadi Sangat Berguna?
-
-![[chart_default_596aba26.svg]]
-
 
 Konsep ini sangat membantu terutama saat kamu sudah punya bias dan sudah menemukan POI.
 
@@ -260,9 +224,6 @@ Jadi premium-discount bukan pengganti struktur atau liquidity, tetapi **filter t
 
 ## 11. Hubungan dengan [[Draw on Liquidity]]
 
-![[chart_liquidity_18a4f1d8.svg]]
-
-
 Konsep [[Premium dan Discount]] tidak boleh dipisahkan dari **[[Draw on Liquidity]]**.
 
 Misalnya market bullish:
@@ -281,9 +242,6 @@ Kalau lokasi ada di discount tetapi [[Draw on Liquidity]] justru mengarah ke baw
 
 ## 12. Hubungan dengan Delivery
 
-![[chart_default_f0c5c2cd.svg]]
-
-
 Konsep [[Premium dan Discount]] juga harus dibaca dalam konteks **Delivery**.
 
 Kalau market sedang mengirim harga ke atas, maka:
@@ -299,9 +257,6 @@ Kalau market sedang mengirim harga ke bawah, maka:
 Jadi premium-discount membantu kamu selaras dengan arah delivery, bukan sekadar melihat bentuk candle.
 
 ## 13. Kesalahan Umum dalam Membaca [[Premium dan Discount]]
-
-![[chart_default_d6e5bccf.svg]]
-
 
 Ada beberapa kesalahan yang sering terjadi:
 
@@ -327,9 +282,6 @@ Range kecil di LTF bisa menyesatkan jika tidak selaras dengan konteks HTF.
 
 ## 14. Cara Membaca [[Dealing Range]] di Chart
 
-![[chart_consolidation_5785d5a8.svg]]
-
-
 Saat melihat chart, coba gunakan pertanyaan berikut:
 
 * [[Swing High dan Swing Low]] mana yang paling relevan?
@@ -344,9 +296,6 @@ Kalau pertanyaan-pertanyaan ini bisa dijawab dengan jelas, kualitas entry kamu a
 
 ## 15. Glosarium Bab 5
 
-![[chart_default_4f0a4e8e.svg]]
-
-
 * **[[Dealing Range]]**: rentang harga aktif antara [[Swing High dan Swing Low]] yang relevan
 * **Premium**: area harga di atas 50% [[Dealing Range]], relatif mahal
 * **Discount**: area harga di bawah 50% [[Dealing Range]], relatif murah
@@ -358,9 +307,6 @@ Kalau pertanyaan-pertanyaan ini bisa dijawab dengan jelas, kualitas entry kamu a
 
 ## 16. Ringkasan Bab
 
-![[chart_default_97f1fb23.svg]]
-
-
 * Lokasi entry sangat penting, bukan hanya sinyal entry.
 * [[Dealing Range]] membantu membaca posisi harga secara objektif.
 * Area di atas 50% disebut premium, dan area di bawah 50% disebut discount.
@@ -370,17 +316,11 @@ Kalau pertanyaan-pertanyaan ini bisa dijawab dengan jelas, kualitas entry kamu a
 
 ## Penutup
 
-![[chart_default_034bff7e.svg]]
-
-
 Saat kamu mulai memahami **[[Dealing Range]]**, **Premium**, dan **Discount**, cara kamu memilih entry akan menjadi jauh lebih rapi. Kamu tidak lagi sekadar melihat area reaksi, tetapi juga memahami apakah area itu berada di lokasi yang benar. Inilah yang membuat entry terasa lebih masuk akal, lebih efisien, dan lebih selaras dengan logika market.
 
 Di bab berikutnya, kita akan masuk ke pembahasan yang lebih praktis, yaitu **Memilih POI yang Benar**, agar semua konsep area entry yang sudah dibahas bisa benar-benar dipakai secara terstruktur.
 
 ## Catatan
-
-![[chart_default_954a7e5b.svg]]
-
 
 Latihan: buka chart kamu, lalu:
 

@@ -4,15 +4,9 @@ Bagian 18 — Advanced Sweep & Delivery Model
 
 # [[Displacement (Tanda Kehadiran Smart Money)]]
 
-![[chart_default_d0dc2601.svg]]
-
-
 **Analogi Amy:** "Bukan hanya apakah harga menembus sebuah level, tetapi bagaimana ia menembusnya. *Displacement* adalah tanda visual bahwa harga sedang dipindahkan dengan niat yang jelas."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_04c327a8.svg]]
-
 
 Banyak trader ritel terjebak karena menganggap setiap penembusan level adalah sinyal yang valid. Mereka melihat harga melewati high, low, support, atau resistance, lalu langsung masuk, tetapi tidak lama kemudian harga justru berbalik arah. Masalahnya bukan pada level yang ditembus, tetapi pada kualitas penembusannya.
 
@@ -21,9 +15,6 @@ Di sinilah **Displacement** menjadi sangat penting. Dalam cara baca ICT/SMC, dis
 Masalah yang sering terjadi adalah displacement sering menjadi jembatan antara **[[Liquidity Sweep]]**, **Market Structure Shift (MSS)**, dan **Delivery**. Tanpa displacement, sebuah shift bisa lemah. Tanpa displacement, sebuah breakout bisa berakhir menjadi fakeout. Dengan displacement, trader mendapat bukti bahwa market tidak hanya bergerak, tetapi sedang bergerak dengan dorongan yang lebih serius.
 
 ## 1. Apa Itu Displacement?
-
-![[chart_default_b93528c1.svg]]
-
 
 **Displacement** adalah dorongan harga yang cepat, tegas, dan kuat ke satu arah. Ini menunjukkan adanya imbalance yang jelas antara buyer dan seller, sehingga harga berpindah dengan efisien tanpa banyak keraguan.
 
@@ -40,9 +31,6 @@ Karena itu, displacement bukan sekadar candle besar. Ia adalah bagian dari konte
 
 ## 2. Ciri-Ciri Visual Displacement
 
-![[chart_default_46cef516.svg]]
-
-
 Secara visual, displacement biasanya memiliki beberapa karakter berikut:
 
 * candle bergerak dengan **body yang dominan**
@@ -57,9 +45,6 @@ Displacement yang baik terasa “bersih”. Gerakannya efisien. Market seperti t
 Sebaliknya, jika harga menembus level dengan lambat, banyak wick, dan tidak benar-benar menjauh dari area break, maka itu bukan displacement yang berkualitas.
 
 ## 3. Displacement Bukan Sekadar Candle Besar
-
-![[chart_default_8b3c907d.svg]]
-
 
 Ini penting dipahami. Banyak trader melihat satu candle besar lalu langsung menyebutnya displacement. Padahal tidak selalu begitu.
 
@@ -82,9 +67,6 @@ Kalau konteksnya tidak mendukung, candle besar bisa saja hanya noise atau reaksi
 
 ## Patokan Cepat Saat Melihat Area
 
-![[chart_default_88a6e812.svg]]
-
-
 **Patokan singkat:**
 
 * ****Body Candle**** — **Displacement:** Besar dan dominan | **Languid Break:** Kecil atau tidak tegas
@@ -99,9 +81,6 @@ Kalau konteksnya tidak mendukung, candle besar bisa saja hanya noise atau reaksi
 **Languid Break** adalah penembusan yang terlihat ada, tetapi tidak punya tenaga. Harga memang melewati level, namun caranya lambat, tipis, dan tidak menunjukkan dominasi yang jelas. Break seperti ini sering berakhir menjadi jebakan.
 
 ## 5. Mengapa Displacement Penting?
-
-![[chart_fvg_9a26e306.svg]]
-
 
 Displacement penting karena ia membantu trader membaca **Market Conviction**.
 
@@ -118,9 +97,6 @@ Karena itu, displacement memberi beberapa informasi penting:
 Tanpa displacement, trader lebih rentan tertipu oleh gerakan lemah yang hanya terlihat meyakinkan kalau dilihat sekilas.
 
 ## 6. Displacement sebagai Validasi MSS
-
-![[chart_default_5d6960b8.svg]]
-
 
 Salah satu fungsi paling penting displacement adalah memvalidasi **Market Structure Shift (MSS)**.
 
@@ -146,9 +122,6 @@ Dalam kondisi seperti ini, trader perlu jauh lebih hati-hati karena MSS yang tid
 
 ## 7. Hubungan Displacement dengan [[Liquidity Sweep]]
 
-![[chart_liquidity_c8b01fc5.svg]]
-
-
 Displacement sering muncul **setelah** liquidity diambil.
 
 Contoh bullish:
@@ -173,9 +146,6 @@ Jadi, displacement sering menjadi bukti bahwa setelah liquidity diambil, arah ma
 
 ## 8. Produk Sampingan Displacement: [[Fair Value Gap]] (FVG)
 
-![[chart_fvg_f32ae57d.svg]]
-
-
 Salah satu tanda paling umum dari displacement adalah terbentuknya **[[Fair Value Gap]] (FVG)**.
 
 FVG muncul karena harga bergerak terlalu cepat, sehingga ada area yang tidak diperdagangkan secara seimbang. Dengan kata lain, market meninggalkan jejak imbalance.
@@ -189,9 +159,6 @@ Karena itu:
 Inilah sebabnya displacement dan FVG sering dibahas bersama. FVG bukan inti utamanya, tetapi sering menjadi bukti tambahan bahwa dorongan harga tadi benar-benar kuat.
 
 ## 9. Displacement dalam [[Delivery Sequence]]
-
-![[chart_default_69a768c2.svg]]
-
 
 Kalau mengacu pada bab sebelumnya, displacement biasanya muncul setelah fase:
 
@@ -209,9 +176,6 @@ Jadi, displacement adalah salah satu komponen kunci dalam **[[Delivery Sequence]
 
 ## 10. Psikologi di Balik Displacement
 
-![[chart_default_5a902f86.svg]]
-
-
 Displacement mencerminkan **urgensi**.
 
 Saat market bergerak dengan displacement, itu menunjukkan bahwa salah satu sisi sedang mendominasi dengan kuat. Entah buyer yang agresif, entah seller yang agresif, hasilnya sama: harga berpindah cepat karena market tidak ingin terlalu lama bertahan di area itu.
@@ -225,9 +189,6 @@ Dalam praktiknya, ini berarti:
 Bagi trader, ini penting karena displacement menunjukkan bahwa market punya keyakinan yang lebih kuat dibanding gerakan biasa.
 
 ## 11. Kapan Sebuah Break Tidak Layak Disebut Displacement?
-
-![[chart_default_520fc142.svg]]
-
 
 Jangan terlalu cepat memberi label displacement jika:
 
@@ -244,9 +205,6 @@ Semakin banyak tanda di atas muncul, semakin besar kemungkinan itu hanyalah brea
 
 ## 12. Cara Praktis Menggunakan Displacement
 
-![[chart_default_bb1bdd46.svg]]
-
-
 Saat melihat chart, gunakan displacement sebagai filter.
 
 Tanyakan:
@@ -262,9 +220,6 @@ Kalau jawabannya banyak “ya”, maka break itu jauh lebih layak dipercaya.
 
 ## 13. Glosarium Bab 6
 
-![[chart_default_97200e29.svg]]
-
-
 * **Displacement**: dorongan harga yang kuat, cepat, dan tegas
 * **Languid Break**: penembusan yang lemah, lambat, dan tidak meyakinkan
 * **[[Fair Value Gap]] (FVG)**: imbalance harga akibat gerakan impulsif
@@ -276,9 +231,6 @@ Kalau jawabannya banyak “ya”, maka break itu jauh lebih layak dipercaya.
 
 ## 14. Ringkasan Bab
 
-![[chart_default_e9d5b430.svg]]
-
-
 * Displacement adalah dorongan harga yang kuat, cepat, dan tegas.
 * Tidak semua break adalah displacement.
 * Displacement membantu membedakan gerakan asli dari gerakan lemah atau manipulatif.
@@ -288,24 +240,15 @@ Kalau jawabannya banyak “ya”, maka break itu jauh lebih layak dipercaya.
 
 ## Penutup
 
-![[chart_default_50bb26e0.svg]]
-
-
 Memahami displacement akan mengubah cara kamu membaca chart. Kamu tidak lagi mudah percaya pada setiap break kecil. Kamu mulai menunggu kualitas gerakan. Kamu mulai bertanya bukan hanya apakah struktur ditembus, tetapi apakah market benar-benar memiliki tenaga untuk melanjutkan arah itu.
 
 Di bab berikutnya, kita akan membahas bagaimana gerakan ini bisa terus berlanjut atau justru gagal, melalui konsep **[[Continuation Leg]]** dan **[[Continuation Failure]]**.
 
 ## Catatan
 
-![[chart_default_22c0efe2.svg]]
-
-
 Saat membuka chart, cari gerakan paling impulsif dalam sesi terakhir. Perhatikan apakah sebelum gerakan itu ada sweep, apakah struktur ditembus dengan tegas, dan apakah terbentuk FVG. Dari situ, kamu akan mulai melihat bahwa displacement bukan sekadar candle besar, tetapi bukti bahwa market sedang bergerak dengan dominasi yang nyata.
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_b9174b35.svg]]
-
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
 

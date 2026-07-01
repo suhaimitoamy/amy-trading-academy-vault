@@ -4,15 +4,9 @@ Bagian 20 — FVG, OB, CE & IFVG Decision Model
 
 # Kapan OB Lebih Kuat daripada FVG? Memilih Fondasi yang Kokoh
 
-![[chart_order_block_2e403170.svg]]
-
-
 **Analogi Amy:** "Dalam setiap pergerakan pasar, ada titik asal yang menjadi fondasi. Terkadang, fondasi ini adalah area imbalance yang cepat. Namun, seringkali, fondasi yang lebih kokoh adalah jejak komitmen institusional yang mendalam—itulah Order Block."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_52f843d9.svg]]
-
 
 Di bab sebelumnya, kita membahas kapan **Fair Value Gap (FVG)** bisa lebih kuat daripada **Order Block (OB)**. Namun market tidak selalu bergerak dengan retracement yang dangkal dan efisien. Ada banyak situasi di mana harga justru perlu kembali lebih dalam sebelum melanjutkan arah. Dalam kondisi seperti itu, OB sering menjadi area yang lebih relevan dibanding FVG yang berada di depannya.
 
@@ -28,9 +22,6 @@ Memahami kapan **Order Block lebih kuat daripada FVG** membantu kamu:
 Bab ini bukan tentang memilih OB dan membuang FVG. Bab ini tentang memahami **kapan market lebih menghargai fondasi daripada jejak impulsnya**.
 
 ## 1. Mengingat Kembali Perbedaan Fungsi OB dan FVG
-
-![[chart_order_block_14c89934.svg]]
-
 
 Sebelum membandingkan mana yang lebih kuat, kamu harus ingat bahwa **OB** dan **FVG** memang berbeda fungsi.
 
@@ -58,9 +49,6 @@ Itulah sebabnya, saat market membutuhkan retracement yang lebih penuh, OB sering
 
 ## 2. Kenapa Kadang Order Block Lebih Kuat?
 
-![[chart_order_block_5be24f64.svg]]
-
-
 Order Block bisa lebih kuat daripada FVG karena market tidak selalu ingin melakukan mitigasi dangkal. Kadang market perlu kembali lebih dalam ke area yang benar-benar menjadi asal dorongan, terutama jika:
 
 * sebelumnya ada **Liquidity Sweep** yang penting
@@ -78,9 +66,6 @@ OB menunjukkan fondasi impuls.
 Kalau market sedang butuh fondasi itu diuji kembali, maka OB lebih relevan.
 
 ## 3. Kondisi Utama Saat OB Bisa Lebih Kuat daripada FVG
-
-![[chart_order_block_dc3c96f7.svg]]
-
 
 ### A. Setelah Liquidity Sweep dan MSS yang Jelas
 
@@ -116,9 +101,6 @@ Ini menunjukkan bahwa area komitmen institusional yang lebih dalam lebih penting
 
 ## 4. Market Membutuhkan Retracement yang Lebih Dalam
 
-![[chart_default_28a7435a.svg]]
-
-
 Tidak semua market bergerak dengan urgensi tinggi. Kadang setelah impuls, market perlu:
 
 * menyeimbangkan order flow lebih dalam
@@ -138,9 +120,6 @@ Ini biasanya terlihat saat:
 Dalam kondisi seperti ini, memaksa entry di FVG sering terlalu agresif.
 
 ## 5. Order Block Berada di Lokasi yang Lebih Sehat
-
-![[chart_order_block_b850f9ef.svg]]
-
 
 Lokasi tetap sangat penting.
 
@@ -165,9 +144,6 @@ Jadi kadang OB lebih kuat bukan semata karena bentuknya, tetapi karena **lokasin
 
 ## 6. FVG Sudah Mitigated atau Terlalu Kecil
 
-![[chart_fvg_89bcb702.svg]]
-
-
 FVG bisa kehilangan kekuatan jika:
 
 * sudah pernah disentuh
@@ -187,9 +163,6 @@ Jadi, salah satu tanda bahwa OB lebih kuat adalah ketika:
 
 ## 7. Order Block Masih Fresh dan Jelas Batasnya
 
-![[chart_order_block_4987a8c8.svg]]
-
-
 Freshness tetap menjadi faktor penting.
 
 **Fresh OB** yang belum pernah disentuh sering lebih kuat daripada FVG yang sudah pernah dimitigasi. Selain itu, kadang OB juga lebih jelas batasnya dibanding FVG, terutama jika:
@@ -202,9 +175,6 @@ Freshness tetap menjadi faktor penting.
 Kalau sebuah OB masih fresh dan lahir dari event penting, sedangkan FVG di depannya sudah tidak segar, maka OB lebih layak diprioritaskan.
 
 ## 8. Market Tidak Sedang Mendesak
-
-![[chart_default_ca806c71.svg]]
-
 
 Kalau bab sebelumnya membahas FVG lebih kuat saat market sedang mendesak dan efisien, maka kebalikannya berlaku di sini.
 
@@ -221,9 +191,6 @@ Artinya, saat urgency market lebih rendah, OB cenderung lebih relevan daripada F
 
 ## Patokan Cepat Saat Melihat Area
 
-![[chart_default_8cff8748.svg]]
-
-
 **Patokan singkat:**
 
 * ****Konteks Pembentukan**** — **OB Lebih Kuat:** Setelah **Liquidity Sweep** dan **MSS** yang jelas | **FVG Lebih Kuat:** Dari displacement murni dan continuation cepat
@@ -237,9 +204,6 @@ Artinya, saat urgency market lebih rendah, OB cenderung lebih relevan daripada F
 Tabel ini menunjukkan bahwa pilihan antara OB dan FVG selalu tergantung konteks.
 
 ## 10. Contoh Skenario: OB Lebih Kuat
-
-![[chart_order_block_cf993e84.svg]]
-
 
 Misalnya market bearish.
 
@@ -263,9 +227,6 @@ Ini contoh klasik ketika market ingin menguji fondasi dorongan, bukan hanya jeja
 
 ## 11. Hubungan OB dengan Mean Threshold dan CE
 
-![[chart_order_block_609fcf51.svg]]
-
-
 Saat OB lebih kuat, kamu juga bisa memakai **Mean Threshold** dari OB untuk membaca titik tengah area block.
 
 Ini penting karena market tidak selalu harus menyentuh seluruh body atau wick OB. Kadang market cukup masuk ke:
@@ -281,9 +242,6 @@ Di sinilah kamu harus memahami bahwa saat OB menjadi area utama, titik tengahnya
 Jadi saat OB lebih kuat, kamu tetap bisa mencari presisi di dalam area itu, bukan sekadar menunggu fill penuh tanpa alasan.
 
 ## 12. Hubungan dengan Dealing Range dan Delivery
-
-![[chart_consolidation_46b8f81c.svg]]
-
 
 Order Block akan jauh lebih kuat jika:
 
@@ -303,9 +261,6 @@ Misalnya:
 Dalam kondisi seperti ini, OB menjadi fondasi continuation yang lebih masuk akal daripada FVG yang terlalu dangkal.
 
 ## 13. Kesalahan Umum Saat Menilai OB vs FVG
-
-![[chart_order_block_38325566.svg]]
-
 
 ### 1. Selalu menganggap retrace akan berhenti di FVG
 
@@ -329,9 +284,6 @@ Ini membuat trader kaku. Kadang FVG lebih kuat, kadang OB lebih kuat.
 
 ## 14. Cara Praktis Menilai Apakah OB Lebih Layak Diprioritaskan
 
-![[chart_order_block_8184f832.svg]]
-
-
 Saat melihat OB dan FVG yang berdekatan, tanyakan:
 
 * apakah OB lahir setelah **Liquidity Sweep** yang jelas?
@@ -346,9 +298,6 @@ Kalau banyak jawaban “ya”, maka OB lebih layak dijadikan area utama.
 
 ## 15. Glosarium Bab 16
 
-![[chart_default_fc0feb55.svg]]
-
-
 * **Order Block (OB)**: area candle terakhir sebelum pergerakan impulsif yang menunjukkan jejak komitmen institusional
 * **Fair Value Gap (FVG)**: area imbalance harga yang terbentuk akibat displacement cepat
 * **Liquidity Sweep**: pengambilan liquidity di area BSL atau SSL
@@ -360,9 +309,6 @@ Kalau banyak jawaban “ya”, maka OB lebih layak dijadikan area utama.
 
 ## 16. Ringkasan Bab
 
-![[chart_default_84ea595b.svg]]
-
-
 * OB bisa lebih kuat daripada FVG saat market membutuhkan mitigasi yang lebih dalam.
 * Kekuatan OB meningkat jika lahir setelah **Liquidity Sweep** dan **MSS** yang jelas.
 * OB juga lebih relevan jika lokasinya lebih sehat, masih fresh, dan FVG di depannya lemah atau sudah mitigated.
@@ -371,17 +317,11 @@ Kalau banyak jawaban “ya”, maka OB lebih layak dijadikan area utama.
 
 ## Penutup
 
-![[chart_default_7c248feb.svg]]
-
-
 Memahami kapan **Order Block lebih kuat daripada FVG** membuat panduan market kamu menjadi lebih lengkap. Kamu tidak lagi memaksa market untuk selalu memberi retracement dangkal. Kamu mulai memahami bahwa kadang market perlu kembali ke fondasi komitmen institusional sebelum melanjutkan arah. Di situlah OB menjadi area yang lebih kokoh, lebih logis, dan lebih layak diprioritaskan.
 
 Di bab berikutnya, kita akan membahas **Checklist Menilai Kekuatan POI**, agar semua konsep yang sudah dipelajari bisa diringkas menjadi alat seleksi yang lebih praktis dan cepat digunakan.
 
 ## Catatan
-
-![[chart_default_cf121df3.svg]]
-
 
 Latihan: cari 3 contoh di chart kamu saat harga:
 

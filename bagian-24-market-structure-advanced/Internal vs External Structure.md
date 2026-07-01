@@ -4,17 +4,11 @@ Bagian 24 — Market Structure Advanced
 
 # [[Internal vs External Structure]]
 
-![[chart_default_dd68fe7a.svg]]
-
-
 Halo, selamat datang kembali di [[Amy FX Academy]]! Pada bab penutup dari seri **Market Structure Advanced** ini, kita akan membahas salah satu konsep paling esensial dalam menentukan arah tren secara menyeluruh, yaitu perbedaan antara **Internal Structure** dan **External Structure**. Memahami batasan antara keduanya adalah kunci utama agar kamu tidak kebingungan saat melihat pergerakan harga yang sering kali tampak saling bertentangan (misalnya di Timeframe besar naik, tetapi di Timeframe kecil turun).
 
 Banyak trader yang mengeluh, *"Saya sudah ikut tren naik (buy) setelah terjadi Break of Structure (BOS), tapi kenapa tiba-tiba market nyungsep dan tren berubah jadi turun drastis?"*. Masalah utama mereka biasanya satu: Mereka tidak tahu di struktur mana mereka sedang bermain. Mereka mengira pergerakan kecil adalah tren utama, padahal itu hanyalah gerakan minor di dalam sebuah struktur besar.
 
 ## Apa itu External Structure? (Struktur Eksternal/Swing)
-
-![[chart_default_c9a8bbca.svg]]
-
 
 Mari kita analogikan **External Structure** sebagai batas pagar luar dari sebuah rumah besar. Ia adalah penanda teritori utama. Dalam dunia trading, External Structure sering juga disebut sebagai *Swing Structure*. Ini adalah titik tertinggi (Swing High) dan titik terendah (Swing Low) yang paling prominen dan signifikan di chart.
 
@@ -26,9 +20,6 @@ Bayangkan kamu melihat chart di timeframe H4. Harga membuat kenaikan impulsif be
 
 ## Apa itu Internal Structure? (Struktur Internal/Minor)
 
-![[chart_default_d4f24f78.svg]]
-
-
 Jika External Structure adalah pagar luar rumah, maka **Internal Structure** adalah sekat-sekat kamar di dalam rumah tersebut. Secara definisi, Internal Structure adalah seluruh pergerakan harga (High dan Low kecil) yang terjadi **di dalam** rentang (range) batas [[Swing High dan Swing Low]] utama (External Structure).
 
 Melanjutkan contoh di atas, ketika harga turun dari $150 menuju $120 (fase \*pullback\*), pergerakan turun itu tentu tidak bergerak dalam garis lurus. Harga akan membuat tangga turun perlahan-lahan: membuat Lower Low kecil di $140, Lower High kecil di $145, Lower Low lagi di $130, dan seterusnya. Tangga-tangga kecil yang turun inilah yang dinamakan **Internal Structure**.
@@ -38,9 +29,6 @@ Di sinilah kebingungan sering muncul. Seorang trader membuka timeframe M15 dan m
 Trader tersebut kebingungan mengapa tren turunnya tiba-tiba gagal. Jawabannya sederhana: **Tren turun itu hanyalah ilusi (Internal Structure)** yang bertugas mengantarkan harga turun ke area diskon demi melayani tren utama (External Structure) yang sebenarnya sedang naik (Uptrend).
 
 ## Siklus Harga: Hubungan Internal dan External
-
-![[chart_default_2f08513e.svg]]
-
 
 Memahami hubungan kedua struktur ini akan membuat analisamu tajam seperti pisau bedah. Dalam Smart Money Concepts (SMC) dan ICT, harga bergerak dalam sebuah siklus mekanis yang berulang:
 
@@ -54,9 +42,6 @@ Memahami hubungan kedua struktur ini akan membuat analisamu tajam seperti pisau 
 
 ## Cara Menggunakan Pengetahuan ini dalam Trading
 
-![[chart_default_6dccc43a.svg]]
-
-
 Bagaimana mengaplikasikan ilmu ini ke dalam eksekusi harianmu?
 
 **1. Petakan External Range Terlebih Dahulu (Top-Down Analysis)**  
@@ -69,9 +54,6 @@ Lihat apa yang sedang dilakukan harga. Jika harga baru saja menembus Swing High 
 Setup A+ adalah ketika kamu menunggu harga masuk ke POI H4 di zona \*Discount\*. Ketika harga masuk ke situ, turunlah ke timeframe M15 atau M5. Tunggu struktur internal (yang tadinya \*Downtrend\*) pecah ke atas melakukan **Bullish CHoCH / MSS**. Ketika struktur internal (M15) sudah kembali \*Uptrend\*, dan struktur eksternal (H4) memang sudah \*Uptrend\*, maka probabilitas keberhasilan \*trade\*-mu akan melonjak drastis. Lakukan \*Buy\* dengan target mengambil alih (Sweep) Swing High utama.
 
 ## Kesimpulan
-
-![[chart_default_6e51a42d.svg]]
-
 
 Trading bukan hanya tentang mengejar \*candle\* yang sedang lari. Memahami **External vs Internal Structure** memberikanmu kemampuan navigasi tingkat dewa. Kamu jadi tahu kapan harus santai (karena market hanya sedang pullback internal) dan kapan harus agresif (karena struktur internal dan eksternal sudah selaras). Jangan biarkan fluktuasi minor di timeframe kecil menutupi pandanganmu akan tujuan besar market maker. *Zoom out*, lihat struktur eksternalnya, cari POI yang kuat, dan tunggu konfirmasi di struktur internalnya.
 

@@ -4,13 +4,7 @@ Bagian 08 — Session dan Waktu
 
 # [[New York Session]]
 
-![[chart_default_cea21413.svg]]
-
-
 ## Puncak Volatilitas: Sesi New York
-
-![[chart_default_e61de4f9.svg]]
-
 
 Sesi New York adalah penutup besar dalam siklus pergerakan harga harian. Sesi ini dimulai pada malam hari Waktu Indonesia Barat (sekitar pukul 19:00 atau 20:00 WIB). Ada satu periode emas di sesi ini yang disebut *The Overlap* (Tumpang Tindih), yaitu saat Sesi London masih buka dan Sesi New York baru saja dimulai. Ini adalah waktu dengan volume transaksi dan volatilitas tertinggi di seluruh dunia.
 

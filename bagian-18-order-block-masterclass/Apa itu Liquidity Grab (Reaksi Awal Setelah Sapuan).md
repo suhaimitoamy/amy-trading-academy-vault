@@ -4,15 +4,9 @@ Bagian 18 — Advanced Sweep & Delivery Model
 
 # [[Apa Itu Liquidity]] Grab? (Reaksi Awal Setelah Sapuan)
 
-![[chart_liquidity_4a3a901f.svg]]
-
-
 **Analogi Amy:** "Setelah sapuan terjadi, pasar sering memberikan reaksi awal. [[Liquidity Grab]] adalah momen ketika harga baru saja mengambil liquidity, tetapi belum memberikan konfirmasi penuh bahwa pergerakan besar berikutnya benar-benar siap dimulai."
 
 ## Gerakan Besar Belum Tentu Gerakan Benar
-
-![[chart_default_fa34d504.svg]]
-
 
 Salah satu kesalahan paling umum trader adalah melihat **[[Liquidity Sweep]]**, lalu langsung menyimpulkan bahwa arah market sudah berubah secara permanen. Mereka sering kali benar soal arah besar, tetapi salah soal **timing**. Akibatnya, mereka masuk terlalu cepat sebelum market benar-benar siap.
 
@@ -55,9 +49,6 @@ Jadi bab ini adalah jembatan penting antara **sapuan liquidity** dan **pergeraka
 
 ## 1. [[Apa Itu Liquidity]] Grab?
 
-![[chart_liquidity_f0eab6a9.svg]]
-
-
 **[[Liquidity Grab]]** adalah kondisi ketika setelah terjadi **[[Liquidity Sweep]]**, harga menunjukkan reaksi awal atau kembali masuk (*reclaim*) ke area sebelumnya, tetapi **belum** menunjukkan struktur dan tenaga yang cukup untuk disebut sebagai perubahan arah yang matang.
 
 Cara sederhana membacanya:
@@ -78,9 +69,6 @@ Kalau disederhanakan:
 Jadi [[Liquidity Grab]] adalah **fase awal sesudah sweep**, bukan akhir dari cerita.
 
 ## 2. [[Liquidity Grab]] Bukan Hal yang Sama dengan [[Liquidity Sweep]]
-
-![[chart_liquidity_e39239a5.svg]]
-
 
 Walaupun dua istilah ini sangat dekat, keduanya tidak sama.
 
@@ -108,9 +96,6 @@ Jadi:
 Kalau trader mencampuradukkan dua istilah ini, mereka biasanya jadi terlalu cepat masuk market hanya karena melihat satu penolakan kecil.
 
 ## 3. Contoh Sederhana Cara Membacanya
-
-![[chart_default_52315ebc.svg]]
-
 
 Misalnya:
 
@@ -141,9 +126,6 @@ maka cerita berikutnya menjadi lebih matang.
 
 ## 4. Kenapa [[Liquidity Grab]] Penting?
 
-![[chart_liquidity_73588910.svg]]
-
-
 Karena market sangat sering memberi **reaksi awal** yang terlihat meyakinkan, padahal sebenarnya belum matang.
 
 Trader pemula sering tertipu di sini karena mereka melihat:
@@ -170,9 +152,6 @@ Jadi [[Liquidity Grab]] sangat penting sebagai **filter kesabaran**.
 
 ## 5. Kenapa Grab Sering Terlihat Menarik tetapi Belum Layak Dieksekusi?
 
-![[chart_default_1ec2e490.svg]]
-
-
 Karena secara psikologis, [[Liquidity Grab]] sering tampak seperti:
 
 * “nah, ini reversal”
@@ -193,9 +172,6 @@ Artinya, grab sering lebih cocok dibaca sebagai:
 
 ## Patokan Cepat Saat Membaca Gerakan Harga
 
-![[chart_default_2dcd8e6d.svg]]
-
-
 **Patokan singkat:**
 
 * ****Kematangan**** — **[[Liquidity Grab]]:** Reaksi awal, masih rapuh | **MSS (Market Structure Shift):** Konfirmasi lebih matang
@@ -208,9 +184,6 @@ Tabel ini sangat penting karena banyak trader menganggap grab sebagai MSS.
 Padahal tidak semua grab akan berkembang menjadi shift yang valid.
 
 ## 7. Ciri Umum [[Liquidity Grab]] di Chart
-
-![[chart_liquidity_5da8f3d9.svg]]
-
 
 Beberapa tanda visual yang sering muncul saat terjadi [[Liquidity Grab]]:
 
@@ -237,9 +210,6 @@ Reaksi ada, tetapi tenaga besar belum terlihat jelas.
 Jadi grab sering tampak “hidup”, tetapi belum cukup kuat untuk disebut perubahan besar.
 
 ## 8. Hubungan Grab dengan Reclaim
-
-![[chart_default_9ad83dc1.svg]]
-
 
 Salah satu istilah penting di bab ini adalah **reclaim**.
 
@@ -269,9 +239,6 @@ Jadi:
 
 ## 9. Hubungan Grab dengan Stop Hunt
 
-![[chart_liquidity_7e9bdc85.svg]]
-
-
 Dalam istilah ritel, banyak [[Liquidity Grab]] akan disebut sebagai:
 
 * stop hunt
@@ -296,9 +263,6 @@ Padahal secara struktural, market hanya sedang:
 * lalu memutuskan apakah lanjut delivery atau belum
 
 ## 10. Hubungan Grab dengan Fase Manipulation (AMD)
-
-![[chart_default_6eae8904.svg]]
-
 
 [[Liquidity Grab]] sangat erat dengan fase **Manipulation** dalam konsep **AMD**:
 
@@ -326,9 +290,6 @@ Ia menandakan bahwa market baru saja:
 
 ## 11. Grab Bisa Terjadi Lebih dari Sekali
 
-![[chart_default_e4d57e96.svg]]
-
-
 Ini penting untuk dipahami pemula.
 
 Market tidak selalu cukup dengan satu sapuan dan satu grab.  
@@ -348,9 +309,6 @@ Jadi trader yang lebih matang akan bertanya:
 * atau market masih dalam tahap manipulation?
 
 ## 12. Grab dan Delivery: Kapan Reaksi Awal Berubah Menjadi Pergerakan Besar?
-
-![[chart_default_c76c87b9.svg]]
-
 
 [[Liquidity Grab]] baru naik level menjadi sesuatu yang lebih matang jika sesudahnya muncul:
 
@@ -376,9 +334,6 @@ Jadi urutan sederhananya bisa dibaca seperti ini:
 
 ## 13. Cara Membaca Grab dengan Lebih Dewasa
 
-![[chart_default_3adbe489.svg]]
-
-
 Jangan langsung fokus ke entry.  
 Lebih sehat baca grab dengan pertanyaan seperti ini:
 
@@ -392,9 +347,6 @@ Lebih sehat baca grab dengan pertanyaan seperti ini:
 Dengan pertanyaan seperti ini, trader tidak lagi mudah tertipu hanya oleh satu candle rejection.
 
 ## 14. Kesalahan Umum Trader
-
-![[chart_default_fbd02db3.svg]]
-
 
 ### 1) Mengira Grab Sama dengan Konfirmasi Reversal
 
@@ -418,9 +370,6 @@ Padahal ini sangat umum.
 
 ## 15. Glosarium Bab 2
 
-![[chart_default_47c9fcdc.svg]]
-
-
 * **[[Liquidity Grab]]:** Reaksi awal harga setelah pengambilan liquidity.
 * **[[Liquidity Sweep]]:** Sapuan ke area liquidity untuk mengambil order yang menumpuk.
 * **Reclaim:** Kondisi ketika harga kembali masuk ke area yang sebelumnya baru ditembus.
@@ -432,9 +381,6 @@ Padahal ini sangat umum.
 
 ## 16. Ringkasan Bab
 
-![[chart_default_50d571bf.svg]]
-
-
 * **[[Liquidity Grab]]** adalah tahap reaksi awal setelah **[[Liquidity Sweep]]**.
 * Grab membantu trader memahami bahwa tidak semua reaksi awal berarti arah baru sudah final.
 * Grab sering hadir dalam bentuk reclaim dan rejection awal.
@@ -445,15 +391,9 @@ Padahal ini sangat umum.
 
 ## Penutup
 
-![[chart_default_4ebba0ef.svg]]
-
-
 Saat kamu mulai memahami **[[Liquidity Grab]]**, kamu akan menjadi trader yang jauh lebih tenang. Kamu tidak lagi mudah terpancing hanya karena market memberi satu reaksi cepat setelah sweep. Sebaliknya, kamu akan mulai melihat grab sebagai **peringatan awal** bahwa sesuatu sedang berubah, tetapi kamu tetap sabar menunggu bukti bahwa market benar-benar siap bergerak lebih jauh.
 
 ## Catatan
-
-![[chart_default_26537edb.svg]]
-
 
 *Bab ini adalah jembatan penting antara sweep dan delivery. Pastikan kamu benar-benar bisa membedakan antara reaksi awal yang masih rapuh dan pergerakan yang sudah matang, karena di bab berikutnya pembahasan akan naik ke tahap saat market benar-benar mulai “berlari” menuju target berikutnya.*
 

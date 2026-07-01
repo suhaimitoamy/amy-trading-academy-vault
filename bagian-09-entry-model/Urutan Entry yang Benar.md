@@ -4,17 +4,11 @@ Bagian 09 — Entry Model
 
 # [[Urutan Entry yang Benar]]
 
-![[chart_default_52713c0c.svg]]
-
-
 Banyak trader di luar sana yang sebenarnya memiliki kemampuan analisa teknikal yang sangat mumpuni. Mereka bisa memetakan *[[Support dan Resistance]]* dengan garis yang rapi, mereka pandai menemukan area *[[Fair Value Gap]]* (FVG) yang tersembunyi, dan bisa mengenali tren besar di pasar dengan presisi layaknya seorang analis profesional. Namun, fenomena aneh sering terjadi: begitu tiba saatnya untuk mengeksekusi—menekan tombol Buy atau Sell—semua pemahaman hebat tadi seolah menguap begitu saja. Eksekusi jadi berantakan, mereka masuk di saat yang salah, dan berujung pada *loss* yang menyakitkan.
 
 Mengapa hal ironis ini bisa terjadi? Jawabannya sebenarnya sangat sederhana namun sering diabaikan: mereka tidak memiliki **[[Urutan Entry yang Benar]]**. Mereka tahu alatnya, tapi mereka tidak tahu tahapan menggunakannya secara sistematis.
 
 ## Analogi Koki dan Resep Masakan
-
-![[chart_default_d7d8c463.svg]]
-
 
 Mari kita buat analogi sederhana agar konsep ini menempel kuat di pikiranmu. Melakukan trading tanpa memiliki urutan yang baku itu ibarat seorang koki yang sedang memasak di dapur restoran bintang lima tapi tanpa mengikuti urutan resep sama sekali.
 
@@ -24,9 +18,6 @@ Trading persis seperti itu. Indikator dan analisa teknikal (Fibo, FVG, [[Order B
 
 ## Kenapa Tidak Punya Urutan Sangat Berbahaya?
 
-![[chart_default_80ad6698.svg]]
-
-
 Pernahkah kamu menyadari bahwa sebuah grafik harga (*chart*) yang sama bisa terlihat sangat berbeda di matamu tergantung dari emosi yang sedang kamu rasakan saat itu? Ketika kamu sedang merasa tenang dan tidak punya posisi mengambang, chart tersebut terlihat rasional dan biasa saja.
 
 Tapi coba perhatikan ketika kamu sedang dikuasai oleh rasa FOMO (*Fear Of Missing Out* - takut ketinggalan peluang) atau ketika sedang terbakar emosi ingin balas dendam (*revenge trading*) karena baru saja mengalami kerugian beruntun. Dalam kondisi itu, pergerakan satu atau dua batang *candle* pendek saja bisa tiba-tiba terlihat seperti "sebuah setup raksasa yang sangat sempurna dan pasti profit". Otakmu mulai menciptakan pola ilusi yang sebenarnya tidak ada.
@@ -34,9 +25,6 @@ Tapi coba perhatikan ketika kamu sedang dikuasai oleh rasa FOMO (*Fear Of Missin
 **Catatan Psikologi:** Tanpa adanya urutan baku atau *Standard Operating Procedure (SOP)* yang wajib ditaati secara kaku, kamu akan sangat mudah disetir oleh otak reptilmu (bagian otak yang mengatur insting emosional dasar). Itulah mengapa memiliki urutan entry, layaknya sebuah *checklist* yang harus dicentang oleh seorang pilot pesawat komersial sebelum *take-off*, sangatlah krusial untuk mencegah kecelakaan fatal terhadap modal di akunmu.
 
 ## SOP: Urutan Entry Layaknya Seorang Sniper
-
-![[chart_default_0d9b1c1d.svg]]
-
 
 Mulai hari ini, berhentilah bertingkah seperti seorang prajurit amatir yang menembak membabi-buta ke segala arah menggunakan senapan mesin, berharap salah satu pelurunya akan mengenai sasaran (baca: entry terus menerus sampai profit). Jadilah seorang *sniper* (penembak runduk) profesional. Seorang *sniper* tidak pernah asal menarik pelatuk. Mereka memiliki tahapan persiapan yang sangat disiplin sebelum satu peluru penting ditembakkan. Berikut adalah 5 tahapan yang wajib kamu lalui:
 
@@ -82,9 +70,6 @@ Kelima urutan di atas adalah sebuah paket kesatuan rantai yang tidak bisa dipisa
 Jangan pernah memaksa-maksakan masuk pasar (*forcing a trade*). Memilih untuk diam, mengamati, dan tidak melakukan *entry* sama sekali adalah salah satu bentuk perlindungan modal (*capital defense*) yang paling jenius dari seorang profesional sejati.
 
 ## Kesimpulan: Disiplin Melahirkan Konsistensi
-
-![[chart_default_13d19d99.svg]]
-
 
 Kesuksesan dan pencapaian konsistensi profit dalam bisnis trading tidak pernah lahir dari sekadar "hoki" atau kepintaran seseorang dalam meramal pergerakan masa depan secara magis. Konsistensi lahir dari kedisiplinan tingkat tinggi yang diulang terus-menerus setiap hari hingga ia berubah menjadi sebuah kebiasaan otomatis di otak bawah sadarmu.
 

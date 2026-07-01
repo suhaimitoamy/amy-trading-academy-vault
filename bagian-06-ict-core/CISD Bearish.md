@@ -4,15 +4,9 @@ Bagian 06 — ICT Core
 
 # [[CISD Bearish]]
 
-![[chart_bearish_64a0f846.svg]]
-
-
 Kebalikan dari materi sebelumnya, sekarang kita bahas **[[CISD Bearish]]** (Change in State of Delivery ke arah turun). Ini adalah sinyal peringatan dini bahwa market mungkin sudah mencapai puncaknya (Premium) dan algoritma bersiap untuk mengirim harga turun (Sell Program).
 
 ## Syarat Terjadinya [[CISD Bearish]]
-
-![[chart_bearish_6c25fc23.svg]]
-
 
 Prinsipnya sama persis dengan yang Bullish, hanya dibalik arahnya. Agar [[CISD Bearish]] valid, ikuti aturan ini:
 
@@ -24,17 +18,11 @@ Prinsipnya sama persis dengan yang Bullish, hanya dibalik arahnya. Agar [[CISD B
 
 ## Body vs Sumbu (Sekali Lagi)
 
-![[chart_default_1629dcb9.svg]]
-
-
 Sama seperti saat mencari Buy, saat mencari Sell pun aturan **Body Close** mutlak diperlukan.
 
 Kalau candle bearish meluncur ke bawah melewati candle bullish terakhir, tapi saat ditutup ternyata body-nya ditarik naik lagi dan hanya meninggalkan sumbu bawah panjang, maka **itu BUKAN [[CISD Bearish]]**. Harga masih memiliki energi untuk naik lebih tinggi, jadi jangan coba-coba memencet tombol Sell.
 
 ## Cara Eksekusi (Entry)
-
-![[chart_default_4c372165.svg]]
-
 
 Skenario ideal untuk entry setelah melihat [[CISD Bearish]] di Timeframe Kecil (M5/M15):
 

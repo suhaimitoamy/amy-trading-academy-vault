@@ -4,15 +4,9 @@ Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced
 
 # [[Daily Bias dan Timeframe Alignment]]
 
-![[chart_default_208fb873.svg]]
-
-
 **Analogi Amy:** Salah satu pertanyaan paling penting sebelum entry adalah: **hari ini market lebih cenderung ke mana?** Dalam pembelajaran ICT, ini disebut sebagai **daily bias**. Namun daily bias yang sehat bukan lahir dari tebakan. Ia lahir dari penyelarasan konteks besar, objective liquidity, lokasi harga, dan timing intraday.
 
 ## Market Punya Jam Ramai dan Jam Menipu
-
-![[chart_default_8ab0782b.svg]]
-
 
 Banyak trader langsung mencari entry dari M5 atau M15 tanpa memahami arah harian yang lebih masuk akal. Akibatnya, mereka sering melihat trigger yang secara bentuk tampak bagus, tetapi secara konteks justru lemah.
 
@@ -35,9 +29,6 @@ Dalam pendekatan ICT, kualitas entry tidak hanya ditentukan oleh trigger. Kualit
 
 ## 1. [[Apa Itu Daily Bias]]?
 
-![[chart_default_8ee283a6.svg]]
-
-
 **Daily bias** adalah kecenderungan arah market yang lebih masuk akal untuk hari itu berdasarkan konteks yang lebih besar.
 
 Daily [[Bias Bukan Ramalan]] mutlak. Daily bias lebih tepat dipahami sebagai jawaban atas pertanyaan berikut:
@@ -58,9 +49,6 @@ Daily bias juga membantu trader membedakan antara:
 Jadi, daily bias bukan tentang menebak. Daily bias adalah tentang memilih arah yang **lebih masuk akal** untuk dihormati.
 
 ## 2. Kenapa Daily Bias Penting?
-
-![[chart_default_3b5ed4fb.svg]]
-
 
 Trigger kecil yang bagus tetap bisa menjadi setup berkualitas rendah jika melawan konteks yang lebih besar.
 
@@ -84,9 +72,6 @@ Tanpa bias harian, trader akan terlalu mudah tertipu oleh gerakan kecil. Dengan 
 
 ## 3. Apa Itu Timeframe Alignment?
 
-![[chart_default_046c1e3a.svg]]
-
-
 **Timeframe alignment** adalah proses menyelaraskan pembacaan dari timeframe besar ke timeframe yang lebih kecil.
 
 Urutannya bisa dibaca seperti ini:
@@ -108,9 +93,6 @@ Trader tidak harus benar sempurna di semua timeframe. Yang lebih penting adalah:
 Dengan *timeframe alignment*, trader tidak lagi melihat M5 sebagai dunia yang terpisah. Ia mulai memahami bahwa trigger kecil seharusnya menjadi turunan dari konteks yang lebih besar.
 
 ## 4. Komponen Daily Bias yang Sehat
-
-![[chart_default_1a78a505.svg]]
-
 
 Daily bias yang sehat biasanya dibangun dari gabungan beberapa komponen, bukan dari satu alasan tunggal.
 
@@ -168,9 +150,6 @@ Bias harian menjadi jauh lebih kuat jika dibaca bersama waktu yang tepat. Bias y
 
 ## 5. Liquidity Objective: Inti Bias Harian
 
-![[chart_liquidity_34395f56.svg]]
-
-
 Daily bias yang sehat hampir selalu berpusat pada **[[Draw on Liquidity]]**.
 
 Pertanyaan utamanya bukan sekadar:
@@ -201,9 +180,6 @@ Ini poin yang sangat penting:
 Market bisa melakukan **[[Liquidity Sweep]]**, **[[Liquidity Grab]]**, atau *[[Judas Swing]]* ke sisi lawan lebih dulu sebelum bergerak ke objective utamanya. Karena itu, daily bias harus dibaca bersama urutan *delivery*, bukan hanya arah candle pertama.
 
 ## 6. IRL dan ERL dalam Daily Bias
-
-![[chart_default_b411160f.svg]]
-
 
 Daily bias akan jauh lebih rapi jika trader memahami perbedaan antara:
 
@@ -248,9 +224,6 @@ Ini penting agar trader tidak memaksa target terlalu jauh dan tetap memahami bah
 
 ## 7. PDH dan PDL dalam Daily Bias
 
-![[chart_default_9bc90dfd.svg]]
-
-
 **PDH (Previous Day High)** dan **PDL (Previous Day Low)** adalah referensi yang sangat penting karena sering menjadi target yang paling obvious secara intraday.
 
 Sebelum sesi aktif dimulai, trader perlu bertanya:
@@ -279,9 +252,6 @@ Contoh lain:
 Dengan cara ini, PDH dan PDL membantu mengubah bias yang abstrak menjadi objective yang lebih nyata.
 
 ## 8. [[OHLC dan OLHC]] untuk Daily Bias
-
-![[chart_default_6727b4fb.svg]]
-
 
 **OHLC** dan **OLHC** membantu membaca **urutan pembentukan range harian**.
 
@@ -324,9 +294,6 @@ Di sinilah [[OHLC dan OLHC]] membantu daily bias menjadi lebih operasional.
 
 ## 9. Session Timing dan Daily Bias
 
-![[chart_default_c8db8e54.svg]]
-
-
 Bias harian tidak hidup sendirian. Bias harian biasanya dieksekusi melalui sesi tertentu.
 
 ### Asia
@@ -367,9 +334,6 @@ Maka, daily bias yang sehat selalu perlu dibaca bersama pertanyaan:
 
 ## 10. Daily Bias Bukan Kepastian Mutlak
 
-![[chart_default_0434b3a9.svg]]
-
-
 Ini poin yang sangat penting.
 
 Daily bias **bukan berarti** market pasti bergerak satu arah lurus sepanjang hari.
@@ -386,9 +350,6 @@ Market tetap bisa:
 Karena itu, trader tidak boleh menggunakan bias sebagai alasan untuk memaksa entry. Fungsi bias adalah memberi **arah yang lebih sehat untuk dihormati**, bukan menjamin market akan bergerak lurus tanpa gangguan.
 
 ## 11. Framework Praktis Menentukan Daily Bias
-
-![[chart_default_f8c873e7.svg]]
-
 
 Berikut urutan sederhana yang bisa dipakai.
 
@@ -448,9 +409,6 @@ Framework ini sederhana, tetapi sangat membantu menjaga keputusan tetap runtut.
 
 ## 12. Contoh Bullish Daily Bias
 
-![[chart_bullish_62b42c1a.svg]]
-
-
 Misalnya pada chart XAU:
 
 * Weekly masih memiliki *old high* di **2440** yang belum disentuh
@@ -481,9 +439,6 @@ Artinya, trader tidak hanya melihat trigger. Trader juga melihat apakah trigger 
 
 ## 13. Contoh Bearish Daily Bias
 
-![[chart_bearish_3038b89f.svg]]
-
-
 Contoh lain:
 
 * HTF menunjukkan harga berada di area *premium*
@@ -501,9 +456,6 @@ Maka pembacaan yang lebih sehat adalah:
 Pembacaan seperti ini membantu trader menghindari *sell* terlalu cepat sebelum sapuan yang wajar selesai.
 
 ## 14. Kapan Daily Bias Menjadi Lemah
-
-![[chart_default_159a5c32.svg]]
-
 
 Ada kondisi ketika daily bias memang tidak cukup kuat untuk dipaksakan.
 
@@ -525,9 +477,6 @@ Dalam kondisi seperti ini, lebih sehat menyebut:
 Mengakui bias lemah jauh lebih baik daripada memaksakan narasi yang belum didukung market.
 
 ## 15. Kesalahan Umum
-
-![[chart_default_dc09b593.svg]]
-
 
 ### 1. Entry dari timeframe kecil tanpa melihat bias besar
 
@@ -559,9 +508,6 @@ Padahal sweep kecil bisa saja hanya bagian dari *continuation* dalam bias yang l
 
 ## 16. Ringkasan Bab
 
-![[chart_default_aedd7a06.svg]]
-
-
 Inti bab ini adalah:
 
 * daily bias adalah kecenderungan arah yang lebih masuk akal untuk hari itu
@@ -573,9 +519,6 @@ Inti bab ini adalah:
 * entry kecil menjadi jauh lebih berkualitas jika sejalan dengan bias harian
 
 ## Penutup
-
-![[chart_default_a932730b.svg]]
-
 
 Saat kamu mulai memahami daily bias dan *timeframe alignment*, market akan terasa jauh lebih tertib. Entry di timeframe kecil tidak lagi berdiri sendiri, tetapi menjadi bagian dari cerita yang lebih besar.
 
@@ -593,9 +536,6 @@ Tetapi mulai bertanya:
 Di titik itulah kualitas analisis mulai benar-benar naik. Trader tidak lagi hanya melihat trigger, tetapi mulai memahami **fungsi** dari gerakan harga.
 
 ## Catatan
-
-![[chart_default_c0bfc729.svg]]
-
 
 Materi ini bersifat edukatif dan bukan rekomendasi finansial. Gunakan untuk membangun kebiasaan membaca market dari konteks besar ke kecil, lalu selaraskan bias dengan liquidity, lokasi harga, dan timing sesi sebelum mencari entry.
 

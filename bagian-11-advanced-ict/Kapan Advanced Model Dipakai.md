@@ -4,17 +4,11 @@ Bagian 11 — Advanced ICT
 
 # [[Kapan Advanced Model Dipakai]]?
 
-![[chart_default_23d987a8.svg]]
-
-
 Selamat! Kamu telah menyelesaikan pelajaran tentang berbagai model *Advanced ICT*: mulai dari MMXM, [[SMT Divergence]], Standard Deviation, hingga formasi langka seperti [[Unicorn Model]]. Semua konsep ini bagaikan senjata kelas berat (*heavy artillery*) di gudang senjatamu.
 
 Namun, sebuah bazooka tidak cocok digunakan untuk menangkap lalat. Senjata yang kuat hanya akan efektif jika digunakan di medan perang dan waktu yang tepat. Kesalahan terbesar trader yang baru belajar ICT adalah mencoba memaksakan model-model ini **setiap hari, di setiap sesi, di setiap time frame**.
 
 ## Kondisi IDEAL Menggunakan Advanced Model (Lampu Hijau)
-
-![[chart_default_0f5e029c.svg]]
-
 
 Gunakan model-model canggih ini HANYA ketika syarat-syarat lingkungan pasar (Market Conditions) terpenuhi:
 
@@ -25,9 +19,6 @@ Gunakan model-model canggih ini HANYA ketika syarat-syarat lingkungan pasar (Mar
 
 ## Kapan HARUS Menghindar (Lampu Merah)
 
-![[chart_default_48f71ead.svg]]
-
-
 Simpan senjata beratmu dan jangan trading ketika kondisi pasar sedang seperti ini:
 
 * **Menjelang High Impact News:** 30 menit sebelum berita besar seperti NFP (Non-Farm Payroll), CPI (Inflasi), atau rilis suku bunga FOMC, algoritma reguler akan "dimatikan". Semua FVG, [[Order Block]], atau [[Breaker Block]] bisa dijebol begitu saja tanpa ampun. Jangan mencoba menebak arah pakai model teknikal sebelum berita keluar.
@@ -35,9 +26,6 @@ Simpan senjata beratmu dan jangan trading ketika kondisi pasar sedang seperti in
 * **Kondisi Choppy / Sideways Parah:** Jika hari Senin dan Selasa pasar bergerak dalam *range* yang sangat sempit tanpa arah yang jelas, jangan memaksakan diri mencari pola *Stair Step*. Tunggu sampai ada pergerakan ekspansi yang memecah kebuntuan tersebut.
 
 ## Satu Setup Saja Sudah Cukup
-
-![[chart_default_f1486d86.svg]]
-
 
 Banyak trader merasa mereka harus menguasai dan menggunakan SEMUA model ICT. Itu salah besar. Michael J. Huddleston (kreator ICT) sendiri berkata bahwa kamu bisa menjadi trader yang sangat *profitable* seumur hidup hanya dengan menguasai **satu model saja** secara mendalam.
 

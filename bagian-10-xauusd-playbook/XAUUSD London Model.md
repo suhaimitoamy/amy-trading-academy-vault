@@ -4,26 +4,17 @@ Bagian 10 — XAUUSD Playbook
 
 # [[XAUUSD London Model]]
 
-![[chart_default_15b3e716.svg]]
-
-
 Sesi London adalah waktu di mana bursa Eropa mulai beroperasi dan volume transaksi global mulai masuk ke pasar. Bagi penganut *Smart Money Concepts (SMC)*, sesi London bukan sekadar waktu pasar buka, melainkan waktu di mana **"jebakan pertama"** dipasang oleh algoritma bank dan institusi.
 
 Jika rutinitasmu memungkinkan untuk trading di siang menjelang sore hari waktu Indonesia (sekitar pukul 14.00 - 17.00 WIB), maka **London Model** ini adalah *setup* andalan yang harus kamu kuasai untuk mendulang profit di XAUUSD.
 
 ## Konsep Dasar London Model
 
-![[chart_default_f1b1e73e.svg]]
-
-
 Model trading London dibangun di atas satu premis sederhana: **Sesi London sering kali bertugas untuk membentuk Titik Tertinggi (High of the Day) atau Titik Terendah (Low of the Day) dari *candlestick* Daily.**
 
 Untuk membentuk titik ekstrem harian ini, harga biasanya akan melakukan gerakan tipuan terlebih dahulu yang populer disebut **[[Judas Swing]]**. Tujuan gerakan agresif ini adalah untuk memancing para *breakout trader* masuk ke arah yang salah, sekaligus memakan (sweep) *Stop Loss* para trader yang sudah masuk lebih dulu di sesi Asia, demi mendapatkan bahan bakar likuiditas.
 
 ## Langkah-Langkah Eksekusi (The Playbook SOP)
-
-![[chart_default_75270cd9.svg]]
-
 
 Berikut adalah *Standard Operating Procedure (SOP)* untuk mengeksekusi London Model di chart Gold:
 
@@ -54,9 +45,6 @@ Setelah MSS valid dan FVG terbentuk, inilah waktunya menarik pelatuk. Pasang *Se
 * **Take Profit (TP):** Target pertama (TP1) yang paling logis adalah sisi seberang dari rentang Sesi Asia. (Contoh: jika kamu Sell setelah harga menyapu *Asian High*, target pertamamu adalah batas bawah *Asian Low*). Target kedua bisa diarahkan ke *[[Liquidity Pool]]* di Timeframe H1.
 
 ## Contoh Skenario Bullish London Model di Gold
-
-![[chart_bullish_0fe1837c.svg]]
-
 
 1. Pagi hari dari analisa D1, bias kamu adalah **Bullish** (mengharapkan Gold naik hari ini).
 2. Pukul 06.00 - 13.00 WIB: Harga *sideways* terjebak di area 2010 (Asian High) - 2005 (Asian Low).

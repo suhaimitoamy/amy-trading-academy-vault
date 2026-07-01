@@ -4,9 +4,6 @@ Bagian 09 — Entry Model
 
 # [[ICT 2022 Entry Model]]
 
-![[chart_default_7034f2f9.svg]]
-
-
 Pernahkah kamu menonton film tentang seorang penembak jitu (sniper)? Seorang sniper tidak pernah berlari ke tengah medan perang dan menembak ke segala arah secara membabi buta. Ia akan bersembunyi di posisi yang strategis, mengatur napasnya, menunggu waktu yang tepat, dan baru menarik pelatuk ketika targetnya sudah benar-benar masuk ke dalam jangkauan bidiknya. Satu peluru, satu target. Efektif dan mematikan.
 
 Di dunia trading, **[[ICT 2022 Entry Model]]** adalah "senapan sniper" milikmu. Model ini adalah salah satu strategi yang paling populer dan banyak digunakan oleh para trader SMC (Smart Money Concepts), diajarkan langsung oleh sang kreator, Michael Huddleston, di serial mentorship gratisnya pada tahun 2022.
@@ -14,9 +11,6 @@ Di dunia trading, **[[ICT 2022 Entry Model]]** adalah "senapan sniper" milikmu. 
 Model ini tidak memintamu untuk menebak-nebak arah market setiap saat. Sebaliknya, ia memberimu sebuah *checklist* yang ketat. Jika semua syarat terpenuhi, kamu entry. Jika ada satu saja syarat yang bolong, kamu tutup chart dan pergi ngopi. Sesederhana itu! Kita akan membedah model ini dengan bahasa manusia yang mudah dipahami, tanpa istilah-istilah langit yang membingungkan.
 
 ## Tiga Pilar Utama ICT 2022 Model
-
-![[chart_default_c0019156.svg]]
-
 
 Setup ini tidak bisa muncul sembarangan. Ia membutuhkan tiga elemen penting yang harus terjadi secara berurutan. Kalau kamu kehilangan salah satunya, setup ini otomatis batal (invalid). Mari kita bahas satu per satu.
 
@@ -45,9 +39,6 @@ Secara visual di dalam chart, Displacement ditandai dengan munculnya candle-cand
 Jika harga hanya perlahan-lahan berbalik setelah menyapu likuiditas, itu artinya institusi belum benar-benar tertarik untuk mengubah tren. Kita butuh bukti berupa kekuatan (Displacement) untuk memastikan bahwa "uang besar" (Smart Money) benar-benar sudah masuk ke market.
 
 ## Langkah Eksekusi: Entry pada FVG
-
-![[chart_fvg_677c7644.svg]]
-
 
 Jika ketiga pilar di atas (Waktu, Sapuan Likuiditas, dan Displacement/MSS) sudah terjadi secara berurutan, apa langkah selanjutnya? Kita mencari "jejak" yang ditinggalkan oleh Displacement tadi.
 

@@ -4,17 +4,11 @@ Bagian 10 — XAUUSD Playbook
 
 # [[Waktu Terbaik Trading Gold]]
 
-![[chart_default_9308b36b.svg]]
-
-
 Dalam dunia trading, waktu adalah segalanya. Kamu bisa memiliki strategi yang paling akurat di dunia, tapi jika kamu mengeksekusinya di waktu yang salah, pasar tidak akan bergerak ke mana-mana, atau lebih buruk lagi, malah berbalik menghajarmu perlahan-lahan.
 
 Karakteristik XAUUSD (Gold) sangat dipengaruhi oleh jam buka bursa dunia (Trading Sessions). Mari kita bedah sesi per sesi, agar kamu tahu kapan harus agresif mencari peluang, dan kapan harus duduk manis menjaga modalmu.
 
 ## 1. Sesi Asia (Tokyo & Sydney)
-
-![[chart_default_db0f38c0.svg]]
-
 
 **Karakteristik:** Konsolidasi, Rentang Harga Sempit (Ranging), Pembangunan Likuiditas.  
 **Waktu Indonesia Barat (WIB):** Sekitar pukul 06.00 WIB - 13.00 WIB.
@@ -27,9 +21,6 @@ Dalam konsep *Smart Money Concepts (SMC)*, pergerakan lambat ini bukanlah hal ya
 
 ## 2. Sesi London (Eropa)
 
-![[chart_default_eaf862ee.svg]]
-
-
 **Karakteristik:** Manipulasi Awal, Penentuan Tren Harian.  
 **Waktu Indonesia Barat (WIB):** Sekitar pukul 14.00 WIB - 18.00 WIB.
 
@@ -41,9 +32,6 @@ Seringkali, algoritma bank akan melakukan **[[Judas Swing]]**—sebuah gerakan t
 
 ## 3. Sesi New York (Amerika) — Waktu Utama Gold!
 
-![[chart_default_71c66107.svg]]
-
-
 **Karakteristik:** Volatilitas Tertinggi, Rilis Berita Utama, Eksekusi Tren.  
 **Waktu Indonesia Barat (WIB):** Sekitar pukul 19.30 WIB - 23.00 WIB.
 
@@ -54,9 +42,6 @@ Selain itu, semua rilis data ekonomi Amerika Serikat yang sangat berdampak pada 
 **Fakta ICT:** Dalam metodologi ICT, rentang waktu pukul **21.00 - 22.00 WIB (10:00 - 11:00 AM NY Local Time)** sering disebut sebagai **Silver Bullet Time**. Pada rentang satu jam emas ini, sering kali terjadi pergerakan impulsif yang meninggalkan FVG ([[Fair Value Gap]]) bersih, memberikan peluang *entry* *pullback* dengan probabilitas yang sangat tinggi.
 
 ## Kesimpulan: Kapan Harus Trading?
-
-![[chart_default_aec06b74.svg]]
-
 
 Untuk menghindari frustrasi dan menjaga akurasi analisismu, fokuslah mencari peluang *setup* hanya pada jam-jam aktif atau biasa disebut dengan *[[Killzone]]*:
 

@@ -4,26 +4,17 @@ Bagian 10 — XAUUSD Playbook
 
 # [[Kenapa Gold Bergerak Cepat]]
 
-![[chart_default_b58a0db4.svg]]
-
-
 Kalau kamu pernah menatap chart XAUUSD saat rilis berita seperti NFP (Non-Farm Payroll) atau FOMC, kamu pasti tahu rasanya. Satu detik harga terlihat tenang, detik berikutnya sebatang *candle* raksasa sudah menembus layar. Pertanyaannya: **Kenapa Gold bisa bergerak secepat dan sebrutal itu?**
 
 Memahami alasan di balik pergerakan cepat ini bukan sekadar teori. Ini adalah kunci agar kamu tidak kaget, panik, dan akhirnya salah mengambil keputusan saat harga sedang "terbang" atau "terjun bebas".
 
 ## 1. Suntikan Volume Institusional (Displacement)
 
-![[chart_default_6c5bdfd9.svg]]
-
-
 Gold bukanlah pasar yang digerakkan oleh trader ritel seperti kita. Pasar ini dikendalikan oleh bank sentral, institusi finansial raksasa, dan *hedge funds*. Saat mereka memutuskan untuk masuk ke pasar, mereka tidak bertransaksi dengan 1 atau 10 Lot. Mereka masuk dengan volume ribuan lot sekaligus.
 
 Karena ukurannya yang masif, pesanan (order) mereka tidak bisa diserap secara instan oleh pasar yang tenang. Akibatnya, pesanan besar ini akan memakan setiap likuiditas yang ada di buku pesanan (order book), mendorong harga naik atau turun dengan sangat drastis dalam satu waktu. Inilah yang kita sebut sebagai **Displacement** (pergerakan impulsif kuat yang biasanya meninggalkan area FVG yang lebar).
 
 ## 2. Efek Domino dari Stop Loss (Liquidation Cascade)
-
-![[chart_liquidity_d7e37122.svg]]
-
 
 Bayangkan ada ribuan trader ritel yang menaruh *Stop Loss* (SL) di bawah sebuah *Support* penting. Dalam kacamata *Smart Money Concepts* (SMC), area ini disebut sebagai kolam likuiditas ([[Liquidity Pool]]).
 
@@ -33,9 +24,6 @@ Algoritma institusi sangat memahami mekanisme ini. Mereka sering dengan sengaja 
 
 ## 3. Kekosongan Likuiditas (Liquidity Voids)
 
-![[chart_liquidity_ff3bb08a.svg]]
-
-
 Terkadang, harga bergerak sangat cepat bukan karena volume belinya yang super masif, melainkan karena **tidak ada yang mau melawan (menjual) di harga tersebut**.
 
 Kondisi ini sering terjadi di jam-jam tertentu (seperti akhir sesi New York menuju Sydney), atau sesaat sebelum dan sesudah rilis berita krusial. Ketika order book di pasar sedang tipis (low liquidity), satu pesanan *buy* ukuran medium saja sudah cukup untuk membuat harga melompat jauh melewati "ruang kosong" (Liquidity Void) di dalam chart.
@@ -44,17 +32,11 @@ Kondisi ini sering terjadi di jam-jam tertentu (seperti akhir sesi New York menu
 
 ## 4. Kecepatan Algoritma Komputer (HFT)
 
-![[chart_default_5e522de2.svg]]
-
-
 Saat ini, sebagian besar perdagangan harian di bursa global dilakukan oleh program komputer super canggih yang disebut *High-Frequency Trading* (HFT). Mesin-mesin ini bisa membaca rilis berita ekonomi, data geopolitik, atau sentimen pasar dalam hitungan sepersekian milidetik.
 
 Sebagai contoh, ketika data inflasi (CPI) Amerika Serikat dirilis dan hasilnya sedikit saja berbeda dari prediksi para analis, algoritma HFT ini langsung menembakkan order secara beruntun. Inilah penyebab utama mengapa kamu sering melihat *whip-saw* (candlestick membentuk jarum panjang tajam ke atas lalu tiba-tiba turun ke bawah) di 1 detik pertama rilis berita besar.
 
 ## Lalu, Bagaimana Kita Harus Bersikap?
-
-![[chart_default_12844142.svg]]
-
 
 Mengetahui bahwa pergerakan Gold bisa "kesetanan" dan di luar nalar kapan saja, apa yang harus kita lakukan sebagai trader individu?
 

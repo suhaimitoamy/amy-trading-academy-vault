@@ -4,15 +4,9 @@ Bagian 19 — POI Selection Masterclass
 
 # Memilih POI yang Benar: Seni Menyaring Peluang
 
-![[chart_default_846e1b23.svg]]
-
-
 **Analogi Amy:** "Masalah trader biasanya bukan kekurangan area, melainkan terlalu banyak area. Memilih POI yang benar adalah tentang kualitas, bukan kuantitas."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_f3355b1a.svg]]
-
 
 Setelah belajar **[[Order Block]]**, **[[Fair Value Gap]]**, **[[Breaker Block]]**, dan **[[Mitigation Block]]**, banyak trader justru masuk ke masalah baru: chart mereka penuh dengan kotak. Hampir setiap area terlihat penting. Hampir setiap reaksi terasa layak ditunggu. Akibatnya, keputusan menjadi kabur.
 
@@ -28,9 +22,6 @@ Di sinilah pentingnya memahami cara memilih **POI (Point of Interest)** yang ben
 Di sini, kamu belajar berpindah dari cara baca yang reaktif menjadi lebih selektif. Kamu tidak lagi menandai semua area, tetapi mulai menyaring area yang paling layak ditunggu.
 
 ## 1. Apa Itu POI (Point of Interest)?
-
-![[chart_default_1aad84c2.svg]]
-
 
 **POI (Point of Interest)** adalah area harga yang layak diamati karena memiliki alasan teknis yang kuat untuk menjadi tempat reaksi market.
 
@@ -51,9 +42,6 @@ POI hanyalah **area observasi**. Artinya, saat harga masuk ke sana, trader mulai
 Inilah kesalahan umum trader pemula. Mereka melihat satu FVG atau satu OB, lalu langsung entry seolah area itu pasti bekerja. Padahal tugas trader bukan sekadar menemukan area, tetapi **menilai apakah area itu memang punya alasan kuat untuk bekerja**.
 
 ## 2. Mengapa Banyak Trader Salah Memilih POI?
-
-![[chart_fvg_f4e10a08.svg]]
-
 
 Ada beberapa alasan umum mengapa trader sering salah memilih POI:
 
@@ -81,9 +69,6 @@ Jadi, inti dari memilih POI yang benar bukan mencari sebanyak mungkin area, teta
 
 ## 3. Kualitas POI Lebih Penting daripada Jumlahnya
 
-![[chart_default_0ddc1e4a.svg]]
-
-
 Salah satu perubahan mindset paling penting dalam trading SMC/ICT adalah ini:
 
 **Intinya:** chart yang bersih dengan sedikit POI berkualitas jauh lebih berguna daripada chart penuh area yang tidak tersaring
@@ -100,9 +85,6 @@ Trader yang matang biasanya tidak sibuk menandai semua kemungkinan. Mereka justr
 Dengan cara ini, keputusan menjadi lebih sederhana, lebih jernih, dan lebih disiplin.
 
 ## 4. Faktor yang Menaikkan Kualitas POI
-
-![[chart_bullish_0038b18d.svg]]
-
 
 Sebuah POI menjadi lebih menarik jika memenuhi beberapa faktor berikut.
 
@@ -157,9 +139,6 @@ Semakin banyak alasan teknis yang bertumpuk secara logis, semakin menarik area t
 
 ## Patokan Cepat Saat Melihat Area
 
-![[chart_default_2f986ca5.svg]]
-
-
 **Patokan singkat:**
 
 * ****Konteks**** — **POI Berkualitas:** Searah HTF bias | **POI Lemah:** Melawan HTF bias
@@ -174,9 +153,6 @@ Semakin banyak alasan teknis yang bertumpuk secara logis, semakin menarik area t
 Tabel ini menunjukkan bahwa kualitas POI selalu datang dari **kombinasi faktor**, bukan dari bentuk area semata.
 
 ## 6. Urutan Berpikir yang Sehat Saat Memilih POI
-
-![[chart_default_996c150a.svg]]
-
 
 Banyak trader langsung mulai dari area. Padahal cara berpikir yang lebih sehat justru dimulai dari konteks.
 
@@ -227,9 +203,6 @@ Ini jauh lebih sehat daripada mulai dari chart penuh kotak lalu mencoba mencari 
 
 ## 7. POI Bukan Sinyal Berdiri Sendiri
 
-![[chart_default_41039fd9.svg]]
-
-
 Ini sangat penting.
 
 POI seharusnya tidak dibaca sebagai sinyal entry tunggal. POI lebih tepat dipahami sebagai:
@@ -249,9 +222,6 @@ Artinya, saat harga masuk ke POI, trader mulai memperhatikan:
 Dengan cara ini, POI menjadi bagian dari proses analisis, bukan shortcut untuk entry instan.
 
 ## 8. Hubungan POI dengan [[Premium dan Discount]]
-
-![[chart_default_96267d8d.svg]]
-
 
 Bab sebelumnya tentang **[[Dealing Range, Premium, dan Discount]]** sangat penting untuk dipakai di sini.
 
@@ -279,9 +249,6 @@ Jadi, sebelum mempercayai sebuah POI, selalu tanyakan:
 
 ## 9. Hubungan POI dengan Kill Zones
 
-![[chart_default_56afa58e.svg]]
-
-
 Waktu juga ikut memengaruhi kualitas POI.
 
 Area yang terbentuk saat **London Kill Zone** atau **New York Kill Zone** biasanya lebih menarik dibanding area yang terbentuk saat market sepi.
@@ -300,9 +267,6 @@ Sebaliknya, POI yang muncul di jam sepi sering menghasilkan reaksi yang lebih le
 Kill Zones bukan syarat mutlak, tetapi jelas menjadi filter tambahan yang sangat berguna.
 
 ## 10. Hubungan POI dengan [[Liquidity Sweep]] dan Displacement
-
-![[chart_liquidity_d6f8dc2e.svg]]
-
 
 POI yang paling layak biasanya lahir dari event yang penting, terutama:
 
@@ -326,9 +290,6 @@ Dengan kata lain:
 
 ## 11. Cara Menyaring POI Secara Praktis
 
-![[chart_default_7e2d165a.svg]]
-
-
 Saat melihat chart, kamu tidak perlu menandai semua area. Gunakan filter sederhana berikut:
 
 * apakah area ini searah dengan bias HTF?
@@ -344,9 +305,6 @@ Semakin banyak jawaban “ya”, semakin layak area itu dipertimbangkan.
 
 ## 12. Kapan Sebaiknya POI Diabaikan?
 
-![[chart_default_62b0af97.svg]]
-
-
 Tidak semua area harus dipakai. Abaikan POI jika:
 
 * melawan konteks HTF
@@ -361,9 +319,6 @@ Mampu mengabaikan area yang lemah sama pentingnya dengan mampu menemukan area ya
 
 ## 13. Chart Bersih = Keputusan Lebih Jernih
 
-![[chart_default_6199d263.svg]]
-
-
 Semakin sedikit area yang kamu tandai, biasanya semakin mudah kamu membaca market.
 
 Chart yang bersih membantu kamu:
@@ -377,9 +332,6 @@ Karena itu, salah satu tanda kematangan trader adalah **bukan semakin banyak gar
 
 ## 14. Glosarium Bab 6
 
-![[chart_default_d0fdd89b.svg]]
-
-
 * **POI (Point of Interest)**: area harga yang layak diamati karena berpotensi memicu reaksi market
 * **High Probability Setup**: setup yang memiliki kualitas dan probabilitas lebih tinggi karena didukung beberapa faktor penting
 * **Confluence**: pertemuan beberapa alasan teknis di satu area yang sama
@@ -392,9 +344,6 @@ Karena itu, salah satu tanda kematangan trader adalah **bukan semakin banyak gar
 
 ## 15. Ringkasan Bab
 
-![[chart_default_eafd160b.svg]]
-
-
 * Kualitas POI jauh lebih penting daripada jumlah POI.
 * POI yang baik harus dibaca dengan konteks, bukan hanya bentuk.
 * Faktor utama yang menguatkan POI adalah bias HTF, lokasi, sweep, displacement, freshness, dan target liquidity.
@@ -404,17 +353,11 @@ Karena itu, salah satu tanda kematangan trader adalah **bukan semakin banyak gar
 
 ## Penutup
 
-![[chart_default_8fe2ae2d.svg]]
-
-
 Kemampuan memilih POI yang benar adalah salah satu perbedaan besar antara trader yang masih menandai semua area dan trader yang mulai memahami kualitas. Saat kamu bisa menyaring area dengan lebih objektif, chart akan terasa lebih ringan, keputusan lebih jelas, dan eksekusi lebih disiplin.
 
 Di bab berikutnya, kita akan masuk ke pembahasan POI yang lebih spesifik, dimulai dari **Inversion [[Fair Value Gap]]**, yaitu area FVG yang berubah fungsi setelah ditembus.
 
 ## Catatan
-
-![[chart_default_d9ab967a.svg]]
-
 
 Latihan: buka chart kamu, lalu hapus semua area yang:
 
@@ -426,9 +369,6 @@ Latihan: buka chart kamu, lalu hapus semua area yang:
 Setelah itu, lihat berapa sedikit area yang benar-benar layak ditunggu. Di situlah kualitas mulai terasa.
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_64f28838.svg]]
-
 
 Entry hanya karena melihat OB atau FVG, tanpa mengecek bias, premium-discount, session, dan target liquidity.
 

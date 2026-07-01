@@ -4,26 +4,17 @@ Bagian 09 — Entry Model
 
 # [[Entry Setelah CISD]]
 
-![[chart_default_d53a4778.svg]]
-
-
 Dalam SMC dan ICT, kamu mungkin sudah sangat akrab dengan Market Structure Shift (MSS) atau Break of Structure (BOS). Namun, saat kamu ingin mendapatkan entri sniper dengan Stop Loss yang sangat tipis dan reaksi yang sangat cepat, menunggu MSS terkadang membuatmu terlambat. Di sinilah kamu perlu memahami konsep lanjutan yang disebut **[[Change in State of Delivery (CISD)]]**.
 
 Untuk memahaminya, bayangkan algoritma market sebagai sebuah truk pengiriman barang. Sepanjang pagi, truk ini mendapat instruksi untuk terus melaju ke Utara (mengantarkan harga naik atau *buy-side delivery*). Tiba-tiba, ada telepon dari pusat: "Stop ke Utara, ganti persneling, sekarang antarkan semua barang ke Selatan!" Momen pergeseran arah pengiriman yang terjadi secara instan di dalam mesin algoritma inilah yang disebut CISD. Di chart, ini adalah titik kritis di mana institusi resmi berbalik arah.
 
 ## Perbedaan CISD dengan MSS
 
-![[chart_default_54c44433.svg]]
-
-
 Market Structure Shift (MSS) terjadi saat sebuah *Swing High* atau *Swing Low* yang valid berhasil ditembus. Masalahnya, jarak dari pucuk harga ke Swing terdekat kadang cukup jauh. Saat MSS akhirnya terjadi, harga sudah lari terlalu jauh, membuat titik entrimu tidak ideal dan Stop Loss menjadi terlalu lebar.
 
 Sebaliknya, **CISD beroperasi di tingkat candle (mikro-struktur)**. CISD sering kali mendahului MSS, memberikanmu sinyal paling awal bahwa algoritma telah berganti gigi. Kamu tidak perlu menunggu Swing patah; kamu hanya perlu melihat bagaimana satu atau dua candle spesifik berperilaku.
 
 ## Mendeteksi CISD di Chart
-
-![[chart_default_a72fb953.svg]]
-
 
 Cara paling umum dan solid untuk mengidentifikasi CISD melibatkan candle ekstrim yang mengambil likuiditas:
 
@@ -34,9 +25,6 @@ Titik Open dari candle ekstrim tersebut adalah "gembok" algoritma. Begitu body c
 
 ## Kapan Menggunakan CISD? (Konteks Adalah Segalanya)
 
-![[chart_default_efa537a7.svg]]
-
-
 Ini aturan terpenting: **Jangan mencari CISD di tengah-tengah rentang harga secara acak (random).** CISD akan menjebakmu jika digunakan tanpa konteks yang tepat.
 
 CISD sangat mematikan ketika digunakan sebagai "Trigger" di Lower Timeframe (misalnya M5, M3, atau M1), *tepat setelah* harga menabrak area Higher Timeframe Point of Interest (HTF POI). Area HTF POI ini bisa berupa [[Fair Value Gap]] (FVG) H1, [[Order Block]] H4, atau level Liquidity harian yang sedang disapu.
@@ -44,9 +32,6 @@ CISD sangat mematikan ketika digunakan sebagai "Trigger" di Lower Timeframe (mis
 Saat harga membentur dinding HTF tersebut, turunlah ke timeframe kecil, lalu cari pergantian gigi (CISD) ini.
 
 ## Langkah-Langkah Setup Entry CISD
-
-![[chart_default_646622e1.svg]]
-
 
 Berikut adalah urutan mekanikal untuk mengeksekusi entry berbasis CISD:
 

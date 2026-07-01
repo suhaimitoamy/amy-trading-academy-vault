@@ -4,17 +4,11 @@ Bagian 12 — Risk Management
 
 # [[Floating Minus dan Harapan]]
 
-![[chart_default_5eafff35.svg]]
-
-
 Ada sebuah paradoks aneh yang menjangkiti hampir 90% trader pemula: **Ketika posisi sedang profit $5, mereka langsung panik dan buru-buru menutup posisi (Take Profit prematur). Tapi ketika posisi sedang minus $50, mereka tiba-tiba menjadi sangat sabar dan rela menunggunya berhari-hari.**
 
 Kenapa ini bisa terjadi? Jawabannya ada pada jebakan psikologis yang paling mematikan dalam trading: **Harapan (Hope)**.
 
 ## "Hope Is Not a Strategy"
-
-![[chart_default_429682b5.svg]]
-
 
 Di dunia nyata, memiliki harapan adalah sesuatu yang baik dan positif. Harapan membuat kita terus berjuang hidup. **TAPI DI MARKET, HARAPAN ADALAH RACUN.**
 
@@ -24,17 +18,11 @@ Ketika kamu berada dalam kondisi *floating minus* yang dalam, itu artinya analis
 
 ## Kenapa Kita Begitu Betah Menahan Floating Minus?
 
-![[chart_default_2edb4ed1.svg]]
-
-
 Alasan psikologisnya sederhana: Selama posisi merugi itu belum ditutup, otakmu menganggap bahwa kerugian itu **"belum nyata"** (Unrealized Loss). Otakmu menipu dirimu sendiri dengan berkata, *"Kan belum di-cut loss, jadi uangnya belum benar-benar hilang. Besok siapa tahu naik lagi."*
 
 Padahal secara matematis, *Equity* (uang bersihmu) sudah berkurang hari itu juga. Semakin lama kamu menahannya, kerugian akan semakin menggunung hingga mencapai titik yang tidak bisa diselamatkan lagi (Margin Call).
 
 ## Dosa Besar: Menggeser Stop Loss (SL)
-
-![[chart_liquidity_e0980f19.svg]]
-
 
 Penyakit "harapan" ini sering kali bermanifestasi dalam tindakan fatal: **Menggeser atau Menghapus Stop Loss.**
 
@@ -46,18 +34,12 @@ Ketika harga tembus ke 1985, SL-nya digeser lagi ke 1980. Akhirnya, mereka malah
 
 ## Cara Mengatasi Jebakan Harapan
 
-![[chart_default_eb91d3ab.svg]]
-
-
 Lalu bagaimana cara agar tidak terjebak dalam "harapan palsu" market?
 
 1. **Set and Forget.** Setelah kamu menganalisa, klik Entry, pasang angka Stop Loss, dan pasang angka Take Profit. Setelah itu? **Tutup aplikasinya.** Jangan ditongkrongi. Biarkan market melakukan tugasnya: mengenai SL atau TP. Percayalah pada analisamu, dan percayalah pada batas risikomu.
 2. **Pahami Titik Invalidation.** Stop Loss bukan sembarang angka. SL diletakkan di titik *Invalidation*—yaitu titik di mana *setup* analisamu secara teknikal sudah hancur. Kalau strukturnya sudah rusak, untuk apa dipertahankan?
 
 ## Kesimpulan
-
-![[chart_default_775d55e5.svg]]
-
 
 Buang jauh-jauh emosi dan harapan saat trading. Bertradinglah seperti robot yang tidak punya perasaan. Ketika posisi mengenai Stop Loss, jangan dianggap sebagai sebuah tragedi atau kegagalan. Di bab selanjutnya, **[[Cut Loss Bukan Kalah]]**, kita akan membahas cara merubah *mindset* saat menerima kerugian agar psikologimu tetap sehat.
 

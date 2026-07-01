@@ -4,17 +4,11 @@ Bagian 12 — Risk Management
 
 # [[Trading Tanpa Risk Itu Bahaya]]
 
-![[chart_default_95505adb.svg]]
-
-
 "Kok bisa ya saldo $1000 habis dalam satu malam?" Pertanyaan ini sering banget muncul dari teman-teman yang baru terjun ke dunia trading. Jawabannya sederhana, tapi sayangnya sangat sering diabaikan: **mereka trading tanpa pengaman, alias tanpa Risk Management.**
 
 Di [[Amy FX Academy]], kita selalu tekankan bahwa sehebat apapun analisamu, kalau kamu tidak punya sistem manajemen risiko (Risk Management), akun kamu tinggal menunggu waktu untuk "meledak" (Margin Call/MC). Trading tanpa manajemen risiko itu ibarat mengemudi mobil balap berkecepatan 200 km/jam tanpa rem dan tanpa sabuk pengaman. Cepat atau lambat, kecelakaan fatal pasti terjadi.
 
 ## Kenapa Risk Management Sangat Penting?
-
-![[chart_default_2156c739.svg]]
-
 
 Banyak pemula yang salah fokus ketika belajar trading. Mereka menghabiskan waktu berbulan-bulan, bahkan bertahun-tahun, hanya untuk mencari "Holy Grail" atau strategi trading rahasia yang akurasinya 100%. Faktanya? Strategi dengan akurasi 100% itu **tidak pernah ada**. Trader profesional dan institusi besar sekalipun sering mengalami yang namanya "Loss" (kerugian).
 
@@ -23,9 +17,6 @@ Lalu, apa bedanya trader profesional yang bisa konsisten profit dengan amatir ya
 Bedanya ada pada perlindungan modal. Trader profesional **tahu persis berapa maksimal kerugian yang siap mereka tanggung sebelum menekan tombol "Buy" atau "Sell"**. Sementara amatir, masuk ke pasar dengan modal nekat, lot gajah (lot besar yang tidak sesuai balance), dan hanya bersenjatakan "harapan" bahwa harga akan selalu bergerak sesuai dengan keinginan mereka.
 
 ## Ilusi "Pasti Balik Modal" dan Harapan Palsu
-
-![[chart_default_9eab4638.svg]]
-
 
 Salah satu penyakit paling mematikan dalam trading tanpa risk management adalah kebiasaan membiarkan posisi yang sedang merugi (floating minus) terus terbuka dengan harapan harganya akan kembali berbalik arah (reversal).
 
@@ -40,9 +31,6 @@ Contoh skenario yang sering menelan korban:
 
 ## Matematika Sederhana Kebangkrutan (Drawdown Recovery)
 
-![[chart_default_d24dada6.svg]]
-
-
 Mari kita bicara soal angka. Banyak orang tidak sadar betapa sulitnya mengembalikan modal yang sudah terlanjur amblas karena tidak disiplin menggunakan risk management. Ini yang kita sebut dengan hukum Drawdown Recovery.
 
 Bayangkan kamu punya modal $1000. Kamu trading asal-asalan dan mengalami kerugian sebesar 50% ($500). Saldo kamu sekarang tinggal $500.
@@ -52,9 +40,6 @@ Untuk kembali ke angka $1000, **kamu bukan butuh keuntungan 50% lagi, melainkan 
 Kalau kamu sampai rugi 90% (sisa modal $100), kamu harus menghasilkan profit sebesar 900% hanya untuk sekadar impas ke $1000. Secara psikologis dan matematis, ini hampir mustahil untuk dilakukan oleh trader pemula.
 
 ## Fungsi Utama Risk Management yang Wajib Dipahami
-
-![[chart_default_f9c3ef48.svg]]
-
 
 Jadi, untuk apa sebenarnya kita bersusah-payah membatasi lot dan membatasi risiko? Ada tiga fungsi utamanya:
 
@@ -73,9 +58,6 @@ Dengan risiko yang terukur (misal risiko per trade hanya 1% dari modal), akun ka
 **Analogi Feynman:** Anggaplah modal tradingmu adalah "Nyawa" dalam sebuah video game Arcade. Kalau nyawamu habis, kamu Game Over dan harus memasukkan koin baru. Risk Management adalah cara kamu mengatur agar kamu tidak kehilangan seluruh nyawamu hanya gara-gara tertabrak rintangan di level pertama. Dengan menjaga nyawa, kamu punya kesempatan untuk terus bermain, mempelajari pola musuh, dan akhirnya memenangkan permainan.
 
 ## Kesimpulan
-
-![[chart_default_37bd3cfc.svg]]
-
 
 Trading tanpa Risk Management bukan lagi disebut investasi, bisnis, atau trading yang sehat, melainkan murni **Judi/Gambling**. Kalau kamu masuk ke market tanpa rencana pembatasan risiko yang tertulis jelas, lebih baik kamu simpan saja uangmu. Tapi, kalau kamu siap memperlakukan trading sebagai bisnis profesional yang serius, mengamankan modal sebagai prioritas nomor satu, mari kita lanjut ke bab berikutnya: mempelajari cara mengukur **[[Risk per Trade]]**.
 

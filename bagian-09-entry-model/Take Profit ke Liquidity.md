@@ -4,9 +4,6 @@ Bagian 09 — Entry Model
 
 # [[Take Profit ke Liquidity]]
 
-![[chart_liquidity_e0825fa0.svg]]
-
-
 Bayangkan kamu sudah melakukan analisis dengan sangat teliti. Kamu menemukan [[Order Block]], menunggu konfirmasi, lalu klik "Buy". Harga benar-benar naik sesuai prediksimu! Kamu senang luar biasa. Profit sudah hijau. Tapi, karena kamu berharap harga akan naik sampai ke langit, kamu biarkan saja. Tiba-tiba, dari warna hijau yang indah, harga berbalik tajam dan menyentuh Stop Loss kamu. Dari cuan jadi boncos. Rasanya sakit, kan?
 
 Inilah yang sering terjadi pada trader pemula. Mereka tahu kapan harus masuk (entry), tapi kebingungan kapan harus keluar (exit). Banyak yang pakai cara *feeling*, "Kayaknya udah cukup deh." Atau pakai cara yang terlalu kaku, "Pokoknya aku harus Take Profit (TP) di rasio Risk:Reward 1:3 titik." Padahal, market tidak peduli dengan target khayalanmu. Market hanya peduli pada satu hal: **Liquidity (Likuiditas)**.
@@ -14,9 +11,6 @@ Inilah yang sering terjadi pada trader pemula. Mereka tahu kapan harus masuk (en
 Oleh karena itu, cara paling cerdas untuk menentukan target Take Profit adalah dengan menargetkan area likuiditas. Mari kita bongkar kenapa hal ini sangat penting dan bagaimana cara melakukannya seperti seorang profesional.
 
 ## Kenapa Market Selalu Mengejar Liquidity?
-
-![[chart_liquidity_16a100e4.svg]]
-
 
 Untuk paham kenapa kita harus Take Profit di area likuiditas, kamu harus ingat lagi pelajaran awal kita tentang cara kerja "Smart Money" atau uang-uang besar (bank, institusi keuangan raksasa). Mereka butuh volume transaksi yang super besar. Kalau mereka mau jualan (Sell) dalam jumlah raksasa, mereka butuh orang-orang yang sedang mau beli (Buy). Begitu juga sebaliknya.
 
@@ -30,9 +24,6 @@ Market bergerak layaknya sebuah magnet yang ditarik dari satu kolam likuiditas k
 **Analogi Sederhana:** Anggaplah kamu naik angkot. Angkot tidak akan berhenti secara acak di tengah jalan tol yang sepi. Angkot akan berhenti di titik-titik keramaian seperti halte, terminal, atau pasar karena di situlah banyak penumpang. Di market, "terminal" itu adalah kolam likuiditas (Liquidity Pools). Jadi, turunlah dari posisi trading-mu di "terminal" tersebut!
 
 ## Cara Menentukan Titik Take Profit (TP)
-
-![[chart_default_b2627b40.svg]]
-
 
 Sekarang, bagaimana prakteknya di chart? Semuanya tergantung pada arah posisi yang kamu ambil.
 
@@ -50,9 +41,6 @@ Kenapa? Karena saat harga menyapu lembah tersebut, Stop Loss dari para buyer (ya
 
 ## Seni Mengamankan Profit: Take Profit Parsial
 
-![[chart_default_e891eb85.svg]]
-
-
 Satu hal yang wajib kamu kuasai adalah manajemen emosi dan risiko saat posisi sedang *running*. Market itu liar dan tidak selalu bergerak lurus ke target akhirmu tanpa rintangan. Kadang harga sudah hampir menyentuh TP utama, lalu berbalik arah dan menyentuh Break Even atau bahkan Stop Loss. Ini bisa bikin frustasi.
 
 Solusinya? **Take Profit Parsial**. Artinya, kamu mencairkan sebagian dari keuntunganmu di titik-titik tertentu sebelum harga mencapai target akhir.
@@ -63,9 +51,6 @@ Solusinya? **Take Profit Parsial**. Artinya, kamu mencairkan sebagian dari keunt
 Dengan cara ini, psikologimu akan jauh lebih tenang. "Terserah market mau ngapain, aku udah kantongin duit dari TP 1," begitu kira-kira. Ini adalah rahasia trader profesional untuk tetap waras dan konsisten dalam jangka panjang.
 
 ## Jangan Serakah, Bayar Dirimu Sendiri
-
-![[chart_default_f909269c.svg]]
-
 
 Kesalahan fatal lainnya adalah terlalu kaku dengan garis TP. Misal, target kamu di harga 2000.00. Harga sudah sampai di 1999.80, lalu menunjukkan tanda-tanda pembalikan arah yang kuat. Tapi kamu bersikeras, "Nggak mau di-close! Harus kena garis!" Akhirnya harga berbalik jauh.
 

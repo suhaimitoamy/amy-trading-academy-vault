@@ -4,17 +4,11 @@ Bagian 24 — Market Structure Advanced
 
 # [[CHoCH, MSS, dan CISD]]
 
-![[chart_default_0431695e.svg]]
-
-
 Halo kembali di [[Amy FX Academy]]! Setelah di materi sebelumnya kita membedah perbedaan antara BOS valid dan BOS palsu ([[Liquidity Sweep]]), kini saatnya kita melangkah lebih dalam ke topik transisi arah market. Pada materi **[[CHoCH, MSS, dan CISD]]** ini, kita akan membahas tiga konsep krusial dalam *Market Structure Advanced* yang berfungsi sebagai sinyal paling awal bahwa tren sedang bersiap untuk berbalik arah.
 
 Banyak trader pemula sering kali terlambat menyadari bahwa tren sudah berakhir. Mereka terus mencari peluang \*Buy\* padahal market sudah secara diam-diam berbalik ke bawah (Downtrend). Akibatnya? Stop Loss mereka menjadi langganan tersapu pasar. Dengan memahami konsep CHoCH (Change of Character), MSS (Market Structure Shift), dan CISD (Change in State of Delivery), kamu akan memiliki kacamata \*X-Ray\* untuk melihat pergeseran aliran dana (order flow) institusional bahkan sebelum tren besar itu terlihat oleh mayoritas publik.
 
 ## 1. CHoCH (Change of Character)
-
-![[chart_default_884dbd64.svg]]
-
 
 **Change of Character (CHoCH)** adalah indikasi pertama bahwa sebuah pergerakan tren mungkin sedang mengalami kelelahan atau mulai berbalik arah. Secara harfiah, CHoCH berarti "perubahan karakter" dari pergerakan market.
 
@@ -29,9 +23,6 @@ Bayangkan sebuah mobil yang sedang melaju kencang di jalan tol (Uptrend). Mobil 
 **Penting:** CHoCH yang terjadi di tengah-tengah chart (tanpa menyentuh POI HTF yang jelas) sangat berisiko tinggi menjadi \*Fake CHoCH\* atau sekadar pergerakan \*pullback\* (koreksi) dari tren utama. Selalu pastikan CHoCH terjadi **setelah** harga bereaksi terhadap zona supply/demand atau [[Order Block]] yang kuat di HTF.
 
 ## 2. MSS (Market Structure Shift)
-
-![[chart_default_0a44cae1.svg]]
-
 
 Jika CHoCH adalah "lampu kuning" peringatan, maka **Market Structure Shift (MSS)** adalah "lampu hijau" konfirmasi bahwa struktur market memang telah bergeser. Konsep MSS ini sangat populer di kalangan trader aliran Inner Circle Trader (ICT).
 
@@ -51,9 +42,6 @@ Cara menggunakan MSS untuk Entry:
 
 ## 3. CISD (Change in State of Delivery)
 
-![[chart_default_1b44a141.svg]]
-
-
 Konsep yang ketiga ini, **[[Change in State of Delivery (CISD)]]**, adalah level yang lebih dalam lagi dari sekadar melihat struktur High dan Low. CISD membahas tentang *Order Flow* atau "Status Pengiriman Harga" yang dilakukan oleh algoritma market maker (sering disebut IPDA - Interbank [[Price Delivery]] Algorithm dalam ICT).
 
 Secara esensial, harga bergerak di antara dua mode pengiriman: mengantarkan harga ke area **Premium** (mencari sell) dan mengantarkan harga ke area **Discount** (mencari buy). Dalam sebuah Uptrend, status pengiriman harga didominasi oleh order \*Buy\* institusi. [[Order Block]] \*bullish\* akan dihormati, sementara [[Order Block]] \*bearish\* akan diabaikan/ditembus.
@@ -65,9 +53,6 @@ Misalnya, dalam Uptrend yang kuat, harga turun menyentuh \*Bullish [[Order Block
 **Catatan Amy:** Memadukan ketiganya adalah kunci eksekusi yang tajam. Jika kamu melihat [[Liquidity Sweep]] di HTF, kemudian di LTF terjadi CHoCH yang diiringi oleh Momentum MSS (meninggalkan FVG), dan pada saat yang sama sebuah [[Order Block]] berlawanan telah dihancurkan (CISD), maka kamu memiliki Setup A+ dengan probabilitas yang sangat tinggi!
 
 ## Menggabungkan [[CHoCH, MSS, dan CISD]] dalam Trading Plan
-
-![[chart_default_177af1fd.svg]]
-
 
 Sebagai trader \*Advanced SMC/ICT\*, kita tidak menggunakan ketiga konsep ini secara terpisah, melainkan merangkainya menjadi sebuah cerita yang logis. Mari kita lihat urutan ceritanya:
 
@@ -87,9 +72,6 @@ Kamu mengamati bahwa bantingan tersebut terdiri dari candle merah besar (\*Displ
 Kini kamu tidak lagi ragu. Kamu cukup memasang pending order (Sell Limit) di area FVG atau Bearish [[Order Block]] M15 yang baru saja tercipta dari pergerakan MSS tersebut. Ketika harga \*pullback\* naik mengambil nafas, ia akan menjemput ordermu lalu terjun sesuai arah tren baru.
 
 ## Penutup
-
-![[chart_default_32123e81.svg]]
-
 
 Membaca struktur pasar tidak melulu tentang menggambar garis dari ujung ke ujung. Dengan memahami narasi mendalam di balik [[CHoCH, MSS, dan CISD]], kamu tidak lagi sekadar menebak arah, melainkan membaca jejak langkah nyata dari uang besar (Smart Money) yang sedang masuk ke pasar. Terus asah instingmu dengan membedah chart historis. Di pelajaran selanjutnya, kita akan membahas lebih lanjut tentang perbedaan **[[Internal vs External Structure]]** agar kamu tahu persis kapan harus menahan \*Take Profit\* lebih jauh. Semangat terus belajarnya!
 

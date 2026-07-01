@@ -4,15 +4,9 @@ Bagian 06 — ICT Core
 
 # [[CISD Bullish]]
 
-![[chart_bullish_1b5ae12b.svg]]
-
-
 Sekarang mari kita bedah bentuk spesifik dari **[[CISD Bullish]]** (Change in State of Delivery ke arah naik). Ini adalah sinyal pertama yang memberitahu kita bahwa market mungkin sudah lelah turun dan siap untuk memantul ke atas.
 
 ## Syarat Terjadinya [[CISD Bullish]]
-
-![[chart_bullish_e7ba051e.svg]]
-
 
 Agar sebuah [[CISD Bullish]] dianggap valid dan bukan tipuan (fake out), ia harus memenuhi syarat-syarat berikut secara berurutan:
 
@@ -24,17 +18,11 @@ Agar sebuah [[CISD Bullish]] dianggap valid dan bukan tipuan (fake out), ia haru
 
 ## Jangan Terkecoh oleh Sumbu (Wick)
 
-![[chart_default_6c46a5ce.svg]]
-
-
 Satu aturan emas dalam CISD: **Harus ditutup dengan Body Candle!**
 
 Kalau harga hanya naik melewati candle bearish terakhir, tapi saat candle tersebut *Close* ternyata hanya meninggalkan sumbu panjang (wick) dan body-nya kembali turun ke bawah, **itu BUKAN CISD**. Itu hanyalah perburuan likuiditas tambahan ([[Liquidity Sweep]]), dan harga kemungkinan besar akan melanjutkan penurunannya.
 
 ## Cara Eksekusi (Entry)
-
-![[chart_default_2042a882.svg]]
-
 
 Kalau kamu sudah melihat [[CISD Bullish]] yang valid di Timeframe Kecil (misal M5), apa yang harus dilakukan?
 

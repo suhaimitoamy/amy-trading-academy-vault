@@ -4,15 +4,9 @@ Bagian 21 — IFVG / Inversion Model
 
 # [[Entry di IFVG]]
 
-![[chart_fvg_ba0b0089.svg]]
-
-
 Selamat datang di materi **[[Entry di IFVG]]**. Pembahasan ini adalah kelanjutan dari pemahaman dasar kita mengenai FVG yang gagal bertransformasi dalam modul **IFVG / Inversion Model**. Setelah Anda mampu mengenali secara tepat dan akurat kapan sebuah [[Fair Value Gap]] (FVG) benar-benar telah tertembus dan sah bertransformasi menjadi Inversion [[Fair Value Gap]] (IFVG), langkah paling vital berikutnya adalah mengeksekusi peluang emas tersebut menjadi sebuah posisi *trading* yang matang dan terukur. Kita akan mengupas tuntas teknik *entry*, konfirmasi, hingga penempatan *Stop Loss* (SL) dan *Take Profit* (TP) dengan prinsip Smart Money Concepts (SMC) & ICT.
 
 ## Syarat Mutlak Sebelum Melakukan [[Entry di IFVG]]
-
-![[chart_fvg_b53184c2.svg]]
-
 
 Inversion Model bukanlah sekadar strategi tebak-tebakan. Meskipun probabilitas kemenangannya sangat tinggi, ia tetap memerlukan kondisi pasar yang tepat. Sebelum Anda memutuskan untuk menarik pelatuk (*entry*) pada sebuah area IFVG, Anda **wajib** memastikan daftar periksa (*checklist*) berikut ini telah terpenuhi secara berurutan:
 
@@ -21,9 +15,6 @@ Inversion Model bukanlah sekadar strategi tebak-tebakan. Meskipun probabilitas k
 3. **Terjadi Market Structure Shift (MSS)**: Inversion yang Anda perdagangkan akan jauh lebih bertenaga jika proses tertembusnya FVG tersebut juga sekaligus memecahkan struktur pasar (Swing High untuk konfirmasi Bullish, atau Swing Low untuk konfirmasi Bearish). MSS memberikan kita konfirmasi ganda bahwa sentimen Smart Money telah sah berubah.
 
 ## Mekanika Eksekusi Entry pada Inversion Model
-
-![[chart_default_740cf565.svg]]
-
 
 Ketika sebuah FVG telah sah tertembus dan kini berstatus sebagai IFVG, area tersebut tidak lagi bertindak menahan harga searah tren lamanya, melainkan menjadi pijakan untuk tren yang baru. Mari kita bahas skenario eksekusinya secara mendetail:
 
@@ -47,9 +38,6 @@ Skenario ini terjadi ketika pasar sedang menanjak, meninggalkan banyak jejak **B
 
 ## Teknik Tingkat Lanjut: Precision Entry di Consequent Encroachment (CE)
 
-![[chart_default_74bb318d.svg]]
-
-
 Sebuah area FVG (dan demikian juga IFVG) terdiri dari ruang kosong (*gap*) antara *High* dari *candle* pertama dan *Low* dari *candle* ketiga. Terkadang *gap* ini cukup lebar. Jika Anda *entry* tepat di batas awal pintu *gap*, maka jarak *Stop Loss* Anda mungkin harus ditarik agak lebar. Untuk mengakali ini dan mendapatkan *Risk to Reward Ratio* (R:R) yang lebih tajam, para spesialis menggunakan titik **Consequent Encroachment (CE)**.
 
 Consequent Encroachment adalah garis tengah ukur atau titik tengah persis (50%) dari rentang/tinggi kotak FVG (IFVG) tersebut. Alih-alih melakukan *entry* di pintu depan IFVG, Anda menempatkan order *Limit* tepat di angka 50% dari IFVG. Konsekuensinya, terkadang order Anda bisa tidak tertembak (*missed order*) jika harga hanya menyentuh ujung depan IFVG lalu pergi. Namun keuntungannya, jika tertembak, SL Anda akan jauh lebih kecil, dan secara matematis potensi keuntungan Anda (R:R) bisa berlipat ganda.
@@ -59,9 +47,6 @@ Hal ini juga teramat berguna jika zona IFVG bersilangan tumpang tindih dengan FV
 **Penting:** Ingatlah satu hal: IFVG adalah "Lantai atau Plafon yang pernah hancur, lalu berubah fungsi". Jika harga melakukan *pullback* ke IFVG, namun ternyata harga menembus bablas dan **menutup bodi \*candle\*** di sisi luarnya lagi (gagal mempertahankan status barunya), berarti IFVG tersebut **tidak valid atau gagal total (invalidated)**. Segera \*cut-loss\* secara manual atau biarkan terkena SL awal Anda. Jangan pernah gunakan strategi *hold and hope* (tahan posisi dan berdoa). Jika algoritma memang ingin menggunakan IFVG, harga harus memantul dengan cepat dan tidak akan diam menginap berlama-lama di dalam zona tersebut.
 
 ## Mengapa Entry Pullback Lebih Utama Daripada Breakout?
-
-![[chart_fvg_b08a24b1.svg]]
-
 
 Sebagian besar trader ritel masih dikuasai oleh mentalitas *Breakout* murni. Begitu mereka melihat bodi \*candle\* berhasil menutup di luar garis FVG, mereka langsung melompat masuk menekan tombol \*Buy\* atau \*Sell\* secara sporadis karena takut ketinggalan kereta profit (sindrom FOMO - \*Fear of Missing Out\*). Mengapa kita tidak melakukan hal ceroboh tersebut pada model Inversion IFVG?
 

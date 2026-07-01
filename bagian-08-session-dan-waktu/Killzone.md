@@ -4,13 +4,7 @@ Bagian 08 — Session dan Waktu
 
 # [[Killzone]]
 
-![[chart_default_3c086b52.svg]]
-
-
 ## Membidik di Waktu yang Tepat: [[Killzone]]
-
-![[chart_default_3fe5a8b0.svg]]
-
 
 Dalam dunia militer, **[[Killzone]]** adalah area spesifik di mana penyergapan dilakukan karena memberikan keuntungan taktis maksimal. Dalam trading, konsep [[Killzone]] (populer dalam metode ICT/SMC) merujuk pada jendela waktu yang sangat sempit dan spesifik di mana probabilitas munculnya setup berkualitas tinggi (A+ Setup) sangatlah besar.
 

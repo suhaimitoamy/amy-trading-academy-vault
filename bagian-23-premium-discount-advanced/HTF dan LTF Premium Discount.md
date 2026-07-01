@@ -4,15 +4,9 @@ Bagian 23 — Premium Discount Advanced
 
 # [[HTF dan LTF Premium Discount]]
 
-![[chart_default_3b2a60b5.svg]]
-
-
 Selamat datang di materi **[[HTF dan LTF Premium Discount]]**. Pada pelajaran sebelumnya, Anda telah mempelajari cara menarik *[[Dealing Range]]* yang benar. Sekarang, kita akan membawa pemahaman itu ke tingkat yang jauh lebih dalam dengan menggabungkan dua dimensi waktu sekaligus: *Higher Timeframe* (HTF) dan *Lower Timeframe* (LTF). Ini adalah rahasia eksekusi presisi tinggi (*sniper entries*) dalam metodologi Smart Money Concepts (SMC) dan Inner Circle Trader (ICT).
 
 ## Sifat Fraktal Pasar: Konsep Matryoshka
-
-![[chart_default_073580d0.svg]]
-
 
 Pasar keuangan bersifat fraktal. Artinya, pola yang sama yang terjadi di grafik Bulanan (Monthly) juga akan terjadi di grafik 1 Menit (1M). Untuk memahaminya, bayangkan pasar ini seperti *Matryoshka* (boneka Rusia), di mana di dalam sebuah boneka besar terdapat boneka-boneka yang lebih kecil.
 
@@ -21,9 +15,6 @@ Sebuah *[[Dealing Range]]* di HTF (misalnya grafik Daily atau H4) yang sedang be
 Jawabannya terletak pada sinkronisasi **Premium/Discount Matrix** antara [[HTF dan LTF]].
 
 ## Menyelaraskan [[HTF dan LTF]]
-
-![[chart_default_3cc00770.svg]]
-
 
 Mari kita gunakan contoh skenario di mana tren utama di HTF (H4) adalah **Bullish**. Anda telah menarik *[[Dealing Range]]* dari *Swing Low* ke *Swing High* terakhir di H4.
 
@@ -43,9 +34,6 @@ Di LTF, tren saat ini masih Bearish. Tugas Anda adalah menunggu dengan sabar sam
 
 ## Eksekusi High Probability: The Ultimate Alignment
 
-![[chart_order_block_60c341a4.svg]]
-
-
 Setelah LTF (M15) berubah menjadi Bullish di dalam zona Discount HTF, sekarang M15 akan memiliki *[[Dealing Range]]* Bullish yang baru. Apakah Anda langsung membeli saat M15 CHoCH? **TIDAK.**
 
 Anda kembali menerapkan aturan *Premium & Discount* pada *[[Dealing Range]]* M15 yang baru terbentuk ini. Anda tarik Fibonacci dari *Low* ke *High* di M15, lalu tunggu harga terkoreksi turun ke zona **Discount LTF**.
@@ -62,9 +50,6 @@ Kondisi ini disebut sebagai **Discount of a Discount** (Murahnya dari yang murah
 **Penting:** Bahaya terbesar adalah terjebak membeli di *Premium LTF* meskipun Anda berada di *Discount HTF*. Selalu ingat bahwa meskipun HTF sudah "Murah", harga di LTF masih bisa terlalu "Mahal" dalam skalanya sendiri. Selalu tunggu keselarasan ganda ini.
 
 ## Premium/Discount Matrix (Matriks Eksekusi)
-
-![[chart_default_bd55be45.svg]]
-
 
 Untuk memudahkan memori visual Anda, gunakan panduan matriks berikut saat Anda menganalisis multi-timeframe:
 

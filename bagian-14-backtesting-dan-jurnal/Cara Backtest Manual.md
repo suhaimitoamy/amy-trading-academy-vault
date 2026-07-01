@@ -4,17 +4,11 @@ Bagian 14 — Backtesting dan Jurnal
 
 # [[Cara Backtest Manual]]
 
-![[chart_default_f0bec4f5.svg]]
-
-
 Setelah kamu mengerti mengapa backtesting itu wajib, pertanyaan selanjutnya adalah: *"Lalu, bagaimana cara memulainya?"* Bagi pemula, tidak perlu langsung membeli perangkat lunak (software) backtesting yang mahal atau belajar coding untuk membuat robot. Cara paling efektif untuk belajar di awal adalah dengan **Backtest Manual**.
 
 Backtest manual berarti kamu sendiri yang menggeser chart ke masa lalu, mengamati pergerakan harga satu per satu (seolah-olah sedang *live*), mencari setup sesuai dengan strategi kamu, lalu mencatat hasilnya. Proses ini sedikit memakan waktu, tapi dampaknya terhadap "jam terbang" visualmu (screen time) sangatlah luar biasa.
 
 ## Persiapan Sebelum Memulai
-
-![[chart_default_c65b13b0.svg]]
-
 
 Sebelum kamu membuka chart, pastikan tiga hal ini sudah siap:
 
@@ -23,9 +17,6 @@ Sebelum kamu membuka chart, pastikan tiga hal ini sudah siap:
 3. **Alat Pencatat (Jurnal):** Siapkan Spreadsheet (Excel / Google Sheets) atau minimal buku catatan kosong.
 
 ## Langkah-langkah Eksekusi Backtest Manual
-
-![[chart_default_912430a8.svg]]
-
 
 ### Langkah 1: Tentukan Batas Waktu Mundur
 
@@ -56,9 +47,6 @@ Catat tanggal, jam, RR, hasil akhir, serta ambil *screenshot* sebelum entry dan 
 **Tips:** Saat manual backtest, sangat wajar jika kamu menemukan "kebingungan" di awal. "Ini masuk setup nggak ya?" Kalau kamu bingung, berarti SOP strategimu kurang spesifik. Perjelas lagi aturannya.
 
 ## Target dari Latihan Ini
-
-![[chart_default_40602e74.svg]]
-
 
 Lakukan proses ini secara berulang minimal untuk 100 kali setup (bukan 100 hari, tapi 100 kali mengambil peluang trading). Saat kamu sudah mencatat 100 *trades* dengan aturan yang persis sama, kamu baru bisa menilai apakah sistem trading tersebut layak dilanjutkan (profitable) atau harus dibuang.
 

@@ -4,13 +4,7 @@ Bagian 08 — Session dan Waktu
 
 # [[London Session]]
 
-![[chart_default_5c2fd26b.svg]]
-
-
 ## Saat Market Terjaga: Sesi London
-
-![[chart_default_bb1fe669.svg]]
-
 
 Jika Sesi Asia ibarat air yang tenang di bendungan, maka **Sesi London** adalah momen ketika pintu air bendungan itu dibuka lebar-lebar. Sesi London adalah jantung dari perdagangan forex dan komoditas global. Berpusat di Eropa, sesi ini dimulai sekitar siang hingga sore hari waktu Indonesia (sekitar pukul 14:00 atau 15:00 WIB, tergantung musim daylight saving).
 

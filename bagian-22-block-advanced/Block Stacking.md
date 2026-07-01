@@ -4,15 +4,9 @@ Bagian 22 — Breaker, Mitigation, Rejection Advanced
 
 # [[Block Stacking]]
 
-![[chart_default_ef605354.svg]]
-
-
 Selamat datang di materi **[[Block Stacking]]**. Kita telah mempelajari berbagai jenis Block individu—mulai dari *[[Order Block]]*, *[[Breaker Block]]*, *[[Mitigation Block]]*, hingga *[[Rejection Block]]*. Namun, di dunia trading yang dinamis, terkadang kita tidak hanya menemukan satu sinyal di suatu area, melainkan beberapa sinyal yang menumpuk sekaligus. Fenomena inilah yang kita sebut sebagai **[[Block Stacking]]** (penumpukan blok) atau dalam istilah ICT sering disebut sebagai tumpang tindih *PD Arrays*.
 
 ## Apa itu [[Block Stacking]]?
-
-![[chart_default_c19e7559.svg]]
-
 
 **[[Block Stacking]]** adalah kondisi di mana dua atau lebih area institusional (seperti [[Order Block]], Breaker, Mitigation, FVG, atau [[Rejection Block]]) terbentuk pada tingkat harga (*price level*) yang sama atau sangat berdekatan. Alih-alih merespons satu *Point of Interest* (POI) tunggal, harga bereaksi terhadap sebuah **zona confluence** (pertemuan berbagai indikasi) yang memiliki lapisan-lapisan pesanan (orders) yang tebal.
 
@@ -21,9 +15,6 @@ Bayangkan sebuah tembok pertahanan. Satu [[Order Block]] mungkin seperti tembok 
 **Catatan Amy:** [[Block Stacking]] adalah salah satu rahasia utama untuk menemukan setup *A+ Probability*. Jika kamu bingung memilih antara dua POI (Point of Interest) yang berdekatan, periksa apakah kedua POI tersebut sebenarnya saling melengkapi. Area di mana mereka tumpang tindih (overlap) adalah titik *entry* terbaik dengan risiko paling minim (*sniper entry*).
 
 ## Jenis-Jenis [[Block Stacking]] yang Paling Powerful
-
-![[chart_default_28250222.svg]]
-
 
 Ada beberapa kombinasi penumpukan yang sangat sering terjadi dan memiliki tingkat keberhasilan yang sangat tinggi. Berikut adalah beberapa kombinasi favorit dalam eksekusi SMC tingkat lanjut:
 
@@ -41,9 +32,6 @@ Terkadang harga membuat puncakan pertama dengan ekor panjang ([[Rejection Block]
 
 ## Mengapa Institusi Melakukan [[Block Stacking]]?
 
-![[chart_fvg_1f864eb9.svg]]
-
-
 Di pasar finansial, harga digerakkan oleh likuiditas dan volume pesanan. Institusi besar (bank, *hedge fund*) tidak bisa mengeksekusi semua pesanan beli atau jual mereka dalam satu harga tunggal, karena hal itu akan memicu lonjakan harga instan yang merugikan mereka (*slippage* besar). Akibatnya, mereka memecah pesanan mereka di suatu zona harga tertentu.
 
 Ketika harga membentuk [[Block Stacking]], itu adalah jejak visual dari **algoritma pengiriman harga ([[Price Delivery]] Algorithm)** yang sedang membangun atau melindungi posisi besar. Institusi akan mempertahankan area "tumpukan" ini mati-matian, karena jika area ini tembus, mereka akan menderita kerugian massal. Itulah mengapa reaksi harga (bounce/rejection) di area tumpukan ini biasanya sangat tajam dan presisi.
@@ -51,9 +39,6 @@ Ketika harga membentuk [[Block Stacking]], itu adalah jejak visual dari **algori
 **Penting:** Jangan memaksakan diri untuk "melihat" [[Block Stacking]] jika sebenarnya tidak ada. Tumpukan blok yang valid harus **jelas terlihat** tanpa perlu memicingkan mata. Jika FVG dan [[Order Block]] letaknya berjauhan (lebih dari 10-15 pips di major pair), itu bukan *stacking*, melainkan dua POI yang terpisah, dan kamu perlu menentukan mana yang lebih kuat berdasarkan *Premium/Discount array*.
 
 ## Langkah Eksekusi dengan [[Block Stacking]]
-
-![[chart_default_70a198fc.svg]]
-
 
 Trading menggunakan [[Block Stacking]] membutuhkan kesabaran tingkat tinggi karena setup ini tidak muncul setiap saat. Berikut adalah langkah eksekusinya:
 

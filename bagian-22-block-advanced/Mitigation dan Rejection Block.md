@@ -4,15 +4,9 @@ Bagian 22 — Breaker, Mitigation, Rejection Advanced
 
 # [[Mitigation dan Rejection Block]]
 
-![[chart_order_block_66373fa8.svg]]
-
-
 Selamat datang di materi **[[Mitigation dan Rejection Block]]**. Setelah sebelumnya kita mendalami *[[Breaker Block]]* yang mematikan dan ditenagai oleh *[[Liquidity Sweep]]*, kali ini kita akan membahas dua jenis "Block" tingkat lanjut lainnya yang tidak kalah penting: **[[Mitigation Block]] (MB)** dan **[[Rejection Block]] (RB)**. Kedua konsep ini sering muncul dalam kondisi market yang berbeda dan memberikan peluang *entry* yang spesifik, terutama saat struktur harga tidak membentuk *sweep* atau saat harga merespons area likuiditas secara spesifik melalui ekor (*wick*) candle.
 
 ## Apa itu [[Mitigation Block]]?
-
-![[chart_order_block_cf05310c.svg]]
-
 
 **[[Mitigation Block]]** pada pandangan pertama terlihat sangat mirip dengan *[[Breaker Block]]*. Sama-sama merupakan [[Order Block]] yang gagal dan tertembus, yang kemudian difungsikan kembali sebagai level Support/Resistance. Namun, perbedaan krusialnya terletak pada **ketiadaan [[Liquidity Sweep]]** (sapuan likuiditas) sebelum penembusan struktur.
 
@@ -37,9 +31,6 @@ Institusi tidak suka merugi. Karena itu, saat tren turun mulai terbentuk, mereka
 
 ## Apa itu [[Rejection Block]]?
 
-![[chart_default_d42ba7df.svg]]
-
-
 Sekarang kita beralih ke **[[Rejection Block]]**. Konsep ini sangat menarik karena fokusnya bukan pada *body* candle seperti [[Order Block]] tradisional, melainkan pada **ekor (wick/shadow) candle** di titik-titik ekstrem (puncak atau lembah).
 
 **[[Rejection Block]]** terjadi ketika harga membentuk sebuah puncakan (High) atau lembahan (Low) dengan ekor yang sangat panjang, dan pada puncakan/lembahan berikutnya, harga terlihat seolah-olah akan menyapu ekor tersebut. Namun, alih-alih menyapu ujung ekor, harga justru **hanya menyapu area *body* candle ekstrem sebelumnya** dan langsung ditolak kuat (rejected) tepat di dalam rentang ekor panjang tersebut.
@@ -59,9 +50,6 @@ Sekarang kita beralih ke **[[Rejection Block]]**. Konsep ini sangat menarik kare
 **Catatan Amy:** [[Rejection Block]] pada dasarnya adalah bentuk mikro dari "[[Liquidity Sweep]]" yang gagal menembus ujung ekstrem (ujung wick), melainkan hanya mengumpulkan pesanan (mengisi *unfilled orders*) di rentang harga antara body dan ujung wick. Ini sering kali terlihat sebagai pola *Double Top / Double Bottom* yang sedikit miring, di mana puncak kedua lebih tinggi dari body pertama tapi tidak lebih tinggi dari ekor pertama.
 
 ## Strategi Menggabungkan [[Mitigation dan Rejection Block]]
-
-![[chart_order_block_43bcba6b.svg]]
-
 
 Dalam *Smart Money Concepts*, setup terbaik terjadi saat ada beberapa konfirmasi (confluences) yang saling mendukung. Bagaimana cara kita menggunakannya di pasar?
 

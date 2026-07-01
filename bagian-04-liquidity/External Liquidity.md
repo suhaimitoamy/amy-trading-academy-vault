@@ -4,26 +4,17 @@ Bagian 04 — Liquidity
 
 # [[External Liquidity]]
 
-![[chart_liquidity_7a2a60cb.svg]]
-
-
 Dalam metode SMC/ICT, pergerakan harga bukanlah sesuatu yang bergerak bebas tanpa tujuan. Harga selalu bergerak seperti pendulum yang berayun dari satu titik ekstrem ke titik ekstrem lainnya, dan mampir ke titik tengah untuk mengisi tenaga. Untuk membaca arah ayunan pendulum ini, kita membagi likuiditas ke dalam dua ruang lingkup spasial: **[[External Liquidity]]** (likuiditas luar) dan **[[Internal Liquidity]]** (likuiditas dalam).
 
 Di bab ini, kita akan fokus pada bagian luarnya terlebih dahulu: **External Range Liquidity (ERL)**. Bayangkan ini sebagai tembok benteng terluar dari sebuah kastil. Ini adalah batas maksimal dari pergerakan harga pada suatu rentang waktu tertentu.
 
 ## Apa Itu [[External Liquidity]]?
 
-![[chart_liquidity_3d7705d9.svg]]
-
-
 **[[External Liquidity]]** adalah kolam likuiditas yang berada tepat di luar batas atas dan batas bawah dari sebuah *Price Range* (rentang harga) yang sedang aktif. Secara sederhana, ini adalah [[Buy Side Liquidity]] (BSL) yang bersemayam di atas **Swing High** utama, dan [[Sell Side Liquidity]] (SSL) yang bersemayam di bawah **Swing Low** utama.
 
 Mengapa disebut "Eksternal"? Karena posisinya berada di ujung ekstrem pergerakan harga. Jika harga saat ini sedang bergerak naik turun di antara level 1000 (Low) dan 1100 (High), maka likuiditas yang ada di atas 1100 dan di bawah 1000 itulah yang disebut sebagai [[External Liquidity]].
 
 ## Karakteristik [[External Liquidity]]
-
-![[chart_liquidity_fb95d9cf.svg]]
-
 
 Kolam likuiditas eksternal ini biasanya sangat besar, karena ia tidak hanya mengumpulkan Stop Loss dari day trader (trader harian), tetapi juga mengumpulkan posisi dari swing trader dan investor institusional yang menahan posisi dalam jangka waktu lama.
 
@@ -33,9 +24,6 @@ Oleh karena itu, ketika harga berhasil mencapai [[External Liquidity]], dua hal 
 2. **Perubahan Bias (Directional Bias):** Setelah harga berhasil menyapu [[External Liquidity]] di salah satu sisi (misalnya sisi atas), tugas algoritma di area ekstrem tersebut selesai. Harga tidak lagi punya alasan untuk terus naik, sehingga ia akan mulai mencari target di arah yang berlawanan (ke bawah).
 
 ## Siklus Harga ([[Price Delivery]] Cycle)
-
-![[chart_default_215d7fd5.svg]]
-
 
 Ini adalah rahasia terbesar dalam membaca algoritma harga (IPDA). Algoritma pengiriman harga bekerja dalam sebuah siklus yang berulang tanpa henti:
 
@@ -49,9 +37,6 @@ Artinya:
 
 ## Cara Menentukan External Range
 
-![[chart_consolidation_e7b5b79b.svg]]
-
-
 Untuk bisa memanfaatkan konsep ini, kamu harus tahu cara menentukan batasan areanya (range). Berikut langkah praktisnya:
 
 1. Pilih Time Frame yang jelas (misalnya H4 atau Daily).
@@ -61,9 +46,6 @@ Untuk bisa memanfaatkan konsep ini, kamu harus tahu cara menentukan batasan area
 5. Selama harga bergerak di antara dua garis tersebut, harga sedang berada di dalam fase *Internal Range*.
 
 ## Aplikasi dalam Trading
-
-![[chart_default_07c9f104.svg]]
-
 
 Pemahaman tentang [[External Liquidity]] akan menyelamatkanmu dari kebiasaan "Membeli di pucuk". Jika kamu menyadari bahwa harga baru saja menembus Swing High H4 (berarti baru saja mengambil [[External Liquidity]]), kamu seharusnya **berhenti mencari posisi Buy**. Mengapa? Karena siklusnya mengatakan, setelah eksternal diambil, harga akan bergerak ke internal (turun/pullback).
 

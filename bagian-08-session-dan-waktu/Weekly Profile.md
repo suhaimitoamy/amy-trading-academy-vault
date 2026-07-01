@@ -4,13 +4,7 @@ Bagian 08 — Session dan Waktu
 
 # [[Weekly Profile]]
 
-![[chart_default_48cc0bdc.svg]]
-
-
 ## Melihat Gambaran Besar: [[Weekly Profile]]
-
-![[chart_default_30833d5b.svg]]
-
 
 Sejauh ini, kita telah membahas bagaimana pergerakan harga memiliki ritme di dalam satu hari (Sesi Asia, London, New York). Namun, tahukah Anda bahwa pola ritme yang sama juga terjadi dalam skala yang lebih besar, yaitu dalam rentang satu minggu penuh?
 

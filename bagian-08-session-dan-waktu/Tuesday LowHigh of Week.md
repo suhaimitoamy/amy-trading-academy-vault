@@ -4,13 +4,7 @@ Bagian 08 — Session dan Waktu
 
 # Tuesday Low/High of Week
 
-![[chart_default_3cfe80d5.svg]]
-
-
 ## Selasa: Pencipta Titik Ekstrem Mingguan
-
-![[chart_default_1f848231.svg]]
-
 
 Dalam analisa *[[Weekly Profile]]*, hari Selasa memegang peranan yang sangat vital. Secara statistik (terutama di pasar forex dan XAUUSD), hari Selasa adalah hari yang paling sering membentuk titik Terendah (Low of the Week) pada minggu yang Bullish, atau titik Tertinggi (High of the Week) pada minggu yang Bearish.
 

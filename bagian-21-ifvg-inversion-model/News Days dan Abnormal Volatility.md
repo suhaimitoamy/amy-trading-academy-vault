@@ -4,15 +4,9 @@ Bagian 21 — Session Timing Advanced
 
 # [[News Days dan Abnormal Volatility]]
 
-![[chart_default_03a6212e.svg]]
-
-
 **Analogi Amy:** "Berita adalah katalis, bukan penyebab utama. Market sering memakai berita sebagai alasan untuk mempercepat *delivery* menuju target liquidity yang lebih besar. Karena itu, yang berubah saat news bukan hanya kecepatannya, tetapi juga cara market bergerak."
 
 ## Masalah yang Sering Menjebak Trader
-
-![[chart_default_3f8a9b39.svg]]
-
 
 Banyak trader merasa strategi mereka tiba-tiba "rusak" saat ada rilis berita besar seperti NFP, CPI, atau FOMC. Setup yang biasanya terlihat rapi mendadak gagal. Harga bisa menembus *[[Order Block]]* kecil tanpa menghormati reaksi biasa, melakukan *sweep* yang jauh lebih dalam dari perkiraan, atau membentuk candle besar yang membuat trader merasa market sedang bergerak liar tanpa aturan.
 
@@ -31,9 +25,6 @@ Karena itu, memahami **News Days** dan **Abnormal Volatility** sangat penting. T
 Bab ini membantu trader memahami bahwa berita bukan musuh, tetapi juga bukan sesuatu yang boleh diremehkan. Dalam banyak kasus, berita hanya mempercepat tujuan yang memang sudah ada. Namun karena percepatannya sangat kuat, cara membaca market dan cara mengelola risiko harus ikut disesuaikan.
 
 ## 1. Apa Itu News Day?
-
-![[chart_default_eb1875a7.svg]]
-
 
 **News Day** adalah hari ketika ada rilis data ekonomi penting yang berdampak besar terhadap market, terutama jika berita itu menyangkut mata uang utama seperti USD.
 
@@ -74,9 +65,6 @@ Jadi, dalam banyak kasus, berita bukan mengubah logika market. Berita hanya memb
 
 ## 2. Apa Itu Abnormal Volatility?
 
-![[chart_default_a8af833f.svg]]
-
-
 **Abnormal Volatility** adalah kondisi ketika market bergerak jauh di atas ritme normalnya.
 
 Ini bisa terlihat ketika:
@@ -93,9 +81,6 @@ Dalam kondisi normal, market cenderung masih memberi ruang untuk membaca sweep, 
 Itulah sebabnya banyak trader merasa strategi mereka rusak saat berita besar keluar. Padahal yang rusak sering kali bukan logika market, melainkan **asumsi bahwa market masih bergerak dengan ritme normal**.
 
 ## 3. Ciri-Ciri Visual Abnormal Volatility
-
-![[chart_default_8749eb5c.svg]]
-
 
 Ada beberapa tanda visual yang sangat umum saat market memasuki kondisi volatilitas abnormal.
 
@@ -121,9 +106,6 @@ Harga bisa meloncat terlalu cepat sehingga entry dan stop tidak tereksekusi di t
 
 ## 4. Hari Normal vs News Day
 
-![[chart_default_40a3b989.svg]]
-
-
 **Patokan singkat:**
 
 * ****Tempo**** — **Hari Normal:** Lebih teratur dan lebih mudah dibaca | **News Day:** Lebih cepat, lebih agresif, kadang sangat kasar
@@ -137,9 +119,6 @@ Harga bisa meloncat terlalu cepat sehingga entry dan stop tidak tereksekusi di t
 Tabel ini penting agar trader tidak memaksa ekspektasi hari normal pada market yang sedang bergerak secara tidak normal.
 
 ## 5. Berita sebagai Katalis, Bukan Penyebab Utama
-
-![[chart_default_acc266ad.svg]]
-
 
 Ini salah satu ide terpenting dalam bab ini.
 
@@ -165,9 +144,6 @@ Tetapi:
 Dengan cara berpikir ini, trader tetap membaca market dari konteks, bukan dari sensasi headline.
 
 ## 6. Dampak News terhadap [[Order Block]], FVG, dan MSS
-
-![[chart_order_block_54fdbcd3.svg]]
-
 
 Saat volatilitas abnormal terjadi, alat analisis ICT tetap berguna, tetapi cara membacanya harus disesuaikan.
 
@@ -204,9 +180,6 @@ Jadi, MSS pada hari berita harus dibaca dengan konteks lebih besar dan tidak bol
 
 ## 7. Double Sweep dan False Confirmation
 
-![[chart_liquidity_2b68b396.svg]]
-
-
 Salah satu hal yang sering membingungkan pada hari berita adalah munculnya **double sweep**.
 
 Contohnya:
@@ -234,9 +207,6 @@ Karena itu, hari berita sangat rawan untuk trader yang:
 
 ## 8. Hubungan News Day dengan HTF Liquidity
 
-![[chart_liquidity_5e92c3ee.svg]]
-
-
 Semakin tinggi dampak berita, semakin penting trader kembali ke konteks HTF.
 
 Pada hari biasa, trader masih bisa banyak bekerja dengan intraday POI dan struktur yang lebih kecil. Tetapi pada hari news besar, market sering jauh lebih tertarik kepada objective HTF, seperti:
@@ -259,9 +229,6 @@ Ini membantu trader tidak terjebak membela level kecil saat market sedang bekerj
 
 ## 9. Sikap yang Lebih Sehat Saat Hari Berita
 
-![[chart_default_1a48b036.svg]]
-
-
 Pendekatan paling sehat pada hari berita bukan selalu mencari peluang, tetapi lebih dulu menentukan **apakah kondisi ini layak diperdagangkan**.
 
 Beberapa sikap yang lebih defensif dan sehat antara lain:
@@ -283,9 +250,6 @@ Semakin liar market, semakin penting kembali ke konteks besar. Jangan terlalu te
 Di hari tertentu, terutama saat struktur sangat kasar, keputusan terbaik memang tidak ikut serta. Ini bukan kelemahan. Ini bagian dari disiplin.
 
 ## 10. Trade atau No Trade?
-
-![[chart_default_49638b72.svg]]
-
 
 Salah satu keterampilan penting trader bukan hanya tahu kapan entry, tetapi juga tahu kapan **tidak trading**.
 
@@ -314,9 +278,6 @@ Tetapi:
 
 ## 11. Kapan Trader Harus Lebih Hati-Hati?
 
-![[chart_default_cfeb6a85.svg]]
-
-
 Trader perlu lebih hati-hati jika:
 
 * berita termasuk kategori berdampak sangat tinggi
@@ -329,9 +290,6 @@ Trader perlu lebih hati-hati jika:
 Kondisi seperti ini sering membuat trader bukan kalah karena analisis arah salah, tetapi karena **eksekusi di kondisi yang terlalu kasar**.
 
 ## 12. Kesalahan Umum di Hari Berita
-
-![[chart_default_7c97a350.svg]]
-
 
 ### 1. Mengira berita menciptakan arah dari nol
 
@@ -359,9 +317,6 @@ Padahal sering kali keputusan terbaik justru menunggu atau tidak ikut sama sekal
 
 ## 13. Glosarium Bab 11
 
-![[chart_default_958f907e.svg]]
-
-
 * **News Day**: hari dengan rilis data ekonomi berdampak tinggi yang dapat mempercepat pergerakan market
 * **Abnormal Volatility**: kondisi ketika market bergerak jauh di atas ritme normalnya
 * **Slippage**: selisih antara harga yang diharapkan dan harga eksekusi nyata saat market bergerak terlalu cepat
@@ -373,9 +328,6 @@ Padahal sering kali keputusan terbaik justru menunggu atau tidak ikut sama sekal
 * **Delivery**: proses market bergerak menuju target liquidity tertentu
 
 ## 14. Ringkasan Bab
-
-![[chart_default_e6eb7d21.svg]]
-
 
 Inti bab ini adalah:
 
@@ -389,9 +341,6 @@ Inti bab ini adalah:
 
 ## Penutup
 
-![[chart_default_96727294.svg]]
-
-
 Memahami **News Days** akan membuat kamu lebih tenang saat market bergerak di luar ritme normal. Ia tidak lagi langsung menganggap market sedang bergerak acak. Sebaliknya, ia mulai memahami bahwa di hari-hari tertentu, market memang sedang bekerja dengan tenaga yang jauh lebih agresif.
 
 Dari situ, trader menjadi lebih bijak. Ia tahu kapan harus menunggu, kapan harus memperkecil risiko, dan kapan harus berhenti memaksa setup kecil di tengah arus besar. Dan justru dari kedisiplinan seperti itulah modal dan psikologi bisa lebih terjaga.
@@ -399,9 +348,6 @@ Dari situ, trader menjadi lebih bijak. Ia tahu kapan harus menunggu, kapan harus
 Di bab berikutnya, pembahasan akan masuk ke **AMD (Accumulation, Manipulation, Distribution)**, yaitu cara baca yang membantu melihat bahwa bahkan di tengah volatilitas tinggi pun market tetap sering bergerak melalui urutan fungsi yang bisa dibaca.
 
 ## Catatan
-
-![[chart_default_2b599180.svg]]
-
 
 *Tugas praktik: buka kalender ekonomi lalu pilih hari ketika ada rilis besar seperti NFP, CPI, atau FOMC. Amati chart pada waktu rilisnya. Tandai high dan low yang disapu, lalu lihat apakah harga akhirnya bergerak menuju objective HTF yang sebenarnya sudah terlihat sebelumnya. Catat juga apakah timeframe kecil masih layak dipakai, atau justru lebih aman kembali ke konteks H1 dan H4.*
 

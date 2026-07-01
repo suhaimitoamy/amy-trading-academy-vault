@@ -4,17 +4,11 @@ Bagian 04 — Liquidity
 
 # Sweep vs Run
 
-![[chart_liquidity_f32c8fce.svg]]
-
-
 Kita telah mempelajari **Liquidity Sweep** (harga berbalik setelah mengambil likuiditas) dan **Liquidity Run** (harga terus melaju menembus likuiditas). Sekarang, mari kita letakkan keduanya berdampingan. Kemampuan untuk membedakan antara Sweep dan Run secara *real-time* adalah salah satu keterampilan paling berharga yang akan menyelamatkanmu dari banyak kerugian yang tidak perlu (Stop Loss beruntun).
 
 Banyak trader gagal menguasai SMC/ICT karena mereka memperlakukan Sweep sebagai Run, atau memperlakukan Run sebagai Sweep. Jika kamu salah mengidentifikasi, kamu otomatis akan berada di sisi market yang salah (melawan tren atau membeli di pucuk).
 
 ## Perbedaan Visual Utama
-
-![[chart_default_3e26985f.svg]]
-
 
 Cara termudah untuk membedakan keduanya adalah dengan melihat bentuk fisik candle (anatomi candle) tepat pada saat harga berinteraksi dengan garis likuiditas (misalnya Old High atau Equal Lows):
 
@@ -27,9 +21,6 @@ Cara termudah untuk membedakan keduanya adalah dengan melihat bentuk fisik candl
 
 ## Risiko Salah Identifikasi
 
-![[chart_default_fb200e2f.svg]]
-
-
 Mengapa membedakan keduanya sangat krusial? Mari kita lihat skenario kesalahan yang umum terjadi pada pemula:
 
 **Kasus 1: Menganggap Run sebagai Sweep.** Harga melesat naik dengan kuat menembus Previous Day High. Kamu melihatnya sekilas dan langsung berasumsi, "Wah ini pasti Sweep, mau turun nih, saya Sell sekarang ah!" Ternyata, candle ditutup full body di atas batas (Liquidity Run). Apa yang terjadi? Kamu baru saja melakukan *counter-trend* (melawan arus) di tengah momentum yang sangat besar. Posisi Sell kamu akan langsung tersapu bersih (terkena SL) karena harga lanjut naik.
@@ -38,9 +29,6 @@ Mengapa membedakan keduanya sangat krusial? Mari kita lihat skenario kesalahan y
 
 ## Aturan Emas (SOP): Tunggu Candle Close!
 
-![[chart_default_971b9811.svg]]
-
-
 Satu-satunya cara agar kamu tidak terjebak dalam dua skenario kesalahan di atas adalah dengan mematuhi satu aturan emas: **Jangan Pernah Menebak Sebelum Candle Ditutup (Wait for the Candle Close).**
 
 Saat sebuah candle sedang bergerak (live), ia bisa terlihat sangat besar dan meyakinkan seperti sebuah Liquidity Run. Namun, 1 menit sebelum waktu candle tersebut habis, algoritma bisa tiba-tiba menariknya kembali dan mengubahnya menjadi sebuah Sweep dengan ekor yang panjang. Kamu tidak akan tahu kebenaran dari pergerakan tersebut sampai jam pada candle tersebut berhenti berdetak.
@@ -48,9 +36,6 @@ Saat sebuah candle sedang bergerak (live), ia bisa terlihat sangat besar dan mey
 Oleh karena itu, latih kesabaranmu. Jika kamu melihat harga menyentuh level likuiditas, lipat tanganmu dan tunggu sampai candle selesai (close). Keputusanmu baru dibuat setelah melihat bentuk akhir penutupan candle tersebut.
 
 ## Konflik Multi-Timeframe (MTF)
-
-![[chart_default_7eb52222.svg]]
-
 
 Ini adalah jebakan tingkat menengah. Bagaimana jika di Time Frame M15 (15 Menit) terjadi **Liquidity Run** (close body di luar batas), tetapi di Time Frame H1 (1 Jam) pergerakan itu ternyata hanyalah sebuah **Liquidity Sweep** (meninggalkan wick panjang)?
 

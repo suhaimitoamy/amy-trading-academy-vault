@@ -4,15 +4,9 @@ Bagian 16 — Advanced Market Structure Reading
 
 # [[Complex Structure dan Sub-Structure (Memahami Lapisan Pasar yang Berlapis)]]
 
-![[chart_default_79b5b872.svg]]
-
-
 **Analogi Amy:** "Pasar adalah sebuah labirin yang terorganisir. Apa yang terlihat seperti kekacauan di permukaan sebenarnya adalah susunan struktur yang saling mengunci. Memahami sub-struktur adalah kunci untuk melihat keteraturan di tengah kompleksitas."
 
 ## Jangan Semua Patah Struktur Dianggap Sinyal
-
-![[chart_fvg_a917a9ed.svg]]
-
 
 Ketika menganalisis chart, trader sering dihadapkan pada situasi di mana pergerakan harga tidak selalu lurus dan jelas. Ada kalanya struktur terlihat sangat kompleks, dengan banyak ayunan kecil di dalam ayunan yang lebih besar. Tanpa pemahaman tentang **sub-structure**, trader akan mudah tersesat dan salah mengira koreksi kecil sebagai pembalikan tren besar.
 
@@ -39,9 +33,6 @@ Tetapi kalau trader memahami bahwa market memang punya **lapisan-lapisan struktu
 
 ## 1. Apa Itu Complex Structure?
 
-![[chart_default_66f6c94d.svg]]
-
-
 **Complex Structure** adalah kondisi ketika harga tidak bergerak dengan satu pola sederhana, tetapi membentuk banyak lapisan struktur di dalam satu rangkaian pergerakan.
 
 Sederhananya:
@@ -66,9 +57,6 @@ Sering kali itu hanya berarti market sedang membangun gerakan dengan cara yang b
 
 ## 2. Struktur Utama (Main Structure)
 
-![[chart_default_96e44335.svg]]
-
-
 **Struktur Utama** adalah cara baca besar dari tren market pada timeframe yang sedang kamu analisis. Ini adalah “peta jalan” utama yang menentukan apakah market sedang bullish, bearish, atau range pada skala yang lebih penting.
 
 ### Karakteristik Struktur Utama
@@ -90,9 +78,6 @@ Struktur utama membantu trader menjawab:
 * level apa yang benar-benar penting?
 
 ## 3. Sub-Structure (Internal Structure)
-
-![[chart_default_0c821011.svg]]
-
 
 **Sub-Structure** adalah struktur internal yang terbentuk di dalam satu kaki pergerakan atau di dalam struktur utama.
 
@@ -122,9 +107,6 @@ maka sub-structure sering membantu menjawab:
 
 ## Patokan Cepat Saat Membaca Structure
 
-![[chart_default_1c4efb17.svg]]
-
-
 **Patokan singkat:**
 
 * ****Skala**** — **Main Structure:** Makro | **Sub-Structure:** Mikro
@@ -138,9 +120,6 @@ maka sub-structure sering membantu menjawab:
 Tabel ini sangat penting, karena banyak trader terlalu fokus ke sub-structure lalu melupakan main structure.
 
 ## 5. Kenapa Sub-Structure Sering Membingungkan?
-
-![[chart_default_52957e28.svg]]
-
 
 Karena sub-structure bisa terlihat sangat aktif dan seolah-olah memberi arah yang kuat, padahal secara keseluruhan market belum berubah.
 
@@ -162,9 +141,6 @@ Jadi sub-structure bisa sangat menipu kalau tidak dibaca bersama main structure.
 
 ## 6. Peran Sub-Structure dalam Retracement
 
-![[chart_default_45a4fb6a.svg]]
-
-
 Salah satu tempat paling umum munculnya sub-structure adalah saat **retracement**.
 
 Misalnya:
@@ -184,9 +160,6 @@ Inilah sebabnya trader harus paham:
 * dan itu masih normal
 
 ## 7. Complex Structure dan Fraktal Market
-
-![[chart_default_49761dae.svg]]
-
 
 Pasar bersifat **fraktal**. Artinya pola yang mirip bisa muncul di berbagai skala:
 
@@ -210,9 +183,6 @@ Inilah kekuatan analisis berlapis.
 Trader tidak lagi bingung saat melihat arah yang tampak bertentangan, karena ia tahu **lapisan mana yang sedang aktif**.
 
 ## 8. Hubungan dengan Multi-Timeframe
-
-![[chart_default_e1613012.svg]]
-
 
 Konsep complex structure sangat erat dengan **multi-timeframe analysis**.
 
@@ -244,9 +214,6 @@ Kalau trader hanya melihat LTF, ia akan terlalu mudah terseret oleh sub-structur
 Kalau trader hanya melihat HTF, ia bisa tahu arah tetapi kurang presisi untuk masuk.
 
 ## 9. Hubungan dengan [[Internal dan External Liquidity]]
-
-![[chart_liquidity_477b87e4.svg]]
-
 
 Complex structure sangat erat dengan pembagian:
 
@@ -280,9 +247,6 @@ Jadi kalau market terlihat sibuk di dalam range, bisa jadi ia hanya sedang berge
 
 ## 10. Hubungan dengan [[Inducement]]
 
-![[chart_default_cdeffa7e.svg]]
-
-
 **[[Inducement]]** sangat sering muncul di level sub-structure.
 
 Kenapa?
@@ -305,9 +269,6 @@ Contoh:
 Jadi complex structure sering menjadi “rumah” bagi banyak [[Inducement]].
 
 ## 11. Hubungan dengan CHoCH dan MSS
-
-![[chart_default_6d61feb3.svg]]
-
 
 Di level sub-structure, trader sering melihat:
 
@@ -338,9 +299,6 @@ Pertanyaan terpentingnya selalu:
 **ini terjadi di lapisan mana?**
 
 ## 12. Cara Mengidentifikasi Secara Praktis
-
-![[chart_default_900dc19e.svg]]
-
 
 Agar tidak bingung, gunakan langkah sederhana ini:
 
@@ -378,9 +336,6 @@ Tanyakan:
 
 ## 13. Contoh Cara Membaca
 
-![[chart_default_64e379e7.svg]]
-
-
 ### Skenario Bullish
 
 * H4 bullish
@@ -412,9 +367,6 @@ Di sini:
 
 ## 14. Kesalahan Umum Trader
 
-![[chart_default_06b9433d.svg]]
-
-
 ### 1) Melihat market secara datar
 
 Trader tidak membedakan mana struktur utama dan mana sub-structure.
@@ -437,9 +389,6 @@ Padahal justru ada keteraturan yang lebih halus di dalamnya.
 
 ## 15. Glosarium Bab 12
 
-![[chart_default_fb283d88.svg]]
-
-
 * **Main Structure:** Struktur utama yang membentuk arah dominan market pada timeframe tertentu.
 * **Sub-Structure / Internal Structure:** Struktur internal yang berada di dalam satu leg atau range struktur utama.
 * **Trading Range:** Area antara high dan low utama yang sedang aktif.
@@ -451,9 +400,6 @@ Padahal justru ada keteraturan yang lebih halus di dalamnya.
 
 ## 16. Ringkasan Bab
 
-![[chart_default_c3620804.svg]]
-
-
 * Market memiliki lapisan struktur, bukan satu garis lurus.
 * **Main structure** adalah kompas arah utama.
 * **Sub-structure** adalah detail internal yang membantu timing dan refinement.
@@ -464,15 +410,9 @@ Padahal justru ada keteraturan yang lebih halus di dalamnya.
 
 ## Penutup
 
-![[chart_default_1b1114f2.svg]]
-
-
 Dengan memahami **complex structure** dan **sub-structure**, kamu tidak lagi akan merasa bingung saat melihat chart yang terlihat berantakan. Kamu mulai bisa memisahkan mana yang benar-benar penting dan mana yang hanya detail internal. Dari sinilah trader naik level: bukan lagi sekadar melihat banyak garis, tetapi memahami bahwa market memang bergerak dalam susunan struktur yang saling mengunci dan saling melengkapi.
 
 ## Catatan
-
-![[chart_default_e0624346.svg]]
-
 
 *Materi ini adalah jembatan penting menuju pemahaman fase-fase lanjutan market. Begitu kamu mampu melihat lapisan struktur dengan jernih, banyak konsep seperti [[Inducement]], MSS kecil, continuation, dan retracement akan terasa jauh lebih mudah dipahami.*
 

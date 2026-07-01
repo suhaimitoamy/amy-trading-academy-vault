@@ -4,24 +4,15 @@ Bagian 24 — Opening Gap Model
 
 # Kapan Tidak Trade: Seni Menunggu Peluang Berkualitas
 
-![[chart_default_5cc65156.svg]]
-
-
 **Analogi Amy:** "Trading bukan tentang seberapa sering kamu berada di pasar, melainkan seberapa berkualitas keputusan kamu saat berada di sana. Kadang-kadang, posisi terbaik yang bisa kamu ambil adalah tidak memiliki posisi sama sekali. Mengetahui kapan harus menjauh dari grafik adalah bentuk pertahanan modal yang paling tinggi."
 
 ## Setelah Entry, Tugasmu Bukan Lagi Menebak
-
-![[chart_default_a93868f4.svg]]
-
 
 Banyak trader terjebak dalam pola pikir bahwa mereka harus melakukan *trade* setiap hari untuk menjadi trader yang sukses. Mereka merasa bersalah atau takut ketinggalan (*FOMO*) jika layar monitor mereka tidak menunjukkan posisi yang terbuka. Akibatnya, mereka seringkali memaksakan *entry* pada kondisi pasar yang buruk, tidak jelas, atau berisiko tinggi. Padahal, dalam trading profesional, **tidak melakukan trade** adalah sebuah keputusan aktif yang sangat berharga.
 
 Memahami **Kapan Tidak Trade** adalah pembeda antara penjudi dan pebisnis. Pasar tidak selalu memberikan peluang yang memenuhi kriteria strategi kamu. Ada saat-saat di mana algoritma pasar sedang melakukan konsolidasi, manipulasi yang tidak teratur, atau pergerakan liar akibat berita fundamental. Bab ini akan mengajarkan kamu cara mengidentifikasi kondisi pasar yang "beracun", mengenali tanda-tanda *setup* berkualitas rendah, dan membangun disiplin untuk tetap diam saat pasar tidak memberikan apa yang kamu cari.
 
 ## 1. Tidak Trade Adalah Keputusan Aktif
-
-![[chart_default_419879c1.svg]]
-
 
 Banyak trader pemula menganggap hari tanpa *trade* sebagai hari yang sia-sia. Sebaliknya, trader profesional melihatnya sebagai kemenangan disiplin.
 
@@ -33,9 +24,6 @@ Banyak trader pemula menganggap hari tanpa *trade* sebagai hari yang sia-sia. Se
 * **Waktu Salah:** Peluang muncul di jam sepi (seperti saat pergantian sesi atau hari libur bank).
 
 ## 2. Mengidentifikasi Pasar "Choppy" (The Meat Grinder)
-
-![[chart_consolidation_c9f394f2.svg]]
-
 
 Pasar *choppy* adalah kondisi di mana harga bergerak bolak-balik tanpa arah yang jelas, seringkali menyapu *high* dan *low* secara bergantian tanpa menciptakan *displacement*.
 
@@ -50,9 +38,6 @@ Pasar *choppy* adalah kondisi di mana harga bergerak bolak-balik tanpa arah yang
 
 ## Patokan Cepat Saat Mengambil Keputusan
 
-![[chart_default_accc2685.svg]]
-
-
 **Patokan singkat:**
 
 * ****Bias**** — **Setup Berkualitas Tinggi (A+):** Selaras dengan Timeframe Tinggi (HTF) | **Setup Berkualitas Rendah (C):** Berlawanan atau tidak jelas
@@ -62,9 +47,6 @@ Pasar *choppy* adalah kondisi di mana harga bergerak bolak-balik tanpa arah yang
 * ****Lokasi**** — **Setup Berkualitas Tinggi (A+):** Di area *Deep Discount* atau *Premium* | **Setup Berkualitas Rendah (C):** Di area *Equilibrium* (tengah range)
 
 ## 4. Bahaya Trading Saat Berita Besar (High Impact News)
-
-![[chart_default_8271ed91.svg]]
-
 
 Berita seperti NFP, CPI, atau keputusan suku bunga (FOMC) menciptakan volatilitas yang sangat ekstrem. Meskipun ada peluang profit besar, risikonya seringkali tidak terukur karena adanya *slippage* (harga loncat) dan pelebaran *spread*.
 
@@ -76,9 +58,6 @@ Berita seperti NFP, CPI, atau keputusan suku bunga (FOMC) menciptakan volatilita
 
 ## 5. Kondisi Internal: Kapan kamu Harus Berhenti?
 
-![[chart_default_8d28fcfe.svg]]
-
-
 Trading bukan hanya soal grafik, tapi juga soal operatornya (kamu). Jangan trade jika:
 
 * **Baru Saja Mengalami Kerugian Besar:** kamu mungkin sedang dalam mode "balas dendam".
@@ -88,9 +67,6 @@ Trading bukan hanya soal grafik, tapi juga soal operatornya (kamu). Jangan trade
 
 ## 6. Glosarium Bab 14
 
-![[chart_default_e427ab72.svg]]
-
-
 * **Choppy Market:** Kondisi pasar yang bergerak tidak beraturan tanpa tren yang jelas.
 * **No-Trade Zone:** Area atau kondisi di mana trader sepakat untuk tidak melakukan transaksi.
 * **High Impact News:** Berita ekonomi yang memiliki pengaruh besar terhadap volatilitas harga.
@@ -98,9 +74,6 @@ Trading bukan hanya soal grafik, tapi juga soal operatornya (kamu). Jangan trade
 * **Analysis Paralysis:** Kebingungan karena terlalu banyak informasi yang saling bertentangan.
 
 ## 7. Ringkasan Bab
-
-![[chart_default_bd338fa1.svg]]
-
 
 * Kemampuan untuk tidak trade adalah salah satu keahlian terpenting dalam trading.
 * Hindari pasar yang *choppy*, bias yang tidak jelas, dan waktu di luar *Kill Zone*.
@@ -110,22 +83,13 @@ Trading bukan hanya soal grafik, tapi juga soal operatornya (kamu). Jangan trade
 
 ## Penutup
 
-![[chart_default_8a1595ea.svg]]
-
-
 Belajar untuk berkata "tidak" pada pasar akan memberikan kamu rasa kendali yang luar biasa. Kamu tidak lagi menjadi budak pergerakan harga, melainkan seorang pemburu yang sabar menunggu mangsa yang tepat. Dengan menjaga modal kamu di saat-saat buruk, kamu akan memiliki amunisi yang cukup saat peluang emas benar-benar muncul. Di bab berikutnya, kita akan membahas **Checklist Sebelum Entry**, untuk memastikan setiap *trade* yang kamu ambil telah melalui filter yang ketat.
 
 ## Catatan
 
-![[chart_default_938a946c.svg]]
-
-
 *Tugas Praktik: Tinjau kembali jurnal trading kamu. Cari 3 trade yang berakhir rugi karena kamu memaksakan entry di pasar yang choppy atau saat bias tidak jelas. Hitung berapa banyak modal yang bisa kamu selamatkan jika kamu memilih untuk tidak trade pada hari itu. Jadikan ini sebagai pengingat kuat untuk disiplin menunggu di masa depan.*
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_9a71e324.svg]]
-
 
 Mencari trigger lebih dulu lalu mencari alasan setelah posisi terbuka. Urutan yang sehat adalah validasi dulu, trigger kemudian.
 

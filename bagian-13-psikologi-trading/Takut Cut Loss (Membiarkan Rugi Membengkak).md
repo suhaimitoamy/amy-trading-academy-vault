@@ -4,17 +4,11 @@ Bagian 13 — Psikologi Trading
 
 # [[Takut Cut Loss (Membiarkan Rugi Membengkak)]]
 
-![[chart_default_efeabffb.svg]]
-
-
 **Takut Cut Loss** (takut memotong kerugian) adalah salah satu penyakit paling purba dan merusak dalam psikologi trading. Secara biologis, otak manusia memang didesain untuk menghindari rasa sakit. Mengakui kekalahan, mengklik tombol *close* posisi saat minus merah, dan merealisasikan kerugian adalah hal yang sangat menyakitkan bagi ego kita.
 
 Oleh karena itu, otak kita secara otomatis menciptakan mekanisme pertahanan diri dengan membisikkan ilusi: *"Jangan di-close dulu, siapa tahu bentar lagi candle-nya balik arah."* Di dunia trading, ilusi ini adalah tiket masuk ekspres menuju kehancuran akun (*Margin Call*).
 
 ## Harapan (Hope) Bukanlah Strategi Trading
-
-![[chart_default_ee9d899b.svg]]
-
 
 Dalam investasi dan trading profesional, "Harapan" adalah strategi yang paling buruk. Ketika analisamu sudah terbukti salah (misalnya harga menembus batas invalidasi atau *Support/Resistance* penting), kamu tidak seharusnya berharap. Kamu harus bertindak menyelamatkan sisa modal.
 
@@ -27,9 +21,6 @@ Di trading, posisi minus (*floating loss*) yang sudah menembus batas analisamu a
 
 ## Akar Masalah: Kenapa Kita Sangat Takut Cut Loss?
 
-![[chart_default_0208a6a0.svg]]
-
-
 Mari kita bedah secara psikologis, kenapa begitu sulit menekan tombol *Close Loss*:
 
 1. **Mengikatkan Harga Diri pada Analisa:** Banyak trader merasa kalau mereka terkena Stop Loss, berarti mereka bodoh atau gagal. Ini pemikiran yang salah besar. Trading adalah murni permainan probabilitas statistik. Kena SL bukan berarti kamu bodoh, itu hanya berarti skenario probabilitas di sesi itu tidak berpihak pada sistemmu. Titik.
@@ -37,9 +28,6 @@ Mari kita bedah secara psikologis, kenapa begitu sulit menekan tombol *Close Los
 3. **Tidak Rela Uangnya "Hilang":** Kamu sudah membayangkan uang $50 di akunmu itu bisa dipakai untuk jajan atau bayar tagihan. Saat melihat angkanya menyusut jadi $40, otakmu menolak realita dan ingin uang itu utuh kembali.
 
 ## Cara Mengobati Rasa Takut Cut Loss
-
-![[chart_order_block_2c43a525.svg]]
-
 
 Menjadi trader yang kebal secara mental memang butuh waktu, namun kamu bisa mempercepat prosesnya dengan metode berikut:
 

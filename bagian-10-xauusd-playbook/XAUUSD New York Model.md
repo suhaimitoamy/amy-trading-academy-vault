@@ -4,17 +4,11 @@ Bagian 10 — XAUUSD Playbook
 
 # [[XAUUSD New York Model]]
 
-![[chart_default_014db239.svg]]
-
-
 Sesi New York adalah "medan perang" utama sekaligus puncak pertunjukan untuk pergerakan harga XAUUSD. Saat bursa Amerika buka, bursa London masih beroperasi (fase ini disebut *London-New York Overlap*). Pertemuan dua raksasa finansial ini membuat jam-jam tersebut memiliki volume transaksi terbesar, volatilitas tertinggi, dan pergerakan tren paling kencang sepanjang hari.
 
 Bagi trader part-time di Indonesia, Sesi New York (mulai sekitar pukul 19.00 atau 20.00 WIB) adalah waktu yang sangat ideal karena bertepatan dengan waktu istirahat santai setelah bekerja. Mari kita bedah **New York Model** agar kamu tahu cara menjaring profit di malam hari tanpa begadang tanpa arah.
 
 ## Dua Wajah Sesi New York
-
-![[chart_default_04f75f7f.svg]]
-
 
 Berbeda dengan Sesi London yang sering bertugas membuat *[[Judas Swing]]* (manipulasi awal yang menjebak trader), Sesi New York lebih lugas. Ia biasanya akan melakukan salah satu dari dua tugas ini: **Meneruskan tren London (Continuation)**, atau **Membalikkan arah tren London sepenuhnya (Reversal).**
 
@@ -38,9 +32,6 @@ Skenario Reversal ini rawan mengecoh trader pemula. Kondisi ini terjadi jika per
 
 ## Faktor Berita (News Injection)
 
-![[chart_default_9ba3088f.svg]]
-
-
 Satu hal yang tidak bisa dipisahkan dari Sesi New York adalah rilis data fundamental ekonomi Amerika (USD News) yang dijadwalkan pada pukul 19.30 atau 20.30 WIB (08:30 AM waktu lokal New York).
 
 Data kalender ekonomi tingkat dewa seperti NFP, CPI (Inflasi), atau PPI akan menyuntikkan volatilitas brutal ke chart Gold. Harga bisa bergerak 100 hingga 250 pips hanya dalam hitungan detik. Jarum atas bawah akan terbentuk dengan liar.
@@ -48,9 +39,6 @@ Data kalender ekonomi tingkat dewa seperti NFP, CPI (Inflasi), atau PPI akan men
 **Aturan Besi:** JANGAN PERNAH menaruh posisi order terbuka (entry) pada 15 menit sebelum berita merah dirilis. Risiko *Slippage* (SL kamu tidak berfungsi dan tereksekusi di harga yang membuat akunmu ludes) sangat nyata. Biarkan beritanya rilis, biarkan debunya mereda. Masuklah 10-15 menit setelah news, ketika algoritma sudah membentuk struktur baru yang rapi.
 
 ## The Silver Bullet Hour (Jam Peluru Perak)
-
-![[chart_default_bad58232.svg]]
-
 
 Jika kamu tipe orang yang sibuk dan hanya ingin duduk 1 jam di depan *chart* mencari satu pelatuk (setup) terbaik, terapkan konsep **ICT Silver Bullet**. Waktu terbaiknya adalah **10:00 - 11:00 AM New York Local Time (sekitar 21.00 - 22.00 WIB atau 22.00 - 23.00 WIB tergantung bulan).**
 

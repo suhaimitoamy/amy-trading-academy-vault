@@ -4,26 +4,17 @@ Bagian 04 — Liquidity
 
 # [[Liquidity Run]]
 
-![[chart_liquidity_86dcfc55.svg]]
-
-
 Di dua bab sebelumnya kita belajar bahwa saat harga menyentuh area likuiditas (seperti Old High/Low), harga sering kali ditarik mundur (Sweep/Grab) dan berbalik arah. Lalu, apa yang terjadi jika harga menyentuh area likuiditas, tapi **tidak** berbalik arah? Apa yang terjadi jika harga terus melaju kencang menembus area tersebut? Inilah yang dalam konsep SMC/ICT disebut sebagai **[[Liquidity Run]]**.
 
 Bagi trader ritel, fenomena ini dikenal dengan nama *Breakout* yang sukses. Bagi kita, ini adalah sinyal penting bahwa algoritma sedang melakukan ekspansi ke arah tersebut, dan kita sama sekali tidak boleh melawannya.
 
 ## [[Apa Itu Liquidity]] Run?
 
-![[chart_liquidity_4ba97aa5.svg]]
-
-
 **[[Liquidity Run]]** terjadi ketika algoritma penggerak harga (IPDA) menargetkan sebuah [[Liquidity Pool]] (kolam likuiditas) dan menembusnya dengan momentum atau dorongan energi yang sangat besar (Displacement). Alih-alih berbalik arah meninggalkan ekor (wick) seperti pada kasus Sweep, harga terus "berlari" (Run) menembus batas tersebut.
 
 Yang paling membedakan [[Liquidity Run]] dari Sweep adalah **penutupan candle (Candle Close)**. Pada [[Liquidity Run]], badan candle (body) ditutup secara meyakinkan *di luar* level likuiditas (di atas Old High atau di bawah Old Low). Penutupan body ini memberi tahu kita bahwa Smart Money tidak sekadar mengambil Stop Loss untuk berbalik arah, tetapi mereka memang berniat memindahkan harga ke level harga yang baru.
 
 ## Mengapa [[Liquidity Run]] Terjadi?
-
-![[chart_liquidity_bfd8e42c.svg]]
-
 
 Ada dua alasan utama mengapa algoritma melakukan [[Liquidity Run]]:
 
@@ -32,9 +23,6 @@ Ada dua alasan utama mengapa algoritma melakukan [[Liquidity Run]]:
 
 ## Ciri-ciri [[Liquidity Run]] yang Kuat
 
-![[chart_liquidity_de01fcb0.svg]]
-
-
 Bagaimana cara kita membedakan [[Liquidity Run]] yang asli dengan Sweep yang belum selesai (masih proses membentuk wick di time frame lebih besar)? Perhatikan ciri-ciri berikut:
 
 * **Displacement (Momentum Kuat):** Pergerakan harga ditandai dengan candle berbadan tebal (full body/marubozu). Harga bergerak seolah-olah sedang terburu-buru.
@@ -42,9 +30,6 @@ Bagaimana cara kita membedakan [[Liquidity Run]] yang asli dengan Sweep yang bel
 * **Meninggalkan Inefficiency (FVG):** Karena harga "berlari" dengan sangat cepat ke satu arah, transaksi menjadi tidak seimbang. [[Liquidity Run]] hampir selalu meninggalkan *[[Fair Value Gap]] (FVG)* atau jejak ruang kosong (imbalance) di belakangnya. FVG inilah yang nantinya akan menjadi area entry kita.
 
 ## Cara Trading Menyikapi [[Liquidity Run]]
-
-![[chart_liquidity_340246a4.svg]]
-
 
 Kesalahan terbesar trader pemula saat melihat pergerakan harga yang melesat kencang ([[Liquidity Run]]) adalah mencoba melawannya. Mereka berpikir, "Wah harganya sudah naik terlalu tinggi, pasti sebentar lagi turun, saya Sell ah!" Ini adalah tindakan bunuh diri dalam trading, ibarat menangkap pisau yang sedang jatuh.
 

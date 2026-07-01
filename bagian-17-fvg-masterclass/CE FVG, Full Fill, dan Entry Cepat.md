@@ -4,9 +4,6 @@ Bagian 17 — FVG Masterclass
 
 # [[CE FVG, Full Fill, dan Entry Cepat]]
 
-![[chart_fvg_a7fd4996.svg]]
-
-
 Halo, selamat datang kembali di **Masterclass FVG**. Setelah pada materi sebelumnya kita belajar cara menyaring FVG yang kuat dan membuang yang lemah, pertanyaan terpenting berikutnya yang sering mengganggu pikiran setiap \*trader\* adalah: **"Di bagian mana persisnya dari sebuah FVG saya harus menekan tombol Buy atau Sell?"**
 
 Jika kamu mengamati \*chart\*, FVG tidak selalu berbentuk garis tipis. FVG sering kali berupa kotak (\*zone\*) yang cukup lebar. Memasang \*entry\* di ujung awal kotak bisa membuat \*stop loss\*-mu terlalu lebar. Menunggu harga mencapai ujung akhir kotak, terkadang justru membuatmu ketinggalan kereta karena harga telanjur terbang. Dilema inilah yang akan kita pecahkan hari ini dengan mempelajari tiga pendekatan eksekusi: **[[CE FVG, Full Fill, dan Entry Cepat]]**.
@@ -14,9 +11,6 @@ Jika kamu mengamati \*chart\*, FVG tidak selalu berbentuk garis tipis. FVG serin
 **Catatan Amy:** Jangan menebak-nebak di mana institusi akan masuk. Pahami kondisi \*market\* (apakah sedang sangat \*trending\* atau sedang bergerak lambat mencari likuiditas) untuk menentukan kedalaman koreksi yang paling masuk akal.
 
 ## Analogi Mengisi Bahan Bakar
-
-![[chart_default_2850611f.svg]]
-
 
 Bayangkan \*[[Fair Value Gap]]\* sebagai sebuah pom bensin yang harus didatangi oleh truk \*Smart Money\* sebelum mereka melanjutkan perjalanan panjang. Truk ini memiliki opsi pengisian bahan bakar:
 
@@ -28,9 +22,6 @@ Arah perjalanannya sama, tapi "ketergesa-gesaan" (momentum) dari truk tersebutla
 
 ## 1. Entry Cepat (Proximal Line / First Tap)
 
-![[chart_default_f8e6538e.svg]]
-
-
 *Entry Cepat* terjadi ketika harga baru saja menyentuh batas awal (ujung luar) dari area FVG, lalu langsung berbalik dengan sangat cepat. Pada Bullish FVG, ini adalah saat harga menyentuh ujung High dari Candle pertama. Pada Bearish FVG, ini adalah ujung Low dari Candle pertama.
 
 ### Kapan Pendekatan Ini Bekerja Paling Baik?
@@ -40,9 +31,6 @@ Pendekatan ini sangat ideal ketika pasar sedang berada dalam kondisi **High Mome
 Kelemahan dari *Entry Cepat* adalah \*stop loss\* yang harus kamu pasang menjadi cukup lebar (biasanya diletakkan di bawah FVG atau di bawah \*[[Order Block]]\* terakhir). Namun, peluangmu untuk "tertinggal kereta" sangatlah kecil.
 
 ## 2. CE FVG (Consequent Encroachment)
-
-![[chart_fvg_07515f7c.svg]]
-
 
 *Consequent Encroachment* (CE) adalah istilah keren yang dicetuskan oleh Inner Circle Trader (ICT) untuk menyebut level **50% (titik tengah) dari sebuah [[Fair Value Gap]]**. Level 50% ini bukanlah angka sembarangan. Di dunia algoritma perbankan dan institusi finansial, angka 50% merepresentasikan "keseimbangan yang adil" (\*fair equilibrium\*) untuk harga aset dalam rentang ketidakseimbangan tersebut.
 
@@ -56,9 +44,6 @@ Menggunakan CE sebagai titik \*entry\* adalah "jalan tengah" yang fantastis. \*S
 
 ## 3. Full Fill (Menutup Gap 100%)
 
-![[chart_fvg_b0f2b1ef.svg]]
-
-
 *Full Fill* terjadi ketika harga masuk sepenuhnya dan menutup 100% rentang *[[Fair Value Gap]]*. Dalam skenario ini, harga akan bergerak dari ujung awal FVG, melewati level CE (50%), hingga menyentuh batas akhir FVG (ujung candle ketiga).
 
 ### Kapan Harus Mengharapkan Full Fill?
@@ -68,9 +53,6 @@ Sebuah FVG cenderung akan mengalami *Full Fill* apabila kondisi pasar sedang lam
 Keuntungan utama dari masuk pada *Full Fill* adalah kamu mendapatkan \*Risk to Reward Ratio\* yang luar biasa masif karena \*stop loss\* sangat ketat (hanya beberapa \*pips\* di bawah batas FVG). Namun risikonya, kamu akan lebih sering "ketinggalan" (\*missed entry\*) karena harga sering kali sudah terbang dari \*Entry Cepat\* atau CE.
 
 ## Cara Memilih Strategi yang Tepat
-
-![[chart_default_91141c40.svg]]
-
 
 Tidak ada jawaban tunggal yang selalu benar. Semuanya kembali pada profil risikomu dan pembacaan \*momentum\* harian. Berikut adalah \*cheat sheet\* yang bisa kamu gunakan saat trading harian:
 

@@ -4,15 +4,9 @@ Bagian 30 — A+ Setup Library & Full Checklist
 
 # Silver Bullet Session ICT: Mencari Setup Presisi di Waktu Emas
 
-![[chart_default_a56f4acf.svg]]
-
-
 **Analogi Amy:** "Dalam trading, *kapan* sering sama pentingnya dengan *apa* dan *di mana*. Silver Bullet adalah jendela waktu spesifik ketika market lebih sering memberi setup yang presisi, efisien, dan selaras dengan pengambilan liquidity."
 
 ## Market Punya Jam Ramai dan Jam Menipu
-
-![[chart_default_75d03c47.svg]]
-
 
 Banyak trader sudah memahami konsep seperti *[[Order Block]]*, *[[Fair Value Gap]]*, *[[Liquidity Sweep]]*, atau *Market Structure Shift*, tetapi hasil eksekusinya tetap buruk. Masalahnya sering bukan karena konsepnya salah, melainkan karena setup dicari di waktu yang salah.
 
@@ -37,9 +31,6 @@ Dengan memahami Silver Bullet, trader tidak lagi merasa harus terus berada di de
 
 ## 1. Apa Itu Silver Bullet Session?
 
-![[chart_default_78eaf8e7.svg]]
-
-
 **Silver Bullet** adalah jendela waktu tertentu yang digunakan untuk mencari setup dengan probabilitas lebih tinggi, terutama setelah market selesai mengambil liquidity lalu mulai menunjukkan arah yang lebih jelas.
 
 Dalam praktik ICT, Silver Bullet biasanya dipakai bukan untuk menebak arah dari nol, tetapi untuk mencari **entry presisi** setelah konteks market mulai terbentuk.
@@ -60,9 +51,6 @@ Kalau konteks market tidak mendukung, Silver Bullet saja tidak cukup.
 Kalau konteks market sudah jelas, Silver Bullet bisa membantu trader menemukan entry yang jauh lebih rapi.
 
 ## 2. Kenapa Silver Bullet Sangat Berguna?
-
-![[chart_default_2c1bffff.svg]]
-
 
 Silver Bullet sangat berguna karena market tidak bergerak dengan kualitas yang sama di setiap jam.
 
@@ -95,9 +83,6 @@ Dengan begitu, trader tidak lagi:
 Jadi, fungsi Silver Bullet adalah **meningkatkan kualitas seleksi**, bukan membuat trader lebih sering trading.
 
 ## 3. Waktu Utama Silver Bullet
-
-![[chart_default_6a0b78fd.svg]]
-
 
 Dalam pembelajaran ICT, waktu Silver Bullet biasanya dibaca menggunakan **New York Time (NYT)** agar selaras dengan cara baca waktu institusional yang umum dipakai.
 
@@ -141,9 +126,6 @@ Jendela ini biasanya lebih kuat ketika:
 
 ## 4. Silver Bullet Bukan Sumber Arah, tetapi Sumber Presisi
 
-![[chart_default_e71d54e2.svg]]
-
-
 Ini sangat penting.
 
 Silver Bullet **bukan** alat untuk menjawab:
@@ -173,9 +155,6 @@ Dengan kata lain:
 **bias memberi arah, Silver Bullet memberi waktu.**
 
 ## 5. Model Dasar Setup Silver Bullet
-
-![[chart_default_7bebc54e.svg]]
-
 
 Agar setup Silver Bullet lebih sehat, trader sebaiknya tidak hanya melihat satu FVG lalu langsung entry. Yang lebih baik adalah menunggu urutan fungsi market yang jelas.
 
@@ -232,9 +211,6 @@ Tanpa target liquidity yang jelas, setup Silver Bullet mudah berubah menjadi ent
 
 ## 6. London Silver Bullet: Fungsi dan Karakter
 
-![[chart_default_8ee5e4c5.svg]]
-
-
 London Silver Bullet paling sering dipakai untuk mencari setup setelah market berinteraksi dengan **Asia Range**.
 
 Karena itu, karakter London Silver Bullet sangat dekat dengan:
@@ -267,9 +243,6 @@ Jadi, London Silver Bullet sering lebih dekat ke **manipulasi awal lalu entry ke
 
 ## 7. New York Silver Bullet: Fungsi dan Karakter
 
-![[chart_default_58b387b8.svg]]
-
-
 New York Silver Bullet biasanya lebih erat dengan **leg London** dan respons New York terhadap struktur yang sudah dibentuk sebelumnya.
 
 Karena itu, New York Silver Bullet sering dipakai untuk:
@@ -301,9 +274,6 @@ Jadi, New York Silver Bullet sering lebih dekat ke **continuation presisi**, mes
 
 ## Patokan Cepat Saat Membaca Session
 
-![[chart_default_024504f6.svg]]
-
-
 **Patokan singkat:**
 
 * ****Waktu (NYT)**** — **London Silver Bullet:** 03:00 - 04:00 AM | **New York Silver Bullet:** 10:00 - 11:00 AM
@@ -316,9 +286,6 @@ Jadi, New York Silver Bullet sering lebih dekat ke **continuation presisi**, mes
 Tabel ini bukan aturan mutlak, tetapi sangat membantu untuk membedakan fungsi umum masing-masing jendela.
 
 ## 9. Kenapa Silver Bullet Bisa Sangat Efektif?
-
-![[chart_default_92350fc4.svg]]
-
 
 Ada beberapa alasan kenapa Silver Bullet sangat sering dianggap efektif.
 
@@ -346,9 +313,6 @@ Jadi, efektivitas Silver Bullet bukan karena jam itu ajaib, tetapi karena jam it
 
 ## 10. Hubungan Silver Bullet dengan [[Liquidity Sweep]]
 
-![[chart_liquidity_a0a09267.svg]]
-
-
 Silver Bullet akan jauh lebih kuat jika trader memahami bahwa inti setup-nya sangat sering berawal dari **[[Liquidity Sweep]]**.
 
 Tanpa sweep, trader berisiko hanya membeli retrace atau menjual retrace tanpa tahu apakah market sudah benar-benar mengambil liquidity yang dibutuhkannya.
@@ -363,9 +327,6 @@ Karena itu, pertanyaan penting sebelum entry adalah:
 Semakin jelas sweep-nya, semakin sehat struktur Silver Bullet yang muncul setelahnya.
 
 ## 11. Hubungan Silver Bullet dengan Daily Bias
-
-![[chart_default_4b9bc70d.svg]]
-
 
 Silver Bullet tidak boleh dipakai melawan konteks besar tanpa alasan yang sangat kuat.
 
@@ -388,9 +349,6 @@ Kalau bias harian lemah, trader harus jauh lebih selektif. Silver Bullet bisa te
 Jadi, Silver Bullet sebaiknya dipakai untuk **mengeksekusi bias**, bukan menggantikan bias.
 
 ## 12. Kesalahan Umum Trader
-
-![[chart_default_4f62eaf1.svg]]
-
 
 ### 1. Trading di luar jam Silver Bullet
 
@@ -421,9 +379,6 @@ Padahal tidak setiap hari Silver Bullet memberi kondisi yang benar-benar sehat.
 Silver Bullet sangat bergantung pada disiplin jam. Kalau lewat dari window-nya, trader harus rela melepas.
 
 ## 13. Cara Membaca Silver Bullet Secara Sehat
-
-![[chart_default_6ff1a9a7.svg]]
-
 
 Gunakan urutan berpikir seperti ini:
 
@@ -465,9 +420,6 @@ Dengan urutan ini, Silver Bullet dipakai sebagai alat baca yang disiplin, bukan 
 
 ## 14. Glosarium Bab 19
 
-![[chart_default_252f79c0.svg]]
-
-
 * **Silver Bullet**: jendela waktu tertentu untuk mencari setup probabilitas tinggi dengan entry yang lebih presisi
 * **NYT (New York Time)**: standar waktu yang dipakai untuk membaca window Silver Bullet
 * **FVG ([[Fair Value Gap]])**: imbalance harga yang sering dipakai untuk area retrace entry
@@ -479,9 +431,6 @@ Dengan urutan ini, Silver Bullet dipakai sebagai alat baca yang disiplin, bukan 
 * **Delivery**: proses market bergerak menuju target liquidity tertentu
 
 ## 15. Ringkasan Bab
-
-![[chart_default_236ffa31.svg]]
-
 
 Inti bab ini adalah:
 
@@ -495,9 +444,6 @@ Inti bab ini adalah:
 
 ## Penutup
 
-![[chart_default_ec8fcb83.svg]]
-
-
 Memahami Silver Bullet akan mengubah cara trader memandang chart. Ia tidak lagi merasa harus aktif sepanjang hari. Ia mulai tahu bahwa kadang kualitas trading justru naik saat fokus dipersempit ke waktu-waktu yang benar-benar penting.
 
 Di titik ini, trader berhenti mengejar semua gerakan. Ia mulai menunggu market mengambil liquidity, menunjukkan shift, lalu kembali ke area entry yang lebih efisien di jendela waktu yang tepat.
@@ -505,9 +451,6 @@ Di titik ini, trader berhenti mengejar semua gerakan. Ia mulai menunggu market m
 Dan justru dari kombinasi **waktu**, **liquidity**, dan **struktur** itulah setup presisi lebih sering lahir.
 
 ## Catatan
-
-![[chart_default_0d7961bf.svg]]
-
 
 *Tugas praktik: tandai jendela Silver Bullet pada chart kamu selama beberapa hari. Amati apakah di dalam window itu terjadi sweep, MSS, dan FVG yang jelas. Catat mana yang benar-benar selaras dengan bias dan [[Draw on Liquidity]], lalu bandingkan hasilnya dengan setup yang kamu temukan di luar jam tersebut.*
 

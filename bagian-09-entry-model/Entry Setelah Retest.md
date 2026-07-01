@@ -4,17 +4,11 @@ Bagian 09 — Entry Model
 
 # [[Entry Setelah Retest]]
 
-![[chart_default_f5cdf6f3.svg]]
-
-
 Pernahkah kamu buru-buru pencet tombol "Buy" waktu melihat sebuah *candle* hijau panjang tiba-tiba menembus level *resistance* penting? Kamu takut ketinggalan kereta. Tapi begitu kamu *entry*, harganya malah langsung berbalik arah turun, menyentuh *Stop Loss*, dan baru setelah itu harga benar-benar naik meninggalkanku? Selamat, kamu baru saja menjadi korban dari **[[FOMO (Fear Of Missing Out)]]** dan *fake breakout*.
 
 Di dunia trading modern, langsung masuk ke pasar saat harga baru saja "jebol" *(breakout)* adalah salah satu cara tercepat untuk kehilangan uang. Smart Money (institusi besar) tahu betul kebiasaan trader retail yang suka mengejar harga. Itulah kenapa kita harus menggunakan pendekatan yang lebih elegan, lebih aman, dan lebih masuk akal secara struktur: **[[Entry Setelah Retest]]**.
 
 ## Apa Itu Retest? (Analogi Melompat Pagar)
-
-![[chart_default_d40f6892.svg]]
-
 
 Mari kita gunakan metode Feynman untuk memahami ini. Bayangkan kamu sedang berlari dan harus melompati sebuah pagar yang tinggi. Kamu berlari kencang, mengerahkan seluruh tenaga, lalu melompat. *Hap!* Kamu berhasil melewati pagar itu (ini adalah **Breakout** atau *Break of Structure/MSS*).
 
@@ -24,9 +18,6 @@ Harga yang menembus sebuah struktur penting membutuhkan energi besar (biasanya t
 
 ## Kenapa Tidak Boleh Entry Saat Breakout?
 
-![[chart_default_2db611f3.svg]]
-
-
 Di grup WA, banyak yang curhat: "Kak, kok tiap kali tembus *resistance*, aku *buy*, eh harganya malah terjun?" Jawabannya simpel: kamu sedang menyediakan likuiditas buat Smart Money.
 
 Smart Money membutuhkan banyak pesanan beli dari retail agar mereka bisa menjual posisi mereka, atau sebaliknya. Saat terjadi *breakout* buatan (fakeout), algoritma institusi dengan sengaja mendorong harga menembus level penting untuk memancing *breakout trader* masuk. Begitu banyak trader retail masuk dan menaruh *Stop Loss* tepat di bawah level *breakout* tersebut, Smart Money langsung menghantam harga ke arah sebaliknya. *Stop Loss* retail tersapu bersih (ini namanya *[[Liquidity Grab]]*).
@@ -35,9 +26,6 @@ Smart Money membutuhkan banyak pesanan beli dari retail agar mereka bisa menjual
 
 ## Anatomi Sebuah Retest yang Valid
 
-![[chart_default_121d5fad.svg]]
-
-
 Tidak semua mundurnya harga itu adalah *Retest* yang aman untuk kita *entry*. Dalam strategi *Smart Money Concepts (SMC)*, kita hanya merespons *retest* jika memenuhi syarat-syarat khusus. Retest yang berkualitas tinggi biasanya akan kembali menjemput area-area spesifik ini:
 
 * **[[Fair Value Gap]] (FVG):** Ketika harga melesat cepat dan meninggalkan ruang kosong, alam bawah sadar market selalu ingin mengisi ruang kosong itu agar harga seimbang (*fair value*). Retest sering kali hanya menyentuh area FVG sebelum melesat kembali.
@@ -45,9 +33,6 @@ Tidak semua mundurnya harga itu adalah *Retest* yang aman untuk kita *entry*. Da
 * **[[Breaker Block]]:** Level *support/resistance* struktural yang berhasil dihancurkan, lalu diuji kembali sebagai batasan arah baru.
 
 ## Cara Eksekusi [[Entry Setelah Retest]]
-
-![[chart_default_7586a7c1.svg]]
-
 
 Bagaimana langkah-langkah praktisnya saat *live trading*? Ikuti *blueprint* sederhana ini agar kamu tidak tersesat:
 
@@ -66,9 +51,6 @@ Sekarang, biarkan harga mundur *(pullback)* ke arah zona penjemputanmu. Di tahap
 **Tips Rahasia:** Semakin lama dan pelan harga melakukan *pullback* (retest) menuju zona kita, semakin tinggi probabilitas *setup* tersebut berhasil. Jika harga berbalik ke zona kita dengan *candle* besar dan ganas, waspadalah! Itu mungkin bukan *retest*, melainkan awal dari tren balik.
 
 ## Kenapa Metode Ini Sangat Bertenaga?
-
-![[chart_default_bfb20d24.svg]]
-
 
 Menunggu *retest* memberikan kamu keunggulan matematis dan psikologis yang luar biasa. Pertama, **Stop Loss kamu sangat jelas dan sempit**. Karena kamu masuk di pangkal pergerakan (OB atau FVG), kamu cukup meletakkan *Stop Loss* sedikit di luar batas *[[Order Block]]* atau *Swing Low/High* terakhir. Tidak perlu menebak-nebak.
 

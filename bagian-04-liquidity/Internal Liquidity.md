@@ -4,17 +4,11 @@ Bagian 04 — Liquidity
 
 # [[Internal Liquidity]]
 
-![[chart_liquidity_92320c13.svg]]
-
-
 Jika kita mengibaratkan pergerakan harga sebagai sebuah perjalanan melintasi kota, maka [[External Liquidity]] ([[Swing High dan Swing Low]]) adalah gerbang batas kota (ujung jalan). Lalu, apa yang ada di antara kedua gerbang batas tersebut? Di sanalah letak **[[Internal Liquidity]]**. Ini adalah "pom bensin" dan "rest area" yang harus disinggahi oleh harga untuk mengisi bahan bakar sebelum melanjutkan perjalanan ke ujung kota berikutnya.
 
 Memahami [[Internal Liquidity]] adalah kunci utama untuk mengetahui **di mana tepatnya kita harus melakukan entry**. Tanpa konsep ini, kamu akan selalu kebingungan mencari titik masuk (entry point) setelah arah pasar terkonfirmasi.
 
 ## Apa Itu [[Internal Liquidity]]?
-
-![[chart_liquidity_bdfb1659.svg]]
-
 
 **Internal Range Liquidity (IRL)** adalah semua bentuk likuiditas atau ketidakseimbangan (imbalance) yang bersemayam di *dalam* rentang harga (antara [[Swing High dan Swing Low]] utama). Berbeda dengan [[External Liquidity]] yang berupa tumpukan Stop Loss utuh, [[Internal Liquidity]] mayoritas berupa kekosongan pesanan (void/imbalance) yang ditinggalkan oleh pergerakan harga yang terlalu cepat.
 
@@ -22,17 +16,11 @@ Bentuk paling umum dan paling kuat dari [[Internal Liquidity]] adalah **[[Fair V
 
 ## Peran [[Internal Liquidity]] dalam Algoritma
 
-![[chart_liquidity_a6cbf43e.svg]]
-
-
 Algoritma harga (IPDA) diprogram untuk menjadi seefisien mungkin. Namun, saat institusi memasukkan pesanan besar (yang menyebabkan [[Liquidity Run]]), pergerakan harga menjadi terlalu cepat dan tidak seimbang, sehingga meninggalkan "lubang" (FVG) di chart. Lubang inilah yang disebut [[Internal Liquidity]].
 
 Peran utama [[Internal Liquidity]] adalah sebagai **Area Mitigasi (Rebalancing)**. Algoritma akan menarik harga kembali (pullback) ke dalam "lubang" tersebut untuk menyeimbangkan kembali pesanan yang terlewat. Setelah seimbang (mitigated), barulah harga memiliki fondasi yang kuat untuk melesat lagi menembus [[External Liquidity]].
 
 ## Siklus ERL - IRL - ERL (Master Algoritma)
-
-![[chart_default_c6f5f2c0.svg]]
-
 
 Sekarang mari kita gabungkan dengan bab sebelumnya. Inilah rahasia siklus pergerakan market yang berulang setiap hari, di setiap Time Frame:
 
@@ -44,9 +32,6 @@ Sekarang mari kita gabungkan dengan bab sebelumnya. Inilah rahasia siklus perger
 Mantra yang harus kamu ingat: *"Setelah harga mengambil [[External Liquidity]], ia akan mencari [[Internal Liquidity]]. Setelah berbalik dari [[Internal Liquidity]], ia akan mencari [[External Liquidity]]."*
 
 ## Cara Mencari Entry Menggunakan IRL
-
-![[chart_default_f2a885e0.svg]]
-
 
 Bagaimana cara praktis mengaplikasikannya di chart? Ikuti langkah-langkah ini:
 

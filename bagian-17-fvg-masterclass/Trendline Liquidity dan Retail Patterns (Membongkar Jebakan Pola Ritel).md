@@ -4,15 +4,9 @@ Bagian 17 — Advanced Liquidity Mapping
 
 # [[Trendline Liquidity dan Retail Patterns (Membongkar Jebakan Pola Ritel)]]
 
-![[chart_liquidity_3a40da71.svg]]
-
-
 **Analogi Amy:** "Garis tren yang terlihat sempurna di mata trader ritel sering kali justru menjadi [[Liquidity Pool]] bagi institusi besar. Semakin rapi sebuah pola, semakin besar kemungkinan market sedang membangun jebakan di baliknya."
 
 ## Masalah yang Sering Menjebak Trader
-
-![[chart_default_d41a3e67.svg]]
-
 
 Dalam dunia trading ritel, **trendline** dan pola chart seperti:
 
@@ -50,9 +44,6 @@ Materi ini akan mengubah cara pandang kamu terhadap pola-pola ritel. Kamu tidak 
 
 ## 1. Apa Itu Trendline Liquidity?
 
-![[chart_liquidity_33cf6c28.svg]]
-
-
 **Trendline Liquidity** adalah kumpulan order yang menumpuk di sekitar garis tren yang terlihat jelas.
 
 Kenapa order bisa menumpuk di sana?
@@ -75,9 +66,6 @@ Di sepanjang garis itu sering terkumpul:
 Semakin rapi trendline-nya, biasanya semakin besar kemungkinan order berkumpul di sana.
 
 ## 2. Kenapa Trendline Sangat Menarik bagi Market?
-
-![[chart_default_3596ae14.svg]]
-
 
 Karena trendline adalah salah satu alat paling populer di kalangan trader ritel.
 
@@ -107,9 +95,6 @@ Sering kali market juga **membiarkan liquidity dibangun** di tempat-tempat yang 
 
 ## 3. Retail Patterns sebagai Engineered Liquidity
 
-![[chart_liquidity_daf405f9.svg]]
-
-
 Institusi besar tahu persis pola apa saja yang populer di kalangan trader ritel.  
 Mereka tahu banyak trader diajarkan untuk mencari:
 
@@ -136,9 +121,6 @@ Jadi market bisa membentuk pola yang:
 Semakin rapi polanya, semakin berbahaya jika dibaca terlalu polos.
 
 ## 4. Contoh Retail Patterns yang Sering Menjadi Jebakan
-
-![[chart_default_9db21036.svg]]
-
 
 ### a. Double Top / Double Bottom
 
@@ -182,9 +164,6 @@ Smart Money melihat:
 
 ## Patokan Cepat Saat Membaca Gerakan Harga
 
-![[chart_default_adb0a4cc.svg]]
-
-
 **Patokan singkat:**
 
 * ****Trendline**** — **Perspektif Ritel:** Support / resistance diagonal yang kuat | **Perspektif Smart Money:** [[Liquidity Pool]] yang mudah dipetakan
@@ -200,9 +179,6 @@ Tabel ini sangat penting karena menunjukkan perubahan cara pandang:
 * smart money melihat liquidity di balik pola
 
 ## 6. Semakin Rapi Pola, Semakin Harus Curiga
-
-![[chart_default_baa4b8d3.svg]]
-
 
 Ini salah satu prinsip paling penting di bab ini.
 
@@ -227,9 +203,6 @@ Jadi:
 **semakin obvious, semakin rawan menjadi jebakan.**
 
 ## 7. Hubungan Trendline Liquidity dengan Stop Loss Liquidity
-
-![[chart_liquidity_e3ec8433.svg]]
-
 
 Salah satu istilah glosarium yang sangat relevan di sini adalah **Stop Loss Liquidity**.
 
@@ -257,9 +230,6 @@ Di sini trendline bukan alat perlindungan, tetapi tempat order dikumpulkan.
 
 ## 8. [[Liquidity Sweep]] pada Trendline
 
-![[chart_liquidity_2b66c2b4.svg]]
-
-
 Salah satu perilaku paling umum di area trendline adalah **[[Liquidity Sweep]]**.
 
 Contoh:
@@ -284,9 +254,6 @@ Di sinilah trader mulai mengerti bahwa:
 
 ## 9. Liquidity Trap, Fakeout, dan Deception
 
-![[chart_liquidity_7b794690.svg]]
-
-
 Trendline liquidity sangat dekat dengan beberapa istilah penting di glosarium:
 
 ### a. Liquidity Trap
@@ -306,9 +273,6 @@ Kenapa? Karena pola ritel adalah tempat terbaik untuk memancing partisipasi mass
 
 ## 10. Hubungan dengan [[Inducement]]
 
-![[chart_default_d0e35a2b.svg]]
-
-
 **[[Inducement]]** juga sangat sering hadir di sekitar retail patterns.
 
 Contoh:
@@ -327,9 +291,6 @@ Jadi trendline liquidity sering menjadi:
 * dan tempat trader ritel kehilangan objektivitas
 
 ## 11. Kenapa Institusi Menargetkan Area Ini?
-
-![[chart_default_161c67a9.svg]]
-
 
 Institusi besar perlu volume besar untuk masuk tanpa menggerakkan harga terlalu jauh dari level yang mereka inginkan.
 
@@ -353,9 +314,6 @@ Ini sangat sesuai dengan konsep glosarium seperti:
 Market bukan sekadar “melihat” pola, tetapi memanfaatkan pola sebagai sumber order.
 
 ## 12. Cara Bertahan dan Memanfaatkan Jebakan
-
-![[chart_default_3cae72c3.svg]]
-
 
 ### a. Jangan Menjadi yang Pertama
 
@@ -389,9 +347,6 @@ Jawaban itulah yang sering menjadi target harga.
 
 ## 13. Contoh Cara Membaca
 
-![[chart_default_a543f9b3.svg]]
-
-
 ### Skenario Trendline Naik
 
 * harga terus menghormati trendline naik
@@ -422,9 +377,6 @@ Di sini:
 
 ## 14. Kesalahan Umum Trader
 
-![[chart_default_b999d832.svg]]
-
-
 ### 1) Menganggap trendline sebagai dinding pasti
 
 Padahal itu sering hanya area liquidity.
@@ -447,9 +399,6 @@ Trader terlalu cepat masuk sebelum market selesai mengambil order.
 
 ## 15. Glosarium Bab 14
 
-![[chart_default_0369a615.svg]]
-
-
 * **Trendline Liquidity:** liquidity yang terkumpul di sepanjang garis tren diagonal.
 * **Engineered Liquidity:** liquidity yang sengaja dibangun melalui pola harga yang rapi.
 * **Liquidity Trap:** Jebakan liquidity yang membuat trader masuk di posisi yang salah.
@@ -461,9 +410,6 @@ Trader terlalu cepat masuk sebelum market selesai mengambil order.
 
 ## 16. Ringkasan Bab
 
-![[chart_default_16c5235d.svg]]
-
-
 * Garis tren dan retail patterns bukan sekadar alat visual; mereka sering menjadi tempat liquidity dibangun.
 * Semakin rapi pola, semakin besar potensi manipulasi.
 * Trendline liquidity sangat erat dengan Stop Loss massa dan breakout orders.
@@ -473,15 +419,9 @@ Trader terlalu cepat masuk sebelum market selesai mengambil order.
 
 ## Penutup
 
-![[chart_default_f260634c.svg]]
-
-
 Dengan memahami **Trendline Liquidity** dan **retail patterns** sebagai bentuk **engineered liquidity**, kamu tidak lagi akan terlalu kagum pada pola-pola yang terlihat indah di chart. Sebaliknya, kamu akan mulai bertanya: **siapa yang sedang dipancing di sini, dan liquidity siapa yang sedang dibangun?** Dari sinilah trader mulai berubah dari kamu pola menjadi kamu niat market.
 
 ## Catatan
-
-![[chart_default_bab1e12e.svg]]
-
 
 *Materi ini sangat penting untuk membentuk pola pikir yang lebih dewasa. Jangan buru-buru percaya pada pola yang terlalu rapi. Di market, hal yang paling obvious sering justru menjadi tempat di mana jebakan paling mahal sedang disiapkan.*
 

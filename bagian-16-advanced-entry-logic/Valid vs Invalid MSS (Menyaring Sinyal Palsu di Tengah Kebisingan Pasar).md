@@ -4,15 +4,9 @@ Bagian 16 — Advanced Market Structure Reading
 
 # [[Valid vs Invalid MSS (Menyaring Sinyal Palsu di Tengah Kebisingan Pasar)]]
 
-![[chart_default_d587500e.svg]]
-
-
 **Analogi Amy:** "Pasar sering kali memberikan harapan palsu melalui penembusan level yang terlihat meyakinkan namun tidak memiliki fondasi. Kemampuan untuk membedakan antara pergeseran struktur yang sejati dan jebakan liquidity adalah pembeda antara trader profesional dan trader ritel."
 
 ## Jangan Semua Patah Struktur Dianggap Sinyal
-
-![[chart_fvg_171fd368.svg]]
-
 
 Setelah memahami apa itu **Market Structure Shift (MSS)**, langkah berikutnya yang sangat krusial adalah belajar membedakan **[[MSS yang Valid]]** dan **MSS yang invalid atau lemah**. Banyak trader pemula terjebak karena mereka terlalu cepat memberi label MSS pada setiap penembusan level kecil, tanpa mempertimbangkan kualitas dan konteks di baliknya.
 
@@ -41,9 +35,6 @@ Di sinilah trader mulai belajar bahwa market tidak cukup dibaca dari bentuk, tet
 
 ## 1. MSS Bukan Sekadar Penembusan Level
 
-![[chart_default_3a42a460.svg]]
-
-
 Ini adalah fondasi paling penting:
 
 **MSS bukan hanya soal ADA penembusan, tetapi soal KUALITAS penembusan di dalam narasi market.**
@@ -59,9 +50,6 @@ Sebelum menandai sebuah level sebagai MSS, trader harus bertanya:
 Kalau pertanyaan-pertanyaan ini tidak dijawab, maka trader biasanya hanya memberi label berdasarkan emosi, bukan berdasarkan kualitas.
 
 ## 2. [[MSS yang Valid]] Selalu Punya Cerita
-
-![[chart_default_593fb04e.svg]]
-
 
 MSS yang sehat hampir selalu punya urutan cerita yang masuk akal.
 
@@ -85,9 +73,6 @@ Kalau tidak ada, besar kemungkinan itu hanya:
 * atau noise biasa
 
 ## 3. Kriteria [[MSS yang Valid]]
-
-![[chart_default_613c04f2.svg]]
-
 
 Sebuah MSS layak disebut **valid** jika didukung oleh beberapa elemen penting berikut.
 
@@ -158,9 +143,6 @@ Tanpa follow-through, break sering hanya menjadi ilusi sesaat.
 
 ## Patokan Cepat Saat Membaca Structure
 
-![[chart_default_0dc7f1a9.svg]]
-
-
 **Patokan singkat:**
 
 * ****Pemicu**** — **Valid MSS:** Setelah *[[Liquidity Sweep]]* yang jelas | **Invalid / Weak MSS:** Terjadi di tengah konsolidasi tanpa sweep
@@ -176,9 +158,6 @@ Kalau sebagian besar ciri ada di kolom kiri, MSS lebih layak dipercaya.
 Kalau lebih banyak di kolom kanan, trader sebaiknya lebih hati-hati.
 
 ## 5. Pentingnya Relevansi Swing
-
-![[chart_default_a58a35bc.svg]]
-
 
 Tidak semua puncak dan lembah diciptakan sama.
 
@@ -205,9 +184,6 @@ Jadi sebelum menyebut “ini MSS”, trader harus bertanya:
 **“swing yang dipatahkan ini benar-benar penting atau tidak?”**
 
 ## 6. Hubungan dengan Struktur Minor dan Mayor
-
-![[chart_default_51675be5.svg]]
-
 
 Bab sebelumnya membahas bahwa market punya lapisan:
 
@@ -240,9 +216,6 @@ Jadi trader tidak boleh mengubah seluruh narasi HTF hanya karena melihat MSS kec
 
 ## 7. Hubungan dengan [[Internal dan External Liquidity]]
 
-![[chart_liquidity_8fac572d.svg]]
-
-
 Validitas MSS juga sangat dipengaruhi oleh liquidity yang terlibat.
 
 ### MSS setelah [[Internal Liquidity]]
@@ -270,9 +243,6 @@ Jadi lokasi liquidity sangat memengaruhi kualitas shift.
 
 ## 8. Displacement: Bukti Bahwa Shift Itu Punya Tenaga
 
-![[chart_default_f9e418d3.svg]]
-
-
 Salah satu pembeda terbesar antara MSS valid dan invalid adalah **displacement**.
 
 Kenapa displacement penting?
@@ -296,9 +266,6 @@ Dalam banyak kasus, displacement juga meninggalkan:
 Kalau break tidak punya tenaga seperti ini, maka shift lebih rentan gagal.
 
 ## 9. FVG dan Follow-through
-
-![[chart_fvg_efd7dc62.svg]]
-
 
 Banyak MSS yang berkualitas meninggalkan **[[Fair Value Gap]] (FVG)**.
 
@@ -330,9 +297,6 @@ Jadi:
 
 ## 10. Reclaim: Tanda Bahwa MSS Bisa Invalid
 
-![[chart_default_108a1e7b.svg]]
-
-
 Salah satu tanda bahwa MSS melemah atau invalid adalah **reclaim**.
 
 ### Apa itu reclaim?
@@ -354,9 +318,6 @@ Jadi saat melihat MSS, trader juga harus bertanya:
 **“apakah market bertahan di luar level, atau langsung reclaim?”**
 
 ## 11. Contoh Skenario Bullish MSS
-
-![[chart_bullish_d4cfac0c.svg]]
-
 
 ### Skenario Valid
 
@@ -381,9 +342,6 @@ Jadi saat melihat MSS, trader juga harus bertanya:
 
 ## 12. Contoh Skenario Bearish MSS
 
-![[chart_bearish_32328af1.svg]]
-
-
 ### Skenario Valid
 
 * Market awalnya bullish.
@@ -407,9 +365,6 @@ Jadi saat melihat MSS, trader juga harus bertanya:
 
 ## 13. Konteks HTF Tetap Penting
 
-![[chart_default_3c14d74c.svg]]
-
-
 Validitas MSS juga harus dilihat dalam konteks yang lebih besar.
 
 MSS akan lebih menarik jika:
@@ -424,9 +379,6 @@ Jadi trader jangan hanya melihat LTF lalu mengabaikan HTF.
 Kadang MSS kecil terlihat menarik, tetapi ternyata melawan struktur mayor yang masih sangat kuat.
 
 ## 14. Kesalahan Umum Trader
-
-![[chart_default_3fa84212.svg]]
-
 
 ### 1) Menyebut semua break sebagai MSS
 
@@ -454,9 +406,6 @@ Akibatnya trader terlalu cepat mengubah bias besar hanya karena perubahan kecil.
 
 ## 15. Glosarium Bab 10
 
-![[chart_default_d9169218.svg]]
-
-
 * **Valid MSS:** Pergeseran struktur yang didukung sweep, displacement, dan follow-through.
 * **Invalid / Weak MSS:** Pergeseran yang lemah, ragu-ragu, atau cepat gagal.
 * **Liquidity Event:** Kejadian ketika market mengambil pesanan di atas atau di bawah level tertentu.
@@ -468,9 +417,6 @@ Akibatnya trader terlalu cepat mengubah bias besar hanya karena perubahan kecil.
 
 ## 16. Ringkasan Bab
 
-![[chart_default_085c12e6.svg]]
-
-
 * [[MSS yang Valid]] memerlukan cerita, bukan sekadar garis yang terlewati.
 * Sweep adalah fondasi penting bagi MSS yang berkualitas.
 * Displacement adalah bukti bahwa market benar-benar memindahkan harga.
@@ -481,15 +427,9 @@ Akibatnya trader terlalu cepat mengubah bias besar hanya karena perubahan kecil.
 
 ## Penutup
 
-![[chart_default_e09d2c5b.svg]]
-
-
 Dengan mengasah kemampuan menyaring MSS, kamu akan melihat chart dengan cara yang jauh lebih bersih dan tenang. Kamu tidak lagi reaktif terhadap setiap break kecil, melainkan hanya bertindak saat market memberikan sinyal yang benar-benar valid dan bertenaga. Dari sinilah trader mulai berubah: dari pemburu gerakan kecil menjadi kamu kualitas pergerakan yang lebih dewasa.
 
 ## Catatan
-
-![[chart_default_28a364b6.svg]]
-
 
 *Materi ini adalah persiapan penting sebelum masuk ke pembahasan [[Inducement]] dan jebakan struktur berikutnya. Memahami validitas MSS akan membantu kamu membedakan mana perubahan yang benar-benar berarti, dan mana yang hanya umpan sesaat di tengah kebisingan market.*
 

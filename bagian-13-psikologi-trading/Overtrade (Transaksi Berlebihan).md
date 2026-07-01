@@ -4,9 +4,6 @@ Bagian 13 — Psikologi Trading
 
 # [[Overtrade (Transaksi Berlebihan)]]
 
-![[chart_default_62c23ae7.svg]]
-
-
 **Overtrade** atau transaksi yang berlebihan adalah salah satu cara paling cepat dan paling konyol untuk menghabiskan modalmu di market. Mengapa konyol? Karena saat kamu overtrade, kamu tidak hanya dihancurkan oleh pergerakan harga yang berlawanan arah, tapi uangmu juga diam-diam digerogoti sampai habis oleh biaya komisi dan *spread* broker yang terus menumpuk di setiap klik jarimu.
 
 **Analogi Sniper vs Rambo:** Seorang trader profesional beroperasi layaknya seorang penembak jitu (*Sniper*). Sniper bisa berdiam diri tengkurap di atas gedung berjam-jam atau bahkan berhari-hari hanya untuk menunggu satu target yang sempurna muncul di jarak dan kondisi angin yang pas. Satu peluru, satu target.
@@ -16,9 +13,6 @@ Sebaliknya, trader amatir yang *overtrade* bertingkah seperti Rambo yang panik m
 
 ## Akar Penyebab Penyakit Overtrade
 
-![[chart_default_2ab44b16.svg]]
-
-
 Orang tidak melakukan overtrade karena mereka bodoh, mereka melakukannya karena jebakan psikologis berikut:
 
 1. **Bosan (Boredom Trading):** Banyak orang bermimpi menjadi *full-time trader*. Mereka berpikir mereka harus nongkrong di depan *chart* dari jam 8 pagi sampai jam 5 sore layaknya orang kantoran. Saat market Asia atau *market* sedang sepi (*sideways*) dan tidak ada setup, mereka merasa bosan. Untuk membunuh kebosanan, mereka mencari-cari alasan teknikal palsu hanya supaya ada sensasi menekan tombol dan melihat angka bergerak.
@@ -27,18 +21,12 @@ Orang tidak melakukan overtrade karena mereka bodoh, mereka melakukannya karena 
 
 ## Dampak Merusak dari Overtrade
 
-![[chart_default_52d7c281.svg]]
-
-
 Bahaya overtrade bukan hanya soal hilangnya uang, tapi juga hilangnya kewarasan mentalmu:
 
 * **Biaya Transaksi (Spread/Komisi) Membengkak:** Setiap kali kamu membuka dan menutup posisi, broker selalu mendapat jatahnya. Kalau kamu *trade* 20 kali sehari, broker sudah pasti kaya raya darimu, sementara kamu berjuang mati-matian dan stres berat hanya sekadar untuk *Break Even* (balik modal).
 * **Kelelahan Mental (Mental Fatigue):** Mengawasi pergerakan posisi yang sedang *floating* sangat menguras energi otak (glukosa). Kalau kamu membuka terlalu banyak posisi dalam sehari, otakmu akan *burnout*. Saat otak lelah, fokusmu hilang, *trading plan* terlupakan, dan keputusan akhirnya murni dikendalikan emosi.
 
 ## Cara Menyembuhkan Penyakit Overtrade
-
-![[chart_default_c8788684.svg]]
-
 
 Obat dari overtrade adalah aturan (*rules*) yang membatasi ruang gerakmu sendiri secara paksa:
 

@@ -4,15 +4,9 @@ Bagian 20 — FVG, OB, CE & IFVG Decision Model
 
 # Kapan CE Lebih Berguna daripada Full Fill FVG? Membaca Kedalaman Mitigasi Pasar
 
-![[chart_fvg_88946460.svg]]
-
-
 **Analogi Amy:** "Market tidak selalu membutuhkan pengisian penuh untuk melanjutkan arah. Dalam kondisi tertentu, sentuhan ke titik keseimbangan sudah cukup. Di sinilah trader perlu belajar membedakan mitigasi yang efisien dari mitigasi yang lebih dalam."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_2425860c.svg]]
-
 
 Setelah memahami **[[Fair Value Gap]] (FVG)** dan **Consequent Encroachment (CE)** di bab sebelumnya, tantangan berikutnya bukan lagi menghitung titik tengah, tetapi membaca **kedalaman mitigasi** dengan lebih tepat.
 
@@ -29,9 +23,6 @@ Dengan kata lain, bab ini bukan mengulang apa itu CE, tetapi memperdalam pertany
 **Intinya:** kapan CE cukup, dan kapan market justru membutuhkan mitigasi lebih dalam?
 
 ## 1. CE dan Full Fill Adalah Dua Bentuk Mitigasi
-
-![[chart_default_ea4d1c42.svg]]
-
 
 Dalam praktik, market bisa memperlakukan FVG dengan beberapa cara:
 
@@ -51,9 +42,6 @@ Di sinilah trader sering keliru. Mereka terlalu cepat menganggap:
 Padahal market tidak bekerja dengan pola kaku seperti itu.
 
 ## 2. Kapan CE Lebih Berguna?
-
-![[chart_default_29f840fe.svg]]
-
 
 CE lebih berguna saat market masih menunjukkan **kekuatan dan efisiensi** yang tinggi.
 
@@ -78,9 +66,6 @@ Dalam kondisi seperti ini, menunggu full fill sering justru membuat trader terti
 
 ## 3. Market yang Efisien Cenderung Menghormati CE
 
-![[chart_default_1d9b4c5b.svg]]
-
-
 Salah satu tanda market yang kuat adalah kemampuannya bergerak tanpa memberi retracement yang terlalu dalam.
 
 Contohnya:
@@ -104,9 +89,6 @@ Jadi, CE sering lebih berguna di market yang:
 
 ## 4. Kapan Full Fill Lebih Masuk Akal?
 
-![[chart_default_09f88e47.svg]]
-
-
 Full fill lebih masuk akal saat market tidak lagi terlalu agresif, atau ketika retracement yang dangkal belum cukup untuk menyeimbangkan order flow.
 
 Ini biasanya terjadi saat:
@@ -125,9 +107,6 @@ Dalam kondisi seperti ini, market bisa:
 Kalau trader terlalu cepat entry di CE dalam situasi seperti ini, mereka bisa terkena stop lebih dulu sebelum market benar-benar continuation.
 
 ## 5. Tanda-Tanda Market Masih Butuh Mitigasi Lebih Dalam
-
-![[chart_default_08aa0d38.svg]]
-
 
 Beberapa tanda yang sering menunjukkan bahwa CE mungkin belum cukup:
 
@@ -153,9 +132,6 @@ Misalnya ada **[[Order Block]]**, **[[Mitigation Block]]**, atau area **Premium/
 
 ## 6. Hubungan dengan Displacement
 
-![[chart_default_348cc147.svg]]
-
-
 Kualitas displacement adalah salah satu kunci utama untuk membaca apakah CE cukup atau tidak.
 
 ### Jika displacement sangat kuat:
@@ -178,9 +154,6 @@ Semakin kuat displacement, semakin besar kemungkinan CE cukup.
 
 ## 7. Hubungan dengan [[Draw on Liquidity]]
 
-![[chart_liquidity_f2386f1a.svg]]
-
-
 CE juga menjadi lebih menarik jika **[[Draw on Liquidity]]** berikutnya masih jelas dan masih jauh.
 
 Misalnya:
@@ -199,9 +172,6 @@ Jadi CE lebih berguna saat delivery masih aktif dan target berikutnya masih “m
 
 ## 8. Hubungan dengan [[Premium dan Discount]]
 
-![[chart_default_9bdbf85e.svg]]
-
-
 CE menjadi jauh lebih menarik jika titik tengah FVG itu sudah berada di area **Premium** atau **Discount** yang sehat.
 
 Contohnya:
@@ -216,9 +186,6 @@ Namun jika CE masih berada di lokasi yang kurang ideal, market bisa terus masuk 
 Jadi, kedalaman mitigasi bukan hanya soal FVG itu sendiri, tetapi juga soal **lokasinya dalam [[Dealing Range]]**.
 
 ## 9. Hubungan dengan OB di Belakang FVG
-
-![[chart_order_block_14eb6ffa.svg]]
-
 
 Bab ini juga tidak bisa dilepaskan dari pembahasan sebelumnya tentang **FVG vs OB**.
 
@@ -240,9 +207,6 @@ Ini sebabnya pembacaan CE tidak boleh berdiri sendiri. Tetap perlu dilihat:
 
 ## Patokan Cepat Saat Melihat Area
 
-![[chart_default_ba48cdcd.svg]]
-
-
 **Patokan singkat:**
 
 * ****Displacement**** — **CE Lebih Berguna:** Sangat kuat, impulsif, bersih | **Full Fill Lebih Masuk Akal:** Kurang impulsif atau biasa
@@ -256,9 +220,6 @@ Ini sebabnya pembacaan CE tidak boleh berdiri sendiri. Tetap perlu dilihat:
 Tabel ini bisa dipakai sebagai panduan cepat saat membaca kemungkinan kedalaman mitigasi.
 
 ## 11. Kesalahan Umum
-
-![[chart_default_7b188dfc.svg]]
-
 
 ### 1. Selalu menganggap CE cukup
 
@@ -282,9 +243,6 @@ Kadang CE bukan area gagal, tetapi hanya area antara sebelum market mencapai OB 
 
 ## 12. Cara Praktis Membaca CE vs Full Fill
 
-![[chart_default_2192bc4f.svg]]
-
-
 Saat melihat FVG, tanyakan:
 
 1. apakah displacement yang membentuknya sangat kuat?
@@ -298,9 +256,6 @@ Jika mayoritas jawaban mendukung kekuatan market dan efisiensi delivery, maka CE
 
 ## 13. Glosarium Bab 18
 
-![[chart_default_e0146aba.svg]]
-
-
 * **Consequent Encroachment (CE)**: titik tengah atau 50% dari sebuah FVG
 * **Full Fill FVG**: kondisi saat harga mengisi seluruh area FVG
 * **Mitigasi**: proses harga kembali ke area imbalance untuk menyeimbangkan order flow
@@ -311,9 +266,6 @@ Jika mayoritas jawaban mendukung kekuatan market dan efisiensi delivery, maka CE
 
 ## 14. Ringkasan Bab
 
-![[chart_default_52737f1b.svg]]
-
-
 * CE dan full fill adalah dua bentuk mitigasi yang sama-sama bisa valid.
 * CE lebih berguna saat market kuat, efisien, dan tidak perlu retrace terlalu dalam.
 * Full fill lebih masuk akal saat market kurang agresif, FVG lebar, atau masih ada kebutuhan mitigasi lebih dalam.
@@ -322,17 +274,11 @@ Jika mayoritas jawaban mendukung kekuatan market dan efisiensi delivery, maka CE
 
 ## Penutup
 
-![[chart_default_c7b3c9d8.svg]]
-
-
 Memahami kapan **CE lebih berguna daripada full fill FVG** akan membuat pembacaan retracement kamu jauh lebih matang. Kamu tidak lagi terlalu cepat atau terlalu lambat dalam menilai kedalaman mitigasi. Sebaliknya, kamu mulai membaca apakah market sedang cukup kuat untuk hanya menghormati titik keseimbangan, atau justru masih butuh masuk lebih dalam sebelum continuation terjadi.
 
 Di bab berikutnya, pembahasan akan masuk ke situasi yang lebih kompleks, yaitu **kapan POI yang tumpang tindih menjadi kekuatan dan kapan justru menjadi bias**, agar kamu semakin jernih dalam membaca confluence.
 
 ## Catatan
-
-![[chart_default_eed83a0c.svg]]
-
 
 Latihan: cari 5 FVG di chart kamu, lalu catat untuk masing-masing:
 

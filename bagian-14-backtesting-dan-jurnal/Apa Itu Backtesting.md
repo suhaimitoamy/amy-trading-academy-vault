@@ -4,17 +4,11 @@ Bagian 14 — Backtesting dan Jurnal
 
 # [[Apa Itu Backtesting]]
 
-![[chart_default_e45ecae9.svg]]
-
-
 Bayangkan kamu adalah seorang pelatih sepak bola yang sedang menyusun strategi untuk pertandingan final. Apakah kamu akan langsung menyuruh pemainmu turun ke lapangan tanpa pernah mencoba strategi tersebut saat latihan? Tentu saja tidak! Kamu pasti akan menguji strategi tersebut, melihat rekaman pertandingan lama, dan menganalisis apakah formasi yang kamu buat benar-benar efektif melawan pola serangan lawan.
 
 Dalam dunia trading, proses menguji strategi pada data masa lalu itulah yang disebut dengan **Backtesting**. Backtesting adalah jembatan antara sekadar belajar teori dan menjadi trader yang benar-benar berkembang serta mandiri. Tanpa melakukan backtesting, kamu seolah-olah sedang bermain tebak-tebakan di pasar finansial yang keras.
 
 ## Memahami Konsep Dasar Backtesting
-
-![[chart_default_bf93cc51.svg]]
-
 
 Secara sederhana, backtesting adalah proses pengujian sebuah sistem atau strategi trading menggunakan data historis (data harga di masa lalu) untuk melihat bagaimana performa strategi tersebut seandainya kamu menerapkannya di masa itu. Kita "memutar kembali waktu" pada chart, lalu menjalankan rule trading kita seolah-olah kita sedang trading secara langsung (live).
 
@@ -23,9 +17,6 @@ Banyak trader pemula hanya mengandalkan ingatan atau sekadar "melihat sekilas" p
 **Prinsip Penting:** Yang tidak dicatat akan sangat sulit diperbaiki. Yang tidak diukur akan mustahil untuk dikembangkan. Backtesting memberikan angka pasti, bukan sekadar perasaan.
 
 ## Mengapa Backtesting Adalah "Cheat Code" dalam Trading?
-
-![[chart_fvg_64465f06.svg]]
-
 
 Jika kamu bertanya kepada trader-trader profesional apa rahasia mereka bisa konsisten, hampir semuanya akan menjawab bahwa mereka sangat mengenal strategi yang mereka gunakan luar dan dalam. Bagaimana mereka bisa sangat mengenalnya? Jawabannya adalah ribuan jam melakukan backtesting.
 
@@ -45,9 +36,6 @@ Semakin sering kamu melihat setup strategi kamu terbentuk di chart masa lalu, se
 
 ## Cara Pandang yang Benar Saat Melakukan Backtesting
 
-![[chart_default_e0f99544.svg]]
-
-
 Banyak orang gagal melakukan backtesting dengan benar karena mereka bias. Mereka hanya memilih-milih (cherry-picking) contoh-contoh chart di mana strategi mereka bekerja dengan sempurna, dan secara sengaja mengabaikan momen di mana strategi mereka gagal atau terkena Stop Loss.
 
 **Peringatan:** Membohongi diri sendiri saat backtesting adalah cara tercepat untuk menghancurkan akun live kamu.
@@ -55,9 +43,6 @@ Banyak orang gagal melakukan backtesting dengan benar karena mereka bias. Mereka
 Ketika kamu melakukan backtesting, kamu harus menjadi seorang ilmuwan yang objektif. Ambil data secara berurutan, dari bulan Januari sampai Desember misalnya. Jangan lompati hari-hari di mana pasar sedang jelek. Ikuti aturan (rules) strategimu dengan sangat kaku. Catat hasilnya apa adanya. Di situlah kamu baru bisa melihat apakah strategi tersebut benar-benar memiliki "edge" (keunggulan matematis) atau cuma kebetulan terlihat bagus pada tren tertentu saja.
 
 ## Apa Saja yang Harus Dicatat Saat Backtesting?
-
-![[chart_default_6c5fe8a2.svg]]
-
 
 Jangan hanya mencatat apakah setup itu "Win" atau "Loss". Catatan yang baik harus menceritakan keseluruhan kronologi. Berikut adalah beberapa elemen penting yang harus kamu catat:
 
@@ -68,9 +53,6 @@ Jangan hanya mencatat apakah setup itu "Win" atau "Loss". Catatan yang baik haru
 * **Hasil (Outcome):** Apakah terkena TP penuh, terkena SL, atau ditutup manual (breakeven)?
 
 ## Kesimpulan
-
-![[chart_default_d1950b87.svg]]
-
 
 Tujuan utama dari mempelajari [[Apa Itu Backtesting]] bukan untuk membuat kamu sibuk dengan tugas administrasi mencatat angka-angka. Tujuannya adalah untuk mengubahmu dari seorang penjudi yang hanya menebak arah pasar, menjadi seorang pengusaha trading yang mengambil keputusan berdasarkan data statistik yang solid.
 

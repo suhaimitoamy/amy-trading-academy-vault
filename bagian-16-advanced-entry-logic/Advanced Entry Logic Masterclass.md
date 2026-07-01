@@ -4,17 +4,11 @@ Bagian 16 — Advanced Entry Logic
 
 # [[Advanced Entry Logic Masterclass]]
 
-![[chart_default_f0992fb1.svg]]
-
-
 Selamat datang di materi **[[Advanced Entry Logic Masterclass]]**. Anda telah melewati banyak konsep dasar dan menengah, mulai dari mengidentifikasi *[[Order Block]]*, mengenali *[[Fair Value Gap]]* (FVG), hingga membaca peta likuiditas. Namun, semua pengetahuan analitis tersebut tidak akan bermakna jika Anda tidak tahu **kapan dan bagaimana persisnya menarik pelatuk (entry)**. Di sinilah banyak trader berguguran. Mereka bisa memprediksi arah dengan benar, tetapi sering kali tersapu *Stop Loss* (SL) sebelum harga benar-benar bergerak ke arah yang diprediksikan.
 
 Pembahasan ini adalah jantung dari eksekusi tingkat lanjut dalam *Smart Money Concepts* (SMC) dan *Inner Circle Trader* (ICT). Kita tidak lagi berbicara tentang "harga menyentuh zona lalu beli". Kita akan mengupas tuntas mekanika market di balik layar, mengidentifikasi manipulasi sebelum pergerakan asli, dan memastikan kita masuk pada titik di mana institusi juga sedang masuk.
 
 ## Mengapa Perlu Logika Entry yang Lebih Maju?
-
-![[chart_fvg_9f0e67ca.svg]]
-
 
 Trader ritel sering kali diajarkan untuk masuk pasar saat indikator menyilang, atau saat sebuah *support* disentuh. Masalah dengan pendekatan ini adalah, market maker (institusi finansial besar) sangat menyadari pola-pola ini. Mereka menggunakan level-level tersebut untuk mengakumulasi pesanan mereka. Ketika Anda masuk terlalu dini berdasarkan level statis tanpa konfirmasi mekanika harga, Anda sering kali menjadi likuiditas bagi mereka.
 
@@ -24,9 +18,6 @@ Trader ritel sering kali diajarkan untuk masuk pasar saat indikator menyilang, a
 
 ## Fraktalitas Pasar: Harmoni Antar Timeframe
 
-![[chart_default_f49a42e8.svg]]
-
-
 Satu rahasia terbesar dalam eksekusi tingkat tinggi adalah pemahaman mendalam tentang fraktalitas pasar. Apa yang tampak seperti tren turun di M15, mungkin hanyalah sebuah *pullback* (koreksi) menuju POI (*Point of Interest*) di H4. Logika entry yang baik selalu melibatkan minimal dua *timeframe*: satu untuk arah dan satu untuk eksekusi.
 
 Bayangkan Anda sedang melihat peta. *Higher Timeframe* (HTF) seperti H4 atau H1 adalah peta benua, memberikan gambaran besar ke mana harga sedang menuju (Bias). Sedangkan *Lower Timeframe* (LTF) seperti M15, M5, atau bahkan M1 adalah GPS jalanan yang memberi tahu Anda kapan harus berbelok (Trigger).
@@ -34,9 +25,6 @@ Bayangkan Anda sedang melihat peta. *Higher Timeframe* (HTF) seperti H4 atau H1 
 Kesalahan fatal yang sering dilakukan adalah masuk ke *timeframe* kecil dan melupakan gambaran besar. Jika H4 sedang *Bullish* dan harga baru saja menyentuh *Demand/[[Order Block]]* H4 yang valid, kita masuk ke M5 atau M1 **bukan** untuk mencari tren baru, melainkan untuk mencari konfirmasi bahwa *pullback* ke bawah di LTF sudah berakhir dan siap melanjutkan tren naik HTF.
 
 ## Anatomi Konfirmasi Setup A+ (Mekanika Entry)
-
-![[chart_default_f874f3d9.svg]]
-
 
 Bagaimana bentuk konfirmasi yang ideal? Mari kita bedah langkah demi langkah anatomis sebuah *setup entry* tingkat lanjut:
 
@@ -60,9 +48,6 @@ Kini jebakan sudah terpasang untuk *retail*, momentum institusi sudah terlihat, 
 
 ## Psikologi di Balik Eksekusi Tingkat Lanjut
 
-![[chart_default_e3d5dae4.svg]]
-
-
 Memahami teori adalah satu hal; mempraktikkannya secara *real-time* saat grafik bergerak naik turun membutuhkan mental baja. Banyak trader yang tahu konsep ini tetapi tetap gagal karena mereka *Fear of Missing Out* (FOMO).
 
 Ketika harga bergerak agresif keluar dari POI (Displacement), ada dorongan kuat untuk langsung "melompat" ke pasar (*Market Execution*) karena takut ditinggal. Padahal, logika entry lanjutan menuntut Anda untuk menunggu harga kembali menjemput area FVG atau OB. Jika harga tidak kembali dan terus pergi? **Biarkan saja**. Itu berarti pasar tidak menawarkan *Risk to Reward* yang aman bagi Anda.
@@ -70,9 +55,6 @@ Ketika harga bergerak agresif keluar dari POI (Displacement), ada dorongan kuat 
 Dalam *Advanced Execution*, kita tidak sekadar mencari *setup*, tetapi menunggu konfirmasi yang selaras. Menunggu satu *setup* berskala A+ di mana semua kriteria mekanika pasar terpenuhi jauh lebih menguntungkan—dan lebih tidak membuat stres—daripada memaksakan lima *setup* berskala C dengan konfirmasi yang setengah-setengah.
 
 ## Contoh Ilustrasi Pergerakan (Visualisasi Mental)
-
-![[chart_default_5b55ea34.svg]]
-
 
 Mari kita visualisasikan sebuah skenario *Buy* (Long Position). Harga di H4 sedang dalam tren naik yang kuat, dan baru saja kembali turun (koreksi) menuju sebuah *[[Order Block]]* (OB) H4 yang bersih. Anda membuka grafik M5 untuk mencari entry.
 

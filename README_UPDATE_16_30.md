@@ -1,8 +1,5 @@
 # Amy Trading Academy — Update Materi 16–30
 
-![[chart_default_9be901a1.svg]]
-
-
 ZIP ini berisi pengganti materi bagian 16–30 dengan format seperti bagian 1–15: setiap bagian punya banyak bab kecil, bukan 3 bab besar.
 
 Yang diubah:

@@ -4,17 +4,11 @@ Bagian 14 — Backtesting dan Jurnal
 
 # [[Kenapa Backtesting Wajib]]
 
-![[chart_default_df2d1582.svg]]
-
-
 Banyak trader yang merasa malas melakukan backtesting. Mereka berpikir, *"Buat apa lihat masa lalu? Yang penting kan cuan di masa depan!"* Padahal, mengabaikan backtesting ibarat seorang dokter bedah yang menolak belajar anatomi dari buku, tapi langsung ingin mengoperasi pasien.
 
 Dalam trading, tidak ada yang namanya kepastian. Yang ada hanyalah probabilitas. Lalu, bagaimana kamu bisa tahu probabilitas keberhasilan strategimu kalau kamu tidak pernah mengujinya secara matematis? Itulah alasan paling mendasar kenapa backtesting bukan sekadar opsi, melainkan **kewajiban mutlak** bagi siapapun yang ingin bertahan lama di market.
 
 ## Alasan Utama Kenapa Kamu WAJIB Backtesting
-
-![[chart_default_c28d6036.svg]]
-
 
 ### 1. Menghindari Menjadi "Pendonor Dana" ke Market
 
@@ -44,17 +38,11 @@ Jika dari hasil backtesting kamu menemukan bahwa strategimu memiliki kemungkinan
 
 ## Bahaya Mengerikan Jika Tidak Melakukan Backtesting
 
-![[chart_default_bf417680.svg]]
-
-
 Tanpa backtesting, setiap entry yang kamu lakukan didasari oleh harapan (hope) dan ketakutan (fear). Saat harga bergerak sedikit melawanmu, kamu langsung cut loss karena takut (meskipun belum kena SL). Saat harga mendekati TP, kamu buru-buru tutup posisi karena takut harganya berbalik (meskipun belum sampai target).
 
 **Ingat:** Trading dengan tebak-tebakan tanpa data adalah judi. Backtesting adalah garis batas tegas yang memisahkan antara penjudi dan trader profesional.
 
 ## Kesimpulan: Bayar Harganya Sekarang
-
-![[chart_default_4f24cbbf.svg]]
-
 
 Ya, backtesting itu membosankan. Backtesting itu butuh waktu dan tenaga. Tidak ada sensasi adrenalin seperti saat live trading. Tetapi, keringat yang kamu keluarkan saat "latihan" (backtesting) akan mencegahmu berdarah-darah di medan "pertempuran" (live market).
 

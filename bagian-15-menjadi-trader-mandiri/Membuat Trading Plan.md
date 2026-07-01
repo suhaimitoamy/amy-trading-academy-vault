@@ -4,26 +4,17 @@ Bagian 15 — Menjadi Trader Mandiri
 
 # [[Membuat Trading Plan]]
 
-![[chart_default_0c33ec3b.svg]]
-
-
 Trading tanpa *Trading Plan* itu ibarat membangun rumah tanpa *blueprint* (cetak biru). Mungkin kamu tahu cara menyusun batu bata, tapi tanpa panduan yang jelas, rumah yang kamu bangun bisa runtuh sewaktu-waktu. Dalam trading, "runtuh" artinya akun kamu *Margin Call* atau MC.
 
 Banyak trader yang menganggap *Trading Plan* itu ribet dan membuang waktu. Padahal, justru ini adalah perisai pelindung utama yang akan menjaga kamu dari keputusan impulsif, balas dendam pada market, dan kerugian fatal. Mari kita buat *Trading Plan* yang sederhana tapi kuat.
 
 ## [[Apa Itu Trading]] Plan?
 
-![[chart_default_c1ea7a88.svg]]
-
-
 *Trading Plan* adalah seperangkat aturan yang kamu buat sendiri saat pikiranmu sedang **jernih** (sebelum masuk market), dan wajib kamu patuhi saat pikiranmu sedang **emosional** (saat sedang *floating* profit/loss). Ini adalah dokumen tertulis, bukan cuma dihapal di kepala.
 
 Fungsinya sederhana: membuang keraguan. Saat market bergerak cepat, kamu tidak perlu mikir "Masuk gak ya? SL di mana ya?". Kamu hanya perlu melihat *Plan*-mu: kalau syaratnya terpenuhi, masuk. Kalau tidak, diam.
 
 ## Komponen Wajib Trading Plan
-
-![[chart_default_64769ad6.svg]]
-
 
 Sebuah *Trading Plan* yang baik tidak perlu tebal seperti skripsi. Cukup satu halaman catatan atau satu file dokumen sederhana yang berisi aturan-aturan berikut:
 
@@ -56,9 +47,6 @@ Kapan kamu keluar dari market? Baik dalam keadaan rugi (Stop Loss) maupun untung
 **Tips:** Ketegasan pada aturan "Keluar" sering kali lebih sulit daripada aturan "Masuk". Trader pemula sering memindahkan Stop Loss (menjauh) karena tidak rela rugi, atau buru-buru *close* posisi profit karena takut berbalik arah. Patuhi *Exit Rules*-mu!
 
 ## Kenapa Banyak yang Gagal Mengikuti Plan?
-
-![[chart_default_f8e51e17.svg]]
-
 
 Menulis rencana itu mudah, mematuhinya yang butuh perjuangan. Biasanya trader gagal karena:
 

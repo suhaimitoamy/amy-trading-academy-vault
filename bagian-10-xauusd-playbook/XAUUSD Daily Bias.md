@@ -4,24 +4,15 @@ Bagian 10 — XAUUSD Playbook
 
 # [[XAUUSD Daily Bias]]
 
-![[chart_default_5812c7f4.svg]]
-
-
 Sebelum kamu turun ke Timeframe kecil (M5 atau M1) untuk mencari posisi *Buy* atau *Sell*, ada satu tugas wajib yang tidak boleh dilewatkan: **Menentukan Daily Bias**. Tanpa Daily Bias yang jelas, kamu akan terombang-ambing oleh pergerakan cepat Gold, sering terjebak *buy* di pucuk (harga tertinggi) atau *sell* di lembah (harga terendah).
 
 ## [[Apa Itu Daily Bias]]?
-
-![[chart_default_d262ed1e.svg]]
-
 
 **Daily Bias** adalah kecenderungan atau ekspektasi arah pergerakan harga untuk satu hari ke depan. Secara sederhana, kamu harus bisa menjawab satu pertanyaan ini sebelum mulai trading hari ini: *"Apakah hari ini saya HANYA akan mencari peluang Buy (Bullish Bias), atau HANYA mencari peluang Sell (Bearish Bias)?"*
 
 Memiliki bias bukan berarti kamu 100% pasti benar. Bias adalah kompas. Jika kompasmu menunjuk ke Utara (Buy), maka abaikan semua sinyal Sell (betapapun menggodanya sinyal tersebut di Timeframe kecil) sampai ada bukti struktural kuat bahwa analisismu salah.
 
 ## Cara Menentukan Daily Bias di Gold
-
-![[chart_default_568f5adf.svg]]
-
 
 Untuk menentukan arah harian XAUUSD, kita menggunakan pendekatan *Top-Down Analysis* (analisis dari Timeframe besar ke kecil). Berikut adalah langkah-langkah praktisnya:
 
@@ -58,9 +49,6 @@ Jika bias kamu hari ini adalah **Bullish**, maka ekspektasi bentuk *candle* Dail
 **Kunci Emas:** Jika biasmu Bullish, JANGAN langsung melakukan *Buy* saat harga baru saja *Open*. Tunggu terjadinya proses manipulasi (penurunan semu) terlebih dahulu, biarkan harga masuk ke area *Discount* (harga murah) di bawah harga pembukaan, lalu carilah *setup Buy* untuk ikut ombak kenaikannya.
 
 ## Bagaimana Jika Bias Kita Ternyata Salah?
-
-![[chart_default_4e681b9d.svg]]
-
 
 Terkadang, kamu sudah yakin menetapkan bias *Bullish*, tapi harga di sesi London dan awal New York malah terus merosot menembus *Support* dengan *candle momentum* merah pekat yang besar. Apa yang harus dilakukan?
 

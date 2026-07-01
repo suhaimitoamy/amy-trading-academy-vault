@@ -4,26 +4,17 @@ Bagian 15 — Menjadi Trader Mandiri
 
 # [[Cara Mengembangkan Sistem]]
 
-![[chart_default_4eb20f55.svg]]
-
-
 Banyak trader yang terjebak dalam siklus *"System Hopping"* (kutu loncat sistem). Hari ini mereka pakai *Moving Average*, besok setelah kena *Stop Loss* (SL) dua kali, mereka ganti pakai *Bollinger Bands*. Lusa kena SL lagi, pindah belajar *Smart Money Concepts (SMC)*. Sampai kapan pun, mereka tidak akan pernah konsisten.
 
 Tidak ada sistem trading yang 100% sempurna atau tidak pernah rugi (*Holy Grail*). Sistem yang bagus adalah sistem yang kamu buat, kamu pahami kelemahannya, dan kamu sempurnakan secara bertahap seiring berjalannya waktu.
 
 ## Prinsip Evaluasi: Aturan 20 Trade
 
-![[chart_default_b5bbccdb.svg]]
-
-
 Kamu tidak bisa menilai apakah sebuah strategi itu bagus atau jelek hanya dari 2 atau 3 kali percobaan. Dalam probabilitas statistik, sampel data yang terlalu kecil tidak ada artinya.
 
 Gunakan **Aturan 20 Trade**: Lakukan 20 kali *trade* menggunakan satu sistem yang persis sama, tanpa mengubah satu aturan pun. Setelah selesai 20 *trade*, baru kamu buka jurnal dan lihat hasilnya. Apakah sistem ini menghasilkan profit secara keseluruhan? Jika iya, pertahankan. Jika tidak, barulah lakukan evaluasi.
 
 ## Cara "Tweak" (Menyesuaikan) Sistem
-
-![[chart_default_02d35126.svg]]
-
 
 Jika setelah 20 *trade* hasilnya kurang memuaskan, jangan buang sistem tersebut! Cukup ubah **SATU VARIABEL** saja pada satu waktu. Ibarat memasak sup yang kurang enak, jangan ganti panci, buang air, dan ganti semua bumbunya sekaligus. Tambahkan garam dulu, lalu cicipi.
 
@@ -36,9 +27,6 @@ Jika setelah 20 *trade* hasilnya kurang memuaskan, jangan buang sistem tersebut!
 **Penting:** Ingat, setiap kali kamu mengubah satu variabel, kamu harus melakukan uji coba lagi selama 20 *trade* ke depan untuk melihat dampaknya.
 
 ## Sistem vs Kondisi Market
-
-![[chart_default_188a3f86.svg]]
-
 
 Kamu juga harus sadar bahwa *market* memiliki siklus (Trending, Ranging/Sideways, Volatile). Sebuah sistem *Breakout* akan panen besar saat pasar sedang *Trending* kencang, tapi akan hancur lebur terkena *Fakeout* saat pasar sedang *Sideways*.
 

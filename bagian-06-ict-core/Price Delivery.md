@@ -4,15 +4,9 @@ Bagian 06 — ICT Core
 
 # [[Price Delivery]]
 
-![[chart_default_1b22f19f.svg]]
-
-
 Mari kita bahas tentang **[[Price Delivery]]** (Pengiriman Harga). Kalau kamu sudah paham Konteks ([[Context is King]]), kamu akan sadar bahwa pergerakan harga di chart itu tidak pernah kebetulan. Harga tidak sedang "menebak" arah, tapi sedang "dikirim" menuju target yang sudah ditentukan.
 
 ## Cara Algoritma Mengirimkan Harga
-
-![[chart_default_21f47c5f.svg]]
-
 
 Konsep ICT percaya bahwa harga (Price) dikendalikan oleh algoritma. Algoritma ini memiliki satu tugas utama: **memberikan (deliver) harga dengan seefisien mungkin dan mencari likuiditas.**
 
@@ -25,9 +19,6 @@ Harga hanya akan bergerak dari dan ke dua tempat ini:
 
 ## Siklus [[Price Delivery]]
 
-![[chart_default_48953e7b.svg]]
-
-
 Secara umum, [[Price Delivery]] selalu berputar pada siklus ini:
 
 * **Consolidation (Konsolidasi):** Algoritma sedang menumpuk pesanan (build up orders). Trader ritel mulai menempatkan [[Support dan Resistance]], mengumpulkan Liquidity di atas dan di bawah.
@@ -37,9 +28,6 @@ Secara umum, [[Price Delivery]] selalu berputar pada siklus ini:
 
 ## Dari BSL ke SSL
 
-![[chart_default_f0a8a087.svg]]
-
-
 Algoritma memindahkan harga dari *Buy-Side Liquidity* (BSL) ke *Sell-Side Liquidity* (SSL), dan sebaliknya.
 
 Kalau harga baru saja menyapu habis BSL (Liquidity yang ada di atas High sebelumnya), apa tujuan selanjutnya? Algoritma biasanya akan mencari SSL (Liquidity di bawah Low). Kalau kamu tahu ini, kamu tidak akan nekat *Buy* saat harga baru saja mengambil BSL di puncak, karena harga sedang bersiap dikirim (delivered) ke bawah.
@@ -47,9 +35,6 @@ Kalau harga baru saja menyapu habis BSL (Liquidity yang ada di atas High sebelum
 **Penting:** Jangan pernah trading di area Konsolidasi yang rapat. Biarkan algoritma melakukan *Expansion* terlebih dahulu. Tunggu sampai kurir mulai berjalan, lalu tumpangi mobilnya saat dia mampir di "pom bensin" (Retracement ke FVG).
 
 ## Kesimpulan
-
-![[chart_default_27575e12.svg]]
-
 
 Memahami [[Price Delivery]] berarti memahami niat pasar. Tanyakan selalu saat membuka chart: *"Harga baru saja datang dari mana? Dan dia mau dikirim ke mana?"* Kalau kamu belum bisa menjawab dua pertanyaan itu, jangan memaksakan diri untuk menekan tombol Buy atau Sell.
 

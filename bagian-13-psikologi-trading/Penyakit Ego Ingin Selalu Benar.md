@@ -4,9 +4,6 @@ Bagian 13 — Psikologi Trading
 
 # Penyakit Ego: Ingin Selalu Benar
 
-![[chart_default_92654ce0.svg]]
-
-
 Sejak kecil, di bangku sekolah dan di kehidupan sosial, kita selalu didoktrin dengan pola pikir: *"Benar itu bagus, salah itu buruk."* Kalau saat ujian jawaban kita benar, kita dipuji dan dapat nilai A. Kalau salah, kita dihukum, mendapat nilai merah, atau bahkan ditertawakan. Pola pikir kompetitif ini mengakar kuat hingga kita dewasa.
 
 Masalah terbesarnya adalah: saat pola pikir "Harus Selalu Benar" ini dibawa ke dunia trading, ia akan menjadi racun mematikan. Inilah alasan utama mengapa banyak orang yang sangat cerdas di dunia nyata (seperti insinyur, dokter, atau pengacara) justru sering kali hancur lebur portofolionya saat bermain di *financial market*. Di market, memaksakan diri untuk "selalu benar" akan membuatmu bangkrut.
@@ -18,9 +15,6 @@ Anehnya di trading, saat seorang trader sudah capek-capek menggambar garis tren 
 
 ## Gejala Klinis Penyakit "Need to be Right"
 
-![[chart_default_b2e8788c.svg]]
-
-
 Bagaimana cara mengetahui bahwa egomu sedang mengendalikan *mouse*-mu? Perhatikan tanda-tanda berikut:
 
 * **Menahan Floating Loss Terlalu Lama:** Saat harga berbalik arah drastis, kamu menolak untuk *Cut Loss*. Otakmu berdebat: *"Aku yakin Gold pasti naik! Secara fundamental inflasi AS lagi tinggi. Ini cuma turun bentar aja buat cari likuiditas stop loss ritel!"* Padahal secara teknikal, struktur *bullish* sudah hancur total dan *trend* sudah berubah menjadi *bearish* parah.
@@ -29,17 +23,11 @@ Bagaimana cara mengetahui bahwa egomu sedang mengendalikan *mouse*-mu? Perhatika
 
 ## Cara Kerja Market yang Sebenarnya
 
-![[chart_default_097c561e.svg]]
-
-
 Mari kita luruskan sebuah fakta pahit: Market sama sekali tidak peduli dengan seberapa pintar dirimu, seberapa indah garis yang kamu gambar di layar, atau seberapa banyak hutang yang harus kamu bayar bulan ini. Market digerakkan oleh institusi keuangan raksasa (Smart Money) yang bertransaksi miliaran dolar, dan mereka bahkan tidak tahu (dan tidak peduli) dengan keberadaan akun $100 milikmu.
 
 Tugasmu sebagai seorang *retail trader* **BUKANLAH** untuk menebak dengan benar 100% apa yang akan terjadi selanjutnya. Tugasmu adalah mencari area dengan probabilitas tinggi di mana: *"Jika sistemku benar, aku akan mendapat $30. Dan jika sistemku salah, aku hanya akan kehilangan $10."* Itu saja.
 
 ## Cara Mengobati Ego di Market
-
-![[chart_order_block_519c243a.svg]]
-
 
 Untuk bisa bertahan lama (*survive*) dan konsisten di trading, kamu harus melakukan "operasi plastik" pada *mindset*-mu:
 

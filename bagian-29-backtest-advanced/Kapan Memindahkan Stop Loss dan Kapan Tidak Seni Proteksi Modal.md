@@ -4,15 +4,9 @@ Bagian 29 — Trade Management Advanced
 
 # Kapan Memindahkan Stop Loss dan Kapan Tidak: Seni Proteksi Modal
 
-![[chart_liquidity_a2a63595.svg]]
-
-
 **Analogi Amy:** "Salah satu keputusan paling sensitif dalam manajemen posisi adalah: **apakah Stop Loss perlu dipindahkan?** Banyak trader memindahkan stop terlalu cepat karena takut, dan banyak juga yang tidak pernah mengamankan posisi walaupun market sudah memberi cukup bukti. Memindahkan Stop Loss bukan hanya soal 'aman', tapi soal menghormati struktur market yang sedang berkembang."
 
 ## Area Bagus Tetap Butuh Ukuran yang Masuk Akal
-
-![[chart_default_08bb5e64.svg]]
-
 
 Masalah umum setelah *entry* biasanya seperti ini: market baru bergerak sedikit, *Stop Loss* langsung digeser ke *breakeven* (BE). Akibatnya, saat market melakukan *retrace* wajar, posisi malah keluar terlalu cepat sebelum target utama tercapai. Sebaliknya, ada juga trader yang membiarkan risiko tetap penuh meskipun harga sudah hampir mencapai target, sehingga keuntungan yang sudah besar bisa berubah menjadi kerugian jika market berbalik arah secara tiba-tiba.
 
@@ -20,17 +14,11 @@ Dua ekstrem ini sama-sama berbahaya bagi pertumbuhan akun kamu. Trader perlu mem
 
 ## 1. Kenapa Trader Sering Salah Memindahkan Stop?
 
-![[chart_liquidity_1ca25a81.svg]]
-
-
 Kesalahan utama adalah memindahkan *Stop Loss* berdasarkan perasaan, bukan berdasarkan struktur. Setelah posisi hijau sedikit, rasa takut berubah bentuk: dari takut rugi menjadi takut profit hilang. Akibatnya, trader tergoda untuk segera berkata, "Saya geser saja stop supaya aman."
 
 Masalahnya, market jarang bergerak dalam garis lurus. Ia sering membutuhkan *retrace* normal untuk mengumpulkan tenaga sebelum melanjutkan tren. Jika proteksi dipindah terlalu cepat tanpa dasar struktur yang kuat, kamu akan sering "terlempar" dari *trade* yang sebenarnya sangat sehat.
 
 ## 2. Kapan Memindahkan Stop Bisa Masuk Akal?
-
-![[chart_liquidity_61aee490.svg]]
-
 
 Pemindahan *Stop Loss* yang sehat terjadi karena **market sudah memberikan alasan baru**. Beberapa kondisi yang memungkinkan pemindahan proteksi adalah:
 
@@ -40,9 +28,6 @@ Pemindahan *Stop Loss* yang sehat terjadi karena **market sudah memberikan alasa
 4. **Sesi Berganti:** Perubahan dari sesi London ke New York seringkali membawa volatilitas baru yang memerlukan penyesuaian proteksi.
 
 ## Patokan Cepatnya
-
-![[chart_default_fbc10c99.svg]]
-
 
 **Patokan singkat:**
 
@@ -54,9 +39,6 @@ Pemindahan *Stop Loss* yang sehat terjadi karena **market sudah memberikan alasa
 
 ## 4. Kapan Jangan Dipindahkan Terlalu Cepat?
 
-![[chart_default_d6a6ec13.svg]]
-
-
 Jangan terlalu cepat memindahkan *Stop Loss* jika:
 
 * **Market Baru Memberi Keuntungan Kecil:** Harga belum membuktikan kekuatannya untuk melanjutkan tren.
@@ -66,15 +48,9 @@ Jangan terlalu cepat memindahkan *Stop Loss* jika:
 
 ## 5. Stop Loss Harus Menghormati Cerita Market
 
-![[chart_liquidity_3fabf23e.svg]]
-
-
 Ini adalah inti yang sangat penting. Jika sebuah *trade* membutuhkan ruang bernapas, maka proteksi juga harus menghormati ruang itu. Kamu tidak bisa memaksa market bergerak lurus hanya karena kamu ingin merasa aman. Pertanyaan yang sehat adalah: "Jika saya pindahkan stop sekarang, apakah saya masih memberi ruang yang wajar bagi cerita market untuk berkembang?" Jika jawabannya tidak, berarti pemindahan itu terlalu emosional.
 
 ## 6. Glosarium Bab 19
-
-![[chart_default_2d4976af.svg]]
-
 
 * **Breakeven (BE):** Memindahkan *Stop Loss* ke harga *entry* sehingga jika harga kembali, kamu tidak rugi (namun juga tidak untung).
 * **Trailing Stop:** Memindahkan *Stop Loss* secara bertahap mengikuti arah pergerakan harga yang menguntungkan.
@@ -85,9 +61,6 @@ Ini adalah inti yang sangat penting. Jika sebuah *trade* membutuhkan ruang berna
 
 ## 7. Ringkasan Bab
 
-![[chart_default_bb4242a8.svg]]
-
-
 * Memindahkan *Stop Loss* harus berdasarkan alasan teknis baru, bukan karena rasa takut.
 * Pemindahan proteksi paling aman dilakukan setelah target awal (TP1) tercapai.
 * Gunakan struktur market baru (BOS/MSS) sebagai tempat berlindung bagi *Stop Loss* kamu.
@@ -97,22 +70,13 @@ Ini adalah inti yang sangat penting. Jika sebuah *trade* membutuhkan ruang berna
 
 ## Penutup
 
-![[chart_default_59b21f5b.svg]]
-
-
 Memahami kapan harus memindahkan *Stop Loss* adalah bentuk pertahanan modal yang sangat tinggi. Kamu tidak lagi menggeser proteksi hanya untuk menenangkan emosi sesaat, tetapi untuk menghormati perkembangan market yang nyata. Dengan menjaga keseimbangan antara proteksi dan ruang bernapas, kamu akan menjadi trader yang lebih tenang dan profesional. Di bab berikutnya, kita akan membahas **[[Kapan Scale Out dan Kapan Hold Full]]**, untuk mengoptimalkan hasil dari setiap peluang yang kamu ambil.
 
 ## Catatan
 
-![[chart_default_a2ca6c19.svg]]
-
-
 *Tugas Praktik: Periksa riwayat trading kamu. Cari 3 trade di mana kamu terkena Stop Loss di Breakeven (BE), namun kemudian harga bergerak menuju target kamu. Analisis apakah pemindahan ke BE tersebut dilakukan terlalu cepat atau memang sudah sesuai struktur. Tuliskan kriteria spesifik (misal: "Hanya pindah BE setelah TP1 kena") dan terapkan pada trade kamu berikutnya.*
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_c746988a.svg]]
-
 
 Mencari trigger lebih dulu lalu mencari alasan setelah posisi terbuka. Urutan yang sehat adalah validasi dulu, trigger kemudian.
 

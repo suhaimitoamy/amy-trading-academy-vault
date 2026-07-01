@@ -4,24 +4,15 @@ Bagian 06 — ICT Core
 
 # [[FVG sebagai Entry Area]]
 
-![[chart_fvg_f67271bc.svg]]
-
-
 Setelah kita belajar mengenali arah (Context) dan tanda pembalikan arah (CISD & MSS), pertanyaan selanjutnya adalah: **Di mana tepatnya kita masuk (Entry)?** Salah satu senjata andalan di ICT adalah menggunakan **[[Fair Value Gap]] (FVG)** sebagai area Entry.
 
 ## Mengingat Kembali FVG
-
-![[chart_fvg_f36d4f41.svg]]
-
 
 FVG adalah celah yang tercipta dari formasi 3 candle. Celah ini terjadi ketika candle kedua bergerak sangat panjang dan cepat (Displacement), sehingga sumbu dari candle pertama dan sumbu dari candle ketiga tidak saling bersentuhan.
 
 Dalam kacamata algoritma, celah ini adalah area yang "tidak efisien" (Inefficiency). Harga melompat terlalu cepat, sehingga pesanan tidak terisi penuh. Oleh karena itu, **algoritma memiliki kecenderungan kuat untuk menarik harga kembali (retrace) ke area celah ini untuk menyeimbangkannya** sebelum melanjutkan perjalanan.
 
 ## Mengapa FVG Sangat Bagus untuk Entry?
-
-![[chart_fvg_9e308cd1.svg]]
-
 
 * **Presisi Tinggi:** FVG memberikan batas area yang sangat jelas di chart, sehingga kamu tahu persis di mana harus meletakkan *Limit Order*.
 * **Stop Loss Kecil:** Karena FVG seringkali terbentuk di Timeframe kecil setelah MSS, kamu bisa memasang Stop Loss (SL) tepat di bawah/di atas struktur ayunan (Swing) terakhir dengan jarak yang sangat tipis.
@@ -30,9 +21,6 @@ Dalam kacamata algoritma, celah ini adalah area yang "tidak efisien" (Inefficien
 **Feynman Analogy:** Bayangkan kamu sedang mengecat dinding rumah dengan kuas besar. Kalau kamu mengayunkan kuas terlalu cepat, pasti ada bagian dinding yang bolong-bolong tidak terkena cat (FVG). Mau tidak mau, kamu harus menarik kuasmu kembali ke area yang bolong itu untuk menambalnya, barulah kamu bisa lanjut mengecat bagian lain.
 
 ## Cara Entry menggunakan FVG
-
-![[chart_fvg_d01f3119.svg]]
-
 
 Mari kita rangkum SOP (Standar Operasional Prosedur) untuk Entry dengan FVG:
 

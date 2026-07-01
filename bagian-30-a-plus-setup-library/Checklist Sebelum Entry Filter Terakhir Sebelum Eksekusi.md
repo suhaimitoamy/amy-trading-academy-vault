@@ -4,24 +4,15 @@ Bagian 30 — A+ Setup Library & Full Checklist
 
 # Checklist Sebelum Entry: Filter Terakhir Sebelum Eksekusi
 
-![[chart_default_f27d7067.svg]]
-
-
 **Analogi Amy:** "Seorang pilot profesional tidak akan pernah menerbangkan pesawat tanpa melalui pre-flight checklist, tidak peduli seberapa sering mereka telah terbang. Begitu juga dengan trader profesional. Checklist bukan untuk membatasi kamu, melainkan untuk memastikan bahwa setiap trade yang kamu ambil memiliki fondasi yang kuat dan risiko yang terukur."
 
 ## Entry Itu Urutan, Bukan Reaksi Panik
-
-![[chart_default_7157aff4.svg]]
-
 
 Banyak trader mengalami kegagalan bukan karena mereka tidak tahu strateginya, melainkan karena mereka **lupa** menerapkan bagian-bagian penting dari strategi tersebut saat pasar sedang bergerak cepat. Di bawah tekanan emosi dan volatilitas, otak manusia cenderung mengambil jalan pintas. Kita mungkin melihat *MSS* yang bagus, tapi lupa memeriksa apakah harga sudah menyapu liquidity. Atau kita melihat *FVG* yang cantik, tapi lupa bahwa saat itu adalah jam makan siang di mana volatilitas biasanya rendah.
 
 **Checklist Sebelum Entry** adalah alat bantu navigasi yang akan menjaga kamu tetap pada jalur yang benar. Ia berfungsi sebagai filter terakhir yang memisahkan antara "keinginan untuk trade" dan "peluang trading yang valid". Dengan memiliki daftar periksa yang baku, kamu memaksa diri kamu untuk menjadi objektif dan disiplin. Bab ini akan memberikan kamu cara baca checklist yang komprehensif namun praktis, yang mencakup elemen teknis, waktu, dan manajemen risiko.
 
 ## 1. Kenapa kamu Butuh Checklist? (The "Safety Net")
-
-![[chart_default_a471ebfe.svg]]
-
 
 Checklist adalah jaring pengaman kamu. Ia memastikan bahwa kamu tidak melewatkan detail kecil yang bisa berakibat fatal pada akun kamu.
 
@@ -33,9 +24,6 @@ Checklist adalah jaring pengaman kamu. Ia memastikan bahwa kamu tidak melewatkan
 * **Ketenangan:** Memberikan rasa percaya diri karena kamu tahu kamu telah melakukan persiapan yang matang.
 
 ## 2. Checklist 10 Poin Sebelum Eksekusi
-
-![[chart_default_9888fe8e.svg]]
-
 
 Gunakan daftar berikut sebagai filter wajib sebelum kamu membuka posisi:
 
@@ -52,9 +40,6 @@ Gunakan daftar berikut sebagai filter wajib sebelum kamu membuka posisi:
 
 ## Patokan Cepat Saat Mengambil Keputusan
 
-![[chart_default_5697f473.svg]]
-
-
 **Patokan singkat:**
 
 * ****Bias & Target**** — **Setup Lulus (A+):** Selaras dan memiliki ruang gerak luas | **Setup Gagal (Abaikan):** Bertentangan atau target sudah tercapai
@@ -64,9 +49,6 @@ Gunakan daftar berikut sebagai filter wajib sebelum kamu membuka posisi:
 * ****Risiko**** — **Setup Lulus (A+):** Terukur dengan RR minimal 1:2 | **Setup Gagal (Abaikan):** Risiko terlalu besar atau RR tidak masuk akal
 
 ## 4. Contoh Penerapan Checklist (XAU/Gold)
-
-![[chart_default_859cdb42.svg]]
-
 
 Bayangkan kamu melihat peluang *Buy* pada XAU:
 
@@ -83,18 +65,12 @@ Jika semua poin di atas tercentang, maka kamu memiliki **Izin untuk Eksekusi**.
 
 ## 5. Kesalahan Umum dalam Menggunakan Checklist
 
-![[chart_default_e70e7db6.svg]]
-
-
 * **Checklist Terlalu Rumit:** Memiliki 30 poin pemeriksaan yang membuat kamu kehilangan momentum.
 * **Menipu Diri Sendiri:** Mencentang poin yang sebenarnya belum terjadi (misal: menganggap *wick* kecil sebagai *displacement*).
 * **Hanya Formalitas:** Membaca checklist setelah posisi sudah dibuka.
 * **Tidak Konsisten:** Menggunakan checklist hanya saat sedang rajin, dan mengabaikannya saat sedang *FOMO*.
 
 ## 6. Glosarium Bab 15
-
-![[chart_default_9a7d72fa.svg]]
-
 
 * **Pre-Flight Checklist:** Daftar pemeriksaan sebelum melakukan tindakan kritis.
 * **Filter:** Kriteria yang digunakan untuk menyaring peluang berkualitas rendah.
@@ -104,9 +80,6 @@ Jika semua poin di atas tercentang, maka kamu memiliki **Izin untuk Eksekusi**.
 
 ## 7. Ringkasan Bab
 
-![[chart_default_213c573d.svg]]
-
-
 * Checklist adalah alat bantu untuk menjaga objektivitas dan disiplin di depan layar.
 * Urutan pemeriksaan harus mencakup Konteks (Bias/Target), Lokasi (POI), Waktu, dan Konfirmasi.
 * Jangan pernah melakukan eksekusi jika poin-poin wajib dalam checklist belum terpenuhi.
@@ -115,15 +88,9 @@ Jika semua poin di atas tercentang, maka kamu memiliki **Izin untuk Eksekusi**.
 
 ## Penutup
 
-![[chart_default_7f7e7658.svg]]
-
-
 Memiliki checklist sebelum *entry* akan memberikan kamu ketenangan pikiran. Kamu tidak lagi merasa berjudi, karena setiap tindakan kamu didasarkan pada verifikasi data yang objektif. Jika sebuah *trade* berakhir rugi meskipun sudah memenuhi checklist, kamu bisa menerimanya sebagai bagian dari statistik. Namun, jika kamu rugi karena melanggar checklist, itu adalah kesalahan disiplin. Di bab berikutnya, kita akan membahas **Checklist Setelah Entry**, untuk mengelola posisi yang sudah berjalan.
 
 ## Catatan
-
-![[chart_default_26d6e9e5.svg]]
-
 
 *Tugas Praktik: Buatlah kartu checklist fisik (bisa ditulis tangan atau dicetak) yang berisi 7-10 poin utama strategi kamu. Letakkan di samping keyboard atau tempel di monitor kamu. Gunakan kartu ini untuk memverifikasi setiap trade selama satu minggu ke depan. Catat berapa banyak trade buruk yang berhasil kamu hindari berkat checklist ini.*
 

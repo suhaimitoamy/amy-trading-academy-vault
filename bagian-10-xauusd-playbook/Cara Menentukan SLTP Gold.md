@@ -4,17 +4,11 @@ Bagian 10 — XAUUSD Playbook
 
 # Cara Menentukan SL/TP Gold
 
-![[chart_default_8f4e8980.svg]]
-
-
 Banyak *trader* pemula yang mengeluh: *"Aduh, kena SL Hunter!"* karena posisi mereka tertutup rugi hanya akibat tersentuh ujung tipis jarum *candle* Gold, sebelum akhirnya harga berbalik melesat menuju arah prediksi awal mereka. Di sisi lain, tidak sedikit pula yang profit birunya lenyap kembali menjadi minus (floating loss) karena terlalu rakus memasang target *Take Profit (TP)* terlalu jauh dari realita.
 
 Di arena pasar Gold yang sangat *volatile* dan penuh dengan gerakan *whipsaw* (ayunan tajam atas bawah), tata cara meletakkan batas risiko perlindungan (SL) dan target keuntungan (TP) tidak bisa lagi dilakukan dengan tebak-tebakan atau berdasarkan "*feeling*". Kamu wajib menggunakan struktur *chart* dan logika likuiditas institusi.
 
 ## 1. Cara Meletakkan Stop Loss (SL) yang Aman di Gold
-
-![[chart_liquidity_f3ca2a32.svg]]
-
 
 Aturan pertama dan paling krusial: **Jangan pernah gunakan patokan SL berdasarkan angka Pip mati!**   
 Jika kamu terbiasa trading pair mata uang tenang (seperti EURUSD atau AUDUSD) dan mematok SL baku wajib 15 pips di setiap *entry*, sistem itu akan hancur lebur di Gold. SL di Gold harus diletakkan berdasarkan **Struktur Harga Terakhir (Structural SL)**.
@@ -32,9 +26,6 @@ Batas ujung jarum tadi adalah benteng perlindungan terbaikmu. Namun, jangan mele
 
 ## 2. Cara Menentukan Target Take Profit (TP) yang Realistis
 
-![[chart_default_79192c1a.svg]]
-
-
 Menentukan TP sebenarnya jauh lebih pasti daripada SL, asalkan kita konsisten menggunakan pedoman **Liquidity Map**. Ingat aturan sebelumnya: Harga Gold selalu bergerak memburu kumpulan "pom bensin" (likuiditas *Stop Loss* ritel).
 
 * **TP Logis Pertama (TP 1):** Bidik area likuiditas terdekat di Timeframe yang sama dengan area *setup*-mu. Contoh: Jika kamu mendapat posisi *Buy* di M5 setelah Gold menjebol ke bawah batas Sesi London (London Low), maka target *Take Profit* terlogis pertamamu adalah batas atas (High) dari pergerakan harga hari itu (Daily High sementara).
@@ -43,9 +34,6 @@ Menentukan TP sebenarnya jauh lebih pasti daripada SL, asalkan kita konsisten me
 **Pesan Penting: Jangan Rakus.** Jangan berkhayal menargetkan Gold akan naik tegak lurus sejauh 500 pips dalam satu malam hanya karena kamu ingin menggandakan akun. Targetkan kolam likuiditas paling masuk akal, ambil bagian profitmu (cairkan uangnya), lalu tutup *chart*.
 
 ## 3. Strategi Wajib Gold: "Amankan Kantong" (Partial Profit / Scale Out)
-
-![[chart_default_32b855ea.svg]]
-
 
 Karakteristik XAUUSD adalah pergerakannya yang sangat cepat, agresif, dan mudah berbalik arah (reversal). Harga bisa terbang untung (floating profit) +100 pips hanya dalam 15 menit, lalu mendadak anjlok terjun bebas sejauh 150 pips di 15 menit berikutnya. Jika kamu tidak segera mengunci (realize) profit, keuntunganmu hanya akan menjadi angka fantasi sementara di layar ponsel.
 
@@ -57,9 +45,6 @@ Untuk itu, terapkan sistem Manajemen Posisi **Partial Profit Taking (Scale Out)*
 4. **Langkah Penutup Wajib:** Pindahkan titik garis *Stop Loss (SL)* awal kamu maju ke titik impas *Entry (Break Even)* atau +1 pip. Dengan *setup Risk-Free* seperti ini, kalaupun Gold tiba-tiba rubuh dan menabrak SL-mu, kamu tidak akan kehilangan sepeser pun uang modal.
 
 ## Apakah Trailing Stop Otomatis Cocok untuk Gold?
-
-![[chart_liquidity_b14c7485.svg]]
-
 
 Menggunakan fitur *Trailing Stop* yang mengunci dan menggeser *Stop Loss* menempel ketat mengejar harga secara otomatis (misalnya setel trailing tiap 10 pips) **sangat tidak disarankan** untuk instrumen Gold.
 

@@ -4,15 +4,9 @@ Bagian 19 — POI Selection Masterclass
 
 # [[Kapan [[POI Tumpang Tindih]] Menjadi Kekuatan dan Kapan Menjadi Bias]]
 
-![[chart_default_84128802.svg]]
-
-
 **Analogi Amy:** "Ketika beberapa sungai bertemu, mereka membentuk arus yang lebih kuat. Namun, jika terlalu banyak aliran kecil yang tidak teratur berkumpul, mereka hanya menciptakan rawa yang membingungkan. Confluence POI bisa menjadi kekuatan atau bias, tergantung pada bagaimana kamu membacanya."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_368c3460.svg]]
-
 
 Dalam pembacaan **Smart Money Concepts (SMC)** atau **Institutional Order Flow**, trader sering menemukan beberapa **Point of Interest (POI)** yang muncul di area yang sama atau sangat berdekatan. Misalnya:
 
@@ -40,9 +34,6 @@ Dengan memahami bab ini, kamu akan lebih jernih saat melihat area yang ramai. Ti
 
 ## 1. Apa Itu Tumpang Tindih POI?
 
-![[chart_default_1646b670.svg]]
-
-
 **Tumpang tindih POI** adalah kondisi ketika dua atau lebih area penting muncul di lokasi yang sama atau sangat berdekatan.
 
 Contohnya:
@@ -63,9 +54,6 @@ Kalau tidak, maka yang terjadi bukan kekuatan, tetapi kebingungan.
 
 ## 2. Confluence Tidak Sama dengan Banyak Kotak
 
-![[chart_default_80d355d5.svg]]
-
-
 Ini adalah kesalahan yang sangat umum.
 
 Banyak trader mengira kalau chart terlihat ramai dan banyak area bertemu, berarti setup-nya pasti bagus. Padahal banyaknya kotak atau garis tidak otomatis berarti kualitasnya tinggi.
@@ -83,9 +71,6 @@ Kalau jawabannya tidak, maka area yang terlihat “ramai” itu belum tentu kuat
 
 ## 3. Kapan Tumpang Tindih POI Menjadi Kekuatan?
 
-![[chart_default_668eb713.svg]]
-
-
 Tumpang tindih POI menjadi **kekuatan** ketika semua area yang berkumpul memang memperkuat narasi market yang sama.
 
 Artinya, area-area itu tidak hanya berdekatan kalau dilihat sekilas, tetapi juga saling mendukung secara fungsi.
@@ -102,9 +87,6 @@ Artinya, area-area itu tidak hanya berdekatan kalau dilihat sekilas, tetapi juga
 Kalau semua faktor ini hadir, maka overlap area bukan lagi sekadar kebetulan. Ia menjadi tanda bahwa market memang punya alasan kuat untuk bereaksi di sana.
 
 ## 4. Semua POI Harus Menceritakan Hal yang Sama
-
-![[chart_default_9806887d.svg]]
-
 
 Ini adalah inti paling penting dari bab ini.
 
@@ -135,9 +117,6 @@ maka overlap seperti ini tidak koheren. Area-area itu tidak mendukung cerita yan
 
 ## 5. Searah dengan Higher Timeframe Bias
 
-![[chart_default_30a5649c.svg]]
-
-
 Confluence menjadi jauh lebih kuat jika semua POI yang bertumpuk searah dengan **bias timeframe besar**.
 
 Contohnya:
@@ -166,9 +145,6 @@ Misalnya:
 Ini lebih dekat ke **bias**, bukan kekuatan.
 
 ## 6. Lahir dari Cerita Order Flow yang Koheren
-
-![[chart_default_3b52685d.svg]]
-
 
 Confluence yang kuat hampir selalu lahir dari cerita **order flow** yang jelas.
 
@@ -200,9 +176,6 @@ Tetapi:
 
 ## 7. Berada di Lokasi yang Sehat
 
-![[chart_default_fb40a220.svg]]
-
-
 Lokasi juga ikut menentukan apakah overlap menjadi kekuatan atau bias.
 
 Contohnya:
@@ -222,9 +195,6 @@ Jadi, walaupun ada beberapa POI yang saling menempel, kalau lokasinya tidak seha
 
 ## 8. Masih Fresh dan Belum Banyak Diuji
 
-![[chart_default_3263ebdb.svg]]
-
-
 Confluence juga jauh lebih kuat kalau area-area yang bertumpuk masih **fresh**.
 
 Mengapa?
@@ -242,9 +212,6 @@ maka kekuatannya berkurang.
 Trader sering tertipu di sini. Mereka melihat banyak area bertumpuk, tetapi lupa bahwa semua area itu sudah terlalu sering dipakai. Secara visual terlihat kuat, tetapi secara fungsi sudah melemah.
 
 ## 9. Ada Target liquidity yang Jelas
-
-![[chart_liquidity_0b713715.svg]]
-
 
 Confluence yang kuat harus punya tujuan.
 
@@ -264,9 +231,6 @@ Kalau area bertumpuk tetapi tidak ada target liquidity yang jelas, maka confluen
 
 ## 10. Kapan Tumpang Tindih POI Menjadi Bias?
 
-![[chart_default_cac765e8.svg]]
-
-
 Sekarang bagian pentingnya.
 
 Tumpang tindih POI berubah menjadi **bias** saat trader mulai menggunakan banyak area sebagai pembenaran untuk ide yang sebenarnya lemah.
@@ -281,9 +245,6 @@ Bias biasanya muncul saat trader:
 Jadi bias bukan hanya soal salah arah. Bias adalah ketika overlap area dipakai bukan untuk membaca market, tetapi untuk **membenarkan pendapat sendiri**.
 
 ## 11. Tanda-Tanda Confluence yang Menjadi Bias
-
-![[chart_default_2e36f070.svg]]
-
 
 ### A. Melawan Higher Timeframe Bias
 
@@ -312,9 +273,6 @@ Kalau sebuah overlap membuat cerita market semakin tidak jelas, besar kemungkina
 
 ## Patokan Cepat Saat Melihat Area
 
-![[chart_default_2b3cedc9.svg]]
-
-
 **Patokan singkat:**
 
 * ****Bias HTF**** — **Menjadi Kekuatan:** Searah HTF | **Menjadi Bias:** Melawan HTF
@@ -325,9 +283,6 @@ Kalau sebuah overlap membuat cerita market semakin tidak jelas, besar kemungkina
 * ****Dampak pada Analisis**** — **Menjadi Kekuatan:** Membuat narasi lebih jelas | **Menjadi Bias:** Membuat trader mencari pembenaran
 
 ## 13. Contoh Confluence yang Menjadi Kekuatan
-
-![[chart_default_3742aacc.svg]]
-
 
 Misalnya market bullish.
 
@@ -353,9 +308,6 @@ Ini confluence yang sehat, jelas, dan layak diprioritaskan.
 
 ## 14. Contoh Confluence yang Menjadi Bias
 
-![[chart_default_cd52f3bb.svg]]
-
-
 Misalnya market masih bullish kuat di Daily.
 
 * target **BSL** di atas belum tercapai
@@ -375,9 +327,6 @@ Dalam kasus ini, overlap area tadi lebih cocok disebut **bias**, karena trader h
 
 ## 15. Checklist Cepat Menilai Overlap POI
 
-![[chart_default_d64c0818.svg]]
-
-
 Saat melihat beberapa POI bertumpuk, tanyakan:
 
 1. apakah semua area ini mendukung arah yang sama?
@@ -391,9 +340,6 @@ Saat melihat beberapa POI bertumpuk, tanyakan:
 Kalau mayoritas jawaban mengarah ke kejelasan, maka overlap itu berpotensi menjadi kekuatan. Kalau tidak, sangat mungkin itu hanya bias.
 
 ## 16. Confluence yang Sehat Membuat Chart Lebih Jelas
-
-![[chart_default_8ebf5a0c.svg]]
-
 
 Ini patokan yang sangat praktis.
 
@@ -416,9 +362,6 @@ Confluence yang bias justru memperumitnya.
 
 ## 17. Glosarium Bab 19
 
-![[chart_default_cc7cfd91.svg]]
-
-
 * **Tumpang Tindih POI**: kondisi ketika dua atau lebih area penting muncul di lokasi yang sama atau sangat berdekatan
 * **Confluence**: bertemunya beberapa alasan teknis yang saling mendukung di satu area
 * **Bias**: kecenderungan trader memaksakan interpretasi agar sesuai dengan ide yang sudah diinginkan
@@ -430,9 +373,6 @@ Confluence yang bias justru memperumitnya.
 
 ## 18. Ringkasan Bab
 
-![[chart_default_c1d67231.svg]]
-
-
 * Tumpang tindih POI bisa menjadi kekuatan atau bias.
 * Confluence menjadi kekuatan jika semua area mendukung cerita market yang sama.
 * Overlap area menjadi lebih kuat jika searah HTF, lahir dari sweep/displacement/shift, berada di lokasi sehat, masih fresh, dan punya target liquidity jelas.
@@ -441,17 +381,11 @@ Confluence yang bias justru memperumitnya.
 
 ## Penutup
 
-![[chart_default_36605a26.svg]]
-
-
 Menguasai cara membaca **POI yang tumpang tindih** adalah langkah penting untuk membangun analisis yang lebih objektif. Kamu tidak lagi mudah terpukau oleh chart yang ramai, tetapi mulai bertanya apakah semua area itu benar-benar selaras atau hanya terlihat padat. Dari sini, panduan market menjadi lebih bersih karena kamu mulai membedakan antara **kekuatan yang nyata** dan **bias yang dibangun sendiri**.
 
 Di bab berikutnya, kita akan membahas **[[Volume Imbalance dan Gap Analysis]]**, agar kamu semakin dalam memahami bagaimana market meninggalkan jejak efisiensi dan ketidakefisienan di dalam pergerakan harga.
 
 ## Catatan
-
-![[chart_default_f788d07d.svg]]
-
 
 Latihan: buka chart kamu lalu cari:
 
@@ -469,9 +403,6 @@ Untuk masing-masing contoh, nilai:
 Latihan ini akan membantu kamu membiasakan diri membaca confluence dengan lebih jernih.
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_e830c7de.svg]]
-
 
 Entry hanya karena melihat OB atau FVG, tanpa mengecek bias, premium-discount, session, dan target liquidity.
 

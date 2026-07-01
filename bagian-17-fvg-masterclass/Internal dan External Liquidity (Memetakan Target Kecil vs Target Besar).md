@@ -4,15 +4,9 @@ Bagian 17 — Advanced Liquidity Mapping
 
 # [[Internal dan [[External Liquidity]] (Memetakan Target Kecil vs Target Besar)]]
 
-![[chart_liquidity_1b0100fe.svg]]
-
-
 **Analogi Amy:** "Pasar bergerak seperti ombak di lautan; ada riak kecil di permukaan dan ada arus besar di kedalaman. Memahami perbedaan antara liquidity internal dan eksternal adalah kunci untuk mengetahui apakah harga sedang melakukan koreksi sementara atau sedang menuju tujuan akhirnya."
 
 ## Area Bagus Tetap Butuh Ukuran yang Masuk Akal
-
-![[chart_default_da754b20.svg]]
-
 
 Banyak trader gagal karena mereka memperlakukan semua level liquidity dengan bobot yang sama. Mereka sering panik saat harga berbalik setelah mengambil sebuah *high* atau *low* kecil, tanpa menyadari bahwa itu mungkin hanya “bahan bakar sementara” sebelum market melanjutkan perjalanan ke target yang jauh lebih besar.
 
@@ -38,9 +32,6 @@ Kalau trader tidak membedakan [[Internal dan External Liquidity]], market akan t
 Tetapi kalau pembeda ini sudah jelas, chart menjadi jauh lebih tertib.
 
 ## 1. Apa Itu [[Internal Liquidity]]?
-
-![[chart_liquidity_6f9b1d3a.svg]]
-
 
 **[[Internal Liquidity]] (IL)** adalah liquidity yang berada **di dalam trading range** atau di dalam struktur aktif saat ini.
 
@@ -71,9 +62,6 @@ Harga bisa singgah ke sana:
 Jadi [[Internal Liquidity]] itu penting, tetapi biasanya bukan “tujuan akhir” dari market.
 
 ## 2. Apa Itu [[External Liquidity]]?
-
-![[chart_liquidity_b3d6bee5.svg]]
-
 
 **[[External Liquidity]] (EL)** adalah liquidity yang berada **di luar trading range aktif** atau di titik-titik ekstrem dari struktur utama.
 
@@ -106,9 +94,6 @@ Karena itu [[External Liquidity]] biasanya punya bobot yang jauh lebih besar dib
 
 ## Patokan Cepat Saat Membaca Gerakan Harga
 
-![[chart_default_61da693e.svg]]
-
-
 **Patokan singkat:**
 
 * ****Posisi**** — **[[Internal Liquidity]] (IL):** Di dalam *Trading Range* | **[[External Liquidity]] (EL):** Di ujung *Trading Range* atau di luar struktur
@@ -120,9 +105,6 @@ Karena itu [[External Liquidity]] biasanya punya bobot yang jauh lebih besar dib
 Tabel ini penting karena banyak trader terlalu fokus ke target yang dekat, lalu lupa bahwa market masih punya target besar di luar sana.
 
 ## 4. Cara Sederhana Membedakan Internal dan External
-
-![[chart_default_031d77ed.svg]]
-
 
 Agar gampang saat melihat chart, pakai pertanyaan ini:
 
@@ -147,9 +129,6 @@ Kalau jawabannya iya, kemungkinan itu **[[External Liquidity]]**.
 Jadi perbedaan utamanya bukan hanya bentuk, tetapi juga **lokasi dan bobotnya di dalam struktur**.
 
 ## 5. [[Internal Liquidity]] Sering Menjadi Target Sementara
-
-![[chart_liquidity_049c7592.svg]]
-
 
 Banyak trader pemula panik saat melihat market menyapu high atau low kecil. Mereka mengira:
 
@@ -178,9 +157,6 @@ Tidak semua sapuan berarti target akhir sudah tercapai.
 
 ## 6. [[External Liquidity]] Sering Menjadi Target Besar
 
-![[chart_liquidity_a9194419.svg]]
-
-
 Kalau [[Internal Liquidity]] adalah target kecil, maka **[[External Liquidity]]** biasanya adalah target besar yang lebih penting.
 
 Contoh:
@@ -200,9 +176,6 @@ Karena itu [[External Liquidity]] sering:
 * lebih relevan untuk membaca tujuan utama market
 
 ## 7. Mekanisme Pergerakan: Dari Internal ke External
-
-![[chart_default_5db0992c.svg]]
-
 
 Salah satu pola yang sering terjadi adalah market bergerak seperti ini:
 
@@ -227,9 +200,6 @@ Jadi [[Internal Liquidity]] sering hanya menjadi “anak tangga” menuju [[Exte
 
 ## 8. Mekanisme Pergerakan: Dari External ke Internal
 
-![[chart_default_ef42399a.svg]]
-
-
 Kadang urutannya bisa terbalik.
 
 Setelah [[External Liquidity]] tercapai, market bisa:
@@ -252,9 +222,6 @@ Artinya, begitu [[External Liquidity]] tercapai, market tidak selalu langsung re
 Kadang ia hanya berpindah dulu ke [[Internal Liquidity]] untuk mengatur ulang langkahnya.
 
 ## 9. Hubungan dengan [[Draw on Liquidity]]
-
-![[chart_liquidity_04514111.svg]]
-
 
 Konsep [[Internal dan External Liquidity]] sangat erat dengan **[[Draw on Liquidity]] (DOL)**.
 
@@ -283,9 +250,6 @@ Inilah yang membuat pembacaan DOL jauh lebih rapi.
 
 ## 10. Hubungan dengan [[Inducement]]
 
-![[chart_default_09e1e2bd.svg]]
-
-
 **[[Inducement]]** sering berada di area [[Internal Liquidity]].
 
 Kenapa?
@@ -312,9 +276,6 @@ Di sini level kecil tadi berfungsi sebagai:
 Jadi [[Internal Liquidity]] sering menjadi tempat market “menggoda” trader sebelum tujuan utama disentuh.
 
 ## 11. Aplikasi Praktis dalam Trading
-
-![[chart_default_4d9d3566.svg]]
-
 
 Memahami konsep ini membantu kamu dalam manajemen posisi.
 
@@ -346,9 +307,6 @@ Dengan cara ini, trader tidak lagi menaruh TP secara asal.
 Ia mulai menyesuaikan target dengan bobot liquidity.
 
 ## 12. Contoh Cara Membaca
-
-![[chart_default_b2441036.svg]]
-
 
 ### Skenario Bullish
 
@@ -382,9 +340,6 @@ Di sini:
 
 ## 13. Kesalahan Umum Trader
 
-![[chart_default_a012c830.svg]]
-
-
 ### 1) Menganggap semua liquidity sama penting
 
 Padahal bobot internal dan external sangat berbeda.
@@ -407,9 +362,6 @@ Padahal posisi ini sangat penting untuk membedakan [[Internal dan External Liqui
 
 ## 14. Glosarium Bab 7
 
-![[chart_default_db5e53c7.svg]]
-
-
 * **[[Internal Liquidity]] (IL):** liquidity yang berada di dalam *trading range* atau struktur aktif saat ini.
 * **[[External Liquidity]] (EL):** liquidity yang berada di luar *trading range* atau di titik ekstrem struktur utama.
 * **Trading Range:** Area antara *swing high* dan *swing low* yang sedang dipantau.
@@ -421,9 +373,6 @@ Padahal posisi ini sangat penting untuk membedakan [[Internal dan External Liqui
 
 ## 15. Ringkasan Bab
 
-![[chart_default_588c80ef.svg]]
-
-
 * Tidak semua liquidity punya bobot yang sama.
 * **[[Internal Liquidity]]** adalah target kecil atau target antara di dalam range.
 * **[[External Liquidity]]** adalah target besar yang berada di luar range atau di titik ekstrem.
@@ -434,15 +383,9 @@ Padahal posisi ini sangat penting untuk membedakan [[Internal dan External Liqui
 
 ## Penutup
 
-![[chart_default_778d056e.svg]]
-
-
 Dengan memahami kasta liquidity ini, kamu tidak lagi menjadi trader yang buta terhadap tujuan harga. Kamu mulai melihat market sebagai proses distribusi yang teratur, di mana setiap pergerakan punya alasan dan punya target yang berbeda bobotnya. Dari sinilah panduan market menjadi semakin dewasa: bukan lagi sekadar menandai level, tetapi memahami prioritas target market.
 
 ## Catatan
-
-![[chart_default_088f81e6.svg]]
-
 
 *Konsep ini adalah jembatan penting menuju pembahasan struktur yang lebih dalam. Pastikan kamu benar-benar bisa membedakan mana high/low yang hanya target kecil di dalam range, dan mana yang menjadi target besar di luar struktur aktif.*
 

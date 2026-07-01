@@ -4,15 +4,9 @@ Bagian 19 — POI Selection Masterclass
 
 # [[POI Utama vs POI Sekunder]]: Hierarki Peluang di Chart kamu
 
-![[chart_default_4ac2e152.svg]]
-
-
 **Analogi Amy:** "Dalam setiap medan perang, tidak semua titik strategis memiliki bobot yang sama. Trader yang cerdas tidak hanya melihat semua titik, tetapi juga tahu mana yang harus dipertahankan mati-matian dan mana yang bisa dilepaskan."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_9165caa4.svg]]
-
 
 Setelah kamu mengenal berbagai jenis **Point of Interest (POI)** seperti **[[Order Block]]**, **[[Fair Value Gap]]**, **[[Breaker Block]]**, **[[Mitigation Block]]**, sampai **IFVG**, masalah yang sering muncul bukan lagi kekurangan area, tetapi justru terlalu banyak area.
 
@@ -35,9 +29,6 @@ Di sini, kamu belajar memahami **hierarki POI**. Tujuannya bukan menambah area b
 Dengan pemahaman ini, chart menjadi lebih bersih, keputusan lebih jernih, dan fokus trading jauh lebih kuat.
 
 ## 1. Mengapa POI Perlu Diprioritaskan?
-
-![[chart_fvg_71a17e57.svg]]
-
 
 Tidak semua POI punya fungsi yang sama dalam market.
 
@@ -66,9 +57,6 @@ Jadi, memahami hierarki POI adalah bagian dari belajar membaca market dengan leb
 
 ## 2. Apa Itu POI Utama?
 
-![[chart_default_74c0d2f2.svg]]
-
-
 **POI Utama** adalah area harga yang memiliki probabilitas tertinggi untuk menghasilkan reaksi yang signifikan dan selaras dengan bias market yang dominan.
 
 Ini adalah area yang paling layak ditunggu dengan sabar karena biasanya didukung oleh cerita market yang kuat, lokasi yang strategis, dan target liquidity yang jelas.
@@ -89,9 +77,6 @@ POI utama bukan sekadar area yang terlihat bagus. Ia adalah area yang secara kon
 Dengan kata lain, POI utama adalah area yang paling “masuk akal” untuk diprioritaskan.
 
 ## 3. Apa Itu POI Sekunder?
-
-![[chart_default_d644fa2d.svg]]
-
 
 **POI Sekunder** adalah area yang masih relevan, tetapi bobotnya lebih rendah dibanding POI utama.
 
@@ -117,9 +102,6 @@ Jadi POI sekunder bukan berarti tidak berguna. Hanya saja, ia **bukan area prior
 
 ## 4. Perbedaan Inti antara POI Utama dan POI Sekunder
 
-![[chart_default_1d4bfb0b.svg]]
-
-
 Perbedaan utamanya bukan pada nama area, tetapi pada **bobot konteksnya**.
 
 Misalnya:
@@ -142,9 +124,6 @@ Jadi yang membedakan POI utama dan sekunder bukan bentuk visualnya saja, tetapi:
 
 ## Patokan Cepat Saat Melihat Area
 
-![[chart_default_db8f3419.svg]]
-
-
 **Patokan singkat:**
 
 * ****Probabilitas Reaksi**** — **POI Utama:** Tinggi | **POI Sekunder:** Sedang atau lebih rendah
@@ -159,9 +138,6 @@ Jadi yang membedakan POI utama dan sekunder bukan bentuk visualnya saja, tetapi:
 Tabel ini menunjukkan bahwa prioritas area ditentukan oleh kualitas konteks, bukan sekadar jenis POI.
 
 ## 6. Kriteria yang Membuat Sebuah POI Menjadi Utama
-
-![[chart_default_b7e1ede4.svg]]
-
 
 ### 1. Selaras dengan Higher Timeframe Bias
 
@@ -209,9 +185,6 @@ Area utama biasanya berada dalam jalur delivery yang masuk akal. Market tidak be
 
 ## 7. Kapan Sebuah POI Turun Menjadi Sekunder?
 
-![[chart_bearish_162e86ab.svg]]
-
-
 Sebuah area biasanya turun status menjadi POI sekunder jika:
 
 * lokasinya tidak ideal
@@ -231,9 +204,6 @@ Contohnya:
 Dalam kasus ini, FVG tadi mungkin masih relevan, tetapi lebih tepat dianggap POI sekunder.
 
 ## 8. Contoh Cara Memprioritaskan POI
-
-![[chart_default_5dff2b80.svg]]
-
 
 Misalnya market bullish dan sedang membidik **BSL** di atas.
 
@@ -267,9 +237,6 @@ Bukan berarti area sekunder tidak berguna. Tetapi fokus utama kamu jelas harus t
 
 ## 9. Peran POI Sekunder
 
-![[chart_default_b05792d4.svg]]
-
-
 POI sekunder tetap punya fungsi, hanya saja bukan untuk diperlakukan sama seperti POI utama.
 
 Beberapa fungsi POI sekunder:
@@ -294,9 +261,6 @@ Jadi, POI sekunder tidak dibuang begitu saja. Ia tetap dibaca, tetapi **bukan se
 
 ## 10. Mengapa Hierarki POI Penting untuk Disiplin Trading?
 
-![[chart_fvg_69304234.svg]]
-
-
 Tanpa hierarki, semua area terasa sama penting. Dari sinilah banyak trader mulai:
 
 * terlalu sering entry
@@ -316,9 +280,6 @@ Hierarki ini sangat penting untuk disiplin, karena trader tidak lagi merasa haru
 
 ## 11. Hubungan dengan [[PD Array]] Matrix
 
-![[chart_default_0ba0ae8c.svg]]
-
-
 Bab sebelumnya tentang **ICT [[PD Array]] Matrix** sangat berkaitan dengan topik ini.
 
 Kalau [[PD Array]] Matrix membantu kamu melihat seluruh peta area, maka bab ini membantu kamu menyusun **hirarki di dalam peta itu**.
@@ -332,9 +293,6 @@ Jadi, pembagian ini sebenarnya adalah lanjutan logis dari cara berpikir Matrix:
 bukan semua area dipakai, tetapi semua area harus **ditimbang bobotnya**.
 
 ## 12. Kesalahan Umum dalam Memprioritaskan POI
-
-![[chart_default_04f8a61d.svg]]
-
 
 ### 1. Memperlakukan semua POI sama
 
@@ -358,9 +316,6 @@ Ini juga tidak tepat. Area sekunder masih bisa berguna, hanya saja fungsinya har
 
 ## 13. Cara Praktis Menyusun Hierarki POI
 
-![[chart_default_696367bf.svg]]
-
-
 Saat melihat chart, gunakan alur ini:
 
 1. tentukan **HTF Bias**
@@ -381,9 +336,6 @@ Dengan cara ini, chart kamu tetap informatif tanpa menjadi berantakan.
 
 ## 14. Glosarium Bab 13
 
-![[chart_default_08b00ea0.svg]]
-
-
 * **POI Utama**: area harga dengan probabilitas paling tinggi karena didukung konteks, lokasi, dan confluence yang kuat
 * **POI Sekunder**: area harga yang tetap relevan, tetapi prioritasnya lebih rendah dibanding POI utama
 * **Hierarki POI**: sistem prioritas untuk menyusun area trading di chart
@@ -394,9 +346,6 @@ Dengan cara ini, chart kamu tetap informatif tanpa menjadi berantakan.
 
 ## 15. Ringkasan Bab
 
-![[chart_default_fb96446f.svg]]
-
-
 * Tidak semua POI memiliki bobot yang sama.
 * POI utama adalah area dengan probabilitas tertinggi dan prioritas tertinggi.
 * POI sekunder tetap berguna, tetapi fungsinya lebih sebagai pendukung, observasi, atau target antara.
@@ -406,17 +355,11 @@ Dengan cara ini, chart kamu tetap informatif tanpa menjadi berantakan.
 
 ## Penutup
 
-![[chart_default_454ed976.svg]]
-
-
 Menguasai hierarki POI akan membuat pembacaan chart kamu jauh lebih strategis. Kamu tidak lagi hanya melihat kumpulan titik, tetapi mulai memahami **mana titik yang paling penting dalam perang harga saat ini**. Dari sana, keputusan menjadi lebih fokus, lebih disiplin, dan lebih selaras dengan niat market yang sebenarnya.
 
 Di bab berikutnya, kita akan membahas **[[POI dalam Trend vs POI dalam Range]]**, agar kamu semakin paham bagaimana fungsi sebuah area bisa berubah tergantung kondisi market yang sedang aktif.
 
 ## Catatan
-
-![[chart_default_d06a6b00.svg]]
-
 
 Latihan: buka chart H1 atau H4, lalu tandai semua POI yang terlihat relevan. Setelah itu, paksa diri kamu mengelompokkan area tersebut menjadi dua:
 

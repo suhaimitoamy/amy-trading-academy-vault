@@ -4,26 +4,17 @@ Bagian 14 — Backtesting dan Jurnal
 
 # [[Forward Testing]]
 
-![[chart_default_8ea57360.svg]]
-
-
 Jika *Backtesting* adalah simulasi penerbangan di ruang kelas, maka **[[Forward Testing]]** adalah menerbangkan pesawat sungguhan di kondisi cuaca nyata, meskipun masih menggunakan simulator (akun demo) atau pesawat ringan (lot sangat kecil). Banyak trader merasa strategi mereka sudah sempurna saat backtesting, namun hancur berantakan saat dibawa ke dunia nyata. Mengapa? Karena ada satu variabel besar yang tidak ada di backtesting: **Waktu Tunggu (Patience)**.
 
 Saat backtesting manual, kamu bisa mempercepat waktu (fast forward) jika pasar sedang sepi. Kamu tidak merasakan kebosanan menunggu harga bergerak selama 4 jam. Namun di *live market*, satu candle H4 benar-benar butuh 4 jam untuk terbentuk! Di sinilah [[Forward Testing]] mengambil peran krusial.
 
 ## Apa Itu [[Forward Testing]]?
 
-![[chart_default_826f903a.svg]]
-
-
 [[Forward Testing]] adalah proses menguji strategi trading kamu di kondisi pasar saat ini (real-time). Kamu melihat chart yang sedang berjalan (live data), menunggu setup muncul sesuai aturanmu, dan mencatat hasilnya. [[Forward Testing]] biasanya dilakukan di Akun Demo (Demo Account) atau di Akun Live namun dengan risiko paling minimal (Micro Lot / 0.01 lot).
 
 **Aturan Emas:** Jangan pernah mempertaruhkan uang dalam jumlah besar pada strategi yang belum melewati tahap [[Forward Testing]] minimal 1-2 bulan.
 
 ## Perbedaan Mencolok Backtesting vs [[Forward Testing]]
-
-![[chart_default_2dc4bd13.svg]]
-
 
 Kenapa hasil backtesting seringkali jauh lebih bagus daripada [[Forward Testing]]? Ini adalah fenomena umum. Berikut alasannya:
 
@@ -32,9 +23,6 @@ Kenapa hasil backtesting seringkali jauh lebih bagus daripada [[Forward Testing]
 * **Slippage dan Spread:** Di backtesting (terutama TradingView), harga selalu tereksekusi dengan sempurna di garis yang kamu tarik. Di *live market*, ada yang namanya *Spread* (selisih harga jual/beli) dan *Slippage* (loncatan harga saat berita besar). [[Forward Testing]] akan menunjukkan apakah strategimu bisa bertahan menghadapi biaya transaksi nyata ini.
 
 ## Langkah-langkah Melakukan [[Forward Testing]]
-
-![[chart_default_246d4c53.svg]]
-
 
 Bagaimana cara [[Forward Testing]] yang benar agar datanya seakurat backtesting?
 
@@ -52,15 +40,9 @@ Gunakan *template spreadsheet* yang sudah kamu buat dari bab sebelumnya. Catat s
 
 ## Berapa Lama Harus [[Forward Testing]]?
 
-![[chart_default_a13167e2.svg]]
-
-
 Tidak ada angka pasti, namun patokan yang wajar adalah **minimal 20 hingga 50 kali trade**, atau sekitar **1 hingga 2 bulan**. Jika dalam 1 bulan kamu mengambil 30 trade secara real-time dan hasilnya masih konsisten (meskipun profitnya tidak sebesar saat backtesting), maka strategimu siap dinaikkan "pangkatnya" ke akun Live sesungguhnya.
 
 ## Kesimpulan
-
-![[chart_default_3d0ccf58.svg]]
-
 
 [[Forward Testing]] adalah filter terakhir sebelum kamu terjun ke medan perang sesungguhnya. Proses ini akan menelanjangi semua kelemahanmu: apakah kamu kurang sabar, apakah kamu sering balas dendam, atau apakah kamu sering mengubah aturan di tengah jalan. Jangan buru-buru. *Market* tidak akan lari kemana-mana. Persiapkan senjatamu dengan matang melalui [[Forward Testing]].
 

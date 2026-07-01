@@ -4,17 +4,11 @@ Bagian 13 — Psikologi Trading
 
 # [[FOMO (Fear Of Missing Out)]]
 
-![[chart_default_897f5f2a.svg]]
-
-
 FOMO (*Fear Of Missing Out*) atau rasa takut ketinggalan kereta adalah salah satu "penyakit psikologis" paling umum dan paling mematikan bagi seorang trader, baik pemula maupun pro. FOMO terjadi ketika kamu melihat harga bergerak sangat kencang ke satu arah (bullish atau bearish), lalu tiba-tiba dadamu berdegup kencang dan kamu merasa panik: *"Wah, aku harus masuk sekarang, kalau nggak, aku nggak bakal dapet profit miliaran!"*
 
 Akibat dari kepanikan sesaat itu, kamu refleks memencet tombol Buy di pucuk (harga tertinggi) karena takut harga makin melambung, atau Sell di lembah (harga terendah) karena takut harga makin jatuh. Apa yang terjadi setelah kamu entry? Biasanya, harga langsung berbalik arah. Kamu terjebak pucuk, dan penyesalan mendalam pun datang menyapa.
 
 ## Kenapa FOMO Sangat Berbahaya?
-
-![[chart_default_9b0ca3a1.svg]]
-
 
 Ketika FOMO menyerang, logika dan disiplin yang sudah kamu susun rapi di *trading plan* seketika mati. Otak rasionalmu dibajak secara paksa oleh emosi keserakahan (*greed*) dan kepanikan (*panic*). Kamu tidak lagi melihat chart secara objektif; kamu melihat chart dengan ilusi uang cepat.
 
@@ -25,9 +19,6 @@ Begitulah FOMO di market. Melompat ke dalam pergerakan harga yang sudah jalan te
 
 ## Gejala-Gejala FOMO
 
-![[chart_default_873694b4.svg]]
-
-
 Sangat penting untuk bisa mendiagnosis diri sendiri saat penyakit ini mulai kambuh. Coba perhatikan tanda-tanda berikut; jika kamu merasakannya, berhentilah mengeklik tombol *order*:
 
 * **Entry Tanpa Setup Valid:** Kamu masuk pasar padahal di situ tidak ada konfirmasi [[Order Block]], tidak ada Break of Structure (BOS), tidak ada likuiditas yang diambil. Kamu cuma terhipnotis melihat *candle* hijau panjang tebal dan langsung nge-Buy.
@@ -36,9 +27,6 @@ Sangat penting untuk bisa mendiagnosis diri sendiri saat penyakit ini mulai kamb
 * **Penyesalan Berlebihan (Hindsight Bias):** Ketika kamu melewatkan sebuah setup bagus yang ternyata *running profit* jauh, kamu merutuki diri sendiri seharian penuh. Akibat rasa bersalah itu, di trade berikutnya kamu memaksakan masuk lebih awal meski belum ada konfirmasi.
 
 ## Cara Mengobati dan Mencegah FOMO
-
-![[chart_order_block_5ee731f1.svg]]
-
 
 Kabar baiknya, FOMO bukanlah penyakit yang tidak bisa disembuhkan. Seperti halnya membangun otot di gym, membangun kekebalan mental terhadap FOMO butuh latihan dan kesadaran diri. Terapkan langkah-langkah praktis ini:
 

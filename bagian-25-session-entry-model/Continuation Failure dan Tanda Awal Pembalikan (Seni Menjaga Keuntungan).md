@@ -4,15 +4,9 @@ Bagian 25 — Turtle Soup & Smart Money Reversal
 
 # [[Continuation Failure dan Tanda Awal Pembalikan (Seni Menjaga Keuntungan)]]
 
-![[chart_default_8a4590f1.svg]]
-
-
 **Analogi Amy:** "Bahaya terbesar bagi seorang trader bukan saat ia salah arah, tetapi saat ia tetap memegang bias yang sudah tidak relevan. *[[Continuation Failure]]* adalah tanda bahwa arah lama mulai kehilangan tenaga."
 
 ## Gerakan Besar Belum Tentu Gerakan Benar
-
-![[chart_default_4e994b87.svg]]
-
 
 Banyak trader tidak kehilangan uang karena entry yang salah, tetapi karena gagal keluar di waktu yang tepat. Mereka sudah berada di posisi profit, tetapi tetap menunggu target yang lebih jauh, padahal market sudah menunjukkan tanda-tanda kelelahan.
 
@@ -21,9 +15,6 @@ Masalahnya bukan pada arah awal, tetapi pada ketidakmampuan membaca kapan **Deli
 Memahami **[[Continuation Failure]] sebagai tanda awal perubahan narasi** akan membantu kamu menjaga profit yang sudah didapat. Bab ini melatih kamu untuk melihat kapan market masih sehat, dan kapan market mulai kehilangan tenaga sebelum benar-benar berbalik arah.
 
 ## 1. Bagaimana Tren Berakhir?
-
-![[chart_default_d6083456.svg]]
-
 
 Tren jarang berakhir secara tiba-tiba. Biasanya ada proses pelemahan yang bisa diamati jika diperhatikan dengan benar.
 
@@ -64,9 +55,6 @@ Struktur kecil ke arah berlawanan mulai ditembus. Ini bisa berkembang menjadi **
 
 ## 2. Retracement Sehat vs [[Continuation Failure]]
 
-![[chart_default_b49cf060.svg]]
-
-
 **Patokan singkat:**
 
 * ****Kedalaman**** — **Retracement Sehat:** Terukur | **[[Continuation Failure]]:** Terlalu dalam
@@ -80,9 +68,6 @@ Struktur kecil ke arah berlawanan mulai ditembus. Ini bisa berkembang menjadi **
 Perbedaan utamanya bukan hanya pada bentuk, tetapi pada **fungsi**. Retracement sehat mendukung continuation. [[Continuation Failure]] justru melemahkan arah sebelumnya.
 
 ## 3. Tanda Visual: Leg yang Melemah
-
-![[chart_default_c26c5c0a.svg]]
-
 
 Salah satu cara sederhana membaca kelelahan tren adalah dengan melihat panjang setiap dorongan.
 
@@ -105,9 +90,6 @@ Ini adalah tanda awal bahwa continuation tidak lagi sehat.
 
 ## 4. Peran [[Draw on Liquidity]] (DOL)
 
-![[chart_liquidity_58e2980a.svg]]
-
-
 **[[Continuation Failure]] sering muncul setelah target liquidity besar tercapai.**
 
 Contoh:
@@ -125,9 +107,6 @@ Setelah target tercapai:
 Di titik ini, trader yang masih berharap continuation sering tertinggal, karena mereka tidak menyadari bahwa **[[Draw on Liquidity]] sudah terpenuhi**.
 
 ## 5. Tanda Awal Pembalikan
-
-![[chart_default_525265d0.svg]]
-
 
 [[Continuation Failure]] sering menjadi langkah awal sebelum reversal.
 
@@ -157,9 +136,6 @@ Semakin banyak tanda ini muncul, semakin besar kemungkinan narasi market berubah
 
 ## 6. [[Continuation Failure]] Tidak Selalu Langsung Reversal
 
-![[chart_default_c03ace0a.svg]]
-
-
 Penting dipahami:
 
 [[Continuation Failure]] tidak selalu langsung berarti reversal besar.
@@ -178,9 +154,6 @@ Tetapi yang pasti:
 * target jauh menjadi kurang realistis
 
 ## 7. Hubungan dengan Trade Management
-
-![[chart_default_81d73c5d.svg]]
-
 
 [[Continuation Failure]] sangat penting untuk menjaga profit.
 
@@ -204,9 +177,6 @@ Trader yang baik tidak hanya tahu kapan masuk, tetapi tahu kapan berhenti berhar
 
 ## 8. Tanda Praktis untuk Keluar
 
-![[chart_default_9179dccc.svg]]
-
-
 Gunakan tanda berikut sebagai peringatan:
 
 * harga kembali masuk ke FVG terlalu dalam
@@ -221,9 +191,6 @@ Jika beberapa tanda ini muncul bersamaan, risiko melanjutkan posisi semakin besa
 
 ## 9. Cara Membaca [[Continuation Failure]] di Chart
 
-![[chart_default_6b74db86.svg]]
-
-
 Saat melihat chart, tanyakan:
 
 1. apakah target liquidity sudah tercapai?
@@ -237,9 +204,6 @@ Jika banyak jawaban menunjukkan kelemahan, maka continuation kemungkinan sudah g
 
 ## 10. Glosarium Bab 8
 
-![[chart_default_1547c764.svg]]
-
-
 * **[[Continuation Failure]]**: kegagalan market melanjutkan arah sebelumnya
 * **Failure Swing**: kegagalan membuat struktur baru
 * **Diminishing Returns**: setiap dorongan semakin lemah
@@ -250,9 +214,6 @@ Jika banyak jawaban menunjukkan kelemahan, maka continuation kemungkinan sudah g
 
 ## 11. Ringkasan Bab
 
-![[chart_default_0cc997ed.svg]]
-
-
 * [[Continuation Failure]] adalah tanda bahwa delivery mulai melemah.
 * Tanda utamanya adalah retracement dalam, dorongan lemah, dan gagal membuat struktur baru.
 * Setelah target liquidity besar tercapai, continuation sering melemah.
@@ -261,24 +222,15 @@ Jika banyak jawaban menunjukkan kelemahan, maka continuation kemungkinan sudah g
 
 ## Penutup
 
-![[chart_default_a310d242.svg]]
-
-
 Memahami **[[Continuation Failure]]** membuat kamu tidak lagi menjadi trader yang tertinggal di akhir tren. Kamu mulai membaca kapan market masih sehat, dan kapan ia mulai kehabisan tenaga. Ini membantu kamu menjaga profit dan menghindari kehilangan hasil dari trade yang sebenarnya sudah benar sejak awal.
 
 Di bab berikutnya, kita akan membahas bagaimana membedakan antara **[[Liquidity Run yang Valid]] dan yang palsu**, untuk semakin memperjelas kualitas pergerakan harga.
 
 ## Catatan
 
-![[chart_default_5de0f96a.svg]]
-
-
 Lihat kembali trade kamu sebelumnya. Apakah kamu keluar karena Stop Loss, atau karena kamu membaca tanda kelemahan lebih awal? Dengan melatih ini, kamu akan mulai melihat bahwa menjaga profit sama pentingnya dengan mendapatkan entry yang baik.
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_23600696.svg]]
-
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
 

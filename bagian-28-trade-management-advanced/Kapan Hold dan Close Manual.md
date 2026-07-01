@@ -4,9 +4,6 @@ Bagian 28 — Trade Management Advanced
 
 # [[Kapan Hold dan Close Manual]]
 
-![[chart_default_1361f2b0.svg]]
-
-
 Halo kembali! Melanjutkan pembahasan kita di ranah **Trade Management Advanced**, kali ini kita akan menghadapi salah satu dilema terbesar yang sering dialami oleh setiap trader: *"Haruskah saya menahan (hold) posisi ini sampai menyentuh Take Profit, atau haruskah saya menutupnya secara manual (close manual) sekarang juga?"*
 
 Dilema ini adalah medan pertempuran psikologis. Jika kamu *hold* dan ternyata harga berbalik mengenai Stop Loss, kamu akan merasa bodoh karena tidak menutupnya saat masih biru. Sebaliknya, jika kamu *close manual* lebih awal, lalu harga melesat menyentuh target Take Profit aslimu, kamu akan disiksa oleh rasa penyesalan (FOMO) karena kehilangan potensi keuntungan yang jauh lebih besar.
@@ -14,9 +11,6 @@ Dilema ini adalah medan pertempuran psikologis. Jika kamu *hold* dan ternyata ha
 Dalam Smart Money Concepts (SMC) dan teori Inner Circle Trader (ICT), keputusan untuk *hold* atau *close manual* **TIDAK PERNAH** didasarkan pada seberapa banyak uang yang sedang *floating* di layar (PNL). Keputusan ini murni didasarkan pada **Market Structure, Order Flow, dan Algoritma Harga (Delivery of Price)**.
 
 ## 1. Kapan Kita Harus "Hold" dengan Percaya Diri?
-
-![[chart_default_5798d4fe.svg]]
-
 
 Menahan posisi yang sedang berjalan searah (Hold) adalah kunci untuk mendapatkan *Risk to Reward* (RR) raksasa yang menjadi ciri khas SMC. Kamu harus melatih otot psikologismu untuk percaya pada analisamu. Berikut adalah kondisi di mana kamu **HARUS** menahan posisi:
 
@@ -35,9 +29,6 @@ Konsep terpenting dalam SMC/ICT adalah **[[Draw on Liquidity]] (DOL)**. Harga se
 **Catatan Amy:** Jangan terlalu sering memelototi *floating profit/loss* di platform MT4/MT5 kamu. Melihat angka uang yang bergerak naik turun akan memicu emosi primitif (serakah dan takut). Gantilah tampilan ke persentase, atau lebih baik lagi, tutup layar aplikasimu dan pantau saja struktur harganya (chart) di TradingView. Fokus pada apa yang dilakukan *candle*, bukan pada saldo uangnya.
 
 ## 2. Kapan Kita Harus Melakukan Close Manual?
-
-![[chart_default_3601dcb0.svg]]
-
 
 Sama pentingnya dengan kemampuan *Hold*, mengetahui kapan harus keluar dari pasar lebih awal (Close Manual) adalah bentuk pertahanan diri (defensive trade management). Kamu tidak boleh bersikap kaku (rigid). Jika market mengubah ceritanya, kamu juga harus mengubah rencanamu. Berikut adalah sinyal kuat untuk melakukan *Close Manual* sebelum harga mengenai SL atau BE:
 
@@ -61,17 +52,11 @@ Jika kamu memiliki posisi terbuka dan dalam 10 menit ke depan akan dirilis berit
 
 ## 3. Strategi "Time-Based Exit" (Keluar Berdasarkan Waktu)
 
-![[chart_default_a159e532.svg]]
-
-
 Ini adalah teknik *advanced* dari ajaran ICT. Harga dan Waktu adalah satu kesatuan. Terkadang, *setup*-nya benar, arahnya benar, tapi "waktunya" salah.
 
 Misalnya, Algoritma harga sering kali mencari likuiditas pada jam-jam tertentu (seperti *London Open* atau *NY Open*). Jika kamu entry dan mengharapkan harga terbang pada jam 09:30 NY Time, tapi sampai jam 11:00 NY Time harga masih *stuck* di tempat (konsolidasi di area entry), maka kemungkinan besar *setup* itu batal. Kondisi ini disebut "Time Decay" dalam setup. Jika waktu ideal untuk pergerakan sudah lewat dan harga belum melakukan apa-apa, lebih baik *Close Manual*.
 
 ## Kesimpulan: Bersikap Fleksibel namun Disiplin
-
-![[chart_default_5fd98b7d.svg]]
-
 
 Menjadi master dalam *Trade Management* berarti menjadi fleksibel terhadap apa yang ditunjukkan pasar, namun sangat disiplin terhadap aturan analisamu sendiri. Jika *Order Flow* masih selaras dan *[[Draw on Liquidity]]* belum tercapai: **Tahan (Hold) posisimu.** Biarkan rencana awalmu bekerja.
 

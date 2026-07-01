@@ -4,15 +4,9 @@ Bagian 20 — FVG, OB, CE & IFVG Decision Model
 
 # [[Order Block]] (OB): Jejak Kaki Sang Gajah
 
-![[chart_order_block_c58d1999.svg]]
-
-
 **Analogi Amy:** "Institusi besar tidak bisa menyembunyikan jejak mereka. [[Order Block]] adalah bukti fisik di mana mereka menaruh uang dalam jumlah besar sebelum harga meledak."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_54b788cb.svg]]
-
 
 Banyak trader ritel terjebak dalam konsep *Supply & Demand* klasik yang sering terlalu subjektif. Mereka menggambar kotak di hampir setiap puncak dan lembah, lalu berharap harga akan selalu memantul dari sana. Masalahnya, market tidak bereaksi hanya karena ada kotak di chart. Market bereaksi karena ada **fungsi**, ada **liquidity**, dan ada **delivery** yang sedang berjalan.
 
@@ -26,9 +20,6 @@ Dalam pendekatan ICT/SMC, **[[Order Block]] (OB)** bukan sekadar zona pantulan. 
 Karena itu, [[Order Block]] tidak boleh dibaca sebagai area statis. OB harus dibaca sebagai bagian dari urutan pergerakan harga. Kalau tidak ada konteks liquidity dan delivery, maka OB hanya menjadi kotak biasa yang belum tentu punya nilai.
 
 ## 1. Apa Itu [[Order Block]] yang Sebenarnya?
-
-![[chart_order_block_748c21d8.svg]]
-
 
 **[[Order Block]]** adalah area candle terakhir sebelum terjadi pergerakan impulsif yang kuat (**Displacement**) dan menunjukkan bahwa market mulai mengirim harga ke arah tertentu.
 
@@ -50,9 +41,6 @@ Tetapi:
 
 ## 2. Mengapa [[Order Block]] Penting?
 
-![[chart_order_block_01f79807.svg]]
-
-
 [[Order Block]] penting karena membantu trader membaca **lokasi entry**, bukan hanya arah.
 
 Banyak trader bisa menebak bias dengan cukup baik, tetapi tetap entry di tempat yang buruk. Mereka masuk terlalu tinggi untuk buy, atau terlalu rendah untuk sell. Akibatnya:
@@ -70,9 +58,6 @@ Di sinilah OB berguna. OB membantu kita memahami:
 Dengan kata lain, OB bukan alat untuk menebak. OB adalah alat untuk membaca **lokasi yang masuk akal** di dalam alur market.
 
 ## 3. Syarat Mutlak [[Order Block]] yang Valid
-
-![[chart_order_block_a8ea5f61.svg]]
-
 
 Tidak semua candle terakhir sebelum impuls layak disebut [[Order Block]] yang valid. Agar OB punya probabilitas tinggi, biasanya harus ada urutan yang jelas.
 
@@ -112,9 +97,6 @@ MSS memberi konfirmasi bahwa market tidak hanya memantul kecil, tetapi benar-ben
 Kalau ada candle yang terlihat seperti OB tetapi tidak disertai sweep, displacement, dan MSS, maka kualitasnya jauh lebih rendah.
 
 ## 4. Bullish dan Bearish [[Order Block]]
-
-![[chart_bullish_d318d20a.svg]]
-
 
 ### A. Bullish [[Order Block]] (+OB)
 
@@ -158,9 +140,6 @@ Ciri umumnya:
 
 ## 5. Hubungan [[Order Block]] dengan Delivery
 
-![[chart_order_block_d7e50331.svg]]
-
-
 [[Order Block]] tidak pernah benar-benar berdiri sendiri. Ia selalu lebih kuat jika dibaca di dalam rangkaian:
 
 **[[Liquidity Sweep]] → Displacement → MSS → Retracement → Delivery**
@@ -176,9 +155,6 @@ Di sinilah banyak trader pemula keliru. Mereka mengejar candle impulsif, padahal
 Jadi fungsi utama OB bukan mengejar harga, tetapi membantu menunggu **retracement yang lebih efisien**.
 
 ## 6. Kualitas [[Order Block]]: Kuat vs Lemah
-
-![[chart_order_block_2a5b2598.svg]]
-
 
 Tidak semua OB punya kualitas yang sama. Semakin lengkap konteksnya, semakin kuat area tersebut.
 
@@ -197,9 +173,6 @@ Dari tabel ini, satu hal penting terlihat:
 **Intinya:** OB yang kuat bukan hanya soal bentuk candle, tetapi soal konteks.
 
 ## 7. Fresh OB vs Mitigated OB
-
-![[chart_order_block_4e81d3c2.svg]]
-
 
 Salah satu penilaian penting dalam membaca [[Order Block]] adalah apakah area tersebut masih **fresh** atau sudah **mitigated**.
 
@@ -226,9 +199,6 @@ Bukan berarti selalu tidak berguna, tetapi kualitasnya biasanya menurun, terutam
 Semakin sering sebuah OB disentuh, biasanya semakin besar peluang area itu kehilangan kekuatannya.
 
 ## 8. Teknik [[Entry di Order Block]]
-
-![[chart_order_block_3918979b.svg]]
-
 
 Ada beberapa pendekatan entry yang umum digunakan saat harga kembali ke OB.
 
@@ -263,9 +233,6 @@ Prinsip utamanya tetap sama:
 
 ## 9. Kapan [[Order Block]] Gagal?
 
-![[chart_order_block_c4d4aef1.svg]]
-
-
 [[Order Block]] bukan dinding beton. Ia bisa gagal, dan itu normal.
 
 Beberapa kondisi umum yang membuat OB gagal:
@@ -296,9 +263,6 @@ Di waktu sepi, saat liquidity tipis, atau ketika market terlalu acak, reaksi dar
 
 ## 10. Cara Membaca [[Order Block]] di Chart
 
-![[chart_order_block_69fe2bbf.svg]]
-
-
 Saat melihat sebuah OB, jangan langsung menggambar kotak lalu berharap harga bereaksi. Gunakan pertanyaan berikut:
 
 * apakah sebelum ini ada **[[Liquidity Sweep]]**?
@@ -312,9 +276,6 @@ Saat melihat sebuah OB, jangan langsung menggambar kotak lalu berharap harga ber
 Jika jawaban dari pertanyaan-pertanyaan ini tidak jelas, maka OB tersebut belum layak dipercaya.
 
 ## 11. Glosarium Bab 1
-
-![[chart_default_2792f1db.svg]]
-
 
 * **[[Order Block]] (OB)**: area candle terakhir sebelum pergerakan impulsif yang menunjukkan jejak order institusional
 * **Bullish OB**: candle bearish terakhir sebelum displacement naik
@@ -331,9 +292,6 @@ Jika jawaban dari pertanyaan-pertanyaan ini tidak jelas, maka OB tersebut belum 
 
 ## 12. Ringkasan Bab
 
-![[chart_default_a59d58c8.svg]]
-
-
 * [[Order Block]] adalah jejak dari aktivitas institusi sebelum terjadi pergerakan impulsif.
 * OB yang valid biasanya didahului oleh **[[Liquidity Sweep]]** dan diikuti oleh **Displacement** serta **MSS**.
 * Bullish OB dan Bearish OB harus dibaca berdasarkan fungsi market, bukan sekadar warna candle.
@@ -343,17 +301,11 @@ Jika jawaban dari pertanyaan-pertanyaan ini tidak jelas, maka OB tersebut belum 
 
 ## Penutup
 
-![[chart_default_51a21621.svg]]
-
-
 Memahami [[Order Block]] membantu kamu melihat lokasi entry dengan konteks yang jauh lebih jelas. Kamu tidak lagi menggambar area secara acak, tetapi mulai memahami di mana market kemungkinan besar akan bereaksi dalam alur delivery yang sedang berlangsung.
 
 Di bab berikutnya, kita akan membahas **[[Fair Value Gap]] (FVG)**, yaitu pasangan paling dekat dari [[Order Block]] dalam membaca imbalance harga dan lokasi retracement yang efisien.
 
 ## Catatan
-
-![[chart_default_fa946dce.svg]]
-
 
 Latihan: cari satu pergerakan impulsif di chart, lalu identifikasi:
 
@@ -364,9 +316,6 @@ Latihan: cari satu pergerakan impulsif di chart, lalu identifikasi:
 * ke mana delivery bergerak setelah harga meninggalkan area itu
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_b26cdf1b.svg]]
-
 
 Entry hanya karena melihat OB atau FVG, tanpa mengecek bias, premium-discount, session, dan target liquidity.
 

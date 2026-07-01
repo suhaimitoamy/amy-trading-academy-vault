@@ -4,9 +4,6 @@ Bagian 05 — Smart Money Concept
 
 # [[High Probability Order Block]]
 
-![[chart_order_block_d3e2887d.svg]]
-
-
 Di bab sebelumnya, kita sudah belajar bahwa tidak semua [[Order Block]] (OB) itu valid. Menandai setiap candle yang berlawanan arah sebelum tren bergerak hanya akan membuat chart kamu penuh coretan tak berguna.
 
 Lalu, bagaimana cara membedakan [[Order Block]] yang biasa saja (low probability) dengan **[[High Probability Order Block]]** (OB dengan kemungkinan menang tinggi) yang benar-benar akan dihormati oleh institusi?
@@ -14,9 +11,6 @@ Lalu, bagaimana cara membedakan [[Order Block]] yang biasa saja (low probability
 Jawabannya ada pada *cerita* di balik [[Order Block]] tersebut. Market harus memenuhi sebuah "Checklist" sebelum kita berani mempertaruhkan uang kita.
 
 ## Checklist [[High Probability Order Block]]
-
-![[chart_order_block_70453c54.svg]]
-
 
 Jika kamu menemukan sebuah [[Order Block]], jangan langsung entry. Cek apakah OB tersebut memenuhi minimal 4 syarat wajib di bawah ini:
 
@@ -48,9 +42,6 @@ Jika ada Bullish OB yang terlihat sangat cantik tapi letaknya di zona Premium (h
 
 ## Bagaimana Menggabungkan Semua Syarat Ini?
 
-![[chart_default_d48aa10d.svg]]
-
-
 Bayangkan kamu melihat harga emas (XAUUSD) sedang tren turun.
 
 1. Harga tiba-tiba naik sedikit dan menyapu *Swing High* sebelumnya (Syarat 1: Sweep Liquidity).
@@ -61,9 +52,6 @@ Bayangkan kamu melihat harga emas (XAUUSD) sedang tren turun.
 Jika keempat hal ini terjadi bersamaan, kamu baru saja menemukan **High Probability Bearish [[Order Block]]**. Tugas kamu hanyalah memasang pending order (Sell Limit) di area OB tersebut dan menunggu harga kembali ke atas (pullback) untuk menjemput order kamu.
 
 ## Kesimpulan
-
-![[chart_default_5bbc3a6a.svg]]
-
 
 Trading bukan tentang mencari *banyak* setup, tapi mencari setup yang *benar*. Dengan menggunakan 4 checklist di atas, jumlah trade kamu mungkin akan berkurang drastis, tapi tingkat kemenangan (Win Rate) kamu akan melonjak tajam karena kamu sekarang berpikir dan bertindak persis seperti Smart Money.
 

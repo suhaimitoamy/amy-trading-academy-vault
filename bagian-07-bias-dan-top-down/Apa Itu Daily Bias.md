@@ -4,17 +4,11 @@ Bagian 07 — Bias dan Top Down
 
 # [[Apa Itu Daily Bias]]
 
-![[chart_default_30be5989.svg]]
-
-
 Di dunia trading, istilah **Daily Bias** sering banget disebut. Tapi banyak trader pemula yang bingung dan akhirnya menganggap bias itu seperti ramalan sakti. Padahal, *daily bias* jauh lebih sederhana dari itu.
 
 Secara harfiah, "bias" berarti kecenderungan. Jadi, **Daily Bias adalah kecenderungan arah pergerakan harga dalam satu hari tertentu**. Apakah hari ini harga lebih cenderung naik (Bullish) atau turun (Bearish)? Itulah inti dari daily bias.
 
 ## Analogi Daily Bias: Kompas dan Cuaca
-
-![[chart_default_6f8f9a13.svg]]
-
 
 Bayangkan kamu adalah seorang nelayan yang mau melaut. Sebelum berangkat, kamu pasti melihat arah angin dan cuaca hari itu. Kalau angin bertiup kencang ke arah timur, apakah kamu akan memaksa berlayar ke barat? Tentu tidak, karena melawan arus itu berat dan berbahaya.
 
@@ -23,9 +17,6 @@ Dalam trading, **Daily Bias adalah arah anginnya**. Kalau bias hari ini adalah b
 **Prinsip Penting:** *Trend is your friend*. Mengikuti daily bias berarti kita berenang searah dengan arus besar (Smart Money), bukan melawannya.
 
 ## Kenapa Kita Butuh Daily Bias?
-
-![[chart_default_85cb456e.svg]]
-
 
 Banyak pemula yang asal buka chart, lihat harga turun sedikit, langsung *Sell*. Pas harga naik sedikit, langsung *Buy*. Akhirnya bolak-balik kena Stop Loss (SL). Ini terjadi karena mereka trading tanpa arah yang jelas.
 
@@ -45,9 +36,6 @@ Pernah merasa deg-degan waktu harga *floating minus* sebentar? Kalau kamu tradin
 
 ## Bagaimana Bias Terbentuk?
 
-![[chart_default_3f5943e5.svg]]
-
-
 Daily bias tidak muncul dari ruang hampa. Bias terbentuk dari narasi besar di market yang sering kali dikendalikan oleh **[[Draw on Liquidity]] (DOL)**. Market selalu bergerak mencari likuiditas (uang). Kalau likuiditas besar ada di atas harga saat ini, market akan cenderung naik (Bullish Bias) untuk mengambil likuiditas tersebut.
 
 Beberapa hal teknikal yang membantu kita menentukan bias:
@@ -59,9 +47,6 @@ Beberapa hal teknikal yang membantu kita menentukan bias:
 **Awas:** Jangan menentukan bias hanya dari satu *candle* yang sedang berjalan! Bias ditentukan dari struktur yang sudah terbentuk di *timeframe* besar.
 
 ## Kesimpulan
-
-![[chart_default_e53603c0.svg]]
-
 
 Daily Bias adalah peta jalan (roadmap) harianmu. Tanpa bias, kamu hanya akan meraba-raba di dalam kegelapan. Mulai sekarang, sebelum kamu memikirkan di mana harus *entry*, tanyakan dulu pada dirimu sendiri:
 

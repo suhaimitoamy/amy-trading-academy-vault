@@ -4,17 +4,11 @@ Bagian 18 — [[Order Block]] Masterclass
 
 # [[Body OB vs Wick OB]]
 
-![[chart_order_block_898e0562.svg]]
-
-
 Selamat datang kembali di **[[Order Block]] Masterclass**! Setelah kita mampu mengidentifikasi mana [[Order Block]] yang valid dan mana yang hanya jebakan (SMT), pertanyaan selanjutnya yang paling sering ditanyakan oleh trader adalah: *"Di bagian candle mana tepatnya saya harus meletakkan entry? Apakah di badan (body) candle, atau di sumbu (wick)-nya?"*.
 
 Pertanyaan ini mungkin terdengar sederhana, namun jawabannya menentukan seberapa akurat tingkat eksekusi Anda. Mengetahui kapan harus menggunakan Body dan kapan harus menggunakan Wick akan membedakan antara Anda mendapatkan entry "sniper" (zero drawdown) dengan Anda tertinggal kereta karena harga tidak menyentuh limit order Anda. Mari kita kupas tuntas anatomi dari sebuah [[Order Block]].
 
 ## Anatomi Candle: Mengapa Body dan Wick Berbeda?
-
-![[chart_fvg_2bab71c5.svg]]
-
 
 Sebelum kita memutuskan mana yang akan digunakan, kita harus kembali ke dasar bagaimana sebuah *candlestick* menceritakan kisah pertarungan antara pembeli dan penjual.
 
@@ -25,9 +19,6 @@ Sebelum kita memutuskan mana yang akan digunakan, kita harus kembali ke dasar ba
 **Catatan Amy:** Sebuah prinsip ICT yang sangat kuat adalah: *"Bodies tell the story, wicks do the damage."* (Badan candle menceritakan tren utama, sumbu candle yang melakukan perusakan/pengambilan likuiditas).
 
 ## Kapan Menggunakan Body [[Order Block]]?
-
-![[chart_order_block_092f95eb.svg]]
-
 
 Secara umum, standar operasional untuk menggambar zona [[Order Block]] adalah dengan mengambil **seluruh badan candle (body) hingga ujung sumbu (wick) atas/bawahnya**. Titik entry pertama Anda biasanya diletakkan tepat di pembukaan (Open) dari badan candle OB tersebut.
 
@@ -45,9 +36,6 @@ Saat tren sedang bergerak sangat kuat dan agresif, pullback (koreksi harga) seri
 
 ## Kapan Menggunakan Wick (Sumbu) Sebagai OB Utama?
 
-![[chart_order_block_a89df49f.svg]]
-
-
 Nah, di sinilah letak rahasia dari "Sniper Entry". Ada kalanya Anda tidak boleh sembarangan entry di body candle, terutama jika anatomi candlenya terbilang ekstrem. Kita menggunakan Wick sebagai zona [[Order Block]] (biasa disebut **[[Rejection Block]]** atau **Wick OB**) dalam skenario berikut:
 
 ### 1. Candle Memiliki Sumbu yang Luar Biasa Panjang
@@ -60,9 +48,6 @@ Ketika sumbu candle berfungsi secara khusus untuk menyapu likuiditas (misalnya m
 
 ## Analogi Body dan Wick
 
-![[chart_default_60b48bec.svg]]
-
-
 Anggaplah [[Order Block]] seperti sebuah pelabuhan besar tempat kapal kargo (Smart Money) memuat barang (pesanan).
 
 **Body OB** adalah area dermaga utama. Di sinilah aktivitas bongkar muat rutin terjadi. Jika kapal kargonya memiliki jadwal yang padat (momentum tinggi), mereka hanya akan bersandar sebentar di dermaga utama (menyentuh Body OB), mengambil barang yang sudah siap, lalu segera berangkat lagi.
@@ -70,9 +55,6 @@ Anggaplah [[Order Block]] seperti sebuah pelabuhan besar tempat kapal kargo (Sma
 **Wick OB** adalah gudang penyimpanan dalam di ujung pelabuhan. Jika ada barang khusus dalam jumlah masif yang disembunyikan di sana ([[Liquidity Sweep]] panjang), kapal kargo harus bermanuver masuk lebih dalam hingga ujung pelabuhan (menyentuh Wick) untuk mengangkut semua muatan sebelum bisa berangkat. Jika Anda tahu barang spesialnya ada di gudang dalam, untuk apa Anda menunggu di dermaga utama? Itulah gunanya menganalisa panjang wick.
 
 ## Aturan Eksekusi Praktis: "The 50% Rule" (Consequent Encroachment)
-
-![[chart_default_faff2167.svg]]
-
 
 Salah satu pedoman paling dapat diandalkan dari metode ICT terkait Body dan Wick adalah mengukur 50% dari total panjangnya (ekuilibrium).
 

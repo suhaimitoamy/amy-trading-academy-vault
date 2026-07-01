@@ -4,15 +4,9 @@ Bagian 24 — Opening Gap Model
 
 # [[Opening Gap dan Session Transitions]]
 
-![[chart_fvg_74e73530.svg]]
-
-
 **Analogi Amy:** "Pasar tidak bergerak dalam garis lurus. Ia bergerak dalam perpindahan tenaga. Saat satu sesi melemah dan sesi lain mulai aktif, market sering mengubah tempo, arah, dan cara ia mengambil liquidity. Di situlah banyak trader masuk terlalu cepat lalu terjebak."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_4938af0f.svg]]
-
 
 Banyak trader merasa strategi mereka terlihat baik di satu sesi, tetapi tiba-tiba gagal saat sesi berikutnya dimulai. Setup yang tampak rapi di akhir Asia bisa langsung rusak saat London buka. Arah yang terlihat kuat di akhir London bisa mendadak tertahan atau bahkan dibalik ketika New York aktif. Masalahnya sering bukan pada level yang dipakai, tetapi pada kegagalan membaca **transisi sesi**.
 
@@ -29,9 +23,6 @@ Di fase inilah trader sering terjebak karena:
 Memahami **Opening Gap** dan **Session Transitions** membantu trader membaca bagaimana market memindahkan kontrol dari satu fase ke fase berikutnya. Dengan begitu, trader tidak lagi melihat perpindahan sesi sebagai gangguan, tetapi sebagai petunjuk penting tentang apakah market sedang bersiap melakukan manipulasi, continuation, atau reversal.
 
 ## 1. [[Apa Itu Opening Gap]] Intraday?
-
-![[chart_fvg_db48a1b8.svg]]
-
 
 Dalam market seperti forex, **opening gap** intraday biasanya tidak tampil sebagai celah kosong besar seperti *weekend gap*. Namun dalam pembacaan ICT, opening gap lebih berguna dipahami sebagai **lompatan perilaku harga** saat sesi baru mulai aktif.
 
@@ -63,9 +54,6 @@ Dari sudut pandang fungsi market, opening gap intraday sering menandakan bahwa s
 
 ## 2. Mengapa [[Session Transition]] Penting?
 
-![[chart_fvg_7c9bce29.svg]]
-
-
 Setiap sesi membawa karakter berbeda. Asia cenderung lebih tenang dan sering membangun range. London lebih agresif dan sering mulai menyapu liquidity. New York sering melanjutkan atau menguji ulang apa yang sudah dibangun London. Karena itu, saat terjadi perpindahan sesi, market sering tidak bergerak mulus. Ia harus menyesuaikan diri dengan arus liquidity baru.
 
 Di sinilah **[[Session Transition]]** menjadi penting.
@@ -80,9 +68,6 @@ Perpindahan sesi membantu trader menjawab pertanyaan berikut:
 Tanpa pembacaan transisi, trader mudah salah menilai gerakan awal sesi baru sebagai sinyal langsung, padahal market sering butuh fase adaptasi lebih dulu.
 
 ## 3. Transisi Asia ke London: Perpindahan dari Build ke Attack
-
-![[chart_default_54beadf8.svg]]
-
 
 Ini adalah salah satu transisi paling penting dalam satu hari trading.
 
@@ -109,9 +94,6 @@ Inilah alasan mengapa banyak breakout awal London ternyata gagal. Bukan karena m
 
 ## 4. Bentuk Umum Transisi Asia ke London
 
-![[chart_default_d07b714c.svg]]
-
-
 ### Clean handover
 
 Ini kondisi ketika London relatif langsung melanjutkan arah yang sudah mulai dibangun tanpa sapuan besar ke sisi lawan. Kondisi ini ada, tetapi tidak terlalu sering.
@@ -127,9 +109,6 @@ Ini terjadi ketika London masuk tetapi gagal memberi ekspansi yang bersih. Harga
 Trader yang memahami tiga kemungkinan ini akan lebih sabar. Ia tidak langsung menganggap candle pertama London sebagai jawaban final.
 
 ## 5. Transisi London ke New York: Uji Kekuatan Narasi Harian
-
-![[chart_default_5ff9eb99.svg]]
-
 
 Jika Asia ke London sering menjadi transisi dari build ke attack, maka London ke New York sering menjadi transisi dari **ekspansi awal** ke **penyelesaian delivery**.
 
@@ -160,9 +139,6 @@ Artinya, transisi London ke New York sangat penting untuk membedakan antara retr
 
 ## 6. Opening Gap Bukan Selalu Gap Chart, tetapi Gap Perilaku
 
-![[chart_fvg_a9ed600e.svg]]
-
-
 Salah satu kesalahan umum adalah mengira gap hanya berarti ada ruang kosong di chart. Dalam konteks bab ini, yang lebih penting justru **gap perilaku market**.
 
 Contohnya:
@@ -181,9 +157,6 @@ Karena itu, trader perlu belajar membaca bukan hanya bentuk harga, tetapi juga:
 * apakah market sedang memindahkan fokus dari IRL ke ERL, atau sebaliknya
 
 ## 7. Perubahan Tempo sebagai Petunjuk Awal
-
-![[chart_default_4fddeb7f.svg]]
-
 
 Salah satu tanda paling jelas dari [[Session Transition]] adalah **perubahan tempo**.
 
@@ -217,9 +190,6 @@ Tetapi:
 
 ## 8. False Break dalam [[Session Transition]]
 
-![[chart_default_67250ef5.svg]]
-
-
 Transisi sesi adalah tempat yang sangat subur untuk **false break**.
 
 Mengapa?
@@ -250,9 +220,6 @@ Jadi, pada masa transisi, penembusan level tidak boleh langsung dianggap valid. 
 
 ## Patokan Cepat Saat Melihat Area
 
-![[chart_default_aa320558.svg]]
-
-
 **Patokan singkat:**
 
 * ****Asia → London**** — **Fokus Utama:** Sweep terhadap Asia Range, awal manipulasi, awal expansion | **Risiko Utama:** Terjebak **[[Judas Swing]]** atau breakout palsu
@@ -263,9 +230,6 @@ Jadi, pada masa transisi, penembusan level tidak boleh langsung dianggap valid. 
 Tabel ini membantu trader memahami bahwa setiap transisi punya fungsi yang berbeda. Karena itu, ekspektasi terhadap market juga harus menyesuaikan.
 
 ## 10. Mengapa Banyak Jebakan Muncul Saat Pergantian Sesi?
-
-![[chart_fvg_ff5324cb.svg]]
-
 
 Pergantian sesi adalah momen ketika order baru mulai masuk, posisi lama mulai dilepas, dan market mencari cara paling efisien untuk mendapatkan *best fill*. Karena itu, sesi baru sering tidak langsung bergerak lurus. Ia perlu membersihkan area yang penuh order dan stop.
 
@@ -292,9 +256,6 @@ Saat volume tiba-tiba naik, gerakan kecil bisa terlihat seperti awal tren besar,
 Karena itu, trader perlu lebih waspada saat jam sesi berganti. Bukan berarti harus takut, tetapi harus lebih sadar bahwa market sedang dalam fase perpindahan tenaga.
 
 ## 11. Cara Membaca [[Session Transition]] dengan Lebih Sehat
-
-![[chart_default_26ea04af.svg]]
-
 
 Pendekatan yang lebih sehat saat mendekati pergantian sesi adalah:
 
@@ -325,9 +286,6 @@ Dengan urutan ini, trader berhenti menjadi korban transisi dan mulai memakai tra
 
 ## 12. Hubungan [[Session Transition]] dengan Delivery
 
-![[chart_default_c69f2181.svg]]
-
-
 Transisi sesi sangat erat hubungannya dengan **delivery**.
 
 Setiap sesi tidak datang dari nol. Sesi baru sering datang untuk:
@@ -348,9 +306,6 @@ Dengan membaca transisi secara benar, trader tidak hanya tahu kapan market aktif
 
 ## 13. Glosarium Bab 9
 
-![[chart_default_52142351.svg]]
-
-
 * **[[Session Transition]]**: periode perpindahan ketika satu sesi melemah dan sesi berikutnya mulai mengambil alih karakter market
 * **Opening Gap**: lompatan perilaku harga atau volatilitas saat sesi baru mulai aktif
 * **Handover**: perpindahan kontrol atau fokus delivery dari satu sesi ke sesi berikutnya
@@ -366,9 +321,6 @@ Dengan membaca transisi secara benar, trader tidak hanya tahu kapan market aktif
 
 ## 14. Ringkasan Bab
 
-![[chart_default_63b55b4c.svg]]
-
-
 Inti bab ini adalah:
 
 * transisi sesi adalah momen penting yang sering mengubah karakter market
@@ -381,9 +333,6 @@ Inti bab ini adalah:
 
 ## Penutup
 
-![[chart_default_c0a3e67c.svg]]
-
-
 Saat kamu mulai memahami **opening gap** dan **session transitions**, ia tidak lagi melihat pergantian sesi sebagai jam biasa. Ia mulai melihatnya sebagai momen ketika market berpindah tenaga, memindahkan fokus, dan sering menyingkap objective yang sebenarnya.
 
 Dari sini trader akan lebih sabar. Ia tidak lagi langsung mengejar candle pertama saat sesi baru buka. Ia mulai menunggu apakah market sedang melakukan sweep, sedang menguji range lama, atau benar-benar mulai delivery yang baru.
@@ -392,15 +341,9 @@ Dan di situlah kualitas timing mulai naik, karena trader tidak hanya membaca lev
 
 ## Catatan
 
-![[chart_default_eb3c415f.svg]]
-
-
 *Tugas praktik: amati chart tepat saat transisi Asia ke London dan London ke New York. Tandai high dan low 15–30 menit sebelum sesi baru aktif. Lalu catat apakah sesi baru langsung continuation, lebih dulu sweep salah satu sisi, atau justru gagal keluar dari range. Perhatikan juga perubahan tempo candle dan apakah setelah sapuan muncul displacement yang lebih jelas.*
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_8c095130.svg]]
-
 
 Menganggap jam tertentu otomatis menghasilkan setup. Waktu hanya berguna jika selaras dengan struktur dan liquidity.
 

@@ -4,13 +4,7 @@ Bagian 08 — Session dan Waktu
 
 # [[NYMO Bukan Level Entry]]
 
-![[chart_default_4cca1855.svg]]
-
-
 ## Klarifikasi Penting: NYMO Bukanlah Support / Resistance
-
-![[chart_default_af70ac36.svg]]
-
 
 Setelah mempelajari betapa kuatnya konsep New York Midnight Open (NYMO), banyak trader pemula yang jatuh ke dalam satu kesalahan fatal yang sangat umum: **Mereka menjadikan garis NYMO sebagai level Entry.**
 

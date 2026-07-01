@@ -4,17 +4,11 @@ Bagian 09 — Entry Model
 
 # [[Fibonacci OTE]]
 
-![[chart_default_49305682.svg]]
-
-
 Halo, Sobat Trader! Di bab sebelumnya, kita telah menyelami konsep dasar **[[Optimal Trade Entry]] (OTE)**. Kita sudah sama-sama sepakat bahwa di pasar finansial, kita harus bertindak laiknya pedagang besar yang cerdik: membeli saat harga sedang diskon (murah) dan menjual saat harga sedang melambung tinggi (premium). Namun, timbul pertanyaan penting: *Bagaimana cara kita mengukur seberapa besar diskon tersebut secara pasti, tanpa harus menebak-nebak di atas chart?*
 
 Sering kali, mata telanjang kita bisa tertipu oleh fluktuasi harga sesaat. Kadang harga baru turun sedikit, kita sudah langsung merasa itu "diskon besar-besaran". Padahal, mungkin harga baru terkoreksi 10% atau 20% dari pergerakan utamanya, dan masih punya potensi untuk turun lebih jauh. Di sinilah kita sangat membutuhkan sebuah alat ukur yang objektif, konsisten, dan matematis. Alat ukur yang menjadi senjata andalan para trader profesional ini bernama **Fibonacci Retracement**.
 
 ## Fibonacci: Pita Meteran Presisi Para Trader
-
-![[chart_default_fa4bbdcc.svg]]
-
 
 Bayangkan kamu sedang pergi ke tukang jahit profesional untuk membuat setelan jas. Apakah tukang jahit tersebut akan langsung mengambil gunting dan memotong kain mahalmu berdasarkan perkiraan mata belaka? Tentu saja tidak! Dia pasti akan mengambil pita meteran, mengukur lingkar dada, panjang lengan, dan bahu dengan sangat teliti. Ia memastikan semuanya pas, proporsional, dan presisi sebelum melakukan pemotongan pertama.
 
@@ -23,9 +17,6 @@ Di dalam dunia trading, **Fibonacci Retracement** berfungsi layaknya pita metera
 **Catatan Penting:** Konsep Fibonacci sebenarnya mengambil inspirasi dari angka-angka rasio emas (*golden ratio*) yang banyak ditemukan di alam semesta, seperti pada cangkang siput atau kelopak bunga. Namun, dalam konteks Smart Money Concepts (SMC) dan ICT, kita tidak menggunakannya sebagai hal mistis atau prediksi gaib. Kita murni menggunakannya sebagai alat pembatas wilayah (*zone boundary*) antara zona harga wajar, diskon, dan premium.
 
 ## Settingan Angka Fibonacci Khusus OTE
-
-![[chart_default_c89ff7b5.svg]]
-
 
 Bila kamu pertama kali membuka alat Fibonacci Retracement bawaan di platform seperti TradingView atau MetaTrader, kamu mungkin akan merasa pusing. Akan ada banyak sekali garis warna-warni dan angka-angka *default* (0.236, 0.382, dan lain-lain) yang justru mengganggu pandangan. Mari kita buat semuanya menjadi lebih sederhana. Dalam strategi OTE, kita membuang angka-angka yang tidak relevan dan hanya mempertahankan level-level krusial berikut:
 
@@ -37,9 +28,6 @@ Bila kamu pertama kali membuka alat Fibonacci Retracement bawaan di platform sep
 * **1.00 (100%):** Ini adalah titik pangkal atau awal dari tarikan ayunan harga. Jika harga akhirnya menembus level ini, artinya skenario ide trading kita sudah *invalid* atau gagal. Oleh karena itu, kita selalu menempatkan Stop Loss sedikit di luar (di bawah/atas) level 1.00 ini demi keamanan modal.
 
 ## Cara Menarik Fibonacci yang Benar (Langkah Anti-Bingung)
-
-![[chart_default_654de310.svg]]
-
 
 Salah satu kesalahan paling sering yang dilakukan oleh pemula (dan ini sangat membuat frustrasi) adalah terbalik saat menarik garis Fibonacci. Terkadang ditarik dari bawah ke atas, lalu di *trade* berikutnya ditarik dari atas ke bawah, sampai akhirnya bingung sendiri membaca levelnya.
 
@@ -66,9 +54,6 @@ Sebaliknya, saat tren sedang bergerak turun tajam, dan terjadi terjunan ke bawah
 5. **Posisi Stop Loss:** Amankan modalmu dengan meletakkan SL sedikit di atas titik 1.00 (Swing High).
 
 ## Aturan Emas: Fibonacci Bukanlah Tembok Gaib!
-
-![[chart_default_e6b3ab94.svg]]
-
 
 Bagian terakhir ini adalah inti sari yang sangat krusial. Jika kamu bisa meresapi konsep ini, kamu akan menyelamatkan akun tradingmu dari kerugian fatal akibat kesalahan eksekusi prematur.
 

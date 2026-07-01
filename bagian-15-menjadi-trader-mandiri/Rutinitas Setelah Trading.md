@@ -4,17 +4,11 @@ Bagian 15 — Menjadi Trader Mandiri
 
 # [[Rutinitas Setelah Trading]]
 
-![[chart_default_a5326891.svg]]
-
-
 Banyak trader berpikir bahwa pekerjaan mereka selesai saat posisi di-*close* dan profit (atau loss) masuk ke saldo akun. Mereka langsung menutup laptop atau pindah ke grafik lain untuk mencari peluang baru. Ini adalah kebiasaan buruk yang akan memperlambat perkembanganmu.
 
 Trader profesional tahu bahwa "uang sungguhan" tidak hanya dibuat saat *entry*, tetapi juga dibuat di meja evaluasi setelah trading selesai. **[[Rutinitas Setelah Trading]]** adalah waktu di mana kamu belajar dari pasar dan dari dirimu sendiri. Tanpa evaluasi, kamu hanya akan mengulangi kesalahan yang sama bertahun-tahun.
 
 ## Langkah-langkah Post-Market
-
-![[chart_default_786c7fb9.svg]]
-
 
 Setelah sebuah *trade* selesai—baik itu mengenai Take Profit (TP), Stop Loss (SL), atau kamu *close manual*—segera lakukan langkah-langkah berikut saat ingatanmu masih segar:
 
@@ -42,9 +36,6 @@ Masukkan data angka ke dalam jurnal (bisa pakai Excel atau Notion). Catat tangga
 **Pemisahan Tanggung Jawab:** Di pasar, tugasmu bukan untuk menang setiap saat, karena pergerakan harga di luar kendalimu. Tugasmu adalah mengeksekusi sistem dengan sempurna. Jika eksekusimu sempurna tapi hasilnya SL, berikan dirimu pujian karena disiplin.
 
 ## Tutup Layar (Log Off)
-
-![[chart_default_b93cd9ff.svg]]
-
 
 Langkah terakhir dan yang paling sering dilanggar: **Tutup aplikasinya.**
 

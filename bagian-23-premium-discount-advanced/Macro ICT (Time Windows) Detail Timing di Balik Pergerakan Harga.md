@@ -4,15 +4,9 @@ Bagian 23 — ICT Macro & Silver Bullet Model
 
 # Macro ICT (Time Windows): Detail Timing di Balik Pergerakan Harga
 
-![[chart_default_e92ec166.svg]]
-
-
 **Analogi Amy:** "Banyak trader sudah memahami sesi dan [[Killzone]], tetapi belum memahami **Macro Time Windows**. Padahal di dalam sesi yang sama, market sering tidak bergerak merata. Ada menit-menit tertentu ketika algoritma mulai lebih aktif mengambil liquidity, membentuk shift, lalu mendeliver harga dengan lebih efisien."
 
 ## Market Punya Jam Ramai dan Jam Menipu
-
-![[chart_default_99e2360e.svg]]
-
 
 Banyak trader merasa bingung saat market tiba-tiba bergerak tajam di tengah sesi yang sebelumnya tenang. Ada juga yang mengalami hal sebaliknya: mereka sudah entry di area yang menurut mereka bagus, tetapi harga justru membeku, lambat, atau baru bergerak setelah mereka keluar terlalu cepat.
 
@@ -49,9 +43,6 @@ Dengan begitu, trader tidak terus menunggu sepanjang sesi tanpa struktur. Ia mul
 
 ## 1. Apa Itu Macro ICT?
 
-![[chart_default_d029ea2d.svg]]
-
-
 **Macro ICT** adalah jendela waktu intraday yang lebih kecil di dalam sesi, ketika market sering menunjukkan aktivitas yang lebih spesifik dan lebih terarah.
 
 Kalau sesi memberi kita **konteks besar**, dan [[Killzone]] memberi kita **zona waktu aktif**, maka Macro memberi kita **detail timing**.
@@ -73,9 +64,6 @@ Yang penting dipahami, Macro bukan sinyal entry tunggal. Macro hanya membantu me
 Jadi, Macro adalah alat bantu **timing**, bukan pengganti bias, POI, atau [[Draw on Liquidity]].
 
 ## 2. Kenapa Macro Penting?
-
-![[chart_default_2cf2ab53.svg]]
-
 
 Banyak trader sudah tahu area entry, tetapi tetap kalah karena timing-nya buruk. Mereka buy terlalu cepat, sell terlalu cepat, atau masuk ketika market sebenarnya belum siap bergerak.
 
@@ -102,9 +90,6 @@ Gerakan tajam yang muncul tepat di Macro lebih layak diperhatikan daripada gerak
 Jadi, Macro penting bukan karena ia menjamin profit, tetapi karena ia membantu trader **menghormati ritme market yang lebih detail**.
 
 ## 3. Aktivitas Market yang Sering Muncul di Dalam Macro
-
-![[chart_default_ef91d196.svg]]
-
 
 Di dalam jendela Macro, market sering memperlihatkan fungsi-fungsi berikut:
 
@@ -133,9 +118,6 @@ Karena itu, saat Macro aktif, trader perlu lebih memperhatikan:
 * apakah [[Draw on Liquidity]] masih jelas
 
 ## 4. Jendela Waktu Macro yang Umum Dipakai
-
-![[chart_default_120fda8d.svg]]
-
 
 Dalam pembacaan ICT, Macro sering diamati dengan acuan **New York Time (NYT)** agar tetap selaras dengan ritme institusional yang umum dipakai.
 
@@ -193,9 +175,6 @@ Macro ini sangat berguna terutama ketika trader sudah punya konteks dari sesi se
 
 ## 5. Macro vs [[Killzone]] vs Silver Bullet
 
-![[chart_default_9f071e62.svg]]
-
-
 Banyak trader mencampuradukkan tiga konsep ini. Padahal fungsinya berbeda.
 
 **Patokan singkat:**
@@ -214,9 +193,6 @@ Cara paling sehat membacanya adalah seperti ini:
 Jadi, Macro tidak menggantikan [[Killzone]] atau Silver Bullet. Macro justru memperhalus pembacaan keduanya.
 
 ## 6. Macro Bukan Sinyal Entry Tunggal
-
-![[chart_default_c5fff8c1.svg]]
-
 
 Ini sangat penting.
 
@@ -245,9 +221,6 @@ Jadi, urutan berpikir yang sehat adalah:
 Kalau konteksnya jelek, Macro tidak akan menyelamatkan setup.
 
 ## 7. Cara Menggunakan Macro Secara Lebih Sehat
-
-![[chart_default_8233b183.svg]]
-
 
 Agar Macro benar-benar berguna, trader bisa memakai urutan seperti ini:
 
@@ -295,9 +268,6 @@ Dengan pendekatan ini, Macro membantu trader lebih sabar dan lebih presisi.
 
 ## 8. Contoh Fungsi Macro pada Sesi London
 
-![[chart_default_b98e817c.svg]]
-
-
 Misalnya:
 
 * Asia membentuk range yang jelas
@@ -313,9 +283,6 @@ Dalam contoh ini, Macro membantu trader melihat bahwa sweep dan shift tidak terj
 
 ## 9. Contoh Fungsi Macro pada Sesi New York
 
-![[chart_default_3dec628d.svg]]
-
-
 Misalnya:
 
 * London sudah bullish dan membentuk leg dari **2408** ke **2422**
@@ -329,9 +296,6 @@ Misalnya:
 Di sini, Macro tidak menciptakan arah, tetapi membantu trader melihat **kapan continuation lebih mungkin aktif kembali**.
 
 ## 10. Kenapa Macro Bisa Sangat Berguna?
-
-![[chart_default_507729f0.svg]]
-
 
 Ada beberapa alasan kenapa Macro sangat berguna untuk trader yang sudah memahami dasar ICT.
 
@@ -354,9 +318,6 @@ Kadang konteks dan POI sudah bagus, tetapi trader masih butuh detail timing. Di 
 Namun sekali lagi, Macro itu **alat bantu**, bukan pusat sistem.
 
 ## 11. Kesalahan Umum Trader
-
-![[chart_default_6e0292a5.svg]]
-
 
 ### 1. Entry tanpa konteks
 
@@ -384,9 +345,6 @@ Ini juga salah. Market tetap bisa bergerak di luar Macro. Hanya saja, Macro memb
 
 ## 12. Hubungan Macro dengan Delivery
 
-![[chart_default_f31484e1.svg]]
-
-
 Macro sangat erat dengan **delivery**.
 
 Dalam banyak kasus, market tidak hanya bergerak "ke mana", tetapi juga "kapan" ia mulai aktif mendeliver harga dengan lebih bersih. Macro membantu trader menangkap detik-detik ketika:
@@ -399,9 +357,6 @@ Dalam banyak kasus, market tidak hanya bergerak "ke mana", tetapi juga "kapan" i
 Karena itu, Macro bukan sekadar catatan jam. Ia adalah alat untuk membaca **detil ritme delivery** di dalam sesi.
 
 ## 13. Glosarium Bab 20
-
-![[chart_default_18b6b726.svg]]
-
 
 * **Macro**: jendela waktu singkat di dalam sesi ketika aktivitas market sering lebih terarah
 * **Time Window**: periode waktu tertentu yang sering punya karakter pergerakan khusus
@@ -416,9 +371,6 @@ Karena itu, Macro bukan sekadar catatan jam. Ia adalah alat untuk membaca **deti
 
 ## 14. Ringkasan Bab
 
-![[chart_default_c228e91d.svg]]
-
-
 Inti bab ini adalah:
 
 * Macro ICT adalah jendela waktu kecil yang membantu membaca detail timing market
@@ -431,9 +383,6 @@ Inti bab ini adalah:
 
 ## Penutup
 
-![[chart_default_aab80edc.svg]]
-
-
 Memahami Macro akan membuat trader jauh lebih peka terhadap detil timing. Ia tidak lagi hanya tahu ke mana harga kemungkinan akan pergi, tetapi juga mulai memahami kapan market lebih mungkin mulai aktif mendeliver harga.
 
 Dari sini kualitas eksekusi bisa naik dengan sangat besar. Trader tidak lagi memaksa entry di sembarang menit, tetapi menunggu waktu ketika market benar-benar menunjukkan fungsi yang lebih jelas.
@@ -441,9 +390,6 @@ Dari sini kualitas eksekusi bisa naik dengan sangat besar. Trader tidak lagi mem
 Di bab berikutnya, pembahasan bisa bergerak ke **[[NDOG]] dan [[NWOG]]**, yaitu gap pembukaan yang sering menjadi magnet harga dan sangat berguna untuk memperkaya pembacaan intraday.
 
 ## Catatan
-
-![[chart_default_ff274e92.svg]]
-
 
 *Tugas praktik: amati chart pada jendela Macro New York selama beberapa hari. Perhatikan apakah di menit-menit itu lebih sering muncul sweep, MSS, atau continuation yang jelas. Lalu bandingkan dengan pergerakan di luar Macro untuk melihat apakah kualitas delivery memang terasa lebih rapi.*
 

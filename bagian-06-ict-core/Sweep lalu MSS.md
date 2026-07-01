@@ -4,15 +4,9 @@ Bagian 06 — ICT Core
 
 # [[Sweep lalu MSS]]
 
-![[chart_liquidity_6fe18f88.svg]]
-
-
 Salah satu pola *setup* paling probabilitas tinggi (High Probability) dalam konsep ICT adalah pola **[[Sweep lalu MSS]]** (Menyapu Likuiditas, kemudian terjadi Market Structure Shift). Ini adalah pola yang sering dicari oleh para trader profesional.
 
 ## Mengapa Setup ini Sangat Kuat?
-
-![[chart_fvg_f0c998f6.svg]]
-
 
 Market membutuhkan bahan bakar untuk bergerak. Bahan bakar itu bernama Likuiditas (Stop Loss dari trader ritel). Pola "[[Sweep lalu MSS]]" menceritakan kisah yang sempurna tentang bagaimana institusi / algoritma bekerja:
 
@@ -24,18 +18,12 @@ Market membutuhkan bahan bakar untuk bergerak. Bahan bakar itu bernama Likuidita
 
 ## Cara Mengidentifikasi di Chart
 
-![[chart_default_3c1ee091.svg]]
-
-
 Untuk melatih mata, coba cari urutan kejadian ini di Timeframe Kecil (M5 atau M15), saat harga berada di dalam POI Timeframe Besar:
 
 * **Untuk Setup Buy (Long):** Harga turun menembus *Previous Daily Low* atau *Asian Session Low*. Tapi saat candle ditutup, hanya berupa ekor (Wick Sweep). Tiba-tiba harga melesat naik dengan kuat dan memecah Swing High terakhir (MSS Valid). Tunggu harga turun ke FVG untuk Buy.
 * **Untuk Setup Sell (Short):** Harga naik menembus *Previous Daily High* atau *Equal Highs* (Wick Sweep). Lalu harga jatuh keras memecah Swing Low terakhir (MSS Valid). Tunggu harga naik ke FVG untuk Sell.
 
 ## MSS Tanpa Sweep = Lemah
-
-![[chart_liquidity_eb16dccf.svg]]
-
 
 Apa jadinya kalau terjadi MSS, tapi sebelumnya harga tidak menyapu likuiditas apa pun (tidak ada Sweep)?
 

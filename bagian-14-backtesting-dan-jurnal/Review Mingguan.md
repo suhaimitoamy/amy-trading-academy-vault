@@ -4,26 +4,17 @@ Bagian 14 — Backtesting dan Jurnal
 
 # [[Review Mingguan]]
 
-![[chart_default_0f6e1fb3.svg]]
-
-
 Banyak trader yang rajin mencatat jurnal dari Senin sampai Jumat, namun ketika hari Sabtu tiba, mereka menutup laptop dan melupakan semuanya. Baru di hari Senin berikutnya, mereka kembali ke market dan mengulangi kesalahan yang sama. Membuat jurnal tanpa melakukan **[[Review Mingguan]] (Weekly Review)** ibarat merekam pertandingan sepak bola tapi tidak pernah menonton ulang rekamannya untuk mengevaluasi strategi.
 
 Pasar forex, crypto, maupun saham tutup di akhir pekan (kecuali crypto). Waktu luang di hari Sabtu atau Minggu adalah saat yang paling krusial bagi seorang trader profesional. Di sinilah proses pendewasaan (growth) benar-benar terjadi.
 
 ## Mengapa Harus Akhir Pekan (Weekend)?
 
-![[chart_fvg_c0da6587.svg]]
-
-
 Saat market sedang bergerak (Senin-Jumat), otakmu dipenuhi oleh emosi: antisipasi, ketakutan, keserakahan, dan *adrenaline rush*. Sangat sulit untuk menilai kinerjamu sendiri secara objektif dalam kondisi tersebut. Di akhir pekan, saat market berhenti bergerak (chart membeku), otak logismu kembali mengambil alih. Kamu bisa melihat *chart* tanpa tekanan emosional.
 
 **Mentalitas Pro:** Trader amatir beristirahat di akhir pekan untuk melupakan kekalahan mereka. Trader profesional bekerja di akhir pekan untuk memastikan mereka tidak kalah lagi dengan cara yang sama di minggu depan.
 
 ## Apa Saja yang Harus Dilakukan Saat [[Review Mingguan]]?
-
-![[chart_default_d9ab58c3.svg]]
-
 
 Proses [[Review Mingguan]] tidak harus memakan waktu seharian. Luangkan waktu 1-2 jam saja, dan ikuti langkah-langkah berikut:
 
@@ -50,17 +41,11 @@ Baca kembali catatan psikologimu. Apakah minggu ini kamu sering merasa marah? Ap
 
 ## Membuat Rencana untuk Minggu Depan (Playbook)
 
-![[chart_default_28a58be0.svg]]
-
-
 [[Review Mingguan]] tidak hanya soal melihat ke belakang, tapi juga mempersiapkan diri ke depan. Setelah mengevaluasi minggu lalu, buatlah **1 atau 2 aturan baru** untuk memperbaiki kesalahanmu di minggu depan.
 
 Misalnya, dari review minggu ini kamu menyadari bahwa kamu rugi besar karena nekat trading 15 menit sebelum berita *Non-Farm Payroll (NFP)* rilis. Maka, *Action Plan* kamu untuk minggu depan adalah: *"Saya tidak akan membuka posisi baru 1 jam sebelum berita warna merah (High Impact) rilis."* Tulis aturan ini besar-besar dan tempel di dekat monitormu!
 
 ## Kesimpulan
-
-![[chart_default_8b3f485f.svg]]
-
 
 Tidak ada strategi yang sempurna, dan tidak ada trader yang tidak pernah melakukan kesalahan. Pembeda antara trader yang sukses bertahan 10 tahun dan yang hancur dalam 1 bulan adalah kemampuan mereka untuk mengevaluasi diri. [[Review Mingguan]] adalah *feedback loop* (putaran umpan balik) yang akan terus menyempurnakan strategi dan psikologimu seiring berjalannya waktu. Jadikan ini sebagai rutinitas suci setiap akhir pekan.
 

@@ -4,15 +4,9 @@ Bagian 23 — Premium Discount Advanced
 
 # [[Dealing Range yang Benar]]
 
-![[chart_consolidation_5438be1d.svg]]
-
-
 Selamat datang di materi **[[Dealing Range yang Benar]]**. Ini adalah kunci pembuka untuk benar-benar memahami bagaimana institusi besar, atau yang sering kita sebut sebagai \*Smart Money\*, menentukan harga pasar. Menentukan *Premium* dan *Discount* mungkin terdengar mudah secara teori—cukup tarik Fibonacci dari atas ke bawah. Namun, jika Anda menariknya di rentang harga (*range*) yang salah, maka seluruh zona *Premium* dan *Discount* Anda akan menjadi tidak valid, dan Anda akan berakhir menjadi likuiditas bagi trader institusi.
 
 ## Apa Itu [[Dealing Range]]?
-
-![[chart_consolidation_19713e58.svg]]
-
 
 Dalam terminologi *Inner Circle Trader (ICT)* dan *Smart Money Concepts (SMC)*, **[[Dealing Range]]** adalah batasan struktural utama tempat pergerakan harga yang sedang berlangsung diperdagangkan. Sederhananya, ini adalah rentang antara *Swing High* utama terakhir dan *Swing Low* utama terakhir yang bertanggung jawab untuk ekspansi harga.
 
@@ -20,17 +14,11 @@ Bayangkan Anda sedang mengukur lapangan sepak bola untuk membaginya menjadi dua 
 
 ## Mengapa Trader Sering Salah Menentukan [[Dealing Range]]?
 
-![[chart_consolidation_36974d51.svg]]
-
-
 Kesalahan paling umum yang dilakukan trader retail, bahkan yang sudah belajar SMC, adalah terjebak pada **Internal Structure** (struktur internal) dan menganggapnya sebagai **External Structure** (struktur eksternal atau [[Dealing Range]] utama).
 
 Market bergerak layaknya ombak di lautan. Ada ombak besar (External Range), dan ada riak-riak kecil di dalam ombak besar tersebut (Internal Range). Jika Anda menarik Fibonacci Retracement dari pucuk riak kecil ke lembah riak kecil, area 50% (Equilibrium) yang Anda dapatkan tidak memiliki bobot institusional yang kuat. Algoritma harga (IPDA - *Interbank [[Price Delivery]] Algorithm*) memprogram pergerakan berdasarkan ombak besar, bukan riak kecil.
 
 ## Langkah demi Langkah Mengidentifikasi [[Dealing Range]] yang Valid
-
-![[chart_consolidation_085d3008.svg]]
-
 
 Untuk mengidentifikasi rentang transaksi ([[Dealing Range]]) yang benar secara objektif, Anda harus memiliki aturan mekanis. Berikut adalah cara untuk memastikan Anda selalu berada di *range* yang benar:
 
@@ -43,9 +31,6 @@ Untuk mengidentifikasi rentang transaksi ([[Dealing Range]]) yang benar secara o
 
 ## Mekanika Equilibrium (Titik Tengah 50%)
 
-![[chart_default_72bd50d3.svg]]
-
-
 Setelah Anda menemukan *Swing High* dan *Swing Low* yang valid, tariklah alat ukur seperti Fibonacci Retracement atau Gann Box dari Low ke High (untuk tren naik). Level 50% membagi [[Dealing Range]] menjadi dua dunia:
 
 * **Premium (Di atas 50%):** Zona harga mahal. Di sinilah Smart Money akan melepas (mendistribusikan) posisi beli mereka, atau mencari peluang untuk melakukan *Short/Sell*.
@@ -55,9 +40,6 @@ Setelah Anda menemukan *Swing High* dan *Swing Low* yang valid, tariklah alat uk
 Jika tren sedang *Bullish* (naik), tugas utama Anda adalah bersabar. Meskipun harga turun menakutkan, Anda tidak boleh mencari posisi *Buy* selama harga masih berada di zona Premium. Anda harus menunggu hingga harga menyeberangi garis Equilibrium dan masuk ke teritori Discount. Mengapa? Karena Smart Money tidak berbelanja barang mahal. Mereka mengontrol harga untuk menurunkannya ke area Discount sebelum melanjutkan ekspansi ke atas.
 
 ## Menghindari "Fake" [[Dealing Range]]
-
-![[chart_consolidation_ca144e06.svg]]
-
 
 Pasar sering kali menciptakan ilusi untuk memancing *early buyers* atau *early sellers*. Dalam perjalanannya turun menuju zona Discount dari sebuah *[[Dealing Range]]* HTF, harga bisa membuat pola-pola kecil yang terlihat seperti pembalikan arah di zona Premium.
 

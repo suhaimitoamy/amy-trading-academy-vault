@@ -4,13 +4,7 @@ Bagian 08 — Session dan Waktu
 
 # [[Asia Session]]
 
-![[chart_default_86515731.svg]]
-
-
 ## Mengenal Karakter Sesi Asia
-
-![[chart_default_b49d894b.svg]]
-
 
 Sesi Asia (sering disebut juga sesi Tokyo/Sydney) adalah periode ketika bursa di kawasan Asia Pasifik beroperasi. Dalam zona waktu Waktu Indonesia Barat (WIB), sesi ini biasanya dimulai pada pagi hari sekitar pukul 06:00 WIB hingga menjelang siang hari.
 

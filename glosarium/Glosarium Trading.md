@@ -4,9 +4,6 @@ Pusat Istilah
 
 # [[Glosarium Trading]]
 
-![[chart_default_e377993e.svg]]
-
-
 Kumpulan definisi dan istilah penting dalam trading. Gunakan glosarium ini sebagai referensi jika kamu menemukan istilah asing saat membaca materi.
 
 [**[[Istilah Basic Trading]]**  

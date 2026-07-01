@@ -4,15 +4,9 @@ Bagian 21 — Session Timing Advanced
 
 # [[Kapan Asia Hanya Build dan Kapan Memberi Arah]]
 
-![[chart_default_a55eafa1.svg]]
-
-
 **Analogi Amy:** "Sesi Asia bukan sekadar waktu sepi yang bisa diabaikan. Kadang ia hanya membangun liquidity, tetapi di hari lain ia justru mulai memperlihatkan arah yang perlu dihormati. Kuncinya adalah membaca fungsi geraknya, bukan sekadar melihat apakah candle-nya kecil atau besar."
 
 ## Market Punya Jam Ramai dan Jam Menipu
-
-![[chart_default_b69e1251.svg]]
-
 
 Banyak trader ritel meremehkan sesi Asia karena volumenya relatif lebih rendah dibanding London dan New York. Akibatnya, mereka sering melakukan dua kesalahan yang berlawanan.
 
@@ -41,9 +35,6 @@ Di sini, trader belajar memahami bahwa sesi Asia punya dua wajah:
 Dan kemampuan membedakan dua kondisi ini akan sangat memengaruhi kualitas pembacaan sesi berikutnya.
 
 ## 1. Asia Tidak Selalu Sama Setiap Hari
-
-![[chart_default_3f0b80d2.svg]]
-
 
 Sesi Asia tidak punya satu karakter yang selalu tetap. Ada hari ketika Asia sangat tenang, sempit, dan lebih berfungsi sebagai tempat membangun **[[Liquidity Pool]]**. Tetapi ada juga hari ketika Asia bergerak cukup rapi dan sudah mulai menunjukkan arah yang lebih jelas.
 
@@ -76,9 +67,6 @@ Tetapi:
 
 ## 2. Apa yang Dimaksud Asia Build?
 
-![[chart_default_420cac3e.svg]]
-
-
 **Asia Build** adalah kondisi ketika sesi Asia lebih berfungsi sebagai fase pembentukan range dan pengumpulan liquidity, bukan sebagai sesi yang benar-benar menjalankan arah harian secara penuh.
 
 Dalam kondisi ini, market biasanya:
@@ -101,9 +89,6 @@ Karena itu, Asia Build sangat dekat dengan ide:
 Yang penting dipahami, build bukan berarti market tidak penting. Justru karena market sedang build, maka high dan low yang terbentuk di sesi ini sering menjadi referensi paling penting untuk sesi London.
 
 ## 3. Ciri-Ciri Asia Build
-
-![[chart_default_2dfcfc6c.svg]]
-
 
 Beberapa ciri yang sering muncul saat Asia hanya build:
 
@@ -139,9 +124,6 @@ Dalam kondisi seperti ini, Asia lebih layak dibaca sebagai **build**, bukan seba
 
 ## 4. Apa yang Dimaksud Asia Directional?
 
-![[chart_default_1c3da497.svg]]
-
-
 **Asia Directional** adalah kondisi ketika sesi Asia tidak hanya membangun range, tetapi sudah mulai memperlihatkan arah yang lebih jelas dan lebih terstruktur.
 
 Dalam kondisi ini, market sering:
@@ -162,9 +144,6 @@ Karena itu, saat Asia sudah directional, London sering tidak lagi datang untuk m
 * atau melanjutkan delivery yang sudah dimulai Asia
 
 ## 5. Ciri-Ciri Asia Directional
-
-![[chart_default_9bebc553.svg]]
-
 
 Beberapa ciri yang sering muncul saat Asia sudah mulai memberi arah:
 
@@ -201,9 +180,6 @@ Dalam kondisi ini, Asia bukan sekadar build. Asia sudah mulai menunjukkan **dire
 
 ## 6. Asia Build vs Asia Directional
 
-![[chart_default_52e75a07.svg]]
-
-
 **Patokan singkat:**
 
 * ****Karakter umum**** — **Asia Build:** Membentuk range dan liquidity | **Asia Directional:** Mulai menunjukkan arah
@@ -217,9 +193,6 @@ Dalam kondisi ini, Asia bukan sekadar build. Asia sudah mulai menunjukkan **dire
 Tabel ini membantu trader memahami bahwa bukan semua sesi Asia harus diperlakukan dengan ekspektasi yang sama.
 
 ## 7. Kapan Asia Lebih Sering Hanya Build?
-
-![[chart_default_ded76ca4.svg]]
-
 
 Asia lebih sering hanya build ketika:
 
@@ -238,9 +211,6 @@ Kondisi ini sangat umum dan justru sering paling berguna untuk trader intraday, 
 Jadi, Asia Build bukan kondisi "jelek". Justru sering menjadi kondisi terbaik untuk membaca sweep London dengan lebih rapi.
 
 ## 8. Kapan Asia Bisa Mulai Memberi Arah?
-
-![[chart_default_0b878553.svg]]
-
 
 Asia lebih mungkin directional ketika:
 
@@ -262,9 +232,6 @@ Namun trader tetap harus hati-hati. Asia Directional bukan berarti London pasti 
 * tetapi struktur London tetap harus dibaca dengan benar
 
 ## 9. Hubungan Asia dengan Daily Bias
-
-![[chart_default_5d9b41b6.svg]]
-
 
 Sesi Asia sangat membantu dalam memperhalus **daily bias**.
 
@@ -294,9 +261,6 @@ Kondisi seperti ini membuat trader lebih siap membaca London sebagai sesi yang m
 Jadi, Asia tidak selalu menentukan bias, tetapi Asia sangat sering membantu **memperjelas kualitas bias**.
 
 ## 10. Hubungan Asia dengan London
-
-![[chart_default_55f1f690.svg]]
-
 
 Ini bagian yang paling penting secara praktik.
 
@@ -334,9 +298,6 @@ Jadi, membaca Asia dengan benar akan sangat membantu membaca karakter London.
 
 ## 11. Cara Membaca Asia Secara Lebih Sehat
 
-![[chart_default_1e1c2df2.svg]]
-
-
 Agar tidak salah langkah, trader bisa memakai urutan berpikir seperti ini:
 
 ### Langkah 1 — lihat konteks besar
@@ -370,9 +331,6 @@ Dengan urutan ini, trader tidak lagi asal memberi label pada sesi Asia.
 
 ## 12. Kesalahan Umum Trader
 
-![[chart_default_942eb6df.svg]]
-
-
 ### 1. Meremehkan sesi Asia
 
 Menganggap semua pergerakan Asia tidak penting membuat trader kehilangan fondasi penting untuk membaca London.
@@ -399,9 +357,6 @@ Padahal London tetap bisa melakukan sweep atau retrace dalam sebelum arah lanjut
 
 ## 13. Glosarium Bab 17
 
-![[chart_default_977cedba.svg]]
-
-
 * **Build**: kondisi ketika market lebih berfungsi membangun range dan liquidity daripada mendeliver arah penuh
 * **Directional**: kondisi ketika market sudah mulai bergerak dengan arah yang lebih jelas
 * **Asia Range**: high dan low yang terbentuk selama sesi Asia
@@ -415,9 +370,6 @@ Padahal London tetap bisa melakukan sweep atau retrace dalam sebelum arah lanjut
 
 ## 14. Ringkasan Bab
 
-![[chart_default_5adc0436.svg]]
-
-
 Inti bab ini adalah:
 
 * sesi Asia punya dua fungsi utama: **build** atau **directional**
@@ -430,9 +382,6 @@ Inti bab ini adalah:
 
 ## Penutup
 
-![[chart_default_5dc74a0d.svg]]
-
-
 Dengan memahami kapan Asia hanya build dan kapan ia mulai memberi arah, trader tidak lagi memasuki sesi London dalam keadaan buta. Ia mulai tahu apakah lebih sehat menunggu sweep, atau lebih sehat bersiap untuk continuation.
 
 Di titik ini, sesi Asia tidak lagi terlihat seperti waktu sepi yang membosankan. Ia mulai terlihat sebagai fondasi yang sangat penting. Kadang ia hanya menyiapkan liquidity, kadang ia sudah mulai memperlihatkan niat market.
@@ -440,9 +389,6 @@ Di titik ini, sesi Asia tidak lagi terlihat seperti waktu sepi yang membosankan.
 Dan justru dari kemampuan membedakan dua fungsi inilah kualitas pembacaan intraday naik sangat besar.
 
 ## Catatan
-
-![[chart_default_dede01ff.svg]]
-
 
 *Tugas praktik: amati sesi Asia selama beberapa hari. Klasifikasikan tiap hari apakah Asia lebih dekat ke build atau directional. Lalu bandingkan bagaimana London merespons struktur itu. Catat kapan London lebih sering sweep dulu, dan kapan ia lebih sering menghormati arah yang sudah dimulai Asia.*
 

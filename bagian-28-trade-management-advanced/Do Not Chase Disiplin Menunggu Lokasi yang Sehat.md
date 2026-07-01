@@ -4,15 +4,9 @@ Bagian 28 — Advanced Entry Workflow
 
 # [[Do Not Chase]]: Disiplin Menunggu Lokasi yang Sehat
 
-![[chart_default_5a58ee1c.svg]]
-
-
 **Analogi Amy:** "Pasar adalah mesin yang memindahkan uang dari orang yang tidak sabar ke orang yang sabar. Mengejar harga adalah tanda bahwa kamu sedang dikendalikan oleh market, bukan sedang menjalankan rencana. Peluang yang terlewat jauh lebih murah daripada entry buruk yang dipaksakan."
 
 ## Entry Itu Urutan, Bukan Reaksi Panik
-
-![[chart_default_67a82e3e.svg]]
-
 
 Salah satu kebiasaan yang paling sering merusak trader adalah **mengejar harga**. Ini biasanya terjadi saat market bergerak cepat menjauhi area entry yang sudah direncanakan, lalu trader merasa takut ketinggalan. Akhirnya entry dilakukan di lokasi yang sudah tidak sehat, hanya karena tidak rela melihat harga bergerak tanpa dirinya.
 
@@ -40,9 +34,6 @@ Masalah yang sering terjadi adalah kemampuan untuk **tidak mengejar harga** adal
 
 ## 1. Apa Itu Chasing?
 
-![[chart_default_2a3bf981.svg]]
-
-
 **Chasing** adalah tindakan melakukan entry setelah harga sudah bergerak terlalu jauh dari area entry ideal atau dari POI yang seharusnya dipakai.
 
 Secara sederhana, chasing terjadi saat trader tidak masuk di lokasi yang sehat, lalu memutuskan masuk di lokasi yang jauh lebih buruk hanya karena takut tertinggal.
@@ -60,9 +51,6 @@ Dalam kondisi seperti ini, yang berubah bukan hanya harga entry. Yang berubah ad
 Karena itu, chasing bukan sekadar "telat masuk". Chasing adalah **masuk pada setup yang sebenarnya sudah kehilangan efisiensi**.
 
 ## 2. Tanda-Tanda kamu Sedang Chasing
-
-![[chart_default_246cafee.svg]]
-
 
 Ada beberapa tanda yang cukup jelas bahwa trader sedang mengejar harga.
 
@@ -94,9 +82,6 @@ Kalau beberapa tanda ini muncul sekaligus, besar kemungkinan kamu bukan sedang e
 
 ## 3. Chasing Sangat Merusak Risk-Reward
 
-![[chart_default_ffdaf6ba.svg]]
-
-
 Salah satu dampak paling langsung dari chasing adalah rusaknya **Risk-Reward**.
 
 Entry yang sehat biasanya memberi:
@@ -117,9 +102,6 @@ Akibatnya, trader masuk pada posisi yang secara struktur sudah jauh lebih jelek 
 Ini penting karena banyak trader tidak sadar bahwa chasing bukan hanya soal psikologi, tetapi juga soal matematika trade. Begitu entry bergeser terlalu jauh, trade itu bisa berubah dari layak menjadi tidak layak.
 
 ## 4. Chasing Merusak Penempatan Stop Loss
-
-![[chart_liquidity_565d0d00.svg]]
-
 
 Selain merusak RR, chasing juga membuat *Stop Loss* menjadi tidak sehat.
 
@@ -146,9 +128,6 @@ Jadi, chasing sering memaksa trader memilih antara dua hal yang sama-sama jelek:
 
 ## 5. Entry Sehat vs Chasing
 
-![[chart_default_72b0432e.svg]]
-
-
 **Patokan singkat:**
 
 * ****Lokasi**** — **Entry Sehat:** Dekat POI, di area yang efisien | **Chasing:** Jauh dari POI, sudah terlambat
@@ -161,9 +140,6 @@ Jadi, chasing sering memaksa trader memilih antara dua hal yang sama-sama jelek:
 Tabel ini menunjukkan bahwa masalah chasing bukan cuma soal telat, tetapi soal kualitas keputusan yang berubah total.
 
 ## 6. Contoh Kasus pada XAU
-
-![[chart_default_22f7fc84.svg]]
-
 
 Bayangkan kamu punya rencana **buy XAU** di area *Bullish FVG* **2340**.
 
@@ -198,9 +174,6 @@ Kalau setelah itu harga retrace ke **2350** lalu baru naik, trader yang chasing 
 
 ## 7. Kenapa Trader Tetap Chasing?
 
-![[chart_default_b261f88b.svg]]
-
-
 Akar utamanya hampir selalu sama: **FOMO**.
 
 Trader takut kehilangan peluang. Ia merasa market sedang memberinya sesuatu yang langka dan harus segera diambil. Padahal market selalu membuka peluang baru. Yang tidak selalu kembali adalah modal dan kestabilan psikologi.
@@ -217,9 +190,6 @@ Semua dorongan ini berangkat dari rasa takut, bukan dari logika market.
 Dan inilah yang paling berbahaya: chasing membuat trader merasa seperti sedang aktif dan agresif, padahal sebenarnya ia sedang kehilangan disiplin.
 
 ## 8. Kenapa Peluang yang Terlewat Lebih Baik daripada Entry Buruk?
-
-![[chart_default_a2b09641.svg]]
-
 
 Ini prinsip yang harus benar-benar dipahami.
 
@@ -245,9 +215,6 @@ Kadang keputusan terbaik adalah membiarkan market pergi.
 
 ## 9. Kapan Harga Masih Layak Ditunggu, dan Kapan Harus Dilepas?
 
-![[chart_default_a5e9a470.svg]]
-
-
 Ini poin yang sangat penting, karena tidak semua market yang bergerak menjauh harus langsung dilupakan. Kadang masih ada retrace sehat, kadang setup memang sudah benar-benar selesai.
 
 ### Masih layak ditunggu jika:
@@ -271,9 +238,6 @@ Jadi, prinsipnya bukan "jangan pernah masuk setelah market jalan", tetapi:
 **jangan masuk jika lokasi sehatnya sudah hilang.**
 
 ## 10. Cara Mengatasi Dorongan Chasing
-
-![[chart_default_239e907c.svg]]
-
 
 Ada beberapa langkah praktis yang bisa membantu.
 
@@ -305,9 +269,6 @@ Kalimat sederhana ini sangat kuat. Kadang masalah terbesar trader adalah ketidak
 
 ## 11. [[Do Not Chase]] Bukan Berarti Pasif, tetapi Selektif
 
-![[chart_default_df39f367.svg]]
-
-
 Ada trader yang salah paham dan mengira "jangan chasing" berarti harus terlalu pasif, terlalu lambat, atau takut entry.
 
 Bukan itu maksudnya.
@@ -324,9 +285,6 @@ Bukan itu maksudnya.
 Jadi, inti bab ini bukan melarang entry, tetapi melarang **entry yang dipaksa setelah kualitasnya rusak**.
 
 ## 12. Kesalahan Umum Trader
-
-![[chart_default_94b85979.svg]]
-
 
 ### 1. Menganggap momentum sebagai alasan utama entry
 
@@ -350,9 +308,6 @@ Padahal dalam trading, ada banyak setup yang memang valid hanya di lokasi dan wa
 
 ## 13. Glosarium Bab 4
 
-![[chart_default_9e027649.svg]]
-
-
 * **Chasing**: tindakan masuk setelah harga sudah bergerak terlalu jauh dari area entry sehat
 * **[[FOMO (Fear Of Missing Out)]]**: rasa takut ketinggalan peluang
 * **Retrace**: koreksi harga yang berlawanan dengan arah utama sebelum kemungkinan continuation
@@ -363,9 +318,6 @@ Padahal dalam trading, ada banyak setup yang memang valid hanya di lokasi dan wa
 * **Risk-Reward (RR)**: perbandingan antara risiko yang ditanggung dan hasil yang diharapkan
 
 ## 14. Ringkasan Bab
-
-![[chart_default_a5446242.svg]]
-
 
 Inti bab ini adalah:
 
@@ -379,9 +331,6 @@ Inti bab ini adalah:
 
 ## Penutup
 
-![[chart_default_cb8f7bb0.svg]]
-
-
 Belajar untuk tidak mengejar harga adalah salah satu bentuk pengendalian diri yang paling sulit, tetapi juga paling menguntungkan. Saat kamu bisa melihat market bergerak tanpa kamu, lalu tetap tenang karena tahu lokasinya sudah tidak sehat, itu berarti kualitas keputusan kamu mulai naik.
 
 Trader yang matang tidak merasa harus ikut di setiap gerakan. Ia hanya ikut pada gerakan yang masih memberi tempat masuk yang layak. Dan justru dari disiplin seperti inilah akun lebih terjaga, psikologi lebih stabil, dan hasil jangka panjang menjadi lebih konsisten.
@@ -389,9 +338,6 @@ Trader yang matang tidak merasa harus ikut di setiap gerakan. Ia hanya ikut pada
 Di bab berikutnya, kita akan membahas **Disiplin Eksekusi**, agar kemampuan menunggu dan kemampuan menjalankan rencana bisa benar-benar menyatu.
 
 ## Catatan
-
-![[chart_default_b41af083.svg]]
-
 
 *Tugas praktik: ingat satu trade lama yang kamu ambil karena mengejar harga. Catat di mana entry idealnya, di mana kamu benar-benar masuk, lalu bandingkan RR-nya. Setelah itu, tulis satu aturan pribadi yang akan kamu pegang mulai sekarang, misalnya: jika harga sudah terlalu jauh dari POI, saya tidak akan masuk dan akan menunggu struktur baru.*
 

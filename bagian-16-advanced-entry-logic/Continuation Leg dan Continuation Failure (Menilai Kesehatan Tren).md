@@ -4,15 +4,9 @@ Bagian 16 — Advanced Market Structure Reading
 
 # [[Continuation Leg dan [[Continuation Failure]] (Menilai Kesehatan Tren)]]
 
-![[chart_default_e1a06493.svg]]
-
-
 **Analogi Amy:** "Masuk ke pasar adalah satu hal, tetapi mengetahui apakah pasar masih punya tenaga untuk melanjutkan perjalanan adalah hal lain. *[[Continuation Leg]]* menunjukkan bahwa delivery masih sehat, sedangkan *[[Continuation Failure]]* memberi peringatan bahwa tenaga market mulai melemah."
 
 ## Gerakan Besar Belum Tentu Gerakan Benar
-
-![[chart_default_9b941b6f.svg]]
-
 
 Banyak trader merasa bingung ketika mereka sudah masuk di arah yang benar, struktur terlihat mendukung, bahkan *Sweep* dan *Shift* sudah muncul, tetapi harga justru berhenti di tengah jalan atau berbalik sebelum mencapai target. Dalam situasi seperti ini, masalahnya sering bukan pada arah awal entry, tetapi pada ketidakmampuan membaca apakah market masih mampu melanjutkan **Delivery**.
 
@@ -21,9 +15,6 @@ Di sinilah konsep **[[Continuation Leg]]** dan **[[Continuation Failure]]** menj
 Masalah yang sering terjadi adalah trader tidak cukup hanya bisa masuk dengan benar. Trader juga harus bisa membaca apakah narasi market masih sehat atau mulai rusak. Dengan memahami konsep ini, kamu akan lebih mampu menentukan kapan posisi masih layak di-*hold*, kapan sebaiknya mengamankan profit, dan kapan tanda-tanda awal kegagalan mulai muncul.
 
 ## 1. Apa Itu [[Continuation Leg]]?
-
-![[chart_default_b0ec6ae2.svg]]
-
 
 **[[Continuation Leg]]** adalah dorongan lanjutan yang muncul setelah market selesai melakukan *Retracement* dan kembali bergerak searah dengan arah utama delivery.
 
@@ -51,9 +42,6 @@ Jadi, [[Continuation Leg]] adalah bukti bahwa delivery masih hidup.
 
 ## 2. Mengapa [[Continuation Leg]] Penting?
 
-![[chart_fvg_3445510a.svg]]
-
-
 [[Continuation Leg]] penting karena di sinilah market membuktikan bahwa arah sebelumnya bukan sekadar reaksi sesaat.
 
 Kalau setelah retracement harga mampu kembali bergerak kuat, berarti:
@@ -66,9 +54,6 @@ Kalau setelah retracement harga mampu kembali bergerak kuat, berarti:
 Sebaliknya, kalau setelah retracement market gagal bergerak, maka trader harus mulai waspada karena narasi yang awalnya terlihat bagus bisa mulai rusak.
 
 ## 3. Karakteristik [[Continuation Leg]] yang Sehat
-
-![[chart_default_9bcbc5ef.svg]]
-
 
 Sebuah [[Continuation Leg]] dianggap sehat jika beberapa hal berikut terlihat jelas.
 
@@ -110,9 +95,6 @@ Di sinilah market membuktikan bahwa ia masih mampu melanjutkan arah.
 
 ## 4. Apa Itu [[Continuation Failure]]?
 
-![[chart_default_38d3cfb1.svg]]
-
-
 **[[Continuation Failure]]** adalah kondisi ketika market tampak ingin melanjutkan arah sebelumnya, tetapi gagal menunjukkan tenaga yang cukup untuk benar-benar meneruskan delivery.
 
 Dengan kata lain, market tidak langsung reversal besar, tetapi mulai menunjukkan bahwa continuation yang diharapkan tidak berjalan sebagaimana mestinya.
@@ -125,9 +107,6 @@ Ini adalah tanda penting karena sering menjadi peringatan awal sebelum:
 * market mulai membentuk reversal atau sequence baru
 
 ## 5. Tanda-Tanda [[Continuation Failure]]
-
-![[chart_default_23116588.svg]]
-
 
 Berikut beberapa tanda yang sering muncul saat continuation mulai gagal.
 
@@ -171,9 +150,6 @@ Harga memantul sedikit, tetapi tidak benar-benar bergerak ke target. Reaksi ada,
 
 ## Patokan Cepatnya
 
-![[chart_default_d3908439.svg]]
-
-
 **Patokan singkat:**
 
 * ****Reaksi di FVG / OB**** — **[[Continuation Leg]]:** Tegas dan bersih | **[[Continuation Failure]]:** Lemah atau berlama-lama
@@ -186,9 +162,6 @@ Harga memantul sedikit, tetapi tidak benar-benar bergerak ke target. Reaksi ada,
 * ****Sikap Trader**** — **[[Continuation Leg]]:** Hold / kelola lanjut | **[[Continuation Failure]]:** Waspada / amankan posisi
 
 ## 7. Hubungan dengan Retracement yang Sehat
-
-![[chart_default_5c73dea0.svg]]
-
 
 Tidak semua retracement itu buruk. Justru retracement sering dibutuhkan agar market bisa melanjutkan delivery dengan lebih efisien.
 
@@ -206,9 +179,6 @@ Jadi, tugas trader bukan menghindari retracement, tetapi membaca apakah retracem
 
 ## 8. [[Continuation Failure]] sebagai Tanda Awal Perubahan Narasi
 
-![[chart_default_49ac10d7.svg]]
-
-
 [[Continuation Failure]] tidak selalu langsung berarti reversal besar, tetapi ia sering menjadi tanda awal bahwa narasi sebelumnya tidak lagi sekuat yang kita kira.
 
 Misalnya:
@@ -223,9 +193,6 @@ Dalam kondisi seperti ini, trader yang tetap memaksakan keyakinan lama sering ak
 Karena itu, [[Continuation Failure]] harus dibaca sebagai **peringatan**, bukan diabaikan.
 
 ## 9. Hubungan dengan Trade Management
-
-![[chart_default_56aefc24.svg]]
-
 
 Konsep ini sangat penting untuk manajemen posisi.
 
@@ -249,9 +216,6 @@ Jadi, [[Continuation Leg]] dan [[Continuation Failure]] bukan hanya konsep anali
 
 ## 10. Kapan Continuation Masih Layak Dipercaya?
 
-![[chart_default_3d9ad889.svg]]
-
-
 Continuation biasanya masih layak dipercaya jika:
 
 * retracement tetap terukur
@@ -264,9 +228,6 @@ Continuation biasanya masih layak dipercaya jika:
 Semakin banyak poin ini terpenuhi, semakin sehat continuation-nya.
 
 ## 11. Kapan Trader Harus Waspada?
-
-![[chart_default_83a08518.svg]]
-
 
 Trader perlu lebih hati-hati jika:
 
@@ -282,9 +243,6 @@ Dalam kondisi seperti ini, ekspektasi harus disesuaikan. Jangan memaksa market t
 
 ## 12. Cara Praktis Membaca Continuation
 
-![[chart_default_3c86afff.svg]]
-
-
 Saat harga selesai retrace, tanyakan:
 
 1. apakah retracement berhenti di area yang logis?
@@ -298,9 +256,6 @@ Kalau jawabannya sebagian besar “ya”, continuation masih sehat. Kalau banyak
 
 ## 13. Glosarium Bab 7
 
-![[chart_default_75a9e9b1.svg]]
-
-
 * **[[Continuation Leg]]**: dorongan lanjutan setelah retracement
 * **[[Continuation Failure]]**: kegagalan market untuk melanjutkan arah sebelumnya
 * **Failure Swing**: kegagalan harga membuat struktur baru
@@ -312,9 +267,6 @@ Kalau jawabannya sebagian besar “ya”, continuation masih sehat. Kalau banyak
 
 ## 14. Ringkasan Bab
 
-![[chart_default_f2f6623d.svg]]
-
-
 * **[[Continuation Leg]]** adalah bukti bahwa delivery masih sehat setelah retracement.
 * Retracement yang sehat tidak merusak struktur utama.
 * **[[Continuation Failure]]** adalah tanda awal bahwa market mulai kehilangan tenaga.
@@ -324,24 +276,15 @@ Kalau jawabannya sebagian besar “ya”, continuation masih sehat. Kalau banyak
 
 ## Penutup
 
-![[chart_default_600784c2.svg]]
-
-
 Dengan memahami **[[Continuation Leg]]** dan **[[Continuation Failure]]**, kamu tidak lagi hanya fokus pada entry. Kamu mulai memantau kesehatan pergerakan harga setelah entry terjadi. Ini membuat kamu lebih adaptif, lebih realistis, dan tidak kaku terhadap satu skenario.
 
 Di bab berikutnya, pembahasan akan semakin tajam dengan fokus pada **[[Continuation Failure]] dan Tanda Awal Pembalikan**, agar kamu semakin peka membaca saat market mulai kehilangan arah sebelumnya.
 
 ## Catatan
 
-![[chart_default_546bc0e5.svg]]
-
-
 Saat membuka chart, jangan hanya lihat apakah harga sempat bergerak sesuai entry kamu. Lihat juga bagaimana harga bereaksi setelah retracement. Apakah ia memantul dengan tegas, atau justru melemah dan gagal membuat struktur baru? Dari situ kamu akan belajar bahwa arah yang benar saja tidak cukup. Yang lebih penting adalah apakah market masih punya tenaga untuk melanjutkannya.
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_ce9e3465.svg]]
-
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
 

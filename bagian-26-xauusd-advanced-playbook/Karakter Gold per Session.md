@@ -4,9 +4,6 @@ Bagian 26 — XAUUSD Advanced Playbook
 
 # [[Karakter Gold per Session]]
 
-![[chart_default_64ce72e5.svg]]
-
-
 Selamat datang di materi **[[Karakter Gold per Session]]**. Pembahasan ini adalah fondasi paling esensial dalam **XAUUSD Advanced Playbook**. Dalam metodologi *Smart Money Concepts* (SMC) dan *Inner Circle Trader* (ICT), pergerakan harga emas (XAUUSD) tidak pernah terjadi secara acak. Emas adalah instrumen yang sangat likuid, didorong oleh sentimen makroekonomi, kebijakan bank sentral, dan ketegangan geopolitik. Namun, di level mikro—yakni pada eksekusi intraday—algoritma antarbank (IPDA atau *Interbank [[Price Delivery]] Algorithm*) bekerja secara spesifik berdasarkan parameter "Time and Price".
 
 Artinya, menganalisis "Harga" (Price) saja tanpa mempertimbangkan "Waktu" (Time) akan sering kali membuat Anda terjebak dalam manipulasi pasar. Di modul ini, kita akan mengupas secara mendalam bagaimana pergerakan Gold berubah-ubah karakteristiknya pada setiap sesi perdagangan (Asia, London, dan New York).
@@ -15,17 +12,11 @@ Artinya, menganalisis "Harga" (Price) saja tanpa mempertimbangkan "Waktu" (Time)
 
 ## Konsep Dasar: Time and Price di XAUUSD
 
-![[chart_default_74111070.svg]]
-
-
 Emas memiliki sifat volatilitas yang sangat khas. Pergerakannya sering kali terlihat "liar" dan "kasar" pada saat-saat tertentu, tetapi bisa sangat lambat dan membosankan di waktu lain. Hal ini karena partisipan utama (Big Banks dan institusi) beroperasi dalam jendela waktu yang spesifik. Jendela waktu ini disebut sebagai **Killzones**.
 
 Ketika Anda berhadapan dengan XAUUSD, Anda tidak bisa memaksakan setup pada sembarang waktu. Anda harus memahami apa yang ingin dicapai oleh *Smart Money* pada setiap sesinya. Siklus harian dari sebuah pergerakan harga biasanya mengikuti pola: Konsolidasi *(Accumulation)*, Manipulasi *(Manipulation)*, lalu Distribusi *(Distribution)* yang dikenal sebagai model AMD.
 
 ## Karakteristik Asian Session (Sesi Asia)
-
-![[chart_default_57f60b1f.svg]]
-
 
 **Waktu:** Sekitar 20:00 EST hingga 00:00 EST.
 
@@ -40,9 +31,6 @@ Tujuan utama dari fase ini dalam algoritma harga adalah untuk **mengakumulasi pe
 * **Saran:** Jangan memaksa mencari pergerakan besar (trend) pada sesi Asia. Jadikan \*Asian Range\* sebagai peta jalan Anda—tandai harga tertinggi (Asian High) dan terendah (Asian Low) untuk digunakan sebagai target likuiditas (*Liquidity Pools*) di sesi berikutnya.
 
 ## Karakteristik [[London Session]] (Sesi London)
-
-![[chart_default_8db796d1.svg]]
-
 
 **Waktu:** Sesi London Open [[Killzone]] biasanya antara 02:00 EST hingga 05:00 EST.
 
@@ -65,9 +53,6 @@ Namun, pergerakan ini hanyalah jebakan! Setelah likuiditas atas tersapu, harga t
 
 ## Karakteristik [[New York Session]] (Sesi New York)
 
-![[chart_default_eb890cfd.svg]]
-
-
 **Waktu:** New York Open [[Killzone]] sekitar 07:00 EST hingga 10:00 EST. Siang hari (PM Session) ada di sekitar 13:00 EST hingga 16:00 EST.
 
 Ketika Sesi New York dibuka, dan terutama ketika bursa saham AS (\*equities\*) mulai aktif, volume transaksi berada pada puncaknya. Pada sesi ini, dolar AS sangat mendominasi arah pasar, yang memiliki korelasi terbalik dengan Gold. Sesi New York memiliki dua kemungkinan utama dalam karakteristik harganya: **Penerusan Tren (Continuation)** atau **Pembalikan (Reversal)**.
@@ -87,9 +72,6 @@ Ini adalah pola klasik yang sering menjebak trader. Terjadi jika [[London Sessio
 * Hati-hati dengan zona waktu pukul 10:00 EST - 11:00 EST, yang sering dijuluki "Silver Bullet Time" di mana setup FVG memiliki probabilitas \*win rate\* yang sangat tinggi.
 
 ## Menyusun Strategi Trading Harian Berdasarkan Sesi
-
-![[chart_default_757c67e4.svg]]
-
 
 Sebagai trader XAUUSD profesional, jadwal Anda harus selaras dengan perputaran algoritma (IPDA) ini:
 

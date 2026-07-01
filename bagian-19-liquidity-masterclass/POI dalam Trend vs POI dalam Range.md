@@ -4,15 +4,9 @@ Bagian 19 — POI Selection Masterclass
 
 # [[POI dalam Trend vs POI dalam Range]]
 
-![[chart_consolidation_3cbb2ac3.svg]]
-
-
 **Analogi Amy:** "Market adalah entitas yang dinamis, tidak statis. POI yang sama bisa menjadi peluang emas dalam satu kondisi, dan jebakan mematikan di kondisi lainnya. Kunci keberhasilan adalah memahami irama pasar dan menyesuaikan tarian kamu dengannya."
 
 ## Jangan Semua Area Dianggap Tempat Entry
-
-![[chart_fvg_c9343340.svg]]
-
 
 Salah satu kesalahan paling umum dalam membaca **Point of Interest (POI)** adalah memperlakukan semua area dengan cara yang sama, seolah market selalu bergerak dalam kondisi yang sama. Padahal market bisa berada dalam dua keadaan yang sangat berbeda:
 
@@ -40,9 +34,6 @@ Bab ini akan membantu kamu menjadi lebih adaptif. Bukan sekadar tahu area apa ya
 
 ## 1. Dua Kondisi Pasar Utama: Trend dan Range
 
-![[chart_consolidation_8656eb8c.svg]]
-
-
 Sebelum memilih POI, kamu harus lebih dulu memahami kondisi market yang sedang aktif. Secara sederhana, market biasanya lebih mudah dibaca ke dalam dua bentuk besar:
 
 * **Trending Market**
@@ -51,9 +42,6 @@ Sebelum memilih POI, kamu harus lebih dulu memahami kondisi market yang sedang a
 Ini bukan pembagian yang kaku, tetapi cukup berguna sebagai cara baca dasar untuk membaca fungsi area.
 
 ## 2. Apa Itu Trending Market?
-
-![[chart_default_e7b3e6d8.svg]]
-
 
 **Trending Market** adalah kondisi ketika harga bergerak cukup jelas ke satu arah, baik naik maupun turun.
 
@@ -73,9 +61,6 @@ Dalam kondisi ini, market biasanya sedang bergerak menuju target liquidity terte
 * melanjutkan arah dominan
 
 ## 3. Apa Itu Ranging Market?
-
-![[chart_default_6724aeac.svg]]
-
 
 **Ranging Market** adalah kondisi ketika harga bergerak bolak-balik dalam batas high dan low tertentu, tanpa arah dominan yang benar-benar kuat.
 
@@ -99,9 +84,6 @@ Jadi, logika POI di range berbeda dengan logika POI di trend.
 
 ## 4. Mengapa Fungsi POI Bisa Berbeda?
 
-![[chart_fvg_c04c511d.svg]]
-
-
 Sebuah POI tidak bekerja dalam ruang kosong. Ia selalu bekerja di dalam konteks market.
 
 Contohnya:
@@ -124,9 +106,6 @@ Jadi perbedaannya bukan hanya pada area, tetapi pada:
 Itulah mengapa trader tidak bisa memakai satu logika untuk semua kondisi.
 
 ## 5. Fungsi POI dalam Trending Market
-
-![[chart_default_a1b7daaf.svg]]
-
 
 Dalam market yang sedang trending, POI paling berguna jika dibaca sebagai **area continuation**.
 
@@ -163,9 +142,6 @@ Dalam market trending, kamu lebih baik bertanya:
 
 ## 6. POI yang Umumnya Kuat dalam Trend
 
-![[chart_default_5ef75631.svg]]
-
-
 [[POI dalam Trend]] biasanya lebih menarik jika:
 
 * searah dengan **Higher Timeframe Bias**
@@ -183,9 +159,6 @@ Jika market bullish di H4 dan Daily, lalu harga retrace ke Bullish OB di area Di
 Jadi, dalam trend, POI terbaik biasanya adalah area yang membantu kamu **ikut arus**, bukan melawan arus.
 
 ## 7. Fungsi POI dalam Ranging Market
-
-![[chart_default_caa6ce5b.svg]]
-
 
 Dalam market ranging, fungsi POI berubah.
 
@@ -207,9 +180,6 @@ Dalam range, kamu tidak bisa terlalu agresif memakai logika continuation, karena
 
 ## 8. POI yang Umumnya Kuat dalam Range
 
-![[chart_consolidation_29933dbd.svg]]
-
-
 Dalam market ranging, POI biasanya lebih menarik jika:
 
 * berada di **batas atas atau batas bawah range**
@@ -227,9 +197,6 @@ Jadi, dalam range, POI sering berfungsi lebih baik sebagai alat membaca **revers
 
 ## Patokan Cepat Saat Melihat Area
 
-![[chart_default_addbe23a.svg]]
-
-
 **Patokan singkat:**
 
 * ****Fokus Utama**** — **[[POI dalam Trend]]:** Continuation | **[[POI dalam Range]]:** Reversal / mean reversion
@@ -241,9 +208,6 @@ Jadi, dalam range, POI sering berfungsi lebih baik sebagai alat membaca **revers
 * ****Kesalahan Umum**** — **[[POI dalam Trend]]:** Mencari reversal besar terlalu cepat | **[[POI dalam Range]]:** Mengira semua break adalah continuation
 
 ## 10. Bahaya Salah Membaca Kondisi Market
-
-![[chart_default_d91ff941.svg]]
-
 
 Kesalahan besar sering terjadi saat trader salah mengenali apakah market sedang trending atau ranging.
 
@@ -270,9 +234,6 @@ Tetapi:
 **Intinya:** “Market sedang dalam kondisi apa?”
 
 ## 11. Cara Berpikir yang Lebih Adaptif
-
-![[chart_default_34b59015.svg]]
-
 
 Agar lebih sehat, urutan berpikirnya sebaiknya seperti ini:
 
@@ -303,9 +264,6 @@ Dengan alur seperti ini, kamu tidak lagi memaksakan satu jenis pembacaan ke semu
 
 ## 12. Hubungan dengan [[Premium dan Discount]]
 
-![[chart_default_cd3e8154.svg]]
-
-
 Konsep **Premium** dan **Discount** tetap sangat penting, baik dalam trend maupun range, tetapi fungsinya sedikit berbeda.
 
 ### Dalam trend:
@@ -324,9 +282,6 @@ Jadi, premium-discount tetap dipakai, tetapi target dan logika entry-nya disesua
 
 ## 13. Hubungan dengan Delivery
 
-![[chart_default_07d582cd.svg]]
-
-
 Dalam market trending, **Delivery** biasanya lebih jelas. Market seperti sedang “mengirim harga” ke satu target liquidity tertentu. Karena itu POI continuation lebih masuk akal.
 
 Dalam market ranging, delivery sering belum bersih ke satu arah. Market lebih sibuk:
@@ -339,9 +294,6 @@ Dalam market ranging, delivery sering belum bersih ke satu arah. Market lebih si
 Karena itu, [[POI dalam Range]] harus dibaca lebih sabar. Tidak semua reaksi berarti market sudah memilih arah.
 
 ## 14. Kesalahan Umum dalam Menggunakan POI Berdasarkan Kondisi Market
-
-![[chart_default_059e81fc.svg]]
-
 
 ### 1. Menggunakan logika continuation di range
 
@@ -366,9 +318,6 @@ Padahal fungsi area selalu tergantung konteks market.
 
 ## 15. Cara Praktis Membaca POI Sesuai Kondisi Market
 
-![[chart_default_753b60f2.svg]]
-
-
 Saat melihat sebuah POI, gunakan pertanyaan berikut:
 
 * market sekarang sedang trending atau ranging?
@@ -381,9 +330,6 @@ Saat melihat sebuah POI, gunakan pertanyaan berikut:
 Kalau pertanyaan-pertanyaan ini dijawab dengan jelas, pembacaan POI akan jauh lebih akurat.
 
 ## 16. Glosarium Bab 14
-
-![[chart_default_f05e245e.svg]]
-
 
 * **Trending Market**: kondisi market yang bergerak cukup jelas ke satu arah
 * **Ranging Market**: kondisi market yang bergerak bolak-balik dalam satu range
@@ -398,9 +344,6 @@ Kalau pertanyaan-pertanyaan ini dijawab dengan jelas, pembacaan POI akan jauh le
 
 ## 17. Ringkasan Bab
 
-![[chart_default_ba57f16d.svg]]
-
-
 * Fungsi POI harus dibaca sesuai kondisi market.
 * Dalam trend, POI lebih berguna untuk continuation.
 * Dalam range, POI lebih berguna untuk reversal atau mean reversion di batas range.
@@ -410,17 +353,11 @@ Kalau pertanyaan-pertanyaan ini dijawab dengan jelas, pembacaan POI akan jauh le
 
 ## Penutup
 
-![[chart_default_7e4e6cda.svg]]
-
-
 Saat kamu mulai memahami perbedaan fungsi [[POI dalam Trend]] dan dalam range, cara membaca chart akan menjadi jauh lebih adaptif. Kamu tidak lagi memaksakan satu logika ke semua kondisi, tetapi mulai mengikuti irama market sebagaimana adanya. Dari sini, kualitas analisis naik karena area yang dipilih tidak hanya benar secara bentuk, tetapi juga benar secara konteks.
 
 Di bab berikutnya, kita akan membahas **[[Kapan FVG Lebih Kuat]] daripada OB**, agar kamu semakin tajam dalam memilih jenis POI yang paling layak diprioritaskan dalam situasi tertentu.
 
 ## Catatan
-
-![[chart_default_ec35ba57.svg]]
-
 
 Latihan: buka chart kamu dan cari:
 

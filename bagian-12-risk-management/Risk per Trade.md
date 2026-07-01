@@ -4,17 +4,11 @@ Bagian 12 — Risk Management
 
 # [[Risk per Trade]]
 
-![[chart_default_b4ab8fb1.svg]]
-
-
 Di bab sebelumnya kita sudah sepakat bahwa trading tanpa pengaman itu sama dengan bunuh diri finansial. Nah, "pengaman" atau sabuk pengaman pertama yang harus kamu pakai setiap kali masuk ke market disebut dengan **[[Risk per Trade]]**.
 
 Secara sederhana, [[Risk per Trade]] adalah persentase (atau jumlah nominal uang pasti) dari total modalmu yang rela kamu relakan untuk hilang dalam satu kali transaksi jika analisamu ternyata salah alias terkena Stop Loss (SL).
 
 ## Kenapa Harus Menggunakan Persentase (%)?
-
-![[chart_default_7640272a.svg]]
-
 
 Banyak trader pemula yang membatasi kerugiannya dengan nominal fix, misalnya "Pokoknya setiap trade aku cuma mau rugi $10". Sekilas ini terdengar benar, tapi masalahnya muncul ketika modal (balance) akunmu bertambah besar atau menyusut.
 
@@ -28,9 +22,6 @@ Jika kita menggunakan **persentase (%)**, risiko kita akan ikut menyesuaikan sec
 
 ## Berapa Persentase [[Risk per Trade]] yang Ideal?
 
-![[chart_default_61ccac53.svg]]
-
-
 Tidak ada angka mutlak yang cocok untuk semua orang, karena ini sangat bergantung pada tingkat kenyamanan psikologismu (risk tolerance) dan jenis akun yang kamu gunakan. Namun, ada standar industri yang biasa dipakai oleh para profesional:
 
 ### 1. Akun Pribadi (Personal Account)
@@ -43,9 +34,6 @@ Jika kamu mengikuti evaluasi Prop Firm (seperti FTMO, MyFundedFX, dll), peratura
 
 ## "Tapi Kak, Kalau Risiko Cuma 1%, Kapan Kayanya?"
 
-![[chart_default_c1ef7790.svg]]
-
-
 Ini adalah keluhan paling klasik dari pemula. "Modal saya cuma $100. Kalau risk 1% cuma $1. Kapan saya bisa beli mobil dari trading?"
 
 Pola pikir ini salah kaprah karena dua alasan:
@@ -56,9 +44,6 @@ Pola pikir ini salah kaprah karena dua alasan:
 Ingat, tugas utamamu di fase awal ini adalah membangun **konsistensi dan kebiasaan yang benar**. Uang (profit yang besar) akan datang sendirinya kalau kamu konsisten dan kelak mendapatkan akses ke modal yang lebih besar (misalnya lewat Prop Firm atau investor) karena datamu bagus.
 
 ## Latihan Wajib Sebelum Entry
-
-![[chart_default_822022f3.svg]]
-
 
 **Golden Rule:** Jangan pernah memencet tombol Buy atau Sell kalau kamu belum tahu berapa persentase [[Risk per Trade]] kamu.
 

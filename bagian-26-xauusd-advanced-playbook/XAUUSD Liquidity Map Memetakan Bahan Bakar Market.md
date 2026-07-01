@@ -4,17 +4,11 @@ Bagian 26 — XAUUSD Advanced Playbook
 
 # [[XAUUSD Liquidity Map]]: Memetakan Bahan Bakar Market
 
-![[chart_liquidity_f1ca837d.svg]]
-
-
 Selamat datang di materi **[[XAUUSD Liquidity Map]]**. Pembahasan ini adalah puncak dari eksekusi tingkat lanjut dalam **XAUUSD Advanced Playbook**. Jika Anda telah memahami cara kerja waktu (Killzones) dan sifat volatilitas berita (High Impact News), maka bagian yang hilang dari teka-teki ini adalah mengetahui *ke mana* harga sebenarnya sedang ditarik. Jawabannya selalu satu kata: **Likuiditas**.
 
 Dalam metode Smart Money Concepts (SMC) dan Inner Circle Trader (ICT), ada sebuah ungkapan terkenal: *"Jika Anda tidak bisa melihat di mana likuiditas berada di grafik, maka besar kemungkinan Anda-lah likuiditasnya."* Ini berarti jika \*Stop Loss\* Anda diletakkan di tempat yang sama persis dengan mayoritas \*retail trader\*, maka \*Stop Loss\* Anda adalah bahan bakar bagi pergerakan institusi.
 
 ## Mengapa Likuiditas Adalah Segala-galanya di Gold?
-
-![[chart_fvg_581763bd.svg]]
-
 
 Harga bergerak dari satu titik likuiditas ke titik likuiditas lainnya (*Liquidity to Liquidity*). *Smart Money* (Bank Sentral, Institusi Keuangan Besar) memperdagangkan lot yang sangat masif, sering kali mencapai ribuan hingga puluhan ribu lot standar. Jika mereka menekan tombol *Buy* untuk volume sebesar itu di harga pasar (\*Market Execution\*), akan terjadi kekurangan \*Sell orders\* secara drastis, sehingga harga akan melonjak tajam, dan mereka akan mendapatkan rata-rata harga masuk yang sangat buruk (\*Slippage\* parah).
 
@@ -23,9 +17,6 @@ Untuk menghindari hal ini, sebelum mereka melakukan *Buy*, mereka harus memancin
 **Catatan Amy:** XAUUSD adalah instrumen yang memiliki "sayap" yang sangat panjang (sering mencetak *wick* panjang di chart). Ini bukan kebetulan! *Wicks* ini adalah jejak algoritma IPDA yang menjangkau area likuiditas sesaat sebelum membalikkan arah.
 
 ## Dua Kategori Utama Likuiditas
-
-![[chart_default_43fef3f5.svg]]
-
 
 Untuk menyusun Liquidity Map di chart Gold Anda, Anda harus memahami dua kategori besar likuiditas:
 
@@ -49,9 +40,6 @@ Smart money mendorong harga ke bawah menembus \*Support\* (SSL). \*Retail trader
 
 ## Elemen-elemen Penting dalam [[XAUUSD Liquidity Map]]
 
-![[chart_liquidity_4fda1a5b.svg]]
-
-
 Saat Anda membuka \*chart\* harian sebelum trading dimulai, tugas pertama Anda adalah menggambar Liquidity Map. Berikut adalah target likuiditas berprobabilitas tinggi yang wajib Anda tandai pada \*chart\* XAUUSD:
 
 ### 1. Previous Day High & Low (PDH/PDL)
@@ -71,9 +59,6 @@ Seperti yang dibahas di materi sebelumnya, batas-batas dari \*Asian Range\* adal
 Jika Anda melihat sebuah *Trendline* yang terbentuk rapi dengan tiga sentuhan atau lebih, ketahuilah bahwa banyak *trader* menempatkan \*Stop Loss\* mereka di sepanjang garis tersebut. Algoritma menyukai \*Trendline\* karena itu seperti "jejak roti" (*breadcrumb trail*) likuiditas yang bisa disapu dalam satu pergerakan panjang (\*[[Liquidity Run]]\*).
 
 ## Cara Menggunakan Liquidity Map untuk Entry & Target
-
-![[chart_liquidity_1c8231d6.svg]]
-
 
 Pemetaan likuiditas bukan berarti Anda asal \*Buy\* saat SSL tersapu, atau \*Sell\* saat BSL tersapu. Anda harus menggunakannya bersamaan dengan struktur pasar (\*Market Structure\*) dan \*Point of Interest\* (POI) seperti \*[[Order Block]]\* atau \*[[Fair Value Gap]]\* (FVG).
 

@@ -4,15 +4,9 @@ Bagian 21 — Session Timing Advanced
 
 # [[Bedanya [[Judas Swing]] London vs New York]]
 
-![[chart_liquidity_aec0d3da.svg]]
-
-
 **Analogi Amy:** "[[Judas Swing]] adalah gerakan awal yang menipu ekspektasi market sebelum arah yang lebih jujur terlihat. Namun, Judas di London dan Judas di New York tidak punya fungsi yang sama. London sering membangun arah harian, sedangkan New York lebih sering menguji, menegaskan, atau membatalkan arah yang sudah dibentuk sebelumnya."
 
 ## Market Punya Jam Ramai dan Jam Menipu
-
-![[chart_default_7a57b017.svg]]
-
 
 Banyak trader mendengar istilah **[[Judas Swing]]** lalu langsung menganggap konsep itu hanya milik sesi London. Padahal dalam praktik intraday, New York juga bisa menampilkan gerakan awal yang sangat menipu. Masalahnya, jika trader tidak membedakan karakter keduanya, ia akan mudah salah baca.
 
@@ -33,9 +27,6 @@ Padahal secara fungsi, keduanya berbeda.
 Di sini, trader belajar membaca **fungsi manipulasi** lintas sesi. Dengan begitu, trader tidak lagi melihat semua *spike* awal sebagai gerakan yang sama. Ia mulai paham bahwa London dan New York sama-sama bisa menipu, tetapi alasan dan konteks tipuan itu berbeda.
 
 ## 1. Apa Itu [[Judas Swing]] dalam Konteks Sesi?
-
-![[chart_liquidity_7705a893.svg]]
-
 
 Secara umum, **[[Judas Swing]]** adalah gerakan awal sesi yang menipu. Market tampak ingin bergerak ke satu arah, padahal gerakan itu sering dipakai untuk:
 
@@ -61,9 +52,6 @@ Dalam sesi New York, Judas sering menjadi gerakan uji terhadap apa yang sudah di
 Jadi, kalau trader hanya hafal bahwa Judas itu “gerakan tipuan”, pemahamannya masih terlalu dangkal. Yang lebih penting adalah memahami **tipuan ini dipakai untuk apa**.
 
 ## 2. Karakter London Judas: Manipulasi Pertama Setelah Asia
-
-![[chart_liquidity_14fc677d.svg]]
-
 
 **London [[Judas Swing]]** biasanya adalah manipulasi awal yang paling penting dalam intraday.
 
@@ -102,9 +90,6 @@ Dalam contoh ini, sapuan ke atas adalah **London Judas**. Fungsinya bukan contin
 
 ## 3. Karakter New York Judas: Penguji Cerita London
 
-![[chart_liquidity_b7085c62.svg]]
-
-
 Berbeda dari London, **New York [[Judas Swing]]** tidak berdiri di ruang kosong. Ia hampir selalu datang setelah London lebih dulu melakukan sesuatu.
 
 Karena itu, referensi utama New York Judas bukan lagi Asia Range, tetapi lebih dekat ke:
@@ -140,9 +125,6 @@ Dalam contoh ini, *spike* awal New York adalah **Judas New York**. Fungsinya buk
 
 ## 4. Perbedaan Dasar: Pembentuk Arah vs Penguji Arah
 
-![[chart_default_cc007fa4.svg]]
-
-
 Kalau disederhanakan, perbedaan paling penting antara keduanya adalah ini:
 
 ### London Judas lebih dekat dengan pembentuk arah
@@ -167,9 +149,6 @@ Ini perbedaan yang sangat penting.
 
 ## 5. Referensi Utama yang Dipakai Market
 
-![[chart_default_fe094ff0.svg]]
-
-
 Agar pembacaan lebih rapi, trader perlu tahu referensi utama yang biasanya dipakai masing-masing sesi.
 
 ### London Judas biasanya memakai:
@@ -192,9 +171,6 @@ Agar pembacaan lebih rapi, trader perlu tahu referensi utama yang biasanya dipak
 Begitu trader memahami referensinya, chart akan terasa jauh lebih jelas. Ia tidak lagi bingung kenapa spike London dan spike New York sama-sama tajam tetapi hasil akhirnya berbeda.
 
 ## 6. Hubungan London Judas dengan Asia Range
-
-![[chart_consolidation_0b7e133a.svg]]
-
 
 Ini salah satu pembeda paling penting.
 
@@ -220,9 +196,6 @@ Tanpa membaca Asia lebih dulu, Judas London akan terasa seperti gerakan acak.
 
 ## 7. Hubungan New York Judas dengan Leg London
 
-![[chart_liquidity_949c5058.svg]]
-
-
 Sementara itu, New York Judas jauh lebih erat dengan **apa yang sudah dilakukan London**.
 
 Pertanyaan yang perlu diajukan sebelum New York aktif:
@@ -244,9 +217,6 @@ Jadi, New York Judas harus selalu dibaca dari konteks **leg London** dan **[[Dra
 
 ## Patokan Cepat Saat Membaca Session
 
-![[chart_default_83c522e5.svg]]
-
-
 **Patokan singkat:**
 
 * ****Referensi utama**** — **London [[Judas Swing]]:** High/Low Asia | **New York [[Judas Swing]]:** Leg London, High/Low London
@@ -261,9 +231,6 @@ Tabel ini membantu trader memahami bahwa keduanya sama-sama Judas, tetapi tidak 
 
 ## 9. Kapan London Judas Lebih Layak Dihormati?
 
-![[chart_liquidity_346a1e26.svg]]
-
-
 London Judas biasanya lebih layak diperhatikan jika:
 
 * Asia Range terbentuk cukup jelas
@@ -277,9 +244,6 @@ Kalau semua ini hadir, maka London Judas sangat sering punya fungsi besar dalam 
 
 ## 10. Kapan New York Judas Lebih Layak Dihormati?
 
-![[chart_liquidity_c8309537.svg]]
-
-
 New York Judas biasanya lebih layak diperhatikan jika:
 
 * London sudah membentuk leg yang jelas
@@ -292,9 +256,6 @@ New York Judas biasanya lebih layak diperhatikan jika:
 Dalam kondisi seperti ini, New York Judas bisa sangat kuat sebagai sinyal bahwa market sedang menguji atau membatalkan cerita London.
 
 ## 11. Cara Membaca Secara Lebih Sehat
-
-![[chart_default_a20a4262.svg]]
-
 
 Agar tidak terjebak, trader bisa memakai urutan berpikir yang berbeda untuk masing-masing sesi.
 
@@ -317,9 +278,6 @@ Agar tidak terjebak, trader bisa memakai urutan berpikir yang berbeda untuk masi
 Pendekatan ini membantu trader membedakan manipulasi pertama dari manipulasi penguji.
 
 ## 12. Kesalahan Umum Trader
-
-![[chart_default_8fbcb328.svg]]
-
 
 ### 1. Menganggap Judas hanya ada di London
 
@@ -347,9 +305,6 @@ Padahal kadang New York Judas hanya menguji, bukan selalu membalik penuh. Karena
 
 ## 13. Glosarium Bab 16
 
-![[chart_default_3c5f4511.svg]]
-
-
 * **[[Judas Swing]]**: gerakan manipulatif di awal sesi untuk menjebak trader sebelum arah yang lebih jujur terlihat
 * **London Judas**: [[Judas Swing]] yang sangat erat dengan sweep terhadap Asia Range dan sering membantu membentuk arah harian
 * **New York Judas**: [[Judas Swing]] yang merespons leg London dan sering berfungsi untuk menguji atau membatalkan arah London
@@ -361,9 +316,6 @@ Padahal kadang New York Judas hanya menguji, bukan selalu membalik penuh. Karena
 * **Distribution**: fase saat market mulai mendeliver harga menuju target liquidity
 
 ## 14. Ringkasan Bab
-
-![[chart_default_ded12f33.svg]]
-
 
 Inti bab ini adalah:
 
@@ -377,9 +329,6 @@ Inti bab ini adalah:
 
 ## Penutup
 
-![[chart_default_97f1a429.svg]]
-
-
 Memahami perbedaan karakter [[Judas Swing]] akan membuat trader jauh lebih tenang saat melihat volatilitas awal sesi. Ia tidak lagi melihat semua spike sebagai ancaman atau semua break sebagai sinyal entry. Sebaliknya, ia mulai melihatnya sebagai informasi tentang fungsi market.
 
 Dari sini pembacaan intraday menjadi jauh lebih matang. Trader mulai paham bahwa London sering menipu untuk membentuk arah, sedangkan New York sering menipu untuk menguji apakah arah itu layak diteruskan atau dibatalkan.
@@ -387,9 +336,6 @@ Dari sini pembacaan intraday menjadi jauh lebih matang. Trader mulai paham bahwa
 Dan justru dari kemampuan membedakan dua jenis tipuan inilah kualitas keputusan akan naik sangat besar.
 
 ## Catatan
-
-![[chart_default_dd3021e2.svg]]
-
 
 *Tugas praktik: amati satu hari trading penuh lalu bandingkan gerakan awal London dengan gerakan awal New York. Tandai mana sweep terhadap Asia Range, mana spike terhadap leg London, lalu catat apakah New York melanjutkan cerita London atau justru membatalkannya. Fokuskan pengamatan pada fungsi gerakannya, bukan hanya bentuk candlenya.*
 

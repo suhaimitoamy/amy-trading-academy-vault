@@ -4,17 +4,11 @@ Bagian 11 — Advanced ICT
 
 # STDV: Manipulation → Distribution
 
-![[chart_default_84ef1b46.svg]]
-
-
 Di bab sebelumnya kita menggunakan kotak Akumulasi untuk menebak kapan Manipulasi akan berhenti. Nah, setelah manipulasi itu berhenti dan **[[Smart Money Reversal (SMR)]]** terkonfirmasi, pertanyaan besar berikutnya adalah: *"Tren aslinya (Distribusi) ini akan melaju sampai harga berapa?"*
 
 Di sinilah kita menggunakan kaki manipulasi (Manipulation Leg) itu sendiri sebagai alat ukur untuk memproyeksikan target Take Profit (TP).
 
 ## Menjadikan Tipuan Sebagai Pengukur Jarak
-
-![[chart_default_95308802.svg]]
-
 
 Dalam algoritma ICT, besaran energi yang dikeluarkan untuk memanipulasi pasar biasanya berbanding lurus dengan besaran energi yang akan dilepaskan saat tren aslinya berjalan. Singkatnya, jarak manipulasi adalah "cetakan" untuk jarak distribusi.
 
@@ -28,9 +22,6 @@ Dalam algoritma ICT, besaran energi yang dikeluarkan untuk memanipulasi pasar bi
 4. **Lihat Proyeksi Searah Tren:** Angka -1, -2, -2.5, dan -4 sekarang akan membentang di arah tren yang baru (Distribusi). Ini adalah level-level di mana algoritma kemungkinan besar akan mengambil keuntungan (menghentikan distribusi).
 
 ## Menentukan Target Take Profit (TP)
-
-![[chart_default_34e950e6.svg]]
-
 
 Level mana yang harus dipilih sebagai TP? Jangan hanya memilih angka secara acak. Gunakan panduan konfluensi berikut:
 

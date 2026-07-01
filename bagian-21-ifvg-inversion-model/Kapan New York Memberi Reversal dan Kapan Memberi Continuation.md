@@ -4,15 +4,9 @@ Bagian 21 — Session Timing Advanced
 
 # [[Kapan New York Memberi Reversal dan Kapan Memberi Continuation]]
 
-![[chart_default_dbe491af.svg]]
-
-
 **Analogi Amy:** "New York adalah sesi penyelesaian. Jika London membuka cerita, maka New York sering menjadi tempat market menyelesaikan delivery, menguji ulang arah yang sudah terbentuk, atau membalik narasi jika objective utama sudah selesai."
 
 ## Market Punya Jam Ramai dan Jam Menipu
-
-![[chart_default_6931438d.svg]]
-
 
 Banyak trader bingung saat London sudah bergerak cukup jauh, lalu New York mulai aktif. Mereka bertanya:
 
@@ -36,9 +30,6 @@ Dengan membaca New York dari konteks London, trader bisa jauh lebih tenang dan t
 
 ## 1. New York Harus Selalu Dibaca dari Konteks London
 
-![[chart_default_0f281e95.svg]]
-
-
 Sesi New York tidak pernah berdiri sendiri. Ia selalu datang ke market yang sudah punya cerita.
 
 Karena itu, sebelum New York aktif, trader sebaiknya sudah menjawab beberapa pertanyaan penting:
@@ -60,9 +51,6 @@ Pertanyaan-pertanyaan ini sangat penting karena New York tidak datang untuk memb
 Jadi, untuk membaca New York dengan benar, trader harus lebih dulu membaca **apa yang London tinggalkan**.
 
 ## 2. Apa Itu New York Continuation?
-
-![[chart_default_069193b9.svg]]
-
 
 **New York Continuation** adalah kondisi ketika New York melanjutkan arah yang sudah dibentuk London, biasanya setelah memberikan retracement yang sehat.
 
@@ -103,9 +91,6 @@ Secara fungsi, New York Continuation bukan berarti market harus langsung melesat
 Dalam contoh ini, retrace sebelum New York bukan tanda lemah. Retrace itu justru menjadi peluang untuk continuation.
 
 ## 3. Apa Itu New York Reversal?
-
-![[chart_default_d92f22b0.svg]]
-
 
 **New York Reversal** adalah kondisi ketika New York membalik arah setelah London menyelesaikan objective penting atau bergerak terlalu jauh.
 
@@ -148,9 +133,6 @@ Dalam contoh ini, New York tidak melanjutkan bullish London. Ia justru memakai p
 
 ## 4. Continuation dan Reversal Sama-Sama Butuh Konteks
 
-![[chart_default_c022bf45.svg]]
-
-
 Salah satu kesalahan terbesar trader adalah menganggap New York pasti continuation karena London sebelumnya trending. Ini tidak selalu benar.
 
 Sama seperti London, New York harus dibaca dari:
@@ -171,9 +153,6 @@ Tetapi:
 * dengan konteks hari ini, New York lebih logis dipakai untuk continuation atau reversal?
 
 ## 5. Kapan Continuation Lebih Mungkin Terjadi?
-
-![[chart_default_1f62c413.svg]]
-
 
 New York lebih mungkin continuation jika beberapa kondisi berikut terpenuhi:
 
@@ -199,9 +178,6 @@ Kalau high dan low penting London masih dihormati, continuation lebih layak diba
 
 ## 6. Kapan Reversal Lebih Mungkin Terjadi?
 
-![[chart_default_f37b34fa.svg]]
-
-
 New York lebih mungkin reversal jika beberapa kondisi berikut muncul:
 
 ### 1. Objective London sudah selesai
@@ -226,9 +202,6 @@ News AS seperti CPI, NFP, atau FOMC bisa menjadi pemicu kuat untuk reversal, ter
 
 ## Patokan Cepat Saat Membaca Session
 
-![[chart_default_97c280dd.svg]]
-
-
 **Patokan singkat:**
 
 * ****Kondisi London**** — **New York Continuation:** Baru memulai ekspansi atau belum selesai delivery | **New York Reversal:** Sudah mencapai target penting atau terlalu jauh bergerak
@@ -241,9 +214,6 @@ News AS seperti CPI, NFP, atau FOMC bisa menjadi pemicu kuat untuk reversal, ter
 Tabel ini penting karena trader sering salah membaca retrace sehat sebagai reversal, atau sebaliknya mengira reversal awal hanyalah pullback kecil.
 
 ## 8. Peran High dan Low London
-
-![[chart_default_a25d09b3.svg]]
-
 
 Salah satu referensi terpenting dalam membaca New York adalah **high London** dan **low London**.
 
@@ -272,9 +242,6 @@ Jadi, high dan low London sangat membantu trader membedakan:
 
 ## 9. Peran Daily Bias dalam Membaca New York
 
-![[chart_default_afb1ea0c.svg]]
-
-
 **Daily bias** sangat membantu menilai apakah New York lebih layak dibaca sebagai continuation atau reversal.
 
 ### Jika bias harian masih kuat
@@ -301,9 +268,6 @@ Sebaliknya:
 
 ## 10. Peran News dalam New York
 
-![[chart_default_3b62e1f3.svg]]
-
-
 New York punya ciri khusus dibanding sesi lain: pengaruh berita ekonomi AS jauh lebih besar.
 
 Karena itu, trader harus sangat sadar bahwa news bisa:
@@ -326,9 +290,6 @@ Karena itu, sebelum New York aktif dan news rilis, trader tetap perlu membaca:
 * apakah continuation masih punya ruang
 
 ## 11. Mengapa Banyak Trader Salah Baca New York?
-
-![[chart_fvg_2d6bf2e3.svg]]
-
 
 Ada beberapa kesalahan umum.
 
@@ -357,9 +318,6 @@ Sama seperti London, New York juga bisa menyapu lebih dulu sebelum arah yang leb
 Padahal news bisa membuat continuation atau reversal menjadi jauh lebih agresif.
 
 ## 12. Framework Praktis Membaca New York
-
-![[chart_default_9b412f02.svg]]
-
 
 Pendekatan sederhana yang bisa dipakai:
 
@@ -406,9 +364,6 @@ Dengan pendekatan ini, trader membaca New York sebagai bagian dari narasi, bukan
 
 ## 13. Glosarium Bab 14
 
-![[chart_default_1eeff502.svg]]
-
-
 * **New York Continuation**: kondisi ketika New York melanjutkan delivery yang dibentuk London
 * **New York Reversal**: kondisi ketika New York membalikkan arah setelah objective London selesai atau struktur mulai gagal
 * **Extended Move**: pergerakan harga yang sudah terlalu jauh tanpa koreksi sehat
@@ -421,9 +376,6 @@ Dengan pendekatan ini, trader membaca New York sebagai bagian dari narasi, bukan
 * **POI**: area penting tempat market berpotensi bereaksi
 
 ## 14. Ringkasan Bab
-
-![[chart_default_c7f469a3.svg]]
-
 
 Inti bab ini adalah:
 
@@ -438,9 +390,6 @@ Inti bab ini adalah:
 
 ## Penutup
 
-![[chart_default_a262f20f.svg]]
-
-
 Memahami [[Kapan New York Memberi Reversal dan Kapan Memberi Continuation]] akan membantu trader melihat sesi malam dengan jauh lebih jernih. Ia tidak lagi otomatis mengejar arah London, tetapi mulai membaca apakah delivery masih punya ruang atau justru sudah selesai.
 
 Dari sini kualitas intraday trading naik karena trader tidak lagi hanya melihat gerakan cepat, tetapi juga memahami **fungsi akhir** dari sesi New York: apakah ia datang untuk melanjutkan, menguji, atau menyelesaikan cerita harian.
@@ -449,15 +398,9 @@ Di bab berikutnya, pembahasan bisa masuk ke **konfirmasi vs pembatalan**, yaitu 
 
 ## Catatan
 
-![[chart_default_2a7f8c49.svg]]
-
-
 *Tugas praktik: amati sesi New York selama beberapa hari. Catat apakah New York lebih dulu menghormati POI continuation dari London, atau justru menyapu high/low London lalu membentuk MSS lawan arah. Hubungkan hasilnya dengan target liquidity yang sudah atau belum tercapai, lalu lihat kapan continuation lebih sehat dan kapan reversal lebih matang.*
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_d8695145.svg]]
-
 
 Menganggap jam tertentu otomatis menghasilkan setup. Waktu hanya berguna jika selaras dengan struktur dan liquidity.
 

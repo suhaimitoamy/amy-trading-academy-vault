@@ -4,15 +4,9 @@ Bagian 07 — Bias dan Top Down
 
 # [[Previous Day High dan Low]]
 
-![[chart_default_137ced21.svg]]
-
-
 Bagi seorang *Day Trader*, tidak ada level yang lebih penting dan sering dilihat setiap harinya selain **Previous Day High (PDH)** dan **Previous Day Low (PDL)**. Kedua level ini adalah kompas harianmu. Jika kamu membuka chart di pagi hari dan belum menandai level tertinggi dan terendah dari pergerakan harga kemarin, kamu ibarat mengemudi dengan mata tertutup.
 
 ## Kenapa PDH dan PDL Sangat Penting?
-
-![[chart_default_7bd49f75.svg]]
-
 
 Market digerakkan oleh satu hal utama: **Likuiditas**. Likuiditas adalah tumpukan order (berupa *Stop Loss*, *Buy Stop*, atau *Sell Stop*) dari para trader di seluruh dunia.
 
@@ -23,9 +17,6 @@ Karena itulah, **PDH dan PDL adalah sarang likuiditas terbesar (External Range L
 **Level Wajib Marking:** Setiap pagi (sebelum sesi London dibuka), tarik garis horizontal pada titik tertinggi (PDH) dan terendah (PDL) dari pergerakan harga satu hari sebelumnya.
 
 ## Dua Skenario Utama di PDH/PDL
-
-![[chart_default_c18dc765.svg]]
-
 
 Saat harga mendekati PDH atau PDL di hari ini, jangan panik atau buru-buru masuk posisi. Amati dan tunggu reaksi market. Biasanya, hanya akan terjadi salah satu dari dua skenario ini:
 
@@ -50,9 +41,6 @@ Pada skenario ini, PDH yang tadinya menjadi target (*Resistance* / ERL), kini be
 **Waktu itu Krusial (Time & Price):** Sweep (Manipulasi) paling sering terjadi di ujung Sesi Asia (Frankfurt Open) atau awal pembukaan Sesi London. Hati-hati jika harga menembus PDH/PDL di waktu-waktu transisi ini.
 
 ## Menghubungkan PDH/PDL dengan Daily Bias
-
-![[chart_default_9633f090.svg]]
-
 
 Level ini sangat ampuh jika digabungkan dengan bias harianmu (yang sudah dibahas di bab sebelumnya):
 

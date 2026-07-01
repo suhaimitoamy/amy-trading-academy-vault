@@ -4,9 +4,6 @@ Bagian 12 — Risk Management
 
 # [[Cara Hitung Lot]]
 
-![[chart_default_2d8a05cd.svg]]
-
-
 Oke, kamu sudah paham bahwa membatasi risiko ([[Risk per Trade]]) itu wajib, dan kamu sudah menentukan misalnya akan merisikokan maksimal 1% per trade. Pertanyaan praktis berikutnya yang pasti muncul adalah:
 
 *"Kak Amy, kalau modalku $1.000, aku mau rugi 1% ($10) saat kena Stop Loss. Jarak dari entry ke SL-nya adalah 30 pips. Nah, waktu di aplikasi MetaTrader, aku harus ngetik lot berapa supaya ruginya pas $10?"*
@@ -14,9 +11,6 @@ Oke, kamu sudah paham bahwa membatasi risiko ([[Risk per Trade]]) itu wajib, dan
 Jawabannya adalah dengan melakukan **Lot Sizing** (penghitungan ukuran lot).
 
 ## Kesalahan Fatal Pemula: Menggunakan Lot "Fix"
-
-![[chart_default_7dfd670c.svg]]
-
 
 Banyak pemula malas menghitung lot. Mereka pakai aturan asal-asalan seperti, *"Pokoknya karena modalku $1.000, aku main fix di 0.10 lot terus untuk semua trade."* **Ini salah besar!**
 
@@ -30,9 +24,6 @@ Oleh karena itu, **ukuran lot harus selalu berubah-ubah menyesuaikan jarak SL.**
 **Analogi Feynman:** Anggap kamu mau mengisi bensin di SPBU dengan budget pasti Rp 50.000 (ini adalah Risk kamu). Kalau harga bensin lagi murah (SL sempit), kamu dapat takaran literan (Lot) yang lebih banyak. Kalau harga bensin lagi mahal (SL lebar), kamu dapat literan (Lot) yang lebih sedikit. Tapi yang jelas, kamu tetap hanya menyerahkan uang Rp 50.000 ke kasir. Literannya (Lot-nya) yang berubah, bukan budgetnya.
 
 ## Cara Manual Menghitung Lot (Paham Konsep)
-
-![[chart_default_b2d4b90c.svg]]
-
 
 Untuk pair mayor (seperti EURUSD, GBPUSD), nilai standar 1 Lot = $10 per pip pergerakan. (Catatan: Untuk XAUUSD/Emas, 1 lot = $10 per 10 tick/10 pips emas, tergantung digit broker).
 
@@ -50,9 +41,6 @@ Contoh Kasus:
 Jadi, kamu buka MetaTrader dan ketik **0.05 lot** untuk entry tersebut.
 
 ## Cara Otomatis dan Praktis (Wajib Dipakai)
-
-![[chart_default_e00fce6c.svg]]
-
 
 Tenang saja, di zaman modern ini kamu **tidak perlu lagi menghitung manual pakai kalkulator** seperti rumus di atas. Waktumu bisa habis dan harganya keburu lari. Gunakan cara otomatis berikut:
 
@@ -82,9 +70,6 @@ Klik "Calculate", dan websitenya langsung memunculkan jawaban persis lot berapa 
 Bagi pengguna MT4 atau MT5 di laptop, ada banyak indikator gratis (seperti MagicKeys versi software, atau Position Size Calculator buatan komunitas) yang jika dipasang, akan memunculkan panel otomatis di layar MT4-mu untuk langsung menghitung lot sebelum entry.
 
 ## Kesimpulan
-
-![[chart_default_4f18b862.svg]]
-
 
 Jangan pernah malas menghitung lot! Memasukkan lot sembarangan karena buru-buru (FOMO) adalah awal dari kehancuran akun. Biasakan dirimu: Lihat setup -> Pasang tool di TradingView -> Lihat angka Lot-nya -> Buka HP/MetaTrader -> Ketik lot sesuai arahan TradingView -> Entry.
 

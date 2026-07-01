@@ -4,9 +4,6 @@ Bagian 07 — Bias dan Top Down
 
 # [[Menentukan Draw on Liquidity]]
 
-![[chart_liquidity_4f6f16d7.svg]]
-
-
 Dalam bahasa Inggris sehari-hari, kata "Draw" bisa berarti menarik (seperti menarik laci) atau sesuatu yang menarik perhatian. Dalam *Smart Money Concepts (SMC)*, **[[Draw on Liquidity]] (DOL) adalah magnet yang menarik harga menuju suatu level tertentu.**
 
 Harga di pasar keuangan tidak pernah bergerak secara acak. Ia bergerak layaknya misil pencari panas. Namun alih-alih mencari panas, harga mencari "likuiditas" (uang dari Stop Loss trader lain atau area ketidakseimbangan). Jika kamu bisa menebak ke arah mana misil itu akan terbang, kamu bisa menumpang di atasnya dengan aman.
@@ -14,9 +11,6 @@ Harga di pasar keuangan tidak pernah bergerak secara acak. Ia bergerak layaknya 
 **Peringatan Keras:** Ada pepatah terkenal di kalangan trader institusional: *"Jika kamu membuka chart dan tidak tahu di mana letak likuiditasnya, maka bersiaplah, karena uang KAMULAH yang akan jadi likuiditasnya."*
 
 ## Dua Target Utama Magnet (DOL)
-
-![[chart_default_8fd50012.svg]]
-
 
 Secara garis besar, *[[Draw on Liquidity]]* hanya memiliki dua target utama:
 
@@ -36,9 +30,6 @@ Harga ditarik kembali ke "dalam" untuk mengisi area yang pengiriman harganya tid
 
 ## Cara Menentukan DOL Harian
 
-![[chart_default_a87f2d5b.svg]]
-
-
 Menentukan DOL adalah langkah pamungkas setelah kamu menentukan *Daily Bias*. Jika kamu tahu biasnya naik, pertanyaan selanjutnya adalah: "Naik sampai mana?"
 
 1. **Lihat Sebelah Kiri Chart (Look Left):** Jika harga sedang naik kencang, geser layarmu ke kiri. Apa hal paling menarik yang ada di atas harga saat ini? Apakah ada *Old High* dari minggu lalu? Apakah ada sebuah FVG Daily yang sangat besar dan belum terisi?
@@ -46,9 +37,6 @@ Menentukan DOL adalah langkah pamungkas setelah kamu menentukan *Daily Bias*. Ji
 3. **Gunakan Sebagai Take Profit (TP):** DOL adalah tempat terbaik, teraman, dan paling logis untuk meletakkan target Take Profit-mu. Jangan pernah berkhayal harga akan terus naik selamanya. Begitu harga menyentuh DOL, tugasmu selesai. Ambil profitmu dan tutup laptop.
 
 ## Kesimpulan
-
-![[chart_default_9dbfcc5d.svg]]
-
 
 *Daily Bias* dan *[[Draw on Liquidity]] (DOL)* adalah saudara kembar yang tidak bisa dipisahkan. Bias memberimu arah kompas (Utara/Selatan), sedangkan DOL memberimu koordinat GPS (titik spesifik yang harus dituju). Jika kedua hal ini sudah jelas di kepalamu, percayalah, mencari peluang (setup) untuk *entry* akan terasa seratus kali lebih mudah dan santai.
 

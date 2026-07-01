@@ -4,15 +4,9 @@ Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced
 
 # [[AMD dalam Struktur Harian dan Mingguan]]
 
-![[chart_default_cbcfdfbd.svg]]
-
-
 **Analogi Amy:** "Pasar tidak bergerak secara acak. Ia sering bergerak dalam urutan fungsi yang berulang: **Accumulation, Manipulation, Distribution**. Jika kamu tidak bisa melihat akumulasi, kamu akan lebih mudah salah membaca manipulasi. Dan jika kamu salah membaca manipulasi, kamu akan terlambat masuk ke distribusi."
 
 ## Masalah yang Sering Menjebak Trader
-
-![[chart_default_1f528a0e.svg]]
-
 
 Banyak trader mengenal AMD hanya sebagai rumus sederhana:
 
@@ -39,9 +33,6 @@ Memahami **[[AMD dalam Struktur Harian dan Mingguan]]** sangat penting karena ko
 Masalah yang sering terjadi adalah AMD adalah salah satu cara baca paling praktis untuk menyatukan apa yang sudah dibahas sebelumnya: session, kill zone, [[Judas Swing]], daily bias, [[Weekly Profile]], dan [[Draw on Liquidity]].
 
 ## 1. Apa Itu AMD Sebenarnya?
-
-![[chart_default_04a61a36.svg]]
-
 
 **AMD** adalah singkatan dari:
 
@@ -75,9 +66,6 @@ Jadi, AMD bukan sekadar teori tiga kotak. AMD adalah cara membaca bagaimana mark
 
 ## 2. Accumulation Bukan Sekadar Sideways
 
-![[chart_consolidation_6bce7640.svg]]
-
-
 Banyak trader terlalu menyederhanakan **Accumulation** sebagai harga yang bergerak sideways. Padahal yang lebih penting bukan bentuk menyampingnya, tetapi **fungsinya**.
 
 Accumulation adalah fase ketika market:
@@ -105,9 +93,6 @@ Yang perlu dicari trader bukan hanya "apakah market sideways?", tetapi:
 Jika jawabannya ya, kemungkinan besar market sedang berada dalam fase accumulation.
 
 ## 3. Manipulation Adalah Fase Pengambilan liquidity
-
-![[chart_liquidity_8a4ca23f.svg]]
-
 
 **Manipulation** adalah fase ketika market keluar dari kondisi build untuk menyerang liquidity yang sudah dikumpulkan.
 
@@ -139,9 +124,6 @@ Tanpa pertanyaan ini, trader mudah mengira manipulasi sebagai arah final.
 
 ## 4. Distribution Adalah Delivery yang Sebenarnya
 
-![[chart_default_fd7e5caf.svg]]
-
-
 Setelah market selesai mengambil liquidity, barulah **Distribution** sering dimulai.
 
 Distribution adalah fase ketika harga mulai bergerak ke arah target yang lebih masuk akal. Di fase ini, market tidak lagi sekadar menipu. Ia mulai melakukan **delivery** menuju **[[Draw on Liquidity]]** berikutnya.
@@ -163,9 +145,6 @@ Jadi, secara praktik:
 * distribution menjalankan cerita utamanya
 
 ## 5. AMD dalam Struktur Harian
-
-![[chart_default_df244219.svg]]
-
 
 Pada level harian, AMD sering sangat dekat dengan ritme sesi.
 
@@ -212,9 +191,6 @@ Dalam contoh ini:
 
 ## 6. AMD Harian Tidak Selalu Rapi
 
-![[chart_default_403a72fa.svg]]
-
-
 Meskipun cara baca intraday AMD sangat berguna, trader juga harus paham bahwa tidak semua hari memberi AMD yang bersih.
 
 Ada hari ketika:
@@ -236,9 +212,6 @@ Pertanyaan yang lebih sehat:
 Jika ya, meski bentuknya tidak cantik, logika AMD tetap bisa valid.
 
 ## 7. AMD dalam Struktur Mingguan
-
-![[chart_default_47d17e2a.svg]]
-
 
 Pada level mingguan, AMD biasanya berjalan lebih lambat. Yang pada struktur harian terjadi dalam hitungan jam, pada struktur mingguan bisa terjadi dalam hitungan hari.
 
@@ -283,9 +256,6 @@ Dalam contoh ini:
 
 ## 8. Hubungan AMD Harian dan Mingguan
 
-![[chart_default_d3cfdb6a.svg]]
-
-
 Salah satu hal paling penting dalam bab ini adalah memahami bahwa **AMD harian bisa menjadi bagian kecil dari AMD mingguan**.
 
 Contohnya:
@@ -310,9 +280,6 @@ Dengan cara ini, trader tidak lagi bingung saat melihat:
 Semua itu bisa masuk akal jika dilihat sebagai AMD yang bekerja di timeframe berbeda.
 
 ## 9. AMD dan [[Draw on Liquidity]]
-
-![[chart_liquidity_aabe132a.svg]]
-
 
 AMD menjadi jauh lebih kuat jika dibaca bersama **[[Draw on Liquidity]]**.
 
@@ -340,9 +307,6 @@ Jadi, AMD tidak berdiri sendiri. AMD harus dibaca bersama target liquiditynya.
 
 ## 10. AMD dan Session Timing
 
-![[chart_default_a767bf7f.svg]]
-
-
 AMD juga sangat erat dengan waktu.
 
 ### Dalam intraday
@@ -369,9 +333,6 @@ Jadi, AMD yang sehat biasanya juga punya **timing** yang sehat.
 
 ## 11. Mengapa Trader Sering Salah Membaca AMD?
 
-![[chart_fvg_9fc1977a.svg]]
-
-
 Ada beberapa penyebab umum.
 
 ### Mengira setiap breakout adalah distribution
@@ -396,9 +357,6 @@ Distribution yang sehat biasanya meninggalkan jejak seperti **Displacement** dan
 
 ## 12. Ciri AMD yang Lebih Valid
 
-![[chart_default_fed8349b.svg]]
-
-
 Agar pembacaan AMD lebih kuat, trader bisa mengecek beberapa hal berikut:
 
 * ada fase build atau range yang cukup jelas
@@ -412,9 +370,6 @@ Agar pembacaan AMD lebih kuat, trader bisa mengecek beberapa hal berikut:
 Semakin banyak elemen ini hadir, semakin kuat kualitas AMD yang sedang dibaca.
 
 ## 13. AMD Bukan Pola Kaku
-
-![[chart_default_80af18c2.svg]]
-
 
 Ini poin yang sangat penting.
 
@@ -441,9 +396,6 @@ Tetapi selama fungsi dasarnya masih sama, logika AMD tetap bisa dipakai.
 
 ## 14. Glosarium Bab 12
 
-![[chart_default_ae658f22.svg]]
-
-
 * **Accumulation**: fase ketika market membangun kondisi, range, dan liquidity awal
 * **Manipulation**: fase ketika market menyapu liquidity untuk menjebak pelaku lain sebelum delivery utama
 * **Distribution**: fase ketika market bergerak ke arah target liquidity yang sebenarnya
@@ -457,9 +409,6 @@ Tetapi selama fungsi dasarnya masih sama, logika AMD tetap bisa dipakai.
 
 ## 15. Ringkasan Bab
 
-![[chart_default_f3db5724.svg]]
-
-
 Inti bab ini adalah:
 
 * AMD adalah ritme dasar market: **Accumulation, Manipulation, Distribution**
@@ -472,9 +421,6 @@ Inti bab ini adalah:
 * trader yang sabar menunggu manipulation selesai biasanya punya konteks entry yang jauh lebih baik
 
 ## Penutup
-
-![[chart_default_2e023773.svg]]
-
 
 Memahami AMD akan mengubah cara kamu melihat market. Ia tidak lagi langsung panik saat harga bergerak melawan bias awal, karena ia mulai memahami bahwa gerakan lawan arah itu bisa saja hanya bagian dari manipulasi sebelum delivery utama dimulai.
 
@@ -492,15 +438,9 @@ Dan justru dari pertanyaan-pertanyaan itulah panduan market menjadi jauh lebih m
 
 ## Catatan
 
-![[chart_default_237d94be.svg]]
-
-
 *Tugas praktik: cari 3 contoh AMD harian dan 1 contoh AMD mingguan di chart kamu. Tandai fase A, M, dan D dengan warna yang berbeda. Perhatikan sesi atau hari ketika manipulasi terjadi, lalu lihat apakah setelahnya muncul displacement dan delivery menuju target liquidity yang jelas. Catat mana pola yang rapi dan mana yang lebih kompleks, tetapi tetap punya fungsi AMD yang sama.*
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_e440f89a.svg]]
-
 
 Menganggap jam tertentu otomatis menghasilkan setup. Waktu hanya berguna jika selaras dengan struktur dan liquidity.
 

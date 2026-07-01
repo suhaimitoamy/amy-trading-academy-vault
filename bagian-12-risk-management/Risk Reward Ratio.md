@@ -4,17 +4,11 @@ Bagian 12 — Risk Management
 
 # [[Risk Reward Ratio]]
 
-![[chart_default_d5243809.svg]]
-
-
 Di bab sebelumnya, kita sempat menyinggung pertanyaan: *"Kalau kita membatasi risiko cuma 1% per trade, bagaimana caranya saldo kita bisa berkembang secara signifikan?"* Jawabannya ada pada satu konsep matematis yang disebut **[[Risk Reward Ratio]] (R:R)**.
 
 [[Risk Reward Ratio]] adalah rasio perbandingan antara seberapa besar risiko yang kamu ambil (Risk) dengan potensi keuntungan yang kamu targetkan (Reward) dalam satu setup trading.
 
 ## Membaca Angka [[Risk Reward Ratio]]
-
-![[chart_default_fc77c508.svg]]
-
 
 Dalam bahasa sehari-hari, R:R itu menjawab pertanyaan: **"Kalau analisa ini salah, aku rugi berapa? Dan kalau benar, aku untung berapa?"** Mari kita lihat beberapa contoh rasio yang umum ditemui di chart:
 
@@ -25,9 +19,6 @@ Dalam bahasa sehari-hari, R:R itu menjawab pertanyaan: **"Kalau analisa ini sala
 **Analogi Feynman:** Anggap kamu sedang pergi memancing. Harga satu umpan cacing berkualitas adalah Rp 10.000. Kalau kamu pakai umpan Rp 10.000 itu untuk memancing ikan teri yang kalau dijual ke pasar harganya cuma Rp 5.000, itu adalah bisnis yang buruk (Risk lebih besar dari Reward). Tapi, kalau umpan Rp 10.000 itu kamu gunakan untuk memancing ikan kakap yang harganya Rp 30.000 (R:R 1:3), ini baru bisnis yang masuk akal! Kalau umpannya dimakan ikan lain dan putus, ya sudah kamu cuma rugi Rp 10.000. Tapi sekali kamu berhasil menangkap kakap, keuntungannya menutupi semua kerugian umpan sebelumnya.
 
 ## "Cheat Code" Matematika dalam Trading
-
-![[chart_default_fb70f509.svg]]
-
 
 Kenapa banyak mentor trading selalu bilang: *"Fokus pada RR yang bagus, jangan pedulikan Win Rate (akurasi) yang harus selalu 100%?"* Karena dengan [[Risk Reward Ratio]] yang baik, **kamu bisa lebih sering salah daripada benar, tapi saldo akhirmu tetap bertambah (profit).**
 
@@ -43,9 +34,6 @@ Ajaib, bukan? Walaupun kamu lebih sering "digebukin" market (kalah 6 kali), pada
 
 ## Aturan Emas di [[Amy FX Academy]]
 
-![[chart_default_2152222a.svg]]
-
-
 Berdasarkan logika di atas, kita menerapkan aturan emas dalam menyeleksi peluang di market:
 
 1. **Cari Setup Minimal 1:2.** Sebelum klik entry, ukur dulu jarak dari titik entry ke Stop Loss (Invalidation point) dan jarak ke Target Profit (Liquidity/Imbalance terdekat). Kalau rasio perbandingannya minimal 1:2, silakan ambil.
@@ -53,9 +41,6 @@ Berdasarkan logika di atas, kita menerapkan aturan emas dalam menyeleksi peluang
 3. **Let Your Profit Run.** Ini bagian tersulit. Saat posisi sudah biru (profit berjalan) sedikit, trader pemula sering gatal ingin buru-buru *close manual* karena takut harganya berbalik. Padahal, jika kamu menutup profit di RR 1:0.5 padahal target awalmu 1:2, matematika keuntungan di atas akan langsung hancur berantakan. Disiplinlah pada targetmu.
 
 ## Kesimpulan
-
-![[chart_default_389bd19a.svg]]
-
 
 Manajemen risiko bukan cuma soal membatasi kerugian, tapi juga memastikan bahwa ketika kita "benar", hadiah (reward) yang kita dapatkan jauh lebih besar daripada risiko yang kita pertaruhkan. Dengan memahami [[Risk per Trade]] dan [[Risk Reward Ratio]], fondasi keamanan akunmu sudah 80% terbangun.
 

@@ -4,9 +4,6 @@ Bagian 17 — FVG Masterclass
 
 # [[Kapan FVG Lebih Kuat dari OB]]
 
-![[chart_order_block_89b31ca9.svg]]
-
-
 Selamat tiba di penghujung **Masterclass FVG**! Mari kita bahas sebuah skenario yang mungkin sudah ribuan kali membuatmu memukul meja karena kesal: Harga bergerak agresif menciptakan struktur baru (\*Break of Structure\*), meninggalkan sebuah **[[Fair Value Gap]] (FVG)** besar dan sebuah **[[Order Block]] (OB)** di ujung paling bawah (atau atas). Kamu, sebagai \*trader\* SMC yang "sabar", meletakkan \*Limit Order\* di OB karena ingin mendapat \*entry\* paling presisi dengan \*stop loss\* sekecil mungkin.
 
 Lalu, apa yang terjadi? Harga turun lambat, menyentuh FVG, berbalik arah dengan sangat kencang, dan terbang jauh ke arah targetmu... sementara \*order\*-mu di OB sama sekali **tidak tersentuh**. Terdengar familier?
@@ -15,17 +12,11 @@ Lalu, apa yang terjadi? Harga turun lambat, menyentuh FVG, berbalik arah dengan 
 
 ## Analogi Kereta Ekspres vs Kereta Lokal
 
-![[chart_default_8213a029.svg]]
-
-
 Bayangkan \*[[Order Block]]\* sebagai stasiun utama (\*terminus\*) yang terletak di ujung kota, sedangkan \*[[Fair Value Gap]]\* adalah stasiun transit di tengah kota. Jika sebuah perusahaan kereta api (Institusi) sedang mengejar waktu untuk mengirimkan kargo (Likuiditas) karena jadwal yang sangat ketat, mereka tidak akan membuang waktu memutar balik kereta hingga ke stasiun utama. Mereka hanya akan berhenti sebentar di stasiun transit (FVG), menaikkan penumpang seadanya, lalu tancap gas ke stasiun tujuan akhir.
 
 Sebaliknya, jika tidak ada urgensi, barulah mereka akan memarkir kereta di stasiun utama (OB) untuk beristirahat. Jadi, kunci utamanya adalah mengukur **tingkat urgensi dan momentum** di pasar.
 
 ## Kapan FVG Memiliki Hierarki Lebih Tinggi dari OB?
-
-![[chart_order_block_5965e5d8.svg]]
-
 
 Dalam teori \*Smart Money Concepts\* murni, OB memang merupakan area di mana algoritma menumpuk pesanan. Namun, FVG adalah bukti visual dari **ketidakseimbangan likuiditas (\*liquidity void\*)**. Pasar sangat benci ketidakseimbangan, sehingga FVG bertindak seperti magnet yang kuat. Berikut adalah kondisi di mana kamu harus memilih FVG dan melupakan OB di ekstrem:
 
@@ -43,9 +34,6 @@ Jika pergerakan impulsif sangat panjang (misalnya terdiri dari 4-5 \*candle\* ma
 
 ## "The Sweet Spot": Ketika FVG dan OB Bersinergi
 
-![[chart_order_block_e9fe3258.svg]]
-
-
 Sekarang, bagaimana jika kamu menemukan FVG dan OB yang letaknya berhimpitan atau saling tumpang tindih? Selamat! Kamu baru saja menemukan apa yang sering disebut sebagai **Institutional Funding Candle (IFC)** atau **Decisional POI** dengan probabilitas \*win rate\* paling tinggi.
 
 Ketika batas bawah sebuah FVG bertepatan dengan batas atas sebuah OB, area tersebut menjadi tembok beton bagi harga. Ketidakseimbangan (FVG) menarik harga ke dalam, dan kumpulan pesanan di OB menendangnya keluar. Pada skenario ini, kamu tidak perlu repot memilih. Pasanglah \*entry\*-mu pada batas awal pertemuan antara FVG dan OB tersebut.
@@ -54,17 +42,11 @@ Ketika batas bawah sebuah FVG bertepatan dengan batas atas sebuah OB, area terse
 
 ## Faktor Waktu (Time and Price)
 
-![[chart_default_add6a0bf.svg]]
-
-
 Satu hal lagi yang jarang dibahas namun sangat kritikal adalah faktor **Waktu (Time of Day)**. Seperti yang diajarkan dalam konsep ICT *Killzones*, algoritma bekerja berdasarkan waktu yang spesifik, bukan sekadar harga. Jika dorongan besar terjadi di sesi London dan meninggalkan FVG serta OB di belakang, lalu saat sesi New York buka harga mulai terkoreksi mundur (*pullback*), algoritma New York sering kali hanya akan mengejar FVG sebagai pemenuhan syarat keseimbangan harga sebelum melanjutkan tren utama London. Menunggu harga menjemput OB di ekstrem saat sesi New York sedang membara (\*High Volatility\*) adalah penantian yang sia-sia.
 
 Secara psikologis, menggeser fokusmu dari OB ke FVG memang menakutkan karena kamu merasa membeli di harga yang "kurang murah" atau menjual di harga yang "kurang mahal" (dibandingkan ujung tren). Namun, dalam trading profesional, mendapat bagian dari pergerakan harga (\*getting filled\*) jauh lebih penting daripada mendapat harga paling ujung yang sering kali hanya mitos belaka.
 
 ## Bagaimana Cara Transisinya di Live Market?
-
-![[chart_default_164c2224.svg]]
-
 
 Jika kamu masih kesulitan memutuskan, berikut adalah aturan main termudah yang bisa langsung kamu terapkan besok:
 

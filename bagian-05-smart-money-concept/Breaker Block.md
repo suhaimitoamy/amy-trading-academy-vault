@@ -4,9 +4,6 @@ Bagian 05 — Smart Money Concept
 
 # [[Breaker Block]]
 
-![[chart_order_block_173e8fd8.svg]]
-
-
 Dalam trading konvensional, kamu mungkin sering mendengar istilah **"Support Become Resistance (SBR)"** atau **"Resistance Become Support (RBS)"**. Saat sebuah area support ditembus kuat ke bawah, ia sering kali berubah fungsi menjadi area resistance yang menahan harga naik.
 
 Dalam Smart Money Concept (SMC), kita memiliki versi yang jauh lebih spesifik, tajam, dan memiliki probabilitas tinggi dari konsep tersebut, yang dinamakan **[[Breaker Block]]**.
@@ -15,9 +12,6 @@ Dalam Smart Money Concept (SMC), kita memiliki versi yang jauh lebih spesifik, t
 
 ## Mengapa [[Order Block]] Bisa Gagal?
 
-![[chart_order_block_c1f3f675.svg]]
-
-
 Seperti yang sudah kita pelajari, [[Order Block]] adalah tempat Smart Money meletakkan pesanan besar. Tapi terkadang, algoritma market perlu memanipulasi harga lebih jauh untuk mencari likuiditas yang lebih besar di area lain. Akibatnya, harga menabrak dan menembus [[Order Block]] tersebut.
 
 Namun, pesanan institusi yang ada di OB yang tertembus itu tidak hilang begitu saja. Institusi yang posisinya sekarang dalam keadaan rugi (floating loss) karena OB-nya tertembus, akan berusaha menekan harga kembali ke area tersebut untuk **menutup kerugian mereka (mitigasi)** sebelum melanjutkan tren yang baru.
@@ -25,9 +19,6 @@ Namun, pesanan institusi yang ada di OB yang tertembus itu tidak hilang begitu s
 Proses mitigasi di area OB yang gagal inilah yang menjadikan area tersebut sebuah **[[Breaker Block]]**.
 
 ## Struktur Wajib [[Breaker Block]]
-
-![[chart_order_block_047fd806.svg]]
-
 
 Jangan menyamakan setiap Support/Resistance yang tertembus sebagai [[Breaker Block]]. Sebuah [[Breaker Block]] yang valid *wajib* memiliki struktur pergerakan yang spesifik, yaitu pola sapuan likuiditas (Stop Hunt).
 
@@ -46,9 +37,6 @@ Mari kita luruskan penamaannya agar tidak bingung:
 * **Bullish [[Breaker Block]]:** Digunakan untuk mencari peluang **Buy**. Berasal dari Bearish [[Order Block]] yang gagal menahan harga naik, lalu ditembus ke atas. Syarat utamanya: Harus ada sapuan likuiditas ke *bawah* (Lower Low) sebelum ditembus ke atas.
 
 ## Cara Memakai [[Breaker Block]]
-
-![[chart_order_block_9cf47c2f.svg]]
-
 
 **Kunci Utama:** Bedanya [[Breaker Block]] dengan SBR/RBS biasa adalah wajib adanya **Stop Hunt (Sapuan Likuiditas)** sebelum area tersebut ditembus. Jika tidak ada Stop Hunt sebelumnya, itu BUKAN [[Breaker Block]] yang probabilitasnya tinggi.
 

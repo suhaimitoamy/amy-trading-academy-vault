@@ -4,17 +4,11 @@ Bagian 27 — Intermarket & SMT Confirmation
 
 # [[Correlated Pair Confirmation]]
 
-![[chart_default_5232fc0d.svg]]
-
-
 Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati fondasi 1–15, jadi halaman ini fokus ke **memakai pair terkait sebagai pendukung bias**. Tujuannya sederhana: kamu tidak cuma tahu nama konsepnya, tapi bisa memutuskan apakah konsep itu layak dipakai untuk entry atau harus diabaikan.
 
 **[[Correlated Pair Confirmation]]** dipakai untuk menyaring chart. Kalau semua hal dianggap setup, akhirnya kamu akan overtrade. Tapi kalau kamu punya aturan baca yang jelas, market jadi lebih mudah dipilah: mana yang A+, mana yang biasa saja, dan mana yang sebaiknya dilewati.
 
 ## Cara Membacanya di Chart
-
-![[chart_default_e17b70aa.svg]]
-
 
 1. **Mulai dari context.** Jangan langsung turun ke M1. Lihat dulu HTF, arah [[Draw on Liquidity]], posisi harga terhadap premium/discount, dan apakah market sedang trending atau ranging.
 2. **Tandai area penting.** Fokus pada liquidity yang jelas, POI yang fresh, dan level yang punya alasan. Jangan menandai semua swing kecil karena chart akan terlalu ramai.
@@ -24,9 +18,6 @@ Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati
 
 ## Valid Jika
 
-![[chart_default_5980d21d.svg]]
-
-
 * Ada context HTF yang mendukung, bukan hanya pola kecil di LTF.
 * Harga berada di area yang logis: dekat liquidity, POI, premium/discount, atau [[Draw on Liquidity]] yang jelas.
 * Ada displacement yang bersih setelah area penting disentuh.
@@ -34,9 +25,6 @@ Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati
 * [[Stop Loss dan Take Profit]] bisa ditentukan sebelum posisi dibuka.
 
 ## Invalid Jika
-
-![[chart_default_cffeced6.svg]]
-
 
 * Setup muncul di tengah range tanpa arah yang jelas.
 * Liquidity sudah diambil, tapi tidak ada displacement yang meyakinkan.
@@ -48,17 +36,11 @@ Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati
 
 ## Contoh Cara Berpikir
 
-![[chart_default_d8a9ad5e.svg]]
-
-
 Misalnya harga sedang menuju [[External Liquidity]] di atas, lalu masuk ke area premium. Setelah BSL diambil, muncul displacement turun yang memecah structure kecil. Di situ kamu baru mulai mencari POI untuk sell, misalnya FVG, OB, atau IFVG yang masih dekat dengan sumber displacement. Kalau tidak ada POI bersih, kamu tidak perlu memaksa entry.
 
 Sebaliknya, kalau harga hanya bergerak naik turun di tengah range, tidak mengambil liquidity penting, dan displacement tidak jelas, maka meskipun ada FVG kecil di M1, setup itu sebaiknya dilewati.
 
 ## Checklist Singkat
-
-![[chart_default_570e5e57.svg]]
-
 
 * Apakah context HTF jelas?
 * Apakah [[Draw on Liquidity]] sudah ditentukan?

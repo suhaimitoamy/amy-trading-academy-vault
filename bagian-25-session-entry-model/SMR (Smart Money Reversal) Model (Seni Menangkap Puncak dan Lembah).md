@@ -4,15 +4,9 @@ Bagian 25 — Turtle Soup & Smart Money Reversal
 
 # [[SMR (Smart Money Reversal) Model (Seni Menangkap Puncak dan Lembah)]]
 
-![[chart_default_ef3a71b2.svg]]
-
-
 **Analogi Amy:** "Institusi tidak membalikkan harga secara acak. Mereka membalikkan harga setelah liquidity selesai dikumpulkan. SMR Model membantu membaca momen perubahan arah tersebut."
 
 ## Reversal yang Bagus Tidak Muncul Sembarangan
-
-![[chart_default_a1029449.svg]]
-
 
 Banyak trader mencoba menangkap puncak dan lembah tanpa dasar yang jelas. Mereka melihat harga sudah “terlalu tinggi” atau “terlalu rendah”, lalu langsung melawan tren. Dalam banyak kasus, ini berakhir dengan kerugian karena tren sebenarnya belum selesai.
 
@@ -25,9 +19,6 @@ Masalah yang sering terjadi adalah :
 * memberikan cara baca entry yang lebih objektif
 
 ## 1. Apa Itu [[Smart Money Reversal (SMR)]]?
-
-![[chart_default_56bb1852.svg]]
-
 
 **SMR (Smart Money Reversal)** adalah proses di mana market berpindah dari satu arah delivery ke arah yang berlawanan.
 
@@ -47,9 +38,6 @@ Reversal terjadi bukan karena harga “terlalu tinggi/rendah”, tetapi karena:
 
 ## 2. Urutan Dasar SMR Model
 
-![[chart_default_13df6df4.svg]]
-
-
 SMR yang valid biasanya mengikuti urutan berikut:
 
 1. **HTF Context**
@@ -63,9 +51,6 @@ Urutan ini penting. Jika salah satu bagian hilang, kualitas reversal menurun.
 
 ## 3. Tahap 1 — HTF Context
 
-![[chart_default_7f04c5cc.svg]]
-
-
 Semua reversal yang kuat biasanya dimulai dari konteks **Higher Timeframe**.
 
 Contoh:
@@ -77,9 +62,6 @@ Contoh:
 Tanpa konteks HTF, reversal lebih berisiko menjadi noise atau hanya retracement kecil.
 
 ## 4. Tahap 2 — [[Liquidity Sweep]]
-
-![[chart_liquidity_3b251f65.svg]]
-
 
 Setelah mencapai area penting, market biasanya melakukan **[[Liquidity Sweep]]**.
 
@@ -98,9 +80,6 @@ Sweep sendiri belum cukup. Ini hanya langkah awal.
 
 ## 5. Tahap 3 — Displacement
 
-![[chart_default_e4416620.svg]]
-
-
 Setelah sweep, market yang serius akan menunjukkan **Displacement**.
 
 Ciri:
@@ -115,9 +94,6 @@ Displacement menunjukkan bahwa market mulai bergerak dengan niat.
 Tanpa displacement, reversal belum memiliki kekuatan yang cukup.
 
 ## 6. Tahap 4 — Market Structure Shift (MSS)
-
-![[chart_default_2e338f62.svg]]
-
 
 **MSS** adalah konfirmasi bahwa arah mulai berubah.
 
@@ -134,9 +110,6 @@ Ini menunjukkan bahwa:
 MSS tanpa displacement biasanya lemah. MSS dengan displacement lebih valid.
 
 ## 7. Tahap 5 — Retracement
-
-![[chart_default_73199328.svg]]
-
 
 Setelah displacement dan MSS, harga biasanya tidak langsung lanjut.
 
@@ -156,9 +129,6 @@ Retracement yang sehat:
 
 ## 8. Tahap 6 — Expansion (New Delivery)
 
-![[chart_default_3e99f7a1.svg]]
-
-
 Jika semua tahap sebelumnya valid, market akan mulai **Delivery ke arah baru**.
 
 Contoh:
@@ -170,9 +140,6 @@ Di sinilah reversal benar-benar terbukti.
 
 ## Patokan Cepatnya
 
-![[chart_default_02616344.svg]]
-
-
 **Patokan singkat:**
 
 * ****Target Awal**** — **Bullish SMR:** SSL | **Bearish SMR:** BSL
@@ -183,9 +150,6 @@ Di sinilah reversal benar-benar terbukti.
 * ****Target Baru**** — **Bullish SMR:** BSL | **Bearish SMR:** SSL
 
 ## 10. Hubungan dengan [[Delivery Sequence]]
-
-![[chart_default_c25edc6c.svg]]
-
 
 SMR sebenarnya adalah perubahan dalam **[[Delivery Sequence]]**.
 
@@ -204,9 +168,6 @@ Setelah SMR:
 Jadi SMR bukan konsep terpisah, tetapi lanjutan dari sequence yang sudah dipelajari.
 
 ## 11. Mengapa SMR Gagal?
-
-![[chart_fvg_fd35c7d7.svg]]
-
 
 Tidak semua setup menghasilkan reversal.
 
@@ -234,9 +195,6 @@ Masuk saat sweep tanpa menunggu MSS.
 
 ## 12. Area Entry dalam SMR
 
-![[chart_default_177e909c.svg]]
-
-
 Entry terbaik biasanya muncul pada:
 
 * retracement pertama setelah MSS
@@ -251,9 +209,6 @@ Prinsip:
 
 ## 13. Kapan SMR Valid?
 
-![[chart_default_36dcb660.svg]]
-
-
 SMR lebih valid jika:
 
 * ada konteks HTF jelas
@@ -266,9 +221,6 @@ SMR lebih valid jika:
 Semakin lengkap urutannya, semakin tinggi kualitas reversal.
 
 ## 14. Kapan SMR Tidak Layak Diambil?
-
-![[chart_default_54150b9e.svg]]
-
 
 Hindari jika:
 
@@ -283,9 +235,6 @@ Dalam kondisi ini, kemungkinan besar itu hanya retracement.
 
 ## 15. Glosarium Bab 11
 
-![[chart_default_47ed612e.svg]]
-
-
 * **SMR Model**: model pembalikan berbasis aktivitas institusional
 * **[[Liquidity Sweep]]**: pengambilan liquidity
 * **Displacement**: dorongan harga kuat
@@ -296,9 +245,6 @@ Dalam kondisi ini, kemungkinan besar itu hanya retracement.
 
 ## 16. Ringkasan Bab
 
-![[chart_default_7647ce62.svg]]
-
-
 * SMR adalah perubahan arah delivery market
 * Urutan penting: Sweep → Displacement → MSS → Retrace → Expansion
 * Konteks HTF sangat menentukan
@@ -307,17 +253,11 @@ Dalam kondisi ini, kemungkinan besar itu hanya retracement.
 
 ## Penutup
 
-![[chart_default_6bc880ad.svg]]
-
-
 Dengan memahami **SMR Model**, kamu tidak lagi mencoba menebak puncak atau lembah. Kamu mulai menunggu perubahan struktur yang nyata. Ini membuat pendekatan kamu lebih objektif dan lebih selaras dengan cara market bergerak.
 
 Di bab berikutnya, pembahasan akan berlanjut ke variasi model reversal yang lebih spesifik, yaitu **[[Turtle Soup Model A]] dan Model B**.
 
 ## Catatan
-
-![[chart_default_b1a839da.svg]]
-
 
 Buka chart kamu dan cari satu pembalikan besar. Tandai:
 
@@ -329,9 +269,6 @@ Buka chart kamu dan cari satu pembalikan besar. Tandai:
 Dari situ kamu akan melihat bahwa reversal bukan kebetulan, tetapi proses yang berurutan.
 
 ## Kesalahan Pemula yang Perlu Dihindari
-
-![[chart_default_4f6e4f99.svg]]
-
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
 

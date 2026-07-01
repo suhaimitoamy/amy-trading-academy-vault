@@ -4,17 +4,11 @@ Bagian 07 — Bias dan Top Down
 
 # [[Bias untuk Scalper, Day Trader, dan Swing Trader]]
 
-![[chart_default_69697d47.svg]]
-
-
 Setiap trader punya gaya dan preferensi masing-masing. Ada yang suka menahan posisi berhari-hari (Swing), ada yang menutup posisi sebelum pasar tutup setiap hari (Day Trader), dan ada yang cuma masuk pasar hitungan menit (Scalper). Karena target dan waktu tahan posisinya berbeda, **cara menggunakan Daily Bias juga harus disesuaikan.**
 
 Salah satu kesalahan paling konyol yang sering dilakukan pemula adalah: masuk pasar sebagai Scalper, tapi pas posisi *floating minus*, mendadak berubah pikiran jadi Swing Trader dengan alasan, "Wah, daily bias-nya masih mendukung kok!" Ini adalah resep instan untuk menghancurkan akunmu.
 
 ## 1. Swing Trader (Fokus: Weekly & Daily Bias)
-
-![[chart_default_fff6234c.svg]]
-
 
 Bagi Swing Trader, *Daily Bias* adalah nyawa. Tapi mereka tidak berhenti di situ; mereka juga harus melihat gambaran yang lebih besar, yaitu *Weekly Bias*.
 
@@ -23,9 +17,6 @@ Bagi Swing Trader, *Daily Bias* adalah nyawa. Tapi mereka tidak berhenti di situ
 * **Psikologi:** Swing trader tidak peduli dengan fluktuasi kecil (*noise*) di M15. Selama struktur H4/Daily belum patah, mereka tenang menahan posisi.
 
 ## 2. Day Trader (Fokus: Daily Bias & H1/M15 Struktur)
-
-![[chart_default_3954b792.svg]]
-
 
 Ini adalah gaya trading yang paling seimbang dan sangat disarankan untuk sebagian besar trader. Day Trader tidak membawa posisi menginap (*overnight*), sehingga bebas dari risiko *gap* atau biaya *swap*.
 
@@ -37,9 +28,6 @@ Ini adalah gaya trading yang paling seimbang dan sangat disarankan untuk sebagia
 
 ## 3. Scalper (Fokus: H1/M15 Bias & M1 Eksekusi)
 
-![[chart_default_58362ed1.svg]]
-
-
 Scalper adalah sniper yang bergerak cepat. Mereka mengincar profit kecil-kecil (5-15 pips di forex/gold) tapi dengan lot yang sedikit lebih berani, dan dilakukan berulang kali dalam sehari.
 
 * **Timeframe Utama:** H1 (untuk Bias besar), M15 (untuk struktur jangka pendek), M1 (untuk *entry sniper*).
@@ -49,9 +37,6 @@ Scalper adalah sniper yang bergerak cepat. Mereka mengincar profit kecil-kecil (
 **Jangan Dicampur Aduk!** Kalau kamu masuk pasar menggunakan struktur M5 dengan target 10 pips (gaya Scalper), jangan pasang Stop Loss di area Daily Support (gaya Swing). *Risk/Reward Ratio* (RR)-mu akan hancur lebur!
 
 ## Kesimpulan: Kenali Dirimu Sendiri
-
-![[chart_default_bb3c057a.svg]]
-
 
 Sebelum pusing menentukan bias, tanyakan dulu pada dirimu: **Kamu tipe trader yang mana?** Apakah kamu punya waktu luang berjam-jam untuk pantau chart (Scalper/Day Trader), atau kamu sibuk kerja dan cuma bisa lihat chart pagi/malam hari (Swing)?
 

@@ -4,17 +4,11 @@ Bagian 05 — Smart Money Concept
 
 # [[Fair Value Gap]]
 
-![[chart_fvg_fe4103d0.svg]]
-
-
 Pernahkah kamu melihat harga meledak naik atau turun dengan sangat cepat, meninggalkan candle besar yang panjang tanpa ekor yang berarti? Pergerakan secepat itu sering kali meninggalkan "jejak" berupa kekosongan di chart. Dalam Smart Money Concept, kekosongan inilah yang kita sebut dengan **[[Fair Value Gap]] (FVG)** atau terkadang disebut *Imbalance*.
 
 FVG adalah salah satu elemen [[PD Array]] yang paling populer dan paling sering digunakan. Kenapa? Karena ia bertindak seperti "magnet" bagi harga. Alam semesta membenci kekosongan, begitu juga dengan market finansial. Harga punya kecenderungan yang sangat kuat untuk kembali dan mengisi kekosongan tersebut sebelum melanjutkan tren aslinya.
 
 ## Logika di Balik [[Fair Value Gap]]
-
-![[chart_fvg_9611d439.svg]]
-
 
 Untuk memahami FVG, kita harus kembali ke hukum dasar *supply* (penawaran) dan *demand* (permintaan).
 
@@ -27,9 +21,6 @@ Lompatan cepat ini membuat banyak level harga "terlewatkan" atau tidak sempat di
 Karena algoritma market dirancang untuk bekerja secara efisien, ia akan berusaha kembali ke area kekosongan itu untuk "menyeimbangkan" kembali buku pesanannya, sebelum melanjutkan pergerakan besarnya.
 
 ## Cara Mengidentifikasi FVG di Chart
-
-![[chart_fvg_e0807b22.svg]]
-
 
 Mencari FVG itu mudah. Kamu hanya butuh melihat **3 candle berurutan**.
 
@@ -49,9 +40,6 @@ Mencari FVG itu mudah. Kamu hanya butuh melihat **3 candle berurutan**.
 
 ## Fungsi FVG dalam Trading
 
-![[chart_fvg_13d9701f.svg]]
-
-
 Dalam strategi SMC, FVG memiliki dua fungsi utama:
 
 1. **Sebagai Magnet (Target/[[Draw on Liquidity]])**  
@@ -62,9 +50,6 @@ Dalam strategi SMC, FVG memiliki dua fungsi utama:
 **Level Penting FVG:** Area paling sensitif di dalam sebuah [[Fair Value Gap]] adalah titik tengahnya (50%). Dalam ICT, titik tengah FVG ini disebut dengan **Consequent Encroachment (CE)**. Seringkali, harga hanya masuk setengah jalan ke dalam gap (menyentuh CE), lalu langsung berbalik arah dengan agresif.
 
 ## Kesalahan Umum Memakai FVG
-
-![[chart_fvg_22d6e1cf.svg]]
-
 
 Jangan melihat setiap gap di chart dan langsung pasang *limit order*. Ini kesalahan fatal.
 

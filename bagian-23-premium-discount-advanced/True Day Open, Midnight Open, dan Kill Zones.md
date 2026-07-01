@@ -4,15 +4,9 @@ Bagian 23 — ICT Macro & Silver Bullet Model
 
 # [[True Day Open, Midnight Open, dan Kill Zones]]
 
-![[chart_default_46d5e47f.svg]]
-
-
 **Analogi Amy:** "Waktu bukan hanya tentang kapan kamu trading, tetapi juga tentang di mana harga berada relatif terhadap titik pembukaan hari. Midnight Open membantu trader melihat apakah ia sedang membeli di area yang relatif murah atau justru mengejar harga yang sudah terlalu mahal."
 
 ## Market Punya Jam Ramai dan Jam Menipu
-
-![[chart_default_c902fbe5.svg]]
-
 
 Banyak trader sudah memahami konsep *support* dan *resistance* horizontal, tetapi masih sering mengabaikan level yang lahir dari **waktu**. Padahal dalam pendekatan ICT, ada level-level tertentu yang menjadi sangat penting justru karena ia menandai awal sebuah fase waktu. Salah satu level yang paling sering dipakai dalam pembacaan intraday adalah **Midnight Open**.
 
@@ -35,9 +29,6 @@ Trader tidak cukup hanya tahu ada *[[Order Block]]*, *[[Fair Value Gap]]*, atau 
 Dengan memahami **True Day Open**, **Midnight Open**, dan **Kill Zones**, trader mulai melihat chart bukan hanya sebagai barisan candle, tetapi sebagai peta waktu yang terstruktur. Dari situ, kualitas pembacaan intraday menjadi jauh lebih rapi.
 
 ## 1. Apa Itu True Day Open dan Midnight Open?
-
-![[chart_default_ea17c0da.svg]]
-
 
 Dalam pembacaan intraday ala ICT, trader sering memakai level pembukaan waktu sebagai acuan untuk membaca posisi harga. Dua istilah yang sering muncul adalah **True Day Open** dan **Midnight Open**.
 
@@ -64,9 +55,6 @@ Jadi, walaupun istilahnya berbeda, fokus praktik dalam bab ini adalah:
 
 ## 2. Midnight Open sebagai Garis Referensi Harian
 
-![[chart_default_901dba41.svg]]
-
-
 Salah satu cara paling sederhana namun sangat berguna untuk memakai Midnight Open adalah menganggapnya sebagai **garis referensi harian**.
 
 Level ini bukan berarti market harus selalu kembali ke sana. Namun level ini membantu trader membaca apakah harga saat ini sudah bergerak terlalu jauh ke satu sisi atau masih berada di area yang efisien.
@@ -86,9 +74,6 @@ Contohnya:
 Dengan kata lain, Midnight Open membantu trader berhenti mengejar harga. Trader mulai belajar menunggu market datang ke sisi yang lebih efisien.
 
 ## 3. [[Premium dan Discount]] Relatif terhadap Midnight Open
-
-![[chart_default_d0efe8b3.svg]]
-
 
 Dalam bab-bab sebelumnya, kita sudah membahas *premium* dan *discount* sebagai konsep lokasi harga dalam sebuah range. Di bab ini, konsep itu dipakai secara lebih praktis terhadap acuan waktu harian.
 
@@ -118,9 +103,6 @@ Yang perlu dipahami, Midnight Open bukan tombol entry otomatis. Ia adalah **filt
 
 ## 4. Mengapa Open Level Penting dalam ICT
 
-![[chart_fvg_d9c0b750.svg]]
-
-
 Open level penting karena ia memberi struktur terhadap waktu.
 
 Tanpa acuan pembukaan hari, trader sering hanya melihat candle yang bergerak. Akibatnya semua gerakan tampak sama. Padahal begitu level open ditandai, trader mulai bisa membaca hal-hal berikut:
@@ -144,9 +126,6 @@ Dengan gabungan ini, trader tidak lagi hanya tahu di mana harga berada, tetapi j
 
 ## 5. Apa Itu Kill Zones?
 
-![[chart_default_d22031ea.svg]]
-
-
 **Kill Zones** adalah jendela waktu tertentu ketika market cenderung lebih aktif, lebih likuid, dan lebih mungkin melakukan manipulasi maupun *delivery* yang nyata.
 
 Di luar jam-jam ini, market bisa tetap bergerak, tetapi kualitas gerakannya sering tidak sebaik saat [[Killzone]] aktif. Itulah sebabnya trader ICT tidak hanya fokus pada level, tetapi juga pada **jam**.
@@ -161,9 +140,6 @@ Fungsi [[Killzone]] adalah membantu trader menjawab:
 Dengan kata lain, [[Killzone]] adalah jendela waktu ketika *time* dan *price* lebih sering bekerja bersama secara efisien.
 
 ## 6. Jenis Kill Zones dan Fungsi Umumnya
-
-![[chart_default_3e50faa9.svg]]
-
 
 Jam di bawah ini bersifat umum dan bisa bergeser mengikuti perubahan waktu musiman (*daylight saving*). Karena itu, yang paling penting bukan sekadar menghafal jam, tetapi memahami **fungsi** masing-masing fase.
 
@@ -215,9 +191,6 @@ Karena itu, tidak semua jam aktif punya fungsi yang sama. Setiap [[Killzone]] pe
 
 ## 7. Karakteristik Umum Tiap Kill Zone
 
-![[chart_default_d04822a8.svg]]
-
-
 **Patokan singkat:**
 
 * ****Asia**** — **Fungsi Utama:** Build range dan akumulasi | **Karakter Umum:** Range relatif sempit, candle lebih tenang
@@ -228,9 +201,6 @@ Karena itu, tidak semua jam aktif punya fungsi yang sama. Setiap [[Killzone]] pe
 Tabel ini membantu trader memahami bahwa tidak semua jendela waktu dipakai market untuk fungsi yang sama. Karena itu, setup yang sama bisa berkualitas berbeda jika muncul di [[Killzone]] yang berbeda.
 
 ## 8. Menggabungkan Midnight Open dengan Kill Zones
-
-![[chart_default_d85238ff.svg]]
-
 
 Inilah bagian paling penting secara praktik.
 
@@ -272,9 +242,6 @@ Jadi, setup terbaik sering muncul saat:
 
 ## 9. Midnight Open sebagai Filter Setup
 
-![[chart_default_c3836175.svg]]
-
-
 Salah satu manfaat terbesar Midnight Open adalah sebagai **filter kualitas setup**.
 
 Sebelum entry, trader bisa bertanya:
@@ -308,9 +275,6 @@ Dengan pendekatan ini, trader tidak lagi hanya melihat ada sinyal. Trader juga m
 
 ## 10. Mengapa Waktu Mendahului Harga?
 
-![[chart_fvg_b6e67b6c.svg]]
-
-
 Dalam pendekatan ICT, waktu sering menjadi filter pertama karena institusi besar tidak bekerja secara acak sepanjang hari. Ada waktu tertentu ketika liquidity benar-benar masuk, ketika order besar lebih mungkin dieksekusi, dan ketika POI lebih mungkin memberi reaksi yang bermakna.
 
 Itulah sebabnya level yang sama bisa memberi hasil yang berbeda hanya karena disentuh pada jam yang berbeda.
@@ -323,9 +287,6 @@ Contohnya:
 Jadi, waktu bukan pelengkap harga. Waktu membantu menentukan apakah harga sedang berada di momen yang mendukung *delivery* atau tidak.
 
 ## 11. Kesalahan Umum
-
-![[chart_default_4f2277df.svg]]
-
 
 Ada beberapa kesalahan yang sering muncul saat mempelajari konsep ini.
 
@@ -351,9 +312,6 @@ Padahal kualitas pembacaan naik saat level waktu, lokasi harga, dan objective li
 
 ## 12. Glosarium Bab 7
 
-![[chart_default_98b74eeb.svg]]
-
-
 * **True Day Open**: acuan pembukaan hari yang dipakai untuk membaca narasi intraday
 * **Midnight Open**: harga pembukaan pukul 00:00 New York Time yang sering dipakai sebagai referensi intraday utama
 * **Kill Zone**: jendela waktu aktif ketika manipulasi, sweep, dan delivery lebih mungkin terjadi
@@ -367,9 +325,6 @@ Padahal kualitas pembacaan naik saat level waktu, lokasi harga, dan objective li
 
 ## 13. Ringkasan Bab
 
-![[chart_default_f9fd41e3.svg]]
-
-
 * True Day Open dan Midnight Open membantu trader membaca posisi harga relatif terhadap hari aktif
 * Midnight Open sangat berguna sebagai acuan lokasi intraday
 * *buy* yang sehat umumnya lebih menarik saat market berada di sisi *discount* relatif terhadap open
@@ -380,9 +335,6 @@ Padahal kualitas pembacaan naik saat level waktu, lokasi harga, dan objective li
 
 ## Penutup
 
-![[chart_default_5571dbf1.svg]]
-
-
 Dengan memahami [[True Day Open, Midnight Open, dan Kill Zones]], trader mulai berhenti mengejar candle secara acak. Ia mulai menunggu market datang ke lokasi yang lebih efisien pada waktu yang memang mendukung eksekusi.
 
 Di titik ini, chart tidak lagi terlihat seperti gerakan yang kacau. Ia mulai terlihat seperti peta kerja market: ada waktu untuk membangun range, ada waktu untuk menyapu liquidity, dan ada waktu untuk melakukan delivery.
@@ -390,9 +342,6 @@ Di titik ini, chart tidak lagi terlihat seperti gerakan yang kacau. Ia mulai ter
 Di bab berikutnya, pembahasan bisa naik ke struktur waktu yang lebih besar, sehingga kamu tidak hanya memahami ritme intraday, tetapi juga bagaimana ritme itu membentuk narasi mingguan yang lebih luas.
 
 ## Catatan
-
-![[chart_default_77e5816a.svg]]
-
 
 *Tugas praktik: tandai level Midnight Open pada chart kamu selama beberapa hari terakhir. Lalu amati bagaimana harga bereaksi terhadap level itu saat London dan New York [[Killzone]] aktif. Catat apakah low harian atau high harian terbentuk di sisi premium atau discount relatif terhadap open, lalu hubungkan dengan bias dan [[Draw on Liquidity]] hari itu.*
 

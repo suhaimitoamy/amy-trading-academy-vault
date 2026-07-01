@@ -4,17 +4,11 @@ Bagian 19 — Liquidity Masterclass
 
 # [[Liquidity Sebagai Target dan Trigger]]
 
-![[chart_liquidity_3e6a8f70.svg]]
-
-
 Selamat datang di materi **[[Liquidity Sebagai Target dan Trigger]]**. Ini adalah gerbang utama Anda menuju pemahaman tingkat lanjut dalam **Liquidity Masterclass**. Jika sebelumnya kita sudah mengenal struktur market dan *[[Order Block]]*, kali ini kita akan membahas satu elemen inti yang secara harfiah menggerakkan seluruh pasar keuangan: **Likuiditas (Liquidity)**.
 
 Bayangkan Anda sedang mengendarai sebuah truk logistik berukuran masif yang sangat boros bahan bakar. Untuk bisa melaju kencang dari kota A ke kota B, Anda tidak bisa berjalan lurus begitu saja di jalan tol tanpa henti. Anda dipaksa harus berhenti di pom bensin tertentu di sepanjang rute untuk mengisi tangki. Dalam dunia *trading*, institusi besar, bank sentral, algoritma perbankan, atau yang sering kita sebut sebagai *Smart Money*, adalah pengemudi truk raksasa tersebut. Mereka memiliki modal triliunan dolar, dan untuk masuk atau keluar dari pasar tanpa merusak keseimbangan harga secara ekstrem, mereka sangat membutuhkan "bahan bakar". Nah, bahan bakar tersebut adalah uang para partisipan pasar lainnya, uang para *retail trader*. Itulah yang kita sebut sebagai **Liquidity**.
 
 ## Memahami Dua Wajah Likuiditas
-
-![[chart_default_955e0114.svg]]
-
 
 Dalam metodologi *Smart Money Concepts* (SMC) dan *Inner Circle Trader* (ICT), likuiditas bukanlah sekadar tumpukan order acak di sembarang tempat. Likuiditas memiliki pola dan sengaja diciptakan (\*engineered\*). Secara fungsional, likuiditas memiliki dua peran krusial di market, yaitu sebagai **Target** dan sebagai **Trigger**. Memahami perbedaan, transisi, dan keterkaitan antara keduanya adalah kunci utama agar Anda berhenti menjadi "korban" di pasar dan mulai bertrading mengikuti jejak algoritma institusi besar.
 
@@ -42,9 +36,6 @@ Sebagai contoh praktis: Bayangkan harga sedang berada dalam tren naik makro (\*u
 
 ## Kolam Likuiditas Favorit Institusi
 
-![[chart_default_88e5c767.svg]]
-
-
 Agar Anda bisa merangkai konsep ini di \*chart\* Anda sendiri, Anda wajib mengenali di mana letak likuiditas yang paling sering dan paling menguntungkan untuk diincar oleh institusi. Berikut adalah beberapa area yang paling sarat dengan likuiditas:
 
 * **Equal Highs (EQH) dan Equal Lows (EQL):** Ini adalah pola \*chart\* yang paling mematikan bagi *retail trader*. Ketika ada dua puncak atau dua lembah yang tampak sejajar rapi, buku teks klasik menyebutnya sebagai *Double Top* atau *Double Bottom* (sering diklaim sebagai Resistance/Support yang "sangat kuat"). Para trader ritel akan dengan percaya diri menumpuk Stop Loss mereka secara masif di luar batas level ini. Bagi Smart Money, ini bukan \*support/resistance\* kuat, ini adalah prasmanan likuiditas terbuka yang sangat lezat untuk disapu.
@@ -53,9 +44,6 @@ Agar Anda bisa merangkai konsep ini di \*chart\* Anda sendiri, Anda wajib mengen
 * **Old Highs dan Old Lows:** Setiap titik ayunan (*swing point*) yang menonjol dan jelas di *timeframe* besar (seperti H4, Daily, Weekly) adalah kolam likuiditas jangka menengah-panjang yang sangat signifikan.
 
 ## Bagaimana Kita Menggabungkan Konsep Ini dalam Trading?
-
-![[chart_default_aef395ce.svg]]
-
 
 Untuk bisa sukses menggunakan pendekatan SMC dan ICT, kerangka berpikir (*framework*) trading Anda harus dirombak total. Anda tidak bisa lagi trading hanya berdasarkan indikator garis menyilang, \*oversold\*, atau pola \*candlestick\* hafalan. Pola pikir Anda harus berubah menjadi seperti predator yang sabar mengamati mangsanya.
 

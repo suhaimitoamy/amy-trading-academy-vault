@@ -4,17 +4,11 @@ Bagian 09 — Entry Model
 
 # [[Liquidity Grab, MSS, FVG]]
 
-![[chart_liquidity_da056bf1.svg]]
-
-
 Kini kita mulai masuk ke jantung strategi yang paling banyak diperbincangkan di era modern ini: *Smart Money Concepts (SMC)* dan *Inner Circle Trader (ICT)*. Dari sekian banyak istilah teknikal yang bertebaran di internet, sebenarnya hanya ada tiga komponen inti yang membentuk model *entry* probabilitas tinggi. Tiga serangkai ini adalah: **[[Liquidity Grab]], Market Structure Shift (MSS), dan [[Fair Value Gap]] (FVG)**. Mari kita bedah pelan-pelan tanpa menggunakan bahasa dewa yang rumit.
 
 Agar konsep ini mudah dicerna, bayangkanlah pergerakan market ini seperti sebuah mobil balap yang sedang bersiap melaju kencang di jalanan. Agar mobil tersebut bisa melesat jauh dan aman sampai ke tujuan, ia membutuhkan tiga hal yang saling berkaitan erat. Pertama, mobil itu butuh **Bahan Bakar ([[Liquidity Grab]])**. Kedua, mobil itu harus **Berpindah Gigi dan Putar Balik dengan Mantap (MSS)**. Ketiga, mobil itu butuh sebuah **Jalan Tol yang Kosong dan Mulus (FVG)** agar bisa melesat cepat tanpa macet atau halangan dari mobil lain.
 
 ## 1. [[Liquidity Grab]] (Mengisi Bensin Market)
-
-![[chart_liquidity_485b67ce.svg]]
-
 
 Di pasar finansial, institusi besar (seperti bank sentral, *hedge fund*, dan pemain raksasa lainnya) tidak bisa sembarangan masuk dan mengeklik tombol Buy/Sell seperti kita para *retail trader*. Mengapa? Karena volume pesanan mereka sangat raksasa (miliaran dolar). Jika mereka asal tekan beli, harga akan langsung melonjak ke atas sebelum semua pesanan mereka terpenuhi, sehingga harga rata-rata mereka menjadi sangat buruk.
 
@@ -24,9 +18,6 @@ Saat harga dengan sengaja didorong untuk menembus level-level tersebut—membuat
 
 ## 2. Market Structure Shift / MSS (Ganti Gigi & Putar Balik)
 
-![[chart_default_9af41238.svg]]
-
-
 Setelah tangki bensin terisi penuh, pertanyaannya adalah: dari mana kita tahu bahwa si mobil sudah bersiap untuk putar balik dan melaju ke arah yang benar? Ingat, market bisa saja terus turun (*downtrend*) setelah menyapu *support*. Di sinilah peran elemen kedua muncul.
 
 Kita butuh bukti nyata bahwa institusi telah selesai mengisi bensin dan sekarang membalikkan arah. Bukti ini ditandai dengan struktur pasar yang mendadak patah secara ekstrem. Inilah yang dinamakan **Market Structure Shift (MSS)** atau perpindahan struktur *market*.
@@ -34,9 +25,6 @@ Kita butuh bukti nyata bahwa institusi telah selesai mengisi bensin dan sekarang
 Sebagai contoh, jika tren mikronya sebelumnya sedang turun tajam, membuat pijakan *Lower High* lalu *Lower Low*, lalu tiba-tiba harga melonjak naik dengan *candle* hijau yang sangat panjang dan mematahkan pijakan *Lower High* terakhir yang solid. Patahan inilah (MSS) yang menjadi konfirmasi visual bahwa transmisi telah bergeser ke gigi maju, dan injeksi dana besar telah benar-benar masuk untuk melawan tren mikro tersebut.
 
 ## 3. [[Fair Value Gap]] / FVG (Jalan Tol yang Kosong)
-
-![[chart_fvg_4df6bda0.svg]]
-
 
 Setelah bensin diisi ([[Liquidity Grab]]) dan gigi transmisi dimasukkan dengan mantap (MSS), harga seringkali melesat naik dengan sangat brutal dan cepat. Pergerakan (*displacement*) yang terburu-buru dari institusi raksasa ini meninggalkan sebuah "jejak" berupa ruang kosong atau ketidakseimbangan (*imbalance*) di *chart*.
 
@@ -52,9 +40,6 @@ Menariknya, harga itu bekerja mirip seperti sebuah karet gelang yang ditarik sec
 4. **Pasang Perangkap:** Letakkan posisi Buy/Sell Limit milikmu tepat di area kotak FVG tersebut, tempatkan *Stop Loss* sedikit di luar *swing* terakhir, lalu tinggalkan!
 
 ## Kesalahan Fatal Pemula: Beli Mobil Kosong Tanpa Bensin
-
-![[chart_order_block_4e3b0c96.svg]]
-
 
 Satu kesalahan paling tragis yang dilakukan 90% trader pemula saat mempelajari SMC adalah ini: begitu mereka melihat pola FVG di sembarang tempat, mata mereka langsung berbinar-binar dan mereka seketika meletakkan *order* Buy/Sell di sana. Padahal, mereka sama sekali belum mengecek apakah **[[Liquidity Grab]]** sudah terjadi atau belum.
 

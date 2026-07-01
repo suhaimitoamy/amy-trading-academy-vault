@@ -4,24 +4,15 @@ Bagian 20 — FVG, OB, CE & IFVG Decision Model
 
 # Inversion Entry Model: Memanfaatkan Kegagalan Menjadi Peluang
 
-![[chart_default_6ac210d8.svg]]
-
-
 **Analogi Amy:** "Pasar tidak selalu menghormati rencana kita, tetapi ia selalu memberikan petunjuk saat sebuah rencana gagal. Inversion Entry Model mengajarkan kita bahwa area yang gagal dipertahankan seringkali menjadi area entry yang paling kuat untuk arah sebaliknya. Dalam trading, fleksibilitas untuk mengakui kegagalan sebuah level adalah kunci untuk menangkap peluang baru."
 
 ## Entry Itu Urutan, Bukan Reaksi Panik
-
-![[chart_default_d147c83d.svg]]
-
 
 Banyak trader memiliki pola pikir yang kaku: "Jika ini adalah *Bullish FVG*, maka saya harus *Buy* di sini." Masalahnya, pasar tidak selalu bergerak sesuai keinginan kita. Seringkali, sebuah area yang seharusnya menjadi *support* justru ditembus dengan mudah. Trader yang kaku akan terus mencoba *Buy* dan akhirnya mengalami kerugian beruntun. Sebaliknya, trader yang memahami **Inversion Entry Model** akan melihat penembusan tersebut sebagai sinyal bahwa kontrol pasar telah berpindah tangan.
 
 Memahami **Inversion FVG (iFVG)** dan bagaimana menggunakannya sebagai model *entry* adalah salah satu keahlian tingkat lanjut dalam ICT. Ini memungkinkan kamu untuk tetap selaras dengan aliran pesanan (*Order Flow*) yang sedang berlangsung, bahkan saat ide awal kamu salah. Kita akan membongkar logika di balik perubahan fungsi area, kriteria *Inversion* yang valid, dan bagaimana mengeksekusinya dengan risiko yang terukur.
 
 ## 1. Apa Itu Inversion Entry Model?
-
-![[chart_default_35612d35.svg]]
-
 
 Inversion Entry Model adalah strategi masuk ke pasar menggunakan area **Fair Value Gap** yang telah ditembus secara signifikan, sehingga fungsinya berbalik (*inverted*).
 
@@ -31,9 +22,6 @@ Inversion Entry Model adalah strategi masuk ke pasar menggunakan area **Fair Val
 * **Bearish FVG Inversion:** Sebuah FVG yang awalnya dibuat untuk *Sell*, namun ditembus ke atas dengan kuat. Kini ia berfungsi sebagai area *Support* untuk *Buy*.
 
 ## 2. Kriteria Inversion yang Valid
-
-![[chart_default_3ffa7904.svg]]
-
 
 Tidak semua FVG yang ditembus otomatis menjadi *Inversion* yang bagus. Kita butuh bukti bahwa penembusan tersebut dilakukan oleh institusi besar.
 
@@ -46,9 +34,6 @@ Tidak semua FVG yang ditembus otomatis menjadi *Inversion* yang bagus. Kita butu
 
 ## Patokan Cepat Saat Mengambil Keputusan
 
-![[chart_default_277d0bb7.svg]]
-
-
 **Patokan singkat:**
 
 * ****Fungsi Awal**** — **Fair Value Gap (FVG) Biasa:** Menahan harga (Support/Resistance) | **Inversion FVG (iFVG):** Gagal menahan harga
@@ -58,9 +43,6 @@ Tidak semua FVG yang ditembus otomatis menjadi *Inversion* yang bagus. Kita butu
 * ****Status**** — **Fair Value Gap (FVG) Biasa:** Area yang dihormati | **Inversion FVG (iFVG):** Area yang "dikhianati" dan berubah fungsi
 
 ## 4. Contoh Kasus (XAU/Gold)
-
-![[chart_default_ea0ff0f3.svg]]
-
 
 Bayangkan XAU sedang naik dan meninggalkan *Bullish FVG* di area **2380–2385**.
 
@@ -72,24 +54,15 @@ Bayangkan XAU sedang naik dan meninggalkan *Bullish FVG* di area **2380–2385**
 
 ## 5. Cara Eksekusi Inversion Model
 
-![[chart_default_2fc0f7b0.svg]]
-
-
 * **Entry:** Saat harga kembali masuk ke dalam rentang iFVG setelah penembusan yang jelas.
 * **Stop Loss:** Di sisi berlawanan dari iFVG. Untuk *Sell* di iFVG, SL di atas batas atas iFVG. Untuk *Buy* di iFVG, SL di bawah batas bawah iFVG.
 * **Target:** Level liquidity berikutnya atau target struktur yang searah dengan penembusan.
 
 ## 6. Kenapa Inversion Begitu Kuat?
 
-![[chart_default_825d9115.svg]]
-
-
 Inversion sangat kuat karena ia menunjukkan **kegagalan satu sisi pasar**. Saat sebuah *Bullish FVG* gagal, itu berarti para pembeli yang menaruh order di sana telah kalah, dan para penjual kini memegang kendali penuh. Area tersebut menjadi "medan perang" di mana pemenangnya sudah jelas, dan kita hanya perlu mengikuti pemenang tersebut.
 
 ## 7. Kesalahan Umum Trader
-
-![[chart_default_08548cf1.svg]]
-
 
 * **Entry Terlalu Cepat:** Masuk saat harga baru menyentuh batas FVG tanpa menunggu penembusan dan penutupan *candle* yang jelas.
 * **Mengabaikan Konteks Besar:** Menggunakan *Inversion* di M5 untuk melawan tren kuat di H4.
@@ -97,9 +70,6 @@ Inversion sangat kuat karena ia menunjukkan **kegagalan satu sisi pasar**. Saat 
 * **Bingung dengan Breaker:** Menganggap setiap penembusan struktur adalah *Inversion*, padahal *Inversion* khusus merujuk pada perubahan fungsi FVG.
 
 ## 8. Glosarium Bab 8
-
-![[chart_default_2f801bd8.svg]]
-
 
 * **Inversion FVG (iFVG):** Fair Value Gap yang telah ditembus dan kini berfungsi sebagai area berlawanan.
 * **Failed Level:** Level harga yang gagal menjalankan fungsinya sebagai support atau resistance.
@@ -109,9 +79,6 @@ Inversion sangat kuat karena ia menunjukkan **kegagalan satu sisi pasar**. Saat 
 
 ## 9. Ringkasan Bab
 
-![[chart_default_2e587d0a.svg]]
-
-
 * Inversion Entry Model memanfaatkan area FVG yang gagal dipertahankan.
 * Penembusan harus disertai dengan *displacement* dan penutupan *candle* yang jelas di luar area.
 * iFVG mencerminkan perubahan kontrol pasar dan transisi *Order Flow*.
@@ -120,15 +87,9 @@ Inversion sangat kuat karena ia menunjukkan **kegagalan satu sisi pasar**. Saat 
 
 ## Penutup
 
-![[chart_default_5b8041fb.svg]]
-
-
 Menguasai Inversion Entry Model akan membuat kamu menjadi trader yang sangat adaptif. Kamu tidak lagi merasa frustrasi saat sebuah level yang kamu harapkan jebol, karena kamu tahu bahwa penembusan tersebut justru bisa menjadi tiket untuk peluang yang lebih besar. Di bab berikutnya, kita akan membahas **Proyeksi Target dengan Standard Deviation Fibonacci**, untuk menentukan sejauh mana harga akan bergerak setelah sebuah *setup* terbentuk.
 
 ## Catatan
-
-![[chart_default_346ca1b2.svg]]
-
 
 *Tugas Praktik: Cari 3 contoh Inversion FVG di chart XAU/Gold (Timeframe M15 atau H1). Tandai FVG awal yang gagal, lalu tandai di mana harga melakukan re-test ke area tersebut sebelum melanjutkan arah barunya. Perhatikan seberapa efektif area tersebut menahan harga setelah berubah fungsi. Catat hasil pengamatan kamu.*
 

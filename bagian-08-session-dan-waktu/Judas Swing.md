@@ -4,13 +4,7 @@ Bagian 08 — Session dan Waktu
 
 # [[Judas Swing]]
 
-![[chart_liquidity_b4f55700.svg]]
-
-
 ## [[Judas Swing]]: Jebakan Mematikan Smart Money
-
-![[chart_liquidity_c282078f.svg]]
-
 
 Pernahkah Anda menganalisa bahwa harga akan naik, lalu tiba-tiba saat sesi London buka, harga anjlok tajam menembus *Support*? Anda panik, mengira analisa Anda salah, lalu buru-buru cut loss (jual rugi) dan ganti posisi menjadi Sell. Namun, tepat setelah Anda melakukan Sell, harga malah berbalik melesat naik ke arah analisa awal Anda, meninggalkan Anda dalam kerugian.
 

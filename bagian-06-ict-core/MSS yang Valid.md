@@ -4,15 +4,9 @@ Bagian 06 — ICT Core
 
 # [[MSS yang Valid]]
 
-![[chart_default_b27c611b.svg]]
-
-
 Kalau CISD adalah tanda-tanda awal perubahan arah, maka **MSS (Market Structure Shift)** adalah konfirmasi resmi bahwa tren (struktur pasar) benar-benar telah bergeser. MSS adalah momen di mana harga tidak sekadar memecah satu candle, tapi memecah struktur Swing utuh.
 
 ## Apa Beda Break of Structure (BOS) dan MSS?
-
-![[chart_default_a87690b3.svg]]
-
 
 Di banyak materi SMC, kamu akan mendengar BOS dan CHoCH (Change of Character). Di dunia ICT, kita lebih sering menggunakan istilah **MSS (Market Structure Shift)** untuk menandakan perubahan tren yang sesungguhnya.
 
@@ -20,9 +14,6 @@ Di banyak materi SMC, kamu akan mendengar BOS dan CHoCH (Change of Character). D
 * **MSS (Market Structure Shift):** Harga menembus struktur berlawanan arah dari tren sebelumnya. Contoh: Tren sedang naik, membuat Higher Low (HL), lalu tiba-tiba harga terjun menembus HL tersebut. Ini adalah MSS Bearish.
 
 ## Syarat [[MSS yang Valid]]
-
-![[chart_default_1486f5a5.svg]]
-
 
 Tidak semua tembusan itu MSS. Seringkali itu hanya [[Liquidity Sweep]] (harga menembus sedikit hanya untuk memakan Stop Loss, lalu kembali ke arah semula). Agar MSS valid, perhatikan 3 syarat ini:
 
@@ -33,9 +24,6 @@ Tidak semua tembusan itu MSS. Seringkali itu hanya [[Liquidity Sweep]] (harga me
 **Feynman Analogy:** Bayangkan tembok bendungan. Kalau air merembes pelan-pelan melewati batas tembok (tembus pelan), bendungan masih aman. Tapi kalau tiba-tiba ada ombak raksasa yang menjebol tembok sampai pecah berantakan (Displacement), itu berarti pertahanan bendungan sudah hancur total (MSS valid).
 
 ## Cara Menggunakan MSS untuk Entry
-
-![[chart_default_24c8af0b.svg]]
-
 
 MSS bukanlah sinyal Entry langsung. MSS adalah tanda bahwa kamu sudah boleh **mencari setup**. Langkahnya:
 

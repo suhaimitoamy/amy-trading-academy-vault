@@ -4,17 +4,11 @@ Bagian 11 — Advanced ICT
 
 # Breaker + FVG Combination
 
-![[chart_order_block_f72d2835.svg]]
-
-
 Di bab sebelumnya kita sudah membahas betapa kuatnya *Unicorn Model*. Sekarang, kita akan membedah secara teknis mekanika di balik bertemunya **Breaker Block** dan **Fair Value Gap (FVG)**. Mengapa keduanya sering muncul bersamaan, dan bagaimana cara menarik garis eksekusinya yang presisi di chart?
 
 Tidak selamanya Breaker dan FVG akan bertumpuk secara sempurna. Terkadang letaknya sedikit meleset. Sebagai trader, kamu harus tahu level mana yang menjadi prioritas untuk menaruh *Limit Order*.
 
 ## Cara Menggambar Zona Eksekusi
-
-![[chart_default_7c513111.svg]]
-
 
 Untuk mengeksekusi kombinasi ini, kamu membutuhkan dua kotak (zona) di chartmu. Mari kita gunakan contoh **Bullish Setup** (mencari peluang Buy):
 
@@ -23,9 +17,6 @@ Untuk mengeksekusi kombinasi ini, kamu membutuhkan dua kotak (zona) di chartmu. 
 3. **Cari Area Irisan (Intersection):** Bagian di mana kotak Breaker dan kotak FVG saling menimpa adalah area **"Killzone"**. Ini adalah area dengan sensitivitas paling tinggi.
 
 ## Tiga Skenario Kombinasi
-
-![[chart_default_71158c0b.svg]]
-
 
 Di *real market*, bentuk kombinasi ini bervariasi. Berikut cara meresponsnya (contoh Bullish):
 
@@ -45,9 +36,6 @@ Ini terjadi jika dorongan awal (candle pertama dari 3 candle FVG) sudah berhasil
 **Cara Entry:** Breaker Block (garis atasnya) adalah pertahanan pertama. Kamu bisa entry di sana. Namun bersiaplah harga mungkin akan menusuk lebih dalam (*dig deeper*) untuk mengisi FVG secara penuh sebelum akhirnya mantul naik.
 
 ## Manajemen Stop Loss
-
-![[chart_liquidity_d19c00bc.svg]]
-
 
 Keuntungan utama menggunakan kombinasi Breaker + FVG adalah penempatan *Stop Loss* yang sangat jelas dan relatif sempit.
 

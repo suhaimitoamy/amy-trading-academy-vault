@@ -4,15 +4,9 @@ Bagian 18 — Advanced Sweep & Delivery Model
 
 # [[Apa Itu Liquidity]] Sweep? (Seni Membaca [[Liquidity Sweep]])
 
-![[chart_liquidity_c6dfb216.svg]]
-
-
 **Analogi Amy:** "Pasar tidak bergerak untuk mencari harga yang adil, ia bergerak untuk mencari liquidity. [[Liquidity Sweep]] adalah cara pasar 'membersihkan meja' sebelum menyajikan hidangan utama berupa pergerakan besar."
 
 ## Gerakan Besar Belum Tentu Gerakan Benar
-
-![[chart_default_337b604f.svg]]
-
 
 Banyak trader ritel merasa frustrasi ketika harga menembus level *Stop Loss* mereka, hanya untuk kemudian berbalik arah dan bergerak sesuai prediksi awal. Fenomena ini sering disebut sebagai “stop hunt” atau jebakan pasar. Namun, dalam cara baca kerja ICT/SMC, peristiwa ini dipahami secara lebih objektif sebagai **[[Liquidity Sweep]]**.
 
@@ -51,9 +45,6 @@ Jadi bab ini adalah pintu masuk penting untuk memahami perilaku market yang lebi
 
 ## 1. [[Apa Itu Liquidity]] Sweep?
 
-![[chart_liquidity_55b22212.svg]]
-
-
 **[[Liquidity Sweep]]** adalah peristiwa ketika harga menyentuh atau menembus area liquidity tertentu untuk mengambil order yang berkumpul di sana, lalu memberikan reaksi yang jelas sesudahnya.
 
 Secara sederhana:
@@ -76,9 +67,6 @@ Jadi sweep bukan sekadar harga menembus level.
 Sweep adalah **pengambilan liquidity**.
 
 ## 2. [[Liquidity Sweep]] Bukan Selalu Reversal
-
-![[chart_liquidity_0c604c72.svg]]
-
 
 Ini poin penting untuk pemula.
 
@@ -107,9 +95,6 @@ Inilah kenapa nanti di folder ini kamu juga masuk ke istilah:
 Karena sweep sering menjadi **awal cerita**, bukan akhir cerita.
 
 ## 3. Kenapa Sweep Terjadi? (Logika Institusional)
-
-![[chart_liquidity_1e942002.svg]]
-
 
 Institusi besar tidak bisa masuk market dengan cara sederhana seperti trader ritel. Mereka butuh lawan transaksi dalam jumlah besar agar order mereka bisa terisi dengan efisien.
 
@@ -157,9 +142,6 @@ Sweep adalah bagian logis dari cara market bekerja.
 
 ## Patokan Cepat Saat Membaca Gerakan Harga
 
-![[chart_default_1aa9b05a.svg]]
-
-
 **Patokan singkat:**
 
 * ****Penembusan**** — **[[Liquidity Sweep]]:** Singkat, sering hanya *wick* atau tusukan cepat | **Breakout (Valid):** Tegas, biasanya *body close*
@@ -180,9 +162,6 @@ Padahal yang membedakan adalah:
 * apa yang terjadi sesudahnya
 
 ## 5. Area yang Paling Sering Menjadi Target Sweep
-
-![[chart_liquidity_ece4b2d1.svg]]
-
 
 Market sangat sering menyapu area-area yang paling obvious. Area ini biasanya menjadi tempat **Stop Loss liquidity** dan **[[Liquidity Pool]]** berkumpul.
 
@@ -225,9 +204,6 @@ Jadi kalau ingin mencari sweep, mulailah dari area-area ini.
 
 ## 6. Sweep Sangat Erat dengan Stop Loss Liquidity
 
-![[chart_liquidity_1c81ddb2.svg]]
-
-
 Salah satu istilah glosarium inti yang paling penting di bab ini adalah **Stop Loss Liquidity**.
 
 Kenapa?
@@ -249,9 +225,6 @@ Kalau trader tidak memahami ini, mereka akan terus merasa market “mengejar Sto
 Padahal yang dikejar bukan posisi pribadi mereka, tetapi **kumpulan liquidity** di area yang sama.
 
 ## 7. Hubungan Sweep dengan BSL dan SSL
-
-![[chart_liquidity_9585bd47.svg]]
-
 
 Sweep sangat erat dengan dua istilah utama berikut:
 
@@ -280,9 +253,6 @@ Inilah dasar penting sebelum nanti membahas:
 * **delivery sesudah sweep**
 
 ## 8. Fungsi Sweep dalam Narasi Harga
-
-![[chart_liquidity_550cb290.svg]]
-
 
 Sweep bukan kejadian acak. Sweep punya fungsi yang sangat jelas dalam cerita market.
 
@@ -318,9 +288,6 @@ Artinya, sweep bisa menjadi jembatan menuju banyak perilaku market lain.
 
 ## 9. Sweep vs Stop Hunt
 
-![[chart_liquidity_9033a60e.svg]]
-
-
 Istilah **Stop Hunt** sering dipakai trader ritel untuk menggambarkan saat harga mengenai *Stop Loss* mereka.
 
 Dalam pendekatan yang lebih rapi:
@@ -344,9 +311,6 @@ Jadi daripada hanya mengeluh “Stop Loss saya diburu”, trader yang lebih mata
 
 ## 10. Sweep dan Rejection
 
-![[chart_liquidity_b1d07bfb.svg]]
-
-
 Banyak sweep diikuti oleh **rejection**, tetapi tidak semua rejection otomatis berarti reversal besar.
 
 ### Apa itu rejection?
@@ -369,9 +333,6 @@ Tetapi sekali lagi:
 rejection harus dibaca dengan konteks, bukan berdiri sendiri.
 
 ## 11. Sweep dan Delivery
-
-![[chart_liquidity_e2bf15d0.svg]]
-
 
 Ini sangat penting untuk folder 03.
 
@@ -397,9 +358,6 @@ Jadi:
 **sweep sering menjadi awal bahan bakar bagi delivery.**
 
 ## 12. Cara Membedakan Sweep dari Breakout Valid
-
-![[chart_liquidity_6603cdd4.svg]]
-
 
 Agar tidak tertipu, biasakan cek beberapa hal ini:
 
@@ -439,9 +397,6 @@ Ini yang paling penting:
 
 ## 13. Kesalahan Umum Trader
 
-![[chart_default_c2d84c3c.svg]]
-
-
 ### 1) Mengira Semua Break adalah Breakout Valid
 
 Padahal banyak di antaranya hanya sweep.
@@ -464,9 +419,6 @@ Padahal sweep baru langkah awal, bukan jawaban akhir.
 
 ## 14. Glosarium Bab 1
 
-![[chart_default_d510c4fa.svg]]
-
-
 * **[[Liquidity Sweep]]:** Sapuan harga ke area liquidity untuk mengambil order yang berkumpul di sana.
 * **Stop Hunt:** Istilah ritel untuk sweep yang mengenai Stop Loss.
 * **[[Liquidity Pool]]:** Kumpulan order yang mengendap di satu area.
@@ -480,9 +432,6 @@ Padahal sweep baru langkah awal, bukan jawaban akhir.
 
 ## 15. Ringkasan Bab
 
-![[chart_default_faaa34fa.svg]]
-
-
 * **[[Liquidity Sweep]]** adalah mekanisme market untuk mengambil liquidity yang menumpuk di area tertentu.
 * Sweep sering terjadi di level-level yang paling obvious bagi trader ritel.
 * Sweep sangat erat dengan **Stop Loss liquidity**, **BSL**, dan **SSL**.
@@ -493,15 +442,9 @@ Padahal sweep baru langkah awal, bukan jawaban akhir.
 
 ## Penutup
 
-![[chart_default_2e9b73ba.svg]]
-
-
 Begitu kamu mulai melihat **[[Liquidity Sweep]]** sebagai bagian alami dari mekanika market, chart tidak lagi terasa menakutkan. Kamu mulai memahami bahwa market sering datang ke level penting bukan untuk menghormatinya, tetapi untuk **mengambil order yang berkumpul di sana**. Dari sinilah panduan market mulai naik level: bukan lagi sekadar melihat harga menembus garis, tetapi memahami **fungsi sapuan itu di dalam narasi besar market**.
 
 ## Catatan
-
-![[chart_default_f43a781c.svg]]
-
 
 *Bab ini adalah pintu masuk menuju seluruh folder 03. Pastikan kamu benar-benar bisa mengenali area-area liquidity yang paling sering disapu, karena bab-bab berikutnya akan membahas apa yang biasanya terjadi setelah sweep selesai: grab, run, displacement, dan delivery.*
 
