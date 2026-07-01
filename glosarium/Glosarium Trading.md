@@ -13,7 +13,7 @@ Buy, Sell, Lot, Pip, Spread, dll.
 Liquidity, FVG, [[Order Block]], Sweep, dll.
 →](istilah-smc.html)
 [**[[Istilah ICT (Inner Circle Trader)]]**  
-[[PD Array]], CISD, MSS, OTE, dll.
+[[PD Array]], CISD, MSS, [[OTE]], dll.
 →](istilah-ict.html)
 [**[[Istilah Risk Management]]**  
 [[Risk per Trade]], RR Ratio, Drawdown, dll.

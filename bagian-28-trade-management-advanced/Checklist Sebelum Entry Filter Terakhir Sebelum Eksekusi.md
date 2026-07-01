@@ -94,7 +94,7 @@ Memiliki checklist sebelum *entry* akan memberikan kamu ketenangan pikiran. Kamu
 
 *Tugas Praktik: Buatlah kartu checklist fisik (bisa ditulis tangan atau dicetak) yang berisi 7-10 poin utama strategi kamu. Letakkan di samping keyboard atau tempel di monitor kamu. Gunakan kartu ini untuk memverifikasi setiap trade selama satu minggu ke depan. Catat berapa banyak trade buruk yang berhasil kamu hindari berkat checklist ini.*
 
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya Amy FX Academy. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
+Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 
 [← Kapan Tidak Trade: Seni Menunggu Peluang Berkualitas](07-kapan-tidak-trade-seni-menunggu-peluang-berkualitas.html)
 [Daftar Materi](../daftar-materi.html)

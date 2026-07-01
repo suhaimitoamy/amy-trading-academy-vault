@@ -12,7 +12,7 @@ Karena jika kamu percaya harga itu acak, kamu akan selalu stres. Jika kamu paham
 2. **Menyeimbangkan Harga (Rebalancing):** Mengisi [[Fair Value Gap]] (FVG) atau memitigasi [[Order Block]] yang ditinggalkan sebelumnya.
 
 ## 3. Komponen Utama IPDA
-IPDA memiliki siklus atau rentang tinjauan balik (*look-back periods*) untuk menentukan signifikansi level harga yang dikenal sebagai **IPDA Data Ranges**:
+IPDA memiliki siklus atau rentang tinjauan balik (*look-back periods*) untuk menentukan signifikansi level harga yang dikenal sebagai **[[IPDA Data Ranges]]**:
 - **20 hari:** Likuiditas jangka pendek.
 - **40 hari:** Likuiditas jangka menengah.
 - **60 hari:** Likuiditas jangka panjang.
