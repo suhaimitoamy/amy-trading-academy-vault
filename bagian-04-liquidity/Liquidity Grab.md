@@ -34,7 +34,7 @@ Untuk bisa menghindari jebakan ini, kita harus tahu skenario standar bagaimana S
 
 ![Gambar materi](images/materi/bagian-04-liquidity/07-liquidity-grab-1782201502699-4.jpg)
 
-[[Liquidity Grab]] paling sering (dan paling brutal) terjadi pada saat rilis berita ekonomi berkaliber tinggi (High Impact News), seperti Non-Farm Payroll (NFP), data inflasi (CPI), atau pengumuman suku bunga (FOMC).
+[[Liquidity Grab]] paling sering (dan paling brutal) terjadi pada saat rilis berita ekonomi berkaliber tinggi (High Impact News), seperti [[Non-Farm Payroll (NFP)]], data inflasi (CPI), atau pengumuman suku bunga (FOMC).
 
 Trader ritel sering mengira berita buruk akan membuat chart turun, dan berita baik akan membuat chart naik. Namun bagi Smart Money, berita (news) hanyalah **katalis (pelumas)**. Institusi butuh volatilitas tinggi untuk menyembunyikan eksekusi order raksasa mereka. Saat rilis news, spread melebar dan pergerakan menjadi liar.
 

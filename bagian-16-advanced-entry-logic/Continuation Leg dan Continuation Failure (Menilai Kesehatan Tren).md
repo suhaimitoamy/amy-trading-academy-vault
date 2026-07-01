@@ -2,7 +2,7 @@
 
 Bagian 16 — Advanced Market Structure Reading
 
-# [[Continuation Leg dan [[Continuation Failure]] (Menilai Kesehatan Tren)]]
+# [[Continuation Leg dan Continuation Failure]] (Menilai Kesehatan Tren)]]
 
 **Analogi Amy:** "Masuk ke pasar adalah satu hal, tetapi mengetahui apakah pasar masih punya tenaga untuk melanjutkan perjalanan adalah hal lain. *[[Continuation Leg]]* menunjukkan bahwa delivery masih sehat, sedangkan *[[Continuation Failure]]* memberi peringatan bahwa tenaga market mulai melemah."
 

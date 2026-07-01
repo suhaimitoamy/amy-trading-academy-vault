@@ -2,7 +2,7 @@
 
 Bagian 17 — Advanced Liquidity Mapping
 
-# [[High Resistance vs. Low Resistance [[Liquidity Run]] (HRLR vs LRLR)]]
+# [[High Resistance vs. Low Resistance Liquidity Run]] (HRLR vs LRLR)]]
 
 **Analogi Amy:** "Tidak semua pergerakan harga diciptakan sama. Ada yang bergerak seperti pisau panas menembus mentega, ada yang seperti mendaki gunung yang terjal. Memahami hambatan di jalur harga adalah kunci untuk memprediksi kecepatan dan kualitas sebuah setup."
 

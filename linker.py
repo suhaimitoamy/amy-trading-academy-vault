@@ -18,8 +18,8 @@ print(f"Found {len(topics)} topics: {topics}")
 def get_word_boundaries(topic):
     # \w includes [a-zA-Z0-9_]
     # If topic starts with \w, use \b. Else use something else (e.g. positive lookahead or just nothing)
-    start = r'\b' if re.match(r'^\w', topic) else r'(?<!\S)'
-    end = r'\b' if re.search(r'\w$', topic) else r'(?!\S)'
+    start = r'\b' if re.match(r'^\w', topic) else r'(?<!\w)'
+    end = r'\b' if re.search(r'\w$', topic) else r'(?!\w)'
     return start, end
 
 def replace_topic(text, topic):

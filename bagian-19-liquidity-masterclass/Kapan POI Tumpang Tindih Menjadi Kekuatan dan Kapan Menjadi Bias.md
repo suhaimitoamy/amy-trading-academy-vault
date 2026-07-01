@@ -2,7 +2,7 @@
 
 Bagian 19 — POI Selection Masterclass
 
-# [[Kapan [[POI Tumpang Tindih]] Menjadi Kekuatan dan Kapan Menjadi Bias]]
+# [[Kapan POI Tumpang Tindih]] Menjadi Kekuatan dan Kapan Menjadi Bias]]
 
 **Analogi Amy:** "Ketika beberapa sungai bertemu, mereka membentuk arus yang lebih kuat. Namun, jika terlalu banyak aliran kecil yang tidak teratur berkumpul, mereka hanya menciptakan rawa yang membingungkan. Confluence POI bisa menjadi kekuatan atau bias, tergantung pada bagaimana kamu membacanya."
 

@@ -2,11 +2,11 @@
 
 Bagian 17 — Advanced Liquidity Mapping
 
-# [[Internal vs [[External Liquidity]] Advanced]]
+# [[Internal vs External Liquidity]] Advanced]]
 
 Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati fondasi 1–15, jadi halaman ini fokus ke **memahami kapan harga sedang mengisi [[Internal Liquidity]] dan kapan sedang menuju [[External Liquidity]]**. Tujuannya sederhana: kamu tidak cuma tahu nama konsepnya, tapi bisa memutuskan apakah konsep itu layak dipakai untuk entry atau harus diabaikan.
 
-**[[Internal vs [[External Liquidity]] Advanced]]** dipakai untuk menyaring chart. Kalau semua hal dianggap setup, akhirnya kamu akan overtrade. Tapi kalau kamu punya aturan baca yang jelas, market jadi lebih mudah dipilah: mana yang A+, mana yang biasa saja, dan mana yang sebaiknya dilewati.
+**[[Internal vs External Liquidity]] Advanced]]** dipakai untuk menyaring chart. Kalau semua hal dianggap setup, akhirnya kamu akan overtrade. Tapi kalau kamu punya aturan baca yang jelas, market jadi lebih mudah dipilah: mana yang A+, mana yang biasa saja, dan mana yang sebaiknya dilewati.
 
 ## Cara Membacanya di Chart
 

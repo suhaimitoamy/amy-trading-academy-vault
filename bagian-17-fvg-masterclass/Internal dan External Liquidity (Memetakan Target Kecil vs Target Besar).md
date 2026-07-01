@@ -2,7 +2,7 @@
 
 Bagian 17 — Advanced Liquidity Mapping
 
-# [[Internal dan [[External Liquidity]] (Memetakan Target Kecil vs Target Besar)]]
+# [[Internal dan External Liquidity]] (Memetakan Target Kecil vs Target Besar)]]
 
 **Analogi Amy:** "Pasar bergerak seperti ombak di lautan; ada riak kecil di permukaan dan ada arus besar di kedalaman. Memahami perbedaan antara liquidity internal dan eksternal adalah kunci untuk mengetahui apakah harga sedang melakukan koreksi sementara atau sedang menuju tujuan akhirnya."
 

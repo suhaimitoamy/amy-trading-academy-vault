@@ -2,7 +2,7 @@
 
 Bagian 21 — Session Timing Advanced
 
-# [[Bedanya [[Judas Swing]] London vs New York]]
+# [[Bedanya Judas Swing]] London vs New York]]
 
 **Analogi Amy:** "[[Judas Swing]] adalah gerakan awal yang menipu ekspektasi market sebelum arah yang lebih jujur terlihat. Namun, Judas di London dan Judas di New York tidak punya fungsi yang sama. London sering membangun arah harian, sedangkan New York lebih sering menguji, menegaskan, atau membatalkan arah yang sudah dibentuk sebelumnya."
 
