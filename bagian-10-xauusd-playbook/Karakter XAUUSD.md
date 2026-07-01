@@ -41,13 +41,13 @@ Saat pasar global panik, institusi dan bank sentral akan berbondong-bondong memb
 
 Dalam kacamata Smart Money Concepts (SMC) dan Inner Circle Trader (ICT), Gold adalah salah satu instrumen yang paling agresif dalam mencari dan membersihkan likuiditas ([[Liquidity Sweep]]).
 
-Harga sering kali akan sengaja menembus level Support atau Resistance kunci, menyapu Stop Loss para trader ritel, sebelum akhirnya berbalik arah dengan sangat cepat. Gerakan memancing likuiditas di Gold jauh lebih dalam dan tajam dibandingkan EURUSD atau GBPUSD.
+Harga sering kali akan sengaja menembus level [[Support]] atau [[Resistance]] kunci, menyapu Stop Loss para trader ritel, sebelum akhirnya berbalik arah dengan sangat cepat. Gerakan memancing likuiditas di Gold jauh lebih dalam dan tajam dibandingkan EURUSD atau GBPUSD.
 
-Karena itu, di Gold, melihat harga menembus sebuah *resistance* bukanlah sinyal pasti untuk *buy breakout*. Seringkali, itu hanyalah sebuah manipulasi ([[Judas Swing]]) untuk mencari bahan bakar dari para pembeli telat, lalu menjatuhkan harganya ke bawah dengan kejam.
+Karena itu, di Gold, melihat harga menembus sebuah *[[Resistance|resistance]]* bukanlah sinyal pasti untuk *buy breakout*. Seringkali, itu hanyalah sebuah manipulasi ([[Judas Swing]]) untuk mencari bahan bakar dari para pembeli telat, lalu menjatuhkan harganya ke bawah dengan kejam.
 
 ## 5. Peran Angka Psikologis (Round Numbers)
 
-Pasar Gold sangat menghormati angka bulat (round numbers) utama, seperti $2000, $2050, atau $2100 per troy ounce. Area-area harga ini sering kali berfungsi sebagai Support atau Resistance psikologis yang kuat. Banyak trader, institusi besar, bahkan algoritma meletakkan order di sekitar angka-angka "cantik" ini.
+Pasar Gold sangat menghormati angka bulat (round numbers) utama, seperti $2000, $2050, atau $2100 per troy ounce. Area-area harga ini sering kali berfungsi sebagai [[Support]] atau [[Resistance]] psikologis yang kuat. Banyak trader, institusi besar, bahkan algoritma meletakkan order di sekitar angka-angka "cantik" ini.
 
 Jadi, jika kamu melihat harga Gold mendekati level psikologis seperti ini, kamu harus ekstra waspada. Area tersebut kemungkinan besar akan menjadi area pertarungan sengit antara *buyer* dan *seller*, atau tempat terjadinya reaksi pembalikan harga (rejection).
 

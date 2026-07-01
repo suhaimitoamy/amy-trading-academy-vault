@@ -4,14 +4,14 @@ Bagian 06 — ICT Core
 
 # [[MSS yang Valid]]
 
-Kalau CISD adalah tanda-tanda awal perubahan arah, maka **MSS (Market Structure Shift)** adalah konfirmasi resmi bahwa tren (struktur pasar) benar-benar telah bergeser. MSS adalah momen di mana harga tidak sekadar memecah satu candle, tapi memecah struktur Swing utuh.
+Kalau CISD adalah tanda-tanda awal perubahan arah, maka **MSS ([[Market Structure Shift]])** adalah konfirmasi resmi bahwa tren (struktur pasar) benar-benar telah bergeser. MSS adalah momen di mana harga tidak sekadar memecah satu candle, tapi memecah struktur Swing utuh.
 
 ## Apa Beda Break of Structure (BOS) dan MSS?
 
-Di banyak materi SMC, kamu akan mendengar BOS dan CHoCH (Change of Character). Di dunia ICT, kita lebih sering menggunakan istilah **MSS (Market Structure Shift)** untuk menandakan perubahan tren yang sesungguhnya.
+Di banyak materi SMC, kamu akan mendengar BOS dan CHoCH (Change of Character). Di dunia ICT, kita lebih sering menggunakan istilah **MSS ([[Market Structure Shift]])** untuk menandakan perubahan tren yang sesungguhnya.
 
 * **BOS (Break of Structure):** Harga menembus struktur searah dengan tren. Contoh: Tren sedang naik (Bullish), lalu harga menembus Swing High untuk membuat Higher High (HH) baru. Ini namanya BOS.
-* **MSS (Market Structure Shift):** Harga menembus struktur berlawanan arah dari tren sebelumnya. Contoh: Tren sedang naik, membuat Higher Low (HL), lalu tiba-tiba harga terjun menembus HL tersebut. Ini adalah MSS Bearish.
+* **MSS ([[Market Structure Shift]]):** Harga menembus struktur berlawanan arah dari tren sebelumnya. Contoh: Tren sedang naik, membuat Higher Low (HL), lalu tiba-tiba harga terjun menembus HL tersebut. Ini adalah MSS Bearish.
 
 ## Syarat [[MSS yang Valid]]
 

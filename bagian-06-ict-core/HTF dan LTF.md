@@ -16,7 +16,7 @@ Dalam analisis teknikal, melihat chart dari satu sudut pandang saja sama seperti
 
 ## Pembagian Tugas: HTF untuk Arah, LTF untuk Eksekusi
 
-Kesalahan fatal pemula adalah mencari arah tren di LTF. Saat melihat M5 sedang naik tajam, mereka pikir harga akan terbang ke bulan. Padahal di Daily (HTF), harga baru saja menyentuh area *Resistance / Premium* yang sangat kuat dan siap untuk turun.
+Kesalahan fatal pemula adalah mencari arah tren di LTF. Saat melihat M5 sedang naik tajam, mereka pikir harga akan terbang ke bulan. Padahal di Daily (HTF), harga baru saja menyentuh area *[[Resistance]] / Premium* yang sangat kuat dan siap untuk turun.
 
 Berikut adalah cara kerja yang benar (Top-Down Analysis):
 

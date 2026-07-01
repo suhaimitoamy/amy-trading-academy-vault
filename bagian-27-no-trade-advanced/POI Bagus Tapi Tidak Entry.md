@@ -30,7 +30,7 @@ Bayangkan kamu memiliki restoran dengan makanan paling enak di kota (POI bagus).
 
 Banyak trader yang mengadopsi pendekatan *set-and-forget*. Mereka memasang *Buy Limit* di POI H4 dan meninggalkannya. Di level *advanced*, kita sering menggunakan konfirmasi. Ketika harga menyentuh POI Higher Timeframe (HTF) yang sangat bagus, kita turun ke Lower Timeframe (M15, M5, atau M1) untuk melihat apakah ada jejak kaki smart money yang membela area tersebut.
 
-Kita akan "TIDAK ENTRY" di POI yang bagus jika di LTF harga tidak menunjukkan tanda-tanda perubahan karakter (*Change of Character* / CHoCH) atau pergeseran struktur pasar (*Market Structure Shift* / MSS). Jika harga terjun ke POI H4 dengan momentum bearish yang sangat masif, membentuk *candle marubozu* merah tebal berturut-turut, menangkap pisau yang sedang jatuh (*catching a falling knife*) adalah tindakan bunuh diri.
+Kita akan "TIDAK ENTRY" di POI yang bagus jika di LTF harga tidak menunjukkan tanda-tanda perubahan karakter (*Change of Character* / CHoCH) atau pergeseran struktur pasar (*[[Market Structure Shift]]* / MSS). Jika harga terjun ke POI H4 dengan momentum bearish yang sangat masif, membentuk *candle marubozu* merah tebal berturut-turut, menangkap pisau yang sedang jatuh (*catching a falling knife*) adalah tindakan bunuh diri.
 
 Meskipun POI itu sangat valid secara struktur HTF, ketiadaan konfirmasi LTF berarti smart money belum siap menyerap tekanan jual tersebut. Kita lebih memilih untuk membiarkan harga menembus POI tersebut daripada menyumbangkan uang kita secara sia-sia.
 

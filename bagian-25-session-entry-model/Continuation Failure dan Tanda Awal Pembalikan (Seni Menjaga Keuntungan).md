@@ -1,6 +1,6 @@
 [Beranda](../index.html) › [Bagian 25 — Turtle Soup & Smart Money Reversal](index.html)
 
-Bagian 25 — Turtle Soup & Smart Money Reversal
+Bagian 25 — [[Turtle Soup]] & Smart Money Reversal
 
 # [[Continuation Failure dan Tanda Awal Pembalikan (Seni Menjaga Keuntungan)]]
 
@@ -51,7 +51,7 @@ Harga mencoba melanjutkan tren tetapi gagal membuat struktur baru.
 
 ### Opposite Structure Break
 
-Struktur kecil ke arah berlawanan mulai ditembus. Ini bisa berkembang menjadi **Market Structure Shift (MSS)** yang berlawanan arah.
+Struktur kecil ke arah berlawanan mulai ditembus. Ini bisa berkembang menjadi **[[Market Structure Shift]] (MSS)** yang berlawanan arah.
 
 ## 2. Retracement Sehat vs [[Continuation Failure]]
 
@@ -122,7 +122,7 @@ Struktur minor mulai ditembus ke arah lawan.
 
 ### 3. FVG tidak lagi dihormati
 
-Harga masuk kembali dan bertahan di dalam area yang sebelumnya menjadi support/resistance.
+Harga masuk kembali dan bertahan di dalam area yang sebelumnya menjadi [[Support|support]]/[[Resistance|resistance]].
 
 ### 4. Reaksi di area penting melemah
 

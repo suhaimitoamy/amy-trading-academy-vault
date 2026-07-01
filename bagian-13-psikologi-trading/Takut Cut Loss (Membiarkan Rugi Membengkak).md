@@ -10,7 +10,7 @@ Oleh karena itu, otak kita secara otomatis menciptakan mekanisme pertahanan diri
 
 ## Harapan (Hope) Bukanlah Strategi Trading
 
-Dalam investasi dan trading profesional, "Harapan" adalah strategi yang paling buruk. Ketika analisamu sudah terbukti salah (misalnya harga menembus batas invalidasi atau *Support/Resistance* penting), kamu tidak seharusnya berharap. Kamu harus bertindak menyelamatkan sisa modal.
+Dalam investasi dan trading profesional, "Harapan" adalah strategi yang paling buruk. Ketika analisamu sudah terbukti salah (misalnya harga menembus batas invalidasi atau *[[Support]]/[[Resistance]]* penting), kamu tidak seharusnya berharap. Kamu harus bertindak menyelamatkan sisa modal.
 
 Penyakit umum pemula adalah mencopot *Stop Loss* (SL) yang sudah mereka pasang sejak awal, hanya karena melihat harga bergerak mendekati garis merah tersebut. Mereka beralasan, *"Kasih ruang napas sedikit lagi deh biar nggak kesentuh jarumnya."* Lalu harga turun lagi, SL digeser lagi. Sedikit lagi, dan sedikit lagi. Sampai akhirnya, kerugian yang awalnya cuma 1% dari modal, membengkak menjadi 30%, 50%, dan akhirnya tak terselamatkan.
 

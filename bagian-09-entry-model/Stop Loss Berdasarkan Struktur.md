@@ -28,8 +28,8 @@ Level X inilah yang kita sebut sebagai *Invalidation Point* atau titik batal. Da
 
 Saat kamu membuka posisi Buy berdasarkan tren yang sedang naik (bullish), kamu meyakini bahwa institusi sedang melindungi posisi mereka agar harga tidak jatuh terlalu dalam. Berikut cara menaruh SL-nya:
 
-* **Di Bawah Swing Low Terakhir:** Ini adalah level paling logis. Jika harga ternyata turun dan menembus *Swing Low* terakhir, itu berarti terjadi *Market Structure Shift (MSS)* menjadi tren turun (bearish). Jika tren sudah berubah jadi turun, posisimu yang Buy sudah tidak valid lagi.
-* **Di Bawah [[Order Block]] (OB) Bullish:** Jika kamu *entry* tepat di area *[[Fair Value Gap]] (FVG)* atau di pangkal *[[Order Block]]*, kamu bisa meletakkan SL sedikit di bawah titik terendah dari *candle* OB tersebut. Tembusnya level ini menandakan Smart Money sudah tidak tertarik melindungi *support* tersebut.
+* **Di Bawah Swing Low Terakhir:** Ini adalah level paling logis. Jika harga ternyata turun dan menembus *Swing Low* terakhir, itu berarti terjadi *[[Market Structure Shift]] (MSS)* menjadi tren turun (bearish). Jika tren sudah berubah jadi turun, posisimu yang Buy sudah tidak valid lagi.
+* **Di Bawah [[Order Block]] (OB) Bullish:** Jika kamu *entry* tepat di area *[[Fair Value Gap]] (FVG)* atau di pangkal *[[Order Block]]*, kamu bisa meletakkan SL sedikit di bawah titik terendah dari *candle* OB tersebut. Tembusnya level ini menandakan Smart Money sudah tidak tertarik melindungi *[[Support|support]]* tersebut.
 
 ### 2. Penempatan SL untuk Posisi Sell (Short)
 

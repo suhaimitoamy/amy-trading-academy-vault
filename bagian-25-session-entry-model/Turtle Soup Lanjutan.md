@@ -1,10 +1,10 @@
 [Beranda](../index.html) › [Bagian 25 — Turtle Soup & Smart Money Reversal](index.html)
 
-Bagian 25 — Turtle Soup & Smart Money Reversal
+Bagian 25 — [[Turtle Soup]] & Smart Money Reversal
 
 # [[Turtle Soup Lanjutan]]
 
-Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati fondasi 1–15, jadi halaman ini fokus ke **memakai Turtle Soup sebagai model reversal setelah high/low penting disapu**. Tujuannya sederhana: kamu tidak cuma tahu nama konsepnya, tapi bisa memutuskan apakah konsep itu layak dipakai untuk entry atau harus diabaikan.
+Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati fondasi 1–15, jadi halaman ini fokus ke **memakai [[Turtle Soup]] sebagai model reversal setelah high/low penting disapu**. Tujuannya sederhana: kamu tidak cuma tahu nama konsepnya, tapi bisa memutuskan apakah konsep itu layak dipakai untuk entry atau harus diabaikan.
 
 **[[Turtle Soup Lanjutan]]** dipakai untuk menyaring chart. Kalau semua hal dianggap setup, akhirnya kamu akan overtrade. Tapi kalau kamu punya aturan baca yang jelas, market jadi lebih mudah dipilah: mana yang A+, mana yang biasa saja, dan mana yang sebaiknya dilewati.
 

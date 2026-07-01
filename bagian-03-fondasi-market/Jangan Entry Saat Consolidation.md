@@ -16,7 +16,7 @@ Aturan emas dalam Smart Money Concepts (SMC) sangat sederhana: **Jangan pernah e
 
 Mari kembali ke bab sebelumnya tentang siklus AMD. Consolidation adalah wujud dari fase **Accumulation**. Di fase ini, Smart Money (Big Players) sedang membangun posisi secara diam-diam. Mereka sengaja menahan harga di dalam sebuah "kotak" agar tidak meledak terlalu cepat.
 
-Di dalam kotak ini, pergerakan harga sifatnya sangat acak (random). Harga bisa naik sedikit seolah mau breakout, lalu dibanting turun. Lalu turun seolah mau jebol support, tapi ditarik naik lagi.
+Di dalam kotak ini, pergerakan harga sifatnya sangat acak (random). Harga bisa naik sedikit seolah mau breakout, lalu dibanting turun. Lalu turun seolah mau jebol [[Support|support]], tapi ditarik naik lagi.
 
 **Analogi Tawuran:**  
 Anggaplah area Consolidation itu seperti dua geng besar yang sedang bersiap-siap tawuran. Mereka saling lempar batu dari jarak jauh, tapi belum ada pihak yang maju menyerang.
@@ -28,7 +28,7 @@ Sebagai warga sipil (trader retail), ngapain kamu nekat jalan kaki di tengah lap
 
 ![Gambar materi](images/materi/bagian-03-fondasi-market/05-jangan-entry-saat-consolidation-1782102580363-3.jpg)
 
-Banyak trader retail mencoba menerapkan strategi "Ping-Pong" di area ini. Mereka Buy di support terbawah kotak, dan Sell di resistance teratas kotak. Awalnya mungkin profit satu dua kali.
+Banyak trader retail mencoba menerapkan strategi "Ping-Pong" di area ini. Mereka Buy di [[Support|support]] terbawah kotak, dan Sell di [[Resistance|resistance]] teratas kotak. Awalnya mungkin profit satu dua kali.
 
 Tapi ingat, institusi **butuh likuiditas**. Mereka tahu persis di mana kamu menaruh Stop Loss (yaitu persis di luar garis kotak tersebut). Maka apa yang terjadi? Harga akan mendadak menusuk ke atas (memakan SL para Penjual), lalu dalam hitungan menit menusuk ke bawah (memakan SL para Pembeli). Ini adalah fase *Manipulation* yang akan menyapu bersih saldo akun yang mencoba bermain-main di dalam kotak.
 

@@ -24,7 +24,7 @@ Saat harga mendekati PDH atau PDL di hari ini, jangan panik atau buru-buru masuk
 
 Ini adalah skenario yang paling sering memakan korban trader ritel (biasa disebut *Stop Hunt* atau Manipulasi).
 
-Misalnya, harga hari ini perlahan naik mendekati PDH. Begitu harga sedikit menembus PDH, banyak trader ritel yang berpikir, *"Wah, Resistance jebol! Breakout! Buy sekarang!"*. Tapi yang terjadi selanjutnya, harga tiba-tiba berbalik arah (*reversal*) dengan sangat kencang ke bawah.
+Misalnya, harga hari ini perlahan naik mendekati PDH. Begitu harga sedikit menembus PDH, banyak trader ritel yang berpikir, *"Wah, [[Resistance]] jebol! Breakout! Buy sekarang!"*. Tapi yang terjadi selanjutnya, harga tiba-tiba berbalik arah (*reversal*) dengan sangat kencang ke bawah.
 
 **Kenapa?** Karena Smart Money hanya berniat menembus PDH sedikit untuk "menyapu" *Buy Stop* dan *Stop Loss* (mengambil likuiditas), setelah kantong mereka penuh, mereka membanting harga turun menuju PDL.
 
@@ -34,9 +34,9 @@ Misalnya, harga hari ini perlahan naik mendekati PDH. Begitu harga sedikit menem
 
 Skenario ini terjadi saat Daily Bias sedang sangat kuat (misalnya tren sedang sangat Bullish dan didukung fundamental besar). Harga menembus PDH dengan *Candle Marubozu* besar (*Displacement* / momentum kuat) dan tidak kembali turun.
 
-Pada skenario ini, PDH yang tadinya menjadi target (*Resistance* / ERL), kini berubah fungsi menjadi pijakan baru (*Support*) untuk melanjutkan kenaikan.
+Pada skenario ini, PDH yang tadinya menjadi target (*[[Resistance]]* / ERL), kini berubah fungsi menjadi pijakan baru (*[[Support]]*) untuk melanjutkan kenaikan.
 
-**Cara Entry:** Jangan kejar harga yang sedang lari! Tunggu harga menembus PDH dengan jelas, tinggalkan *[[Fair Value Gap]] (FVG)*. Saat harga *pullback* (koreksi) turun kembali mengetes area di dekat PDH (yang kini jadi *support*), cari konfirmasi di M5 untuk posisi *Buy* lanjutan.
+**Cara Entry:** Jangan kejar harga yang sedang lari! Tunggu harga menembus PDH dengan jelas, tinggalkan *[[Fair Value Gap]] (FVG)*. Saat harga *pullback* (koreksi) turun kembali mengetes area di dekat PDH (yang kini jadi *[[Support|support]]*), cari konfirmasi di M5 untuk posisi *Buy* lanjutan.
 
 **Waktu itu Krusial (Time & Price):** Sweep (Manipulasi) paling sering terjadi di ujung Sesi Asia (Frankfurt Open) atau awal pembukaan Sesi London. Hati-hati jika harga menembus PDH/PDL di waktu-waktu transisi ini.
 

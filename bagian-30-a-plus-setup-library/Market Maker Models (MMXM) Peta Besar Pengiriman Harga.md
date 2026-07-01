@@ -27,15 +27,15 @@ Mari kita bedah model *Sell* (ketika harga akan berbalik turun):
 
 1. **Original Consolidation (OC):** Harga bergerak *sideways* dalam waktu yang cukup lama. Di sinilah banyak liquidity terkumpul di atas (BSL) dan di bawah (SSL). Ini adalah target akhir algoritma.
 2. **Accumulation (Sisi Kiri - Buy Curve):** Harga menembus konsolidasi ke atas. Trader ritel mengira ini adalah *breakout bullish*. Dalam pergerakan naik ini, akan ada konsolidasi-konsolidasi kecil yang disebut *Re-Accumulation*.
-3. **Smart Money Reversal (SMR - Puncak):** Harga menyapu [[Liquidity Pool]] makro (misal: *Old High* di *Higher Timeframe*), membentuk *Market Structure Shift* (MSS) ke bawah. Ini adalah titik balik resmi.
+3. **Smart Money Reversal (SMR - Puncak):** Harga menyapu [[Liquidity Pool]] makro (misal: *Old High* di *Higher Timeframe*), membentuk *[[Market Structure Shift]]* (MSS) ke bawah. Ini adalah titik balik resmi.
 4. **Distribution (Sisi Kanan - Sell Curve):** Harga mulai turun. Di sinilah *setup* kamu (FVG, OB) paling akurat. Harga akan turun tajam dan agresif.
-5. **Re-Distribution & Target:** Harga terus menembus dukungan ritel (*support*) yang terbentuk di sisi kiri, hingga akhirnya harga kembali masuk dan menyapu *Original Consolidation* di tahap 1. Selesai.
+5. **Re-Distribution & Target:** Harga terus menembus dukungan ritel (*[[Support|support]]*) yang terbentuk di sisi kiri, hingga akhirnya harga kembali masuk dan menyapu *Original Consolidation* di tahap 1. Selesai.
 
 *(Market Maker Buy Model / MMBM adalah kebalikan persis dari proses ini).*
 
 ## 3. "The Left Curve Provides The Target" (Sisi Kiri Adalah Peta)
 
-Keajaiban MMXM terletak pada simetrinya. Segala rintangan (konsolidasi kecil, [[Order Block]], atau level support/resistance) yang terbentuk saat harga *bergerak ke arah yang salah* (Sisi Kiri), akan menjadi **Target liquidity** yang mudah ditembus saat harga bergerak di *Sisi Kanan*.
+Keajaiban MMXM terletak pada simetrinya. Segala rintangan (konsolidasi kecil, [[Order Block]], atau level [[Support|support]]/[[Resistance|resistance]]) yang terbentuk saat harga *bergerak ke arah yang salah* (Sisi Kiri), akan menjadi **Target liquidity** yang mudah ditembus saat harga bergerak di *Sisi Kanan*.
 
 Artinya, jika kamu sudah berhasil mengonfirmasi bahwa *Smart Money Reversal* (SMR) telah terjadi, kamu tidak perlu menebak-nebak di mana Take Profit (TP) kamu. Kamu hanya perlu melihat ke sisi kiri layar. Setiap lembah kecil yang ada di sisi kiri adalah *[[Draw on Liquidity]]* (Magnet Harga) di sisi kanan, hingga bermuara kembali ke *Original Consolidation*.
 
@@ -43,8 +43,8 @@ Artinya, jika kamu sudah berhasil mengonfirmasi bahwa *Smart Money Reversal* (SM
 
 Kesalahan paling fatal dari trader teknikal standar adalah mereka tidak tahu di fase mana mereka berada.
 
-Misalkan harga sedang berada di fase akhir Distribusi menuju *Original Consolidation* di bawah. Harga sedang turun deras. Seorang trader melihat ada zona *Support* klasik atau sebuah *[[Order Block]] Bullish* yang tertinggal di sisi kiri kurva. Ia memasang posisi *Buy Limit* di sana.
-Hasilnya? Harganya tembus tanpa perlawanan. Mengapa? Karena di dalam MMXM, setiap penahanan (*support/resistance*) di sisi kiri **dirancang untuk dihancurkan** oleh sisi kanan. Sisi kiri hanyalah "bahan bakar" liquidity. Jangan pernah mencoba menjadi pahlawan dengan menahan laju sisi kanan algoritma.
+Misalkan harga sedang berada di fase akhir Distribusi menuju *Original Consolidation* di bawah. Harga sedang turun deras. Seorang trader melihat ada zona *[[Support]]* klasik atau sebuah *[[Order Block]] Bullish* yang tertinggal di sisi kiri kurva. Ia memasang posisi *Buy Limit* di sana.
+Hasilnya? Harganya tembus tanpa perlawanan. Mengapa? Karena di dalam MMXM, setiap penahanan (*[[Support|support]]/[[Resistance|resistance]]*) di sisi kiri **dirancang untuk dihancurkan** oleh sisi kanan. Sisi kiri hanyalah "bahan bakar" liquidity. Jangan pernah mencoba menjadi pahlawan dengan menahan laju sisi kanan algoritma.
 
 ## 5. Glosarium Bab 1
 

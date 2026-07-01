@@ -142,7 +142,7 @@ Kondisi ini sering disebut **Failure Swing**.
 
 ### 5. Harga kembali masuk ke area yang seharusnya ditinggalkan
 
-Misalnya, setelah displacement bullish meninggalkan FVG, harga justru masuk terlalu dalam atau bahkan close kembali di area yang seharusnya menjadi support. Ini memberi tanda bahwa dorongan sebelumnya mulai kehilangan kekuatan.
+Misalnya, setelah displacement bullish meninggalkan FVG, harga justru masuk terlalu dalam atau bahkan close kembali di area yang seharusnya menjadi [[Support|support]]. Ini memberi tanda bahwa dorongan sebelumnya mulai kehilangan kekuatan.
 
 ### 6. Tidak ada follow-through
 

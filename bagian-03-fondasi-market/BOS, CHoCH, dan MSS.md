@@ -29,7 +29,7 @@ Katakanlah harga sedang asyik Uptrend (naik). Tiba-tiba, bukannya membuat puncak
 
 Sifat CHoCH biasanya terjadi di *timeframe* kecil (misalnya M5 atau M1) sebagai tanda awal sebelum tren besar benar-benar patah. Namun ingat, CHoCH belum menjamin 100% tren berbalik. Kadang ia hanya gerakan tipuan (manipulasi).
 
-## 3. MSS (Market Structure Shift)
+## 3. MSS ([[Market Structure Shift]])
 
 ![Gambar materi](images/materi/bagian-03-fondasi-market/07-bos-choch-mss-1782175431740-4.jpg)
 

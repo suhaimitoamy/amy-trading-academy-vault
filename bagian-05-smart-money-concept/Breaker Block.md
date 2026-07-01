@@ -4,7 +4,7 @@ Bagian 05 — Smart Money Concept
 
 # [[Breaker Block]]
 
-Dalam trading konvensional, kamu mungkin sering mendengar istilah **"Support Become Resistance (SBR)"** atau **"Resistance Become Support (RBS)"**. Saat sebuah area support ditembus kuat ke bawah, ia sering kali berubah fungsi menjadi area resistance yang menahan harga naik.
+Dalam trading konvensional, kamu mungkin sering mendengar istilah **"[[Support]] Become [[Resistance]] (SBR)"** atau **"[[Resistance]] Become [[Support]] (RBS)"**. Saat sebuah area [[Support|support]] ditembus kuat ke bawah, ia sering kali berubah fungsi menjadi area [[Resistance|resistance]] yang menahan harga naik.
 
 Dalam Smart Money Concept (SMC), kita memiliki versi yang jauh lebih spesifik, tajam, dan memiliki probabilitas tinggi dari konsep tersebut, yang dinamakan **[[Breaker Block]]**.
 
@@ -20,7 +20,7 @@ Proses mitigasi di area OB yang gagal inilah yang menjadikan area tersebut sebua
 
 ## Struktur Wajib [[Breaker Block]]
 
-Jangan menyamakan setiap Support/Resistance yang tertembus sebagai [[Breaker Block]]. Sebuah [[Breaker Block]] yang valid *wajib* memiliki struktur pergerakan yang spesifik, yaitu pola sapuan likuiditas (Stop Hunt).
+Jangan menyamakan setiap [[Support]]/[[Resistance]] yang tertembus sebagai [[Breaker Block]]. Sebuah [[Breaker Block]] yang valid *wajib* memiliki struktur pergerakan yang spesifik, yaitu pola sapuan likuiditas (Stop Hunt).
 
 **Contoh Struktur Bearish [[Breaker Block]] (Peluang Sell):**
 

@@ -44,7 +44,7 @@ Katakanlah harga baru saja melesat kencang ke atas dan berhasil menembus *Swing 
 
 **Kenapa?** Karena target utama (ERL) sudah tercapai. Pesta likuiditas di pucuk sudah selesai diambil oleh Smart Money. Sesuai rumus, setelah ERL diambil, harga akan mencari IRL (area FVG) di arah yang berlawanan untuk menyeimbangkan pasar. Jadi, kita bisa mencari setup *Sell* untuk menargetkan FVG (IRL) yang ada di bawah.
 
-**Hati-hati Jebakan Breakout Trader:** Ritel trader sering tertipu saat harga menyapu ERL. Mereka melihat harga menembus *Resistance* kuat, lalu mereka langsung *Buy (Breakout Trading)*. Padahal, bagi Smart Money, itu adalah area untuk *Take Profit* atau justru mulai membuka posisi *Sell* menuju IRL!
+**Hati-hati Jebakan Breakout Trader:** Ritel trader sering tertipu saat harga menyapu ERL. Mereka melihat harga menembus *[[Resistance]]* kuat, lalu mereka langsung *Buy (Breakout Trading)*. Padahal, bagi Smart Money, itu adalah area untuk *Take Profit* atau justru mulai membuka posisi *Sell* menuju IRL!
 
 ## Kesimpulan
 

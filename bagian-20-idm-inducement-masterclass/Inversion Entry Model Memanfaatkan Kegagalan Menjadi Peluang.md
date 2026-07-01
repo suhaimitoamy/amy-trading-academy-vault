@@ -8,7 +8,7 @@ Bagian 20 — FVG, OB, CE & IFVG Decision Model
 
 ## Entry Itu Urutan, Bukan Reaksi Panik
 
-Banyak trader memiliki pola pikir yang kaku: "Jika ini adalah *Bullish FVG*, maka saya harus *Buy* di sini." Masalahnya, pasar tidak selalu bergerak sesuai keinginan kita. Seringkali, sebuah area yang seharusnya menjadi *support* justru ditembus dengan mudah. Trader yang kaku akan terus mencoba *Buy* dan akhirnya mengalami kerugian beruntun. Sebaliknya, trader yang memahami **Inversion Entry Model** akan melihat penembusan tersebut sebagai sinyal bahwa kontrol pasar telah berpindah tangan.
+Banyak trader memiliki pola pikir yang kaku: "Jika ini adalah *Bullish FVG*, maka saya harus *Buy* di sini." Masalahnya, pasar tidak selalu bergerak sesuai keinginan kita. Seringkali, sebuah area yang seharusnya menjadi *[[Support|support]]* justru ditembus dengan mudah. Trader yang kaku akan terus mencoba *Buy* dan akhirnya mengalami kerugian beruntun. Sebaliknya, trader yang memahami **Inversion Entry Model** akan melihat penembusan tersebut sebagai sinyal bahwa kontrol pasar telah berpindah tangan.
 
 Memahami **Inversion FVG (iFVG)** dan bagaimana menggunakannya sebagai model *entry* adalah salah satu keahlian tingkat lanjut dalam ICT. Ini memungkinkan kamu untuk tetap selaras dengan aliran pesanan (*Order Flow*) yang sedang berlangsung, bahkan saat ide awal kamu salah. Kita akan membongkar logika di balik perubahan fungsi area, kriteria *Inversion* yang valid, dan bagaimana mengeksekusinya dengan risiko yang terukur.
 
@@ -18,8 +18,8 @@ Inversion Entry Model adalah strategi masuk ke pasar menggunakan area **[[Fair V
 
 **Logika Perubahan Fungsi:**
 
-* **Bullish FVG Inversion:** Sebuah FVG yang awalnya dibuat untuk *Buy*, namun ditembus ke bawah dengan kuat. Kini ia berfungsi sebagai area *Resistance* untuk *Sell*.
-* **Bearish FVG Inversion:** Sebuah FVG yang awalnya dibuat untuk *Sell*, namun ditembus ke atas dengan kuat. Kini ia berfungsi sebagai area *Support* untuk *Buy*.
+* **Bullish FVG Inversion:** Sebuah FVG yang awalnya dibuat untuk *Buy*, namun ditembus ke bawah dengan kuat. Kini ia berfungsi sebagai area *[[Resistance]]* untuk *Sell*.
+* **Bearish FVG Inversion:** Sebuah FVG yang awalnya dibuat untuk *Sell*, namun ditembus ke atas dengan kuat. Kini ia berfungsi sebagai area *[[Support]]* untuk *Buy*.
 
 ## 2. Kriteria Inversion yang Valid
 
@@ -29,14 +29,14 @@ Tidak semua FVG yang ditembus otomatis menjadi *Inversion* yang bagus. Kita butu
 
 1. **Displacement:** Penembusan area FVG harus dilakukan dengan *candle* yang besar dan tegas.
 2. **Body Close:** Harga harus ditutup (*close*) di luar area FVG tersebut pada timeframe yang relevan.
-3. **Market Structure Shift (MSS):** Idealnya, penembusan FVG tersebut juga mengakibatkan perubahan struktur pasar.
+3. **[[Market Structure Shift]] (MSS):** Idealnya, penembusan FVG tersebut juga mengakibatkan perubahan struktur pasar.
 4. **Retest:** Harga kembali ke area FVG yang sudah jebol tersebut untuk melakukan *re-pricing*.
 
 ## Patokan Cepat Saat Mengambil Keputusan
 
 **Patokan singkat:**
 
-* ****Fungsi Awal**** — **[[Fair Value Gap]] (FVG) Biasa:** Menahan harga (Support/Resistance) | **Inversion FVG (iFVG):** Gagal menahan harga
+* ****Fungsi Awal**** — **[[Fair Value Gap]] (FVG) Biasa:** Menahan harga ([[Support]]/[[Resistance]]) | **Inversion FVG (iFVG):** Gagal menahan harga
 * ****Arah Entry**** — **[[Fair Value Gap]] (FVG) Biasa:** Searah dengan pembentukan FVG | **Inversion FVG (iFVG):** Berlawanan dengan pembentukan awal
 * ****Psikologi**** — **[[Fair Value Gap]] (FVG) Biasa:** Menunggu kelanjutan tren | **Inversion FVG (iFVG):** Menunggu konfirmasi pembalikan/transisi
 * ****Kekuatan**** — **[[Fair Value Gap]] (FVG) Biasa:** Tergantung pada *Order Flow* | **Inversion FVG (iFVG):** Sangat kuat jika disertai *Displacement*
@@ -72,7 +72,7 @@ Inversion sangat kuat karena ia menunjukkan **kegagalan satu sisi pasar**. Saat 
 ## 8. Glosarium Bab 8
 
 * **Inversion FVG (iFVG):** [[Fair Value Gap]] yang telah ditembus dan kini berfungsi sebagai area berlawanan.
-* **Failed Level:** Level harga yang gagal menjalankan fungsinya sebagai support atau resistance.
+* **Failed Level:** Level harga yang gagal menjalankan fungsinya sebagai [[Support|support]] atau [[Resistance|resistance]].
 * **Order Flow Transition:** Proses perpindahan kontrol pasar dari pembeli ke penjual atau sebaliknya.
 * **Re-test:** Pergerakan harga kembali ke level yang baru saja ditembus untuk menguji kekuatannya.
 * **Displacement:** Pergerakan harga yang tajam dan bervolume tinggi.

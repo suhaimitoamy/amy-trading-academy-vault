@@ -32,7 +32,7 @@ Saat berita besar keluar, likuiditas bisa mengering sesaat, spread (selisih harg
 
 ## 3. Saat Tidak Ada Konfirmasi Jelas di [[Killzone]]
 
-Kamu sudah punya "Bias" arah market. Harga sudah masuk ke area POI (Point of Interest) kamu seperti FVG atau [[Order Block]] di timeframe besar (H1/H4). Tapi saat kamu zoom-in ke M15 atau M5, harga cuma diam atau terus menembus area tersebut tanpa menunjukkan tanda-tanda berhenti (tanpa *Market Structure Shift* atau *ChoCh*).
+Kamu sudah punya "Bias" arah market. Harga sudah masuk ke area POI (Point of Interest) kamu seperti FVG atau [[Order Block]] di timeframe besar (H1/H4). Tapi saat kamu zoom-in ke M15 atau M5, harga cuma diam atau terus menembus area tersebut tanpa menunjukkan tanda-tanda berhenti (tanpa *[[Market Structure Shift]]* atau *ChoCh*).
 
 Jangan asal tebak pucuk dan tangkap pisau jatuh! Kalau market tidak memberikan konfirmasi pembalikan (seperti [[Liquidity Grab]] + MSS + FVG), berarti Smart Money belum masuk untuk memutarbalikkan harga. Sabar. Kalau konfirmasinya tidak ada, jangan paksakan entry. Setidaknya uangmu tetap aman di akun.
 

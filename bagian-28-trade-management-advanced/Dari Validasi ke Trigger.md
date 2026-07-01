@@ -70,7 +70,7 @@ Struktur membantu kita membaca apakah market masih melanjutkan arah sebelumnya a
 Beberapa hal yang biasanya dicek:
 
 * apakah market masih membentuk HH/HL atau LH/LL
-* apakah sudah terjadi Market Structure Shift (MSS) atau perubahan karakter
+* apakah sudah terjadi [[Market Structure Shift]] (MSS) atau perubahan karakter
 * apakah ada Displacement yang menandakan order flow mulai berpindah
 
 Struktur penting karena entry yang bagus biasanya selaras dengan narasi struktur, bukan melawannya secara buta.
@@ -142,7 +142,7 @@ Dengan trigger, kita tidak asal masuk hanya karena harga menyentuh POI. Kita men
 
 Berikut beberapa trigger yang umum digunakan dalam pendekatan SMC/ICT.
 
-### a. Market Structure Shift (MSS)
+### a. [[Market Structure Shift]] (MSS)
 
 Trigger ini muncul ketika struktur kecil berubah arah setelah harga masuk ke area yang kita incar.
 

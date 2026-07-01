@@ -15,7 +15,7 @@ Harga hanya akan bergerak dari dan ke dua tempat ini:
 1. **Liquidity (Likuiditas):** Area di mana banyak uang terkumpul (Stop Loss ritel di atas High atau di bawah Low).
 2. **Imbalance / Inefficiency (FVG):** Celah kosong di mana harga bergerak terlalu cepat (hanya ada pembeli, tidak ada penjual, atau sebaliknya), sehingga harga perlu kembali untuk "menyeimbangkan" area tersebut.
 
-**Feynman Analogy:** Bayangkan kurir paket. Dia mengambil barang di Gudang A (Premium/Resistance), lalu harus mengantarkannya ke Gudang B (Discount/Support). Di tengah jalan, mungkin dia mampir sebentar ke pom bensin (FVG) untuk isi bahan bakar. Tapi tujuan utamanya jelas: Gudang B. Harga juga seperti kurir itu, selalu punya titik tujuan ([[Draw on Liquidity]]).
+**Feynman Analogy:** Bayangkan kurir paket. Dia mengambil barang di Gudang A (Premium/[[Resistance]]), lalu harus mengantarkannya ke Gudang B (Discount/[[Support]]). Di tengah jalan, mungkin dia mampir sebentar ke pom bensin (FVG) untuk isi bahan bakar. Tapi tujuan utamanya jelas: Gudang B. Harga juga seperti kurir itu, selalu punya titik tujuan ([[Draw on Liquidity]]).
 
 ## Siklus [[Price Delivery]]
 

@@ -29,11 +29,11 @@ Saat London [[Killzone]] dimulai (sekitar pukul 14.00 WIB), **jangan langsung ma
 * Jika Bias Harianmu adalah **BULLISH**: Tunggu dengan sabar sampai harga turun menembus batas bawah (*Asian Low*) untuk mengambil Sell-Side Liquidity.
 * Jika Bias Harianmu adalah **BEARISH**: Tunggu harga naik kencang menembus batas atas (*Asian High*) untuk memakan Buy-Side Liquidity.
 
-### 3. Cari Konfirmasi Pembalikan (Market Structure Shift)
+### 3. Cari Konfirmasi Pembalikan ([[Market Structure Shift]])
 
 Setelah harga menyapu batas Sesi Asia (misalnya menembus Asian High di skenario Bearish), segera turun ke Timeframe M5 atau M1. **Jangan langsung *Sell* membabi buta!** Terkadang Gold terus melaju tanpa rem.
 
-Tunggu harga kehilangan tenaga dan berbalik turun dengan momentum kuat (displacement) hingga mematahkan struktur *Support* atau ayunan naik terakhir (Higher Low). Inilah yang kita sebut sebagai *Market Structure Shift (MSS)*. Gerakan turun yang kuat ini wajib meninggalkan jejak berupa **[[Fair Value Gap]] (FVG)** atau ruang kosong pada batang *candle*.
+Tunggu harga kehilangan tenaga dan berbalik turun dengan momentum kuat (displacement) hingga mematahkan struktur *[[Support]]* atau ayunan naik terakhir (Higher Low). Inilah yang kita sebut sebagai *[[Market Structure Shift]] (MSS)*. Gerakan turun yang kuat ini wajib meninggalkan jejak berupa **[[Fair Value Gap]] (FVG)** atau ruang kosong pada batang *candle*.
 
 ### 4. Eksekusi di Area Retracement (Fase Distribution)
 
@@ -48,8 +48,8 @@ Setelah MSS valid dan FVG terbentuk, inilah waktunya menarik pelatuk. Pasang *Se
 
 1. Pagi hari dari analisa D1, bias kamu adalah **Bullish** (mengharapkan Gold naik hari ini).
 2. Pukul 06.00 - 13.00 WIB: Harga *sideways* terjebak di area 2010 (Asian High) - 2005 (Asian Low).
-3. Pukul 14.30 WIB (London sudah buka): Harga tiba-tiba *drop* sebatang keras ke 2002. Ritel *trader* panik dan ikut *Sell* karena mengira *support* 2005 sudah jebol. Sementara itu, *Stop Loss* para *buyer* Asia ludes dimakan. Inilah [[Judas Swing]].
-4. Pukul 14.45 WIB: Harga tiba-tiba berbalik arah melonjak tajam ke atas, mematahkan *resistance* kecil di M5 (terjadi MSS), dan menyisakan FVG di area 2004.
+3. Pukul 14.30 WIB (London sudah buka): Harga tiba-tiba *drop* sebatang keras ke 2002. Ritel *trader* panik dan ikut *Sell* karena mengira *[[Support|support]]* 2005 sudah jebol. Sementara itu, *Stop Loss* para *buyer* Asia ludes dimakan. Inilah [[Judas Swing]].
+4. Pukul 14.45 WIB: Harga tiba-tiba berbalik arah melonjak tajam ke atas, mematahkan *[[Resistance|resistance]]* kecil di M5 (terjadi MSS), dan menyisakan FVG di area 2004.
 5. Pukul 15.00 WIB: Kamu pasang *Buy Limit* di FVG 2004, dengan SL di 2001 (di bawah ujung jarum manipulasi 2002).
 6. Harga menjemput ordermu di 2004, lalu melesat naik kencang menembus 2010, dan terus terbang menuju 2020 sepanjang sisa sesi London.
 

@@ -18,8 +18,8 @@ Target akhir dari MMBM adalah menjemput pesanan Sell Stop atau Buy Stop dari rit
 
 * **Original Consolidation (Batas Atas):** Model ini dimulai dari sebuah konsolidasi di area yang cukup tinggi. Ini adalah garis *finish* kita nanti.
 * **Sisi Kiri Kurva (Sell-side of the Curve):** Harga mulai turun. Ritel trader melihat ini sebagai *downtrend*. Harga mungkin membuat *lower lows* dan *lower highs*, menciptakan FVG dan [[Order Block]] bearish di sepanjang jalan. Ini adalah proses "engineering liquidity".
-* **[[Smart Money Reversal (SMR)]]:** Harga menyentuh area HTF (Higher Timeframe) *Discount*. Misalnya: Daily Bullish [[Order Block]], atau mengambil Sell-Side Liquidity dari Low minggu lalu. Di titik ini harga berhenti turun dan melakukan Market Structure Shift (MSS) ke arah atas.
-* **Sisi Kanan Kurva (Buy-side of the Curve):** Harga sekarang naik. Level-level *resistance* yang dibentuk saat turun tadi (di sisi kiri) sekarang dihancurkan satu per satu dengan mudah. Kenapa mudah? Karena algoritma sekarang berpihak pada "Buy".
+* **[[Smart Money Reversal (SMR)]]:** Harga menyentuh area HTF (Higher Timeframe) *Discount*. Misalnya: Daily Bullish [[Order Block]], atau mengambil Sell-Side Liquidity dari Low minggu lalu. Di titik ini harga berhenti turun dan melakukan [[Market Structure Shift]] (MSS) ke arah atas.
+* **Sisi Kanan Kurva (Buy-side of the Curve):** Harga sekarang naik. Level-level *[[Resistance|resistance]]* yang dibentuk saat turun tadi (di sisi kiri) sekarang dihancurkan satu per satu dengan mudah. Kenapa mudah? Karena algoritma sekarang berpihak pada "Buy".
 * **Target Akhir:** Harga kembali ke area Original Consolidation di atas untuk mengambil likuiditas.
 
 **Cara Entry di MMBM:** Entry yang paling aman dan probabilitas tinggi adalah saat harga sudah berada di "Sisi Kanan Kurva". Setelah SMR dan MSS terjadi di bawah, kamu cukup menunggu harga retrace ke Bullish FVG atau Bullish [[Order Block]], lalu Buy dengan target ke Original Consolidation.
@@ -31,9 +31,9 @@ MMSM adalah kebalikan persis dari MMBM. Model ini dirancang oleh algoritma untuk
 ### Ciri-Ciri MMSM:
 
 * **Original Consolidation (Batas Bawah):** Model ini dimulai dari konsolidasi di area yang cukup rendah. Ingat, ini adalah target akhir penurunannya nanti.
-* **Sisi Kiri Kurva (Buy-side of the Curve):** Harga naik, membentuk struktur *uptrend* (higher highs, higher lows). Ritel trader FOMO dan ikut Buy. Support-support "palsu" sedang diciptakan oleh algoritma.
+* **Sisi Kiri Kurva (Buy-side of the Curve):** Harga naik, membentuk struktur *uptrend* (higher highs, higher lows). Ritel trader FOMO dan ikut Buy. [[Support]]-[[Support|support]] "palsu" sedang diciptakan oleh algoritma.
 * **[[Smart Money Reversal (SMR)]]:** Harga menyentuh area HTF *Premium*. Misalnya: Weekly Bearish FVG, atau menyapu Buy-Side Liquidity (Previous Month High). Terjadi penolakan kuat (rejection) diikuti oleh MSS ke arah bawah.
-* **Sisi Kanan Kurva (Sell-side of the Curve):** Tren sekarang berubah menjadi turun. Level-level *support* yang tadinya terlihat kuat saat harga naik, sekarang dijebol begitu saja (menjadi sasaran/liquidity pools).
+* **Sisi Kanan Kurva (Sell-side of the Curve):** Tren sekarang berubah menjadi turun. Level-level *[[Support|support]]* yang tadinya terlihat kuat saat harga naik, sekarang dijebol begitu saja (menjadi sasaran/liquidity pools).
 * **Target Akhir:** Harga meluncur kembali turun ke Original Consolidation.
 
 ## Kesalahan Fatal Saat Membaca Model

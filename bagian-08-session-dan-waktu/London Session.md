@@ -38,7 +38,7 @@ Maka, mereka memicu kepanikan kecil dengan mendorong harga turun (manipulasi awa
 Jika Anda memutuskan untuk berdagang di Sesi London, Anda harus memiliki rencana yang matang:
 
 * **Jangan Terburu-buru:** Jangan langsung membuka posisi tepat saat sesi dimulai. Tunggu dan lihat ke mana arah manipulasi awal terjadi.
-* **Cari Konfirmasi:** Setelah harga menyapu level likuiditas Sesi Asia (Asian High/Low), tunggu hingga terjadi perubahan struktur pasar (Market Structure Shift) di timeframe kecil sebagai konfirmasi bahwa tren sebenarnya akan dimulai.
+* **Cari Konfirmasi:** Setelah harga menyapu level likuiditas Sesi Asia (Asian High/Low), tunggu hingga terjadi perubahan struktur pasar ([[Market Structure Shift]]) di timeframe kecil sebagai konfirmasi bahwa tren sebenarnya akan dimulai.
 * **Target yang Rasional:** Sesi London bisa memberikan pergerakan 50 hingga 100 pips dengan cukup cepat. Jangan serakah; ketahui di mana likuiditas berikutnya berada sebagai target profit Anda.
 
 Dengan memahami ritme ini, Anda tidak akan lagi terjebak oleh pergerakan palsu di awal sesi. Sebaliknya, Anda akan belajar untuk "menunggangi" pergerakan besar bersama para pemain institusional.

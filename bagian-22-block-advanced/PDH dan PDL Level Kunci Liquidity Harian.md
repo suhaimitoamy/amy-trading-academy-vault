@@ -39,7 +39,7 @@ Kedua level ini sangat penting karena mewakili batas ekstrem dari hari sebelumny
 
 * target liquidity
 * referensi bias
-* support atau resistance sementara
+* [[Support|support]] atau [[Resistance|resistance]] sementara
 * area sweep
 * area pengambilan profit
 * area tempat breakout trader terjebak
@@ -86,7 +86,7 @@ Dengan kata lain, PDH dan PDL membantu trader menjawab:
 * ****Nama**** — **PDH:** Previous Day High | **PDL:** Previous Day Low
 * ****Makna**** — **PDH:** High hari sebelumnya | **PDL:** Low hari sebelumnya
 * ****Jenis liquidity**** — **PDH:** Buy-Side Liquidity | **PDL:** Sell-Side Liquidity
-* ****Fungsi umum**** — **PDH:** Target bullish, resistance, area sweep | **PDL:** Target bearish, support, area sweep
+* ****Fungsi umum**** — **PDH:** Target bullish, [[Resistance|resistance]], area sweep | **PDL:** Target bearish, [[Support|support]], area sweep
 * ****Relevansi bias**** — **PDH:** Sering penting pada bias bullish | **PDL:** Sering penting pada bias bearish
 * ****Interaksi umum**** — **PDH:** Raid, breakout, rejection | **PDL:** Raid, breakdown, rejection
 
@@ -173,7 +173,7 @@ Ini biasanya lebih layak dipercaya jika:
 
 Harga mendekati PDH atau PDL tetapi gagal menembus, lalu berbalik arah.
 
-Dalam kondisi ini, level tersebut berfungsi sementara sebagai resistance atau support.
+Dalam kondisi ini, level tersebut berfungsi sementara sebagai [[Resistance|resistance]] atau [[Support|support]].
 
 Karena itu, trader tidak boleh otomatis menganggap setiap sentuhan PDH/PDL akan menghasilkan sweep. Kadang market justru menghormatinya lebih dulu.
 
@@ -383,7 +383,7 @@ Yang paling penting bukan hanya price menyentuh level, tetapi apa yang terjadi s
 Inti bab ini adalah:
 
 * PDH dan PDL adalah dua level liquidity harian yang sangat penting
-* keduanya sering menjadi magnet harga, area sweep, support, atau resistance
+* keduanya sering menjadi magnet harga, area sweep, [[Support|support]], atau [[Resistance|resistance]]
 * PDH sering relevan untuk bias bullish, sedangkan PDL sering relevan untuk bias bearish
 * harga bisa sweep, breakout, atau reject level tersebut
 * sweep PDH/PDL tidak otomatis berarti reversal

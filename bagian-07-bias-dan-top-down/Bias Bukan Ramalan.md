@@ -27,7 +27,7 @@ Jawabannya sederhana: **Terima kerugian kecil (SL), akui bahwa biasmu salah hari
 Ciri-ciri bahwa bias kita hari ini mungkin salah (Invalidation):
 
 * Harga menembus (*break*) dan *close* di bawah level *Higher Low* terakhir (untuk bias Bullish).
-* Harga mengabaikan semua zona *support* ([[Order Block]] / FVG) dan menembusnya dengan momentum besar (*displacement*).
+* Harga mengabaikan semua zona *[[Support|support]]* ([[Order Block]] / FVG) dan menembusnya dengan momentum besar (*displacement*).
 * Ada rilis berita fundamental *High Impact* (seperti NFP atau CPI) yang berlawanan dengan arah analisamu.
 
 ## Seni Beradaptasi (Being Reactive, Not Predictive)

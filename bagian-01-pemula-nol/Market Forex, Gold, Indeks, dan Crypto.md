@@ -62,7 +62,7 @@ Saran terbaik untuk pemula: **Pilih SATU saja dan kuasai sampai mahir.**
 
 Jangan menjadi trader "kutu loncat". Pagi-pagi trading Forex karena lihat Euro lagi bagus. Siang pindah ke Gold karena dengar teman bilang "Gold mau terbang". Malamnya pusing karena Gold turun, malah balas dendam ke market Bitcoin. Ini adalah resep hancur paling cepat.
 
-Fokuslah pada satu pair, misalnya XAU/USD (Gold) atau EUR/USD. Pelajari jam berapa dia biasanya aktif bergerak. Pelajari bagaimana reaksi harganya saat mendekati area Support/Resistance penting. Kalau kamu sudah bisa profit konsisten di satu instrumen, skill itu akan dengan mudah menular ke instrumen lainnya.
+Fokuslah pada satu pair, misalnya XAU/USD (Gold) atau EUR/USD. Pelajari jam berapa dia biasanya aktif bergerak. Pelajari bagaimana reaksi harganya saat mendekati area [[Support]]/[[Resistance]] penting. Kalau kamu sudah bisa profit konsisten di satu instrumen, skill itu akan dengan mudah menular ke instrumen lainnya.
 
 Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
 

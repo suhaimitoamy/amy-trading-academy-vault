@@ -8,7 +8,7 @@ Bagian 16 — Advanced Market Structure Reading
 
 ## Jangan Semua Patah Struktur Dianggap Sinyal
 
-Setelah memahami apa itu **Market Structure Shift (MSS)**, langkah berikutnya yang sangat krusial adalah belajar membedakan **[[MSS yang Valid]]** dan **MSS yang invalid atau lemah**. Banyak trader pemula terjebak karena mereka terlalu cepat memberi label MSS pada setiap penembusan level kecil, tanpa mempertimbangkan kualitas dan konteks di baliknya.
+Setelah memahami apa itu **[[Market Structure Shift]] (MSS)**, langkah berikutnya yang sangat krusial adalah belajar membedakan **[[MSS yang Valid]]** dan **MSS yang invalid atau lemah**. Banyak trader pemula terjebak karena mereka terlalu cepat memberi label MSS pada setiap penembusan level kecil, tanpa mempertimbangkan kualitas dan konteks di baliknya.
 
 Kalau kamu terlalu mudah menyebut semua *break* sebagai MSS, chart akan terlihat penuh dengan perubahan arah yang membingungkan. Akibatnya:
 

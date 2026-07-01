@@ -21,7 +21,7 @@ Kamu akan menyusun skenario ini jika analisa Top Down (Weekly/Daily) menunjukkan
 
 ## 2. Skenario Bearish (Ketika Fokus Mencari Sell)
 
-Kamu menyusun skenario ini jika harga Daily baru saja membentur *Resistance/Supply* kuat (seperti Bearish [[Order Block]] Daily) dan DOL selanjutnya ada di bawah (seperti *Previous Day Low* atau FVG kosong di bawah).
+Kamu menyusun skenario ini jika harga Daily baru saja membentur *[[Resistance]]/Supply* kuat (seperti Bearish [[Order Block]] Daily) dan DOL selanjutnya ada di bawah (seperti *Previous Day Low* atau FVG kosong di bawah).
 
 **Ceklis Skenario Bearish:**
 
@@ -38,7 +38,7 @@ Ini adalah skenario yang paling dibenci oleh pemula, tapi paling sering menyelam
 
 * **Hari NFP (Non-Farm Payroll) atau CPI:** Jangan menebak arah saat akan rilis berita ekonomi raksasa! Market akan bergerak sangat liar menyapu *Stop Loss* atas dan bawah (Choppy/Whipsaw).
 * **Konsolidasi (Sideways) Panjang:** Jika harga terjebak di *range* yang sangat sempit dan tidak berhasil menyapu PDH atau PDL selama berhari-hari. Arah belum jelas, jangan memaksakan kehendak.
-* **Struktur Makro vs Mikro Bertabrakan:** Daily mengatakan "Turun kuat", tapi H4/H1 mengatakan "Naik sangat kuat" dari *Support* utama. Jika ceritanya (*Narrative*) membingungkan dan saling bertentangan, lebih baik tutup chart dan pergi main.
+* **Struktur Makro vs Mikro Bertabrakan:** Daily mengatakan "Turun kuat", tapi H4/H1 mengatakan "Naik sangat kuat" dari *[[Support]]* utama. Jika ceritanya (*Narrative*) membingungkan dan saling bertentangan, lebih baik tutup chart dan pergi main.
 
 **Prinsip Emas:** *No Trade is a Profitable Trade*. (Tidak buka posisi di saat market kacau adalah sebuah kemenangan, karena kamu berhasil melindungi modalmu).
 

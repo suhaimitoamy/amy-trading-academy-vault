@@ -41,7 +41,7 @@ Ini yang paling penting. Jangan menandai sembarang candle sebagai [[Order Block]
    Setelah candle OB terbentuk, pergerakan selanjutnya harus sangat kuat dan cepat, meninggalkan candle besar. Jika pergerakan setelahnya loyo, itu bukan perbuatan Smart Money.
 3. **Meninggalkan [[Fair Value Gap]] (FVG)**  
    Sebuah [[Order Block]] yang sempurna selalu diiringi oleh terbentuknya [[Fair Value Gap]] tepat di sebelahnya atau di candle berikutnya. Gabungan antara OB dan FVG adalah salah satu area entry terkuat di SMC.
-4. **Mematahkan Struktur (Break of Structure / Market Structure Shift)**  
+4. **Mematahkan Struktur (Break of Structure / [[Market Structure Shift]])**  
    Pergerakan kuat dari [[Order Block]] tersebut harus berhasil menembus struktur sebelumnya yang berlawanan. Jika tidak ada struktur yang ditembus, pergerakan itu belum tervalidasi.
 
 ## Cara Menggambar [[Order Block]] di Chart

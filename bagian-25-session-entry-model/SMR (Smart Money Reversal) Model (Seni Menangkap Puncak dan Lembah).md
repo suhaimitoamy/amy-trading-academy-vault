@@ -1,6 +1,6 @@
 [Beranda](../index.html) › [Bagian 25 — Turtle Soup & Smart Money Reversal](index.html)
 
-Bagian 25 — Turtle Soup & Smart Money Reversal
+Bagian 25 — [[Turtle Soup]] & Smart Money Reversal
 
 # [[SMR (Smart Money Reversal) Model (Seni Menangkap Puncak dan Lembah)]]
 
@@ -43,7 +43,7 @@ SMR yang valid biasanya mengikuti urutan berikut:
 1. **HTF Context**
 2. **[[Liquidity Sweep]]**
 3. **Displacement**
-4. **Market Structure Shift (MSS)**
+4. **[[Market Structure Shift]] (MSS)**
 5. **Retracement**
 6. **Expansion (New Delivery)**
 
@@ -93,7 +93,7 @@ Displacement menunjukkan bahwa market mulai bergerak dengan niat.
 
 Tanpa displacement, reversal belum memiliki kekuatan yang cukup.
 
-## 6. Tahap 4 — Market Structure Shift (MSS)
+## 6. Tahap 4 — [[Market Structure Shift]] (MSS)
 
 **MSS** adalah konfirmasi bahwa arah mulai berubah.
 
@@ -238,7 +238,7 @@ Dalam kondisi ini, kemungkinan besar itu hanya retracement.
 * **SMR Model**: model pembalikan berbasis aktivitas institusional
 * **[[Liquidity Sweep]]**: pengambilan liquidity
 * **Displacement**: dorongan harga kuat
-* **MSS (Market Structure Shift)**: perubahan struktur
+* **MSS ([[Market Structure Shift]])**: perubahan struktur
 * **Delivery**: pergerakan menuju target liquidity
 * **HTF [[PD Array]]**: level penting di timeframe besar
 * **Premium / Discount**: area harga relatif mahal atau murah

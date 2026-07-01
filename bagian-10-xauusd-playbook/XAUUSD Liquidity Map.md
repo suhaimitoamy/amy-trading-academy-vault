@@ -28,7 +28,7 @@ Seperti yang dibahas pada bab waktu trading, batas atas (High) dan batas bawah (
 
 ### C. Equal Highs (EQH) & Equal Lows (EQL)
 
-Ini adalah jebakan klasik. Ketika harga memantul dua kali atau lebih di level yang sama persis secara rapi, buku-buku teknikal konvensional akan menyebutnya *Double Top* atau *Double Bottom*, dan mengajarimu bahwa itu adalah Support/Resistance yang sangat "kuat". Para *retail trader* akan agresif masuk dan menaruh SL berlindung di baliknya.
+Ini adalah jebakan klasik. Ketika harga memantul dua kali atau lebih di level yang sama persis secara rapi, buku-buku teknikal konvensional akan menyebutnya *Double Top* atau *Double Bottom*, dan mengajarimu bahwa itu adalah [[Support]]/[[Resistance]] yang sangat "kuat". Para *retail trader* akan agresif masuk dan menaruh SL berlindung di baliknya.
 
 Namun bagi Smart Money, garis rapi ini adalah "kolam bensin" yang sangat menggiurkan. Gold sangat sering menembus (break) EQH/EQL ini secara tiba-tiba (hanya untuk menyapu seluruh SL tersebut), sebelum akhirnya benar-benar berbalik arah meninggalkan *trader* yang sudah terlanjur rugi.
 

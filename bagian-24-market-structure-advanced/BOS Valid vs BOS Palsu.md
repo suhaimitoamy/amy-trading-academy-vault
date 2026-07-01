@@ -14,9 +14,9 @@ Namun, di realita \*live chart\*, market tidak pernah bergerak sesederhana itu. 
 
 Mari kita analogikan market sebagai sebuah sungai yang arusnya dikendalikan oleh para institusi besar, bank-bank sentral, atau yang kita kenal sebagai \*Smart Money\*. Para retail trader seperti kita ini adalah perahu-perahu kecil yang berlayar di sungai tersebut.
 
-Smart Money membutuhkan pesanan dalam jumlah raksasa (likuiditas) untuk masuk atau keluar dari pasar tanpa menggeser harga terlalu parah. Di mana mereka bisa mendapatkan pesanan itu? Tentu saja di area-area yang jelas terlihat oleh retail trader: di atas level \*Resistance\* (High) atau di bawah level \*Support\* (Low).
+Smart Money membutuhkan pesanan dalam jumlah raksasa (likuiditas) untuk masuk atau keluar dari pasar tanpa menggeser harga terlalu parah. Di mana mereka bisa mendapatkan pesanan itu? Tentu saja di area-area yang jelas terlihat oleh retail trader: di atas level \*[[Resistance]]\* (High) atau di bawah level \*[[Support]]\* (Low).
 
-Saat harga mendekati sebuah \*Resistance\* (High sebelumnya), retail trader yang belajar konsep klasik atau sekadar melihat "penembusan garis" akan segera memasang order \*Buy Stop\* atau langsung menekan tombol \*Buy\* (Breakout Traders). Di saat yang bersamaan, retail trader yang mencoba melakukan \*Sell\* di Resistance akan meletakkan Stop Loss mereka persis di atas Resistance tersebut. Stop Loss dari order \*Sell\* adalah sebuah order \*Buy\*.
+Saat harga mendekati sebuah \*[[Resistance]]\* (High sebelumnya), retail trader yang belajar konsep klasik atau sekadar melihat "penembusan garis" akan segera memasang order \*Buy Stop\* atau langsung menekan tombol \*Buy\* (Breakout Traders). Di saat yang bersamaan, retail trader yang mencoba melakukan \*Sell\* di [[Resistance]] akan meletakkan Stop Loss mereka persis di atas [[Resistance]] tersebut. Stop Loss dari order \*Sell\* adalah sebuah order \*Buy\*.
 
 Jadi, di atas High tersebut, terdapat kolam \*Buy Orders\* yang sangat besar. Smart Money yang ingin melakukan \*Sell\* besar-besaran akan dengan sengaja mendorong harga menembus High tersebut sesaat. Hal ini memicu semua order \*Buy\* dari para retail trader, dan pesanan raksasa Smart Money pun terpenuhi. Setelah mereka mendapat apa yang mereka inginkan, harga langsung dibanting ke bawah. Bagi kita, itu terlihat seperti "BOS yang gagal" atau BOS Palsu, namun bagi Smart Money, itu adalah sebuah **[[Liquidity Grab]]** atau \*Sweep\* likuiditas yang sangat sukses.
 
@@ -28,7 +28,7 @@ Lalu, bagaimana kita bisa membedakan penembusan yang merupakan BOS sejati dan pe
 
 Dalam SMC, sebuah Break of Structure (BOS) dianggap valid apabila penembusan dilakukan dengan **Penutupan Body Candle (Body Close)**, bukan hanya berupa sumbu atau ekor (wick/shadow).
 
-1. **Body Close di Luar Level Struktur:** Jika kamu sedang memantau sebuah resistance (High), candle yang menembusnya harus *tutup* (close) di atas level resistance tersebut. Jika candle tersebut menembus ke atas, tetapi sebelum waktu candle-nya habis ia ditarik kembali ke bawah dan meninggalkan sumbu (wick) panjang di atas resistance, maka itu **bukan** BOS yang valid. Itu adalah tanda kuat terjadinya pengambilan likuiditas ([[Liquidity Sweep]]).
+1. **Body Close di Luar Level Struktur:** Jika kamu sedang memantau sebuah [[Resistance|resistance]] (High), candle yang menembusnya harus *tutup* (close) di atas level [[Resistance|resistance]] tersebut. Jika candle tersebut menembus ke atas, tetapi sebelum waktu candle-nya habis ia ditarik kembali ke bawah dan meninggalkan sumbu (wick) panjang di atas [[Resistance|resistance]], maka itu **bukan** BOS yang valid. Itu adalah tanda kuat terjadinya pengambilan likuiditas ([[Liquidity Sweep]]).
 2. **Momentum (Displacement):** BOS yang sehat dan valid tidak sekadar ditandai oleh satu body candle kecil yang beringsut melewati level struktur. Kita ingin melihat adanya *Displacement*—sebuah pergerakan impulsif dengan candle berbadan besar dan penuh yang menandakan niat yang kuat dari market maker untuk melanjutkan tren.
 3. **Selaras dengan Timeframe Lebih Besar (HTF Bias):** Konteks adalah raja. BOS di timeframe M15 mungkin terlihat sangat kuat, tetapi jika ia menabrak area \*Supply\* kuat atau \*[[Order Block]]\* di H4, peluangnya menjadi BOS palsu sangat tinggi. Selalu pastikan BOS di timeframe kecil sejalan dengan narasi tren di timeframe yang lebih besar.
 
@@ -42,7 +42,7 @@ Sekarang, bagaimana ciri-ciri jelas dari sebuah BOS Palsu?
 Ini adalah tanda paling klasik dan paling mudah dikenali. Harga mencoba melewati sebuah level struktur (High atau Low), menembusnya sedikit, namun ditutup kembali ke dalam area sebelumnya (di bawah High atau di atas Low). Sumbu panjang yang ditinggalkan itu adalah jejak kaki nyata dari Smart Money yang sedang mengambil likuiditas dan mematikan Stop Loss para retail trader.
 
 **2. Kurangnya Momentum Lanjutan**  
-Terkadang, sebuah candle berhasil melakukan \*body close\* melewati struktur, sehingga pada pandangan pertama terlihat seperti BOS Valid. Namun, candle-candle berikutnya tidak menunjukkan dorongan (follow-through) sama sekali. Justru candle berikutnya langsung menelan (engulf) candle penembus tersebut ke arah berlawanan secara agresif. Ini adalah jebakan, dan kita menyebutnya \*Turtle Soup\* dalam terminologi ICT, di mana harga membuat level ekstrem baru hanya sesaat sebelum berbalik 180 derajat.
+Terkadang, sebuah candle berhasil melakukan \*body close\* melewati struktur, sehingga pada pandangan pertama terlihat seperti BOS Valid. Namun, candle-candle berikutnya tidak menunjukkan dorongan (follow-through) sama sekali. Justru candle berikutnya langsung menelan (engulf) candle penembus tersebut ke arah berlawanan secara agresif. Ini adalah jebakan, dan kita menyebutnya \*[[Turtle Soup]]\* dalam terminologi ICT, di mana harga membuat level ekstrem baru hanya sesaat sebelum berbalik 180 derajat.
 
 **3. Terjadi di Area Kunci HTF**  
 BOS palsu sering kali terjadi saat harga berada tepat di zona \*Premium\* (saat mencari sell) atau \*Discount\* (saat mencari buy) pada timeframe besar. Ketika harga menyentuh [[Order Block]] H4 atau [[Fair Value Gap]] (FVG) Daily, market kerap melakukan satu dorongan palsu di timeframe kecil (misalnya M15) melewati sebuah High/Low lokal, seolah-olah mau melawan tren HTF, sebelum akhirnya tren asli HTF berjalan. Bagi trader yang hanya melihat M15, mereka mengira itu BOS balikan arah, padahal itu sekadar pencarian likuiditas untuk bahan bakar tren H4.
@@ -58,7 +58,7 @@ Berikut adalah langkah sederhana yang bisa kamu pakai:
 * **Langkah 1:** Identifikasi target likuiditas (Previous High atau Previous Low yang terlihat sangat rapi atau sejajar / Equal Highs/Lows).
 * **Langkah 2:** Tunggu harga mencapai area tersebut dan amati reaksinya. Jangan langsung \*entry\* ketika harga menembus. Bersabarlah.
 * **Langkah 3:** Jika harga menembus level tersebut namun kemudian ditarik mundur dengan cepat meninggalkan sumbu (wick), atau terjadi \*Engulfing/Displacement\* ke arah berlawanan, itu adalah indikasi awal [[Liquidity Sweep]] (Fake BOS).
-* **Langkah 4:** Turun ke timeframe yang lebih kecil untuk mencari konfirmasi berupa Change of Character (CHoCH) atau Market Structure Shift (MSS) ke arah sebaliknya.
+* **Langkah 4:** Turun ke timeframe yang lebih kecil untuk mencari konfirmasi berupa Change of Character (CHoCH) atau [[Market Structure Shift]] (MSS) ke arah sebaliknya.
 * **Langkah 5:** Entry pada area [[Order Block]] atau [[Fair Value Gap]] (FVG) yang baru terbentuk dari pergerakan balikan arah tersebut, dan letakkan target profit (Take Profit) di area likuiditas seberang.
 
 ## Penutup: Kesabaran adalah Kunci Eksekusi

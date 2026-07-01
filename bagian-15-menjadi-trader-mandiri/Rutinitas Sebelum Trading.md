@@ -32,7 +32,7 @@ Aturan sederhananya: Jika dalam 30 menit ke depan ada berita besar (Red Folder),
 
 Jangan langsung buka Timeframe M5! Mulailah melihat gambaran besarnya dulu untuk mengetahui *narrative* hari ini. Ibarat membaca peta, kamu harus tahu arah utaranya ke mana.
 
-* **Daily / H4:** Tentukan tren utama (Bullish atau Bearish) dan tandai area *Key Levels* (Support/Resistance mayor, [[Order Block]] harian).
+* **Daily / H4:** Tentukan tren utama (Bullish atau Bearish) dan tandai area *Key Levels* ([[Support]]/[[Resistance]] mayor, [[Order Block]] harian).
 * **H1 / M15:** Cari tahu di mana posisi *Liquidity* (area di mana banyak *Stop Loss* retail berkumpul) dan tandai area *[[Order Block]]* yang lebih presisi.
 
 ### 4. Buat Skenario "IF - THEN" (Jika - Maka)
@@ -40,7 +40,7 @@ Jangan langsung buka Timeframe M5! Mulailah melihat gambaran besarnya dulu untuk
 Setelah melakukan *mapping*, tulis skenariomu. Jangan menebak harga pasti ke mana, tapi siapkan rencana untuk reaksi harga.
 
 * *"JIKA harga naik ke area Premium ([[Order Block]] H1 di angka 2340) DAN membentuk konfirmasi pembalikan di M5, MAKA saya akan Sell."*
-* *"JIKA harga langsung turun menembus Support tanpa retest, MAKA saya akan diam dan menunggu setup besok."*
+* *"JIKA harga langsung turun menembus [[Support]] tanpa retest, MAKA saya akan diam dan menunggu setup besok."*
 
 **Kekuatan Skenario:** Dengan membuat skenario "JIKA - MAKA", otakmu menjadi proaktif. Kamu tidak akan kaget saat market bergerak liar karena kamu sudah punya rencana (Plan A dan Plan B).
 

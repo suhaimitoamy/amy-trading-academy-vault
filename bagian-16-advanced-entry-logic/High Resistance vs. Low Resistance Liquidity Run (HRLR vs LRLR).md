@@ -2,7 +2,7 @@
 
 Bagian 16 — Advanced Market Structure Reading
 
-# High Resistance vs. Low Resistance [[Liquidity Run]] (HRLR vs LRLR)
+# High [[Resistance]] vs. Low [[Resistance]] [[Liquidity Run]] (HRLR vs LRLR)
 
 **Analogi Amy:** "Tidak semua pergerakan harga diciptakan sama. Ada yang bergerak seperti pisau panas menembus mentega, ada yang seperti mendaki gunung yang terjal. Memahami hambatan di jalur harga adalah kunci untuk memprediksi kecepatan dan kualitas sebuah setup."
 
@@ -29,8 +29,8 @@ Sebaliknya, ada kondisi di mana market bergerak:
 
 Dua kondisi inilah yang dijelaskan oleh:
 
-* **Low Resistance [[Liquidity Run]] (LRLR)**
-* **High Resistance [[Liquidity Run]] (HRLR)**
+* **Low [[Resistance]] [[Liquidity Run]] (LRLR)**
+* **High [[Resistance]] [[Liquidity Run]] (HRLR)**
 
 Di sini, kamu mulai menyatukan banyak konsep glosarium yang sudah kamu bangun:
 
@@ -79,9 +79,9 @@ Ada yang jalurnya bersih.
 Ada yang jalurnya penuh gangguan.  
 Di sinilah LRLR dan HRLR menjadi penting.
 
-## 2. Apa Itu Low Resistance [[Liquidity Run]] (LRLR)?
+## 2. Apa Itu Low [[Resistance]] [[Liquidity Run]] (LRLR)?
 
-**Low Resistance [[Liquidity Run]] (LRLR)** adalah kondisi ketika harga bergerak menuju target liquidity dengan sangat lancar, cepat, dan minim hambatan.
+**Low [[Resistance]] [[Liquidity Run]] (LRLR)** adalah kondisi ketika harga bergerak menuju target liquidity dengan sangat lancar, cepat, dan minim hambatan.
 
 Kalau disederhanakan:
 
@@ -100,9 +100,9 @@ Ini adalah kondisi yang sangat disukai trader karena:
 
 LRLR biasanya terasa seperti market sedang sangat yakin dengan tujuannya.
 
-## 3. Apa Itu High Resistance [[Liquidity Run]] (HRLR)?
+## 3. Apa Itu High [[Resistance]] [[Liquidity Run]] (HRLR)?
 
-**High Resistance [[Liquidity Run]] (HRLR)** adalah kondisi ketika harga bergerak menuju target liquidity tetapi harus melewati banyak hambatan di jalannya.
+**High [[Resistance]] [[Liquidity Run]] (HRLR)** adalah kondisi ketika harga bergerak menuju target liquidity tetapi harus melewati banyak hambatan di jalannya.
 
 Kalau disederhanakan:
 
@@ -126,13 +126,13 @@ Masalahnya adalah **jalurnya buruk**.
 
 **Patokan singkat:**
 
-* ****Kecepatan**** — **LRLR (Low Resistance):** Cepat, impulsif | **HRLR (High Resistance):** Lambat, berat
-* ****Struktur**** — **LRLR (Low Resistance):** Bersih, rapi | **HRLR (High Resistance):** Banyak overlap
-* ****Hambatan**** — **LRLR (Low Resistance):** Sedikit | **HRLR (High Resistance):** Banyak
-* ****Candle**** — **LRLR (Low Resistance):** Besar, body dominan | **HRLR (High Resistance):** Kecil, banyak wick
-* ****Momentum**** — **LRLR (Low Resistance):** Kuat | **HRLR (High Resistance):** Lemah / tersendat
-* ****Psikologi Trader**** — **LRLR (Low Resistance):** Percaya diri, tenang | **HRLR (High Resistance):** Ragu, capek, mudah panik
-* ****Kualitas Setup**** — **LRLR (Low Resistance):** Lebih tinggi | **HRLR (High Resistance):** Lebih rendah
+* ****Kecepatan**** — **LRLR (Low [[Resistance]]):** Cepat, impulsif | **HRLR (High [[Resistance]]):** Lambat, berat
+* ****Struktur**** — **LRLR (Low [[Resistance]]):** Bersih, rapi | **HRLR (High [[Resistance]]):** Banyak overlap
+* ****Hambatan**** — **LRLR (Low [[Resistance]]):** Sedikit | **HRLR (High [[Resistance]]):** Banyak
+* ****Candle**** — **LRLR (Low [[Resistance]]):** Besar, body dominan | **HRLR (High [[Resistance]]):** Kecil, banyak wick
+* ****Momentum**** — **LRLR (Low [[Resistance]]):** Kuat | **HRLR (High [[Resistance]]):** Lemah / tersendat
+* ****Psikologi Trader**** — **LRLR (Low [[Resistance]]):** Percaya diri, tenang | **HRLR (High [[Resistance]]):** Ragu, capek, mudah panik
+* ****Kualitas Setup**** — **LRLR (Low [[Resistance]]):** Lebih tinggi | **HRLR (High [[Resistance]]):** Lebih rendah
 
 Tabel ini penting karena membantu trader memahami bahwa:
 **arah benar saja tidak cukup. Jalur menuju arah itu juga harus dinilai.**
@@ -453,8 +453,8 @@ Padahal di situlah hambatan jalur sering terlihat paling jelas.
 ## 16. Glosarium Bab 15
 
 * **[[Liquidity Run]]:** Pergerakan harga yang sedang menuju atau mengambil area liquidity tertentu.
-* **LRLR (Low Resistance [[Liquidity Run]]):** Pergerakan harga yang lancar menuju liquidity tanpa hambatan berarti.
-* **HRLR (High Resistance [[Liquidity Run]]):** Pergerakan harga yang berat dan terhambat menuju liquidity.
+* **LRLR (Low [[Resistance]] [[Liquidity Run]]):** Pergerakan harga yang lancar menuju liquidity tanpa hambatan berarti.
+* **HRLR (High [[Resistance]] [[Liquidity Run]]):** Pergerakan harga yang berat dan terhambat menuju liquidity.
 * **[[Draw on Liquidity]]:** Tujuan atau magnet utama harga.
 * **Liquidity Path:** Jalur logis yang ditempuh harga menuju target liquidity.
 * **Liquidity Corridor:** Koridor atau jalur bersih yang memungkinkan harga bergerak lebih efisien.

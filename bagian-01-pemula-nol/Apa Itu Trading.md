@@ -8,7 +8,7 @@ Bagian 01 — Pemula Nol
 
 [[Apa Itu Trading]]
 
-Sebelum kita loncat ke pembahasan yang berat-berat seperti candlestick, support resistance, liquidity, [[Fair Value Gap]] (FVG), atau konsep ICT lainnya, ada satu hal fundamental yang harus kita bereskan sejak awal. Anggap ini adalah fondasi rumah yang mau kamu bangun. Kalau fondasinya rapuh, rumah sebagus apa pun pasti akan rubuh tertiup angin pelan.
+Sebelum kita loncat ke pembahasan yang berat-berat seperti candlestick, [[Support|support]] [[Resistance|resistance]], liquidity, [[Fair Value Gap]] (FVG), atau konsep ICT lainnya, ada satu hal fundamental yang harus kita bereskan sejak awal. Anggap ini adalah fondasi rumah yang mau kamu bangun. Kalau fondasinya rapuh, rumah sebagus apa pun pasti akan rubuh tertiup angin pelan.
 
 Pertanyaan utamanya adalah: **Trading itu sebenarnya apa sih?**
 
@@ -30,7 +30,7 @@ Tapi ingat, pasar tidak selalu bergerak sesuai keinginan kita. Kalau kamu Buy be
 
 Kalau kamu buka grafik (chart) harga, lalu tiba-tiba bergumam, "Wah, ini kayaknya bentar lagi naik nih," lalu kamu langsung klik tombol Buy tanpa punya dasar alasan yang jelas... Selamat, kamu bukan sedang trading. Kamu sedang menebak, atau lebih parahnya, berjudi.
 
-Trading yang profesional dan sehat itu \*harus punya alasan\*. Kenapa kamu Buy di titik itu? Apakah harga sedang berada di area dukungan yang kuat (Support)? Apakah ada likuiditas (Liquidity) yang baru saja tersapu bersih? Apakah ada pola perubahan tren yang jelas? Apakah rasio risiko berbanding keuntunganmu (Risk:Reward) masuk akal?
+Trading yang profesional dan sehat itu \*harus punya alasan\*. Kenapa kamu Buy di titik itu? Apakah harga sedang berada di area dukungan yang kuat ([[Support]])? Apakah ada likuiditas (Liquidity) yang baru saja tersapu bersih? Apakah ada pola perubahan tren yang jelas? Apakah rasio risiko berbanding keuntunganmu (Risk:Reward) masuk akal?
 
 Market itu cerdik. Dia sering kali membentuk pola candle besar yang terlihat sangat meyakinkan seolah-olah mau terbang ke bulan, tepat sebelum dia berbalik arah dan menjebak para pemula yang masuk karena terbawa emosi [[FOMO (Fear Of Missing Out)]].
 

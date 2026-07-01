@@ -15,7 +15,7 @@ Karakteristik XAUUSD (Gold) sangat dipengaruhi oleh jam buka bursa dunia (Tradin
 
 Pada sesi Asia, bank-bank besar di Eropa dan Amerika masih tutup. Volume transaksi relatif kecil. Harga Gold biasanya bergerak lambat dan naik-turun dalam kotak kecil (konsolidasi).
 
-Dalam konsep *Smart Money Concepts (SMC)*, pergerakan lambat ini bukanlah hal yang sia-sia. Pasar sebenarnya sedang membangun likuiditas ([[Liquidity Pool]]) di atas *Resistance* dan di bawah *Support* sesi Asia, yang nantinya akan "dimakan" oleh institusi besar di sesi selanjutnya.
+Dalam konsep *Smart Money Concepts (SMC)*, pergerakan lambat ini bukanlah hal yang sia-sia. Pasar sebenarnya sedang membangun likuiditas ([[Liquidity Pool]]) di atas *[[Resistance]]* dan di bawah *[[Support]]* sesi Asia, yang nantinya akan "dimakan" oleh institusi besar di sesi selanjutnya.
 
 **Saran:** Jika gaya tradingmu adalah *trend-following* atau mengharapkan pergerakan panjang, hindari trading Gold di Sesi Asia. Kamu hanya akan terjebak dalam kondisi *floating* berjam-jam tanpa arah yang jelas. Sesi ini lebih cocok untuk para scalper ekstrim yang hanya mengincar 10-20 pips.
 
@@ -28,7 +28,7 @@ Saat bursa London buka, volume transaksi mulai melonjak tajam. Di sinilah "perma
 
 Seringkali, algoritma bank akan melakukan **[[Judas Swing]]**—sebuah gerakan tipuan awal. Harga tiba-tiba ditembak naik kencang untuk menyapu *Stop Loss* ([[Liquidity Sweep]]) di atas area konsolidasi Asia, menjebak para *buyer* ritel yang *breakout trading*, lalu berbalik arah (reversal) dengan keras ke bawah untuk membentuk tren utama harian (atau sebaliknya).
 
-**Peluang:** Ini adalah waktu yang sangat bagus untuk mulai mencari peluang *entry*. Tunggu sampai harga membersihkan likuiditas (Sweep) level High/Low Sesi Asia, cari konfirmasi *Market Structure Shift* (MSS) di Timeframe M5 atau M15, lalu ikut gelombang baliknya menuju arah yang sesungguhnya.
+**Peluang:** Ini adalah waktu yang sangat bagus untuk mulai mencari peluang *entry*. Tunggu sampai harga membersihkan likuiditas (Sweep) level High/Low Sesi Asia, cari konfirmasi *[[Market Structure Shift]]* (MSS) di Timeframe M5 atau M15, lalu ikut gelombang baliknya menuju arah yang sesungguhnya.
 
 ## 3. Sesi New York (Amerika) — Waktu Utama Gold!
 

@@ -40,7 +40,7 @@ Setelah tahu *bias* (misal: Bullish), kamu turun ke H1 untuk mencari *di mana te
 
 **Fungsi: Menunggu Orderflow Berubah (Trigger).**
 
-Saat harga akhirnya memasuki kotak POI yang sudah kamu gambar di H1, jangan langsung pasang badan (*Limit Order*). Tunggu sampai *timeframe* kecil (M15/M5) mengonfirmasi bahwa zona itu benar-benar bereaksi. Cari pola *Change of Character (ChoCh)* atau *Market Structure Shift (MSS)* searah dengan biasmu.
+Saat harga akhirnya memasuki kotak POI yang sudah kamu gambar di H1, jangan langsung pasang badan (*Limit Order*). Tunggu sampai *timeframe* kecil (M15/M5) mengonfirmasi bahwa zona itu benar-benar bereaksi. Cari pola *Change of Character (ChoCh)* atau *[[Market Structure Shift]] (MSS)* searah dengan biasmu.
 
 *Pertanyaan Detektif:* Apakah Smart Money sudah mulai menyuntikkan uang untuk menggerakkan harga?
 

@@ -22,12 +22,12 @@ Menggambar [[Rejection Block]] berbeda dengan menggambar [[Order Block]] biasa y
 
 1. **Bullish [[Rejection Block]] (Peluang Buy):**
    * Cari *Swing Low* yang memiliki ekor bawah (*lower wick*) yang panjang menyolok.
-   * Ekor ini sebaiknya terjadi setelah mengambil *Old Low* (Support lama) di sebelah kirinya.
+   * Ekor ini sebaiknya terjadi setelah mengambil *Old Low* ([[Support]] lama) di sebelah kirinya.
    * Tarik kotak dari **titik terendah ekor (Low)** hingga ke **harga penutupan/pembukaan badan candle (Close/Open)**. Bagian *body* tidak diikutkan.
    * Kotak inilah area [[Rejection Block]] kamu. Saat harga turun kembali menyentuh ekor ini di masa depan, kamu bisa mencari peluang Buy.
 2. **Bearish [[Rejection Block]] (Peluang Sell):**
    * Cari *Swing High* yang memiliki ekor atas (*upper wick*) yang panjang menyolok.
-   * Ekor ini sebaiknya terjadi setelah menyapu *Old High* (Resistance lama).
+   * Ekor ini sebaiknya terjadi setelah menyapu *Old High* ([[Resistance]] lama).
    * Tarik kotak dari **titik tertinggi ekor (High)** turun hingga ke **batas badan candle (Close/Open)**.
    * Saat harga naik kembali mendekati ekor panjang ini, kamu bisa bersiap untuk mencari peluang Sell.
 

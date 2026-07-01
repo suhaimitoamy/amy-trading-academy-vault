@@ -20,7 +20,7 @@ Ada beberapa kombinasi penumpukan yang sangat sering terjadi dan memiliki tingka
 
 ### 1. The Unicorn Setup ([[Breaker Block]] + FVG)
 
-Ini adalah kombinasi paling ikonik. Setup ini terjadi ketika sebuah *Market Structure Shift* (MSS) ditembus dengan *Displacement* (momentum kuat) yang meninggalkan *[[Fair Value Gap]]* (FVG). Jika FVG tersebut **sejajar persis** atau menumpuk di atas area *[[Breaker Block]]* ([[Order Block]] yang gagal), itu adalah "Unicorn". Tarik kotak dari FVG dan Breaker, dan area persinggungannya (overlap) adalah titik limit order terbaikmu.
+Ini adalah kombinasi paling ikonik. Setup ini terjadi ketika sebuah *[[Market Structure Shift]]* (MSS) ditembus dengan *Displacement* (momentum kuat) yang meninggalkan *[[Fair Value Gap]]* (FVG). Jika FVG tersebut **sejajar persis** atau menumpuk di atas area *[[Breaker Block]]* ([[Order Block]] yang gagal), itu adalah "Unicorn". Tarik kotak dari FVG dan Breaker, dan area persinggungannya (overlap) adalah titik limit order terbaikmu.
 
 ### 2. [[Order Block]] di dalam HTF POI (Nested Blocks)
 
@@ -28,7 +28,7 @@ Ini adalah contoh [[Block Stacking]] lintas timeframe (Multi-Timeframe Analysis)
 
 ### 3. [[Mitigation Block]] + [[Rejection Block]]
 
-Terkadang harga membuat puncakan pertama dengan ekor panjang ([[Rejection Block]]). Harga kemudian mencoba naik lagi namun gagal menembus ujung ekor (membentuk *Lower High*), lalu menembus ke bawah. [[Order Block]] di puncakan kedua yang gagal itu menjadi [[Mitigation Block]]. Karena [[Mitigation Block]] ini berada di dalam rentang area [[Rejection Block]] sebelumnya, ini menciptakan tumpukan tekanan jual yang sangat besar (Stacked Resistance).
+Terkadang harga membuat puncakan pertama dengan ekor panjang ([[Rejection Block]]). Harga kemudian mencoba naik lagi namun gagal menembus ujung ekor (membentuk *Lower High*), lalu menembus ke bawah. [[Order Block]] di puncakan kedua yang gagal itu menjadi [[Mitigation Block]]. Karena [[Mitigation Block]] ini berada di dalam rentang area [[Rejection Block]] sebelumnya, ini menciptakan tumpukan tekanan jual yang sangat besar (Stacked [[Resistance]]).
 
 ## Mengapa Institusi Melakukan [[Block Stacking]]?
 

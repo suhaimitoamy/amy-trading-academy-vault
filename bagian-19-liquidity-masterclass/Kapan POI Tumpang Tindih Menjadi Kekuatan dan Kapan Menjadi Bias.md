@@ -109,7 +109,7 @@ Tetapi kalau kondisinya seperti ini:
 
 * ada Bullish OB
 * ada Bearish FVG kecil
-* ada resistance minor
+* ada [[Resistance|resistance]] minor
 * bias HTF masih bearish
 * target liquidity belum jelas
 
@@ -152,7 +152,7 @@ Misalnya:
 
 * ada **[[Liquidity Sweep]]**
 * muncul **Displacement**
-* lalu ada **Market Structure Shift**
+* lalu ada **[[Market Structure Shift]]**
 * kemudian terbentuk OB dan FVG yang saling berdekatan
 
 Kalau overlap seperti ini muncul, maka confluence-nya sangat masuk akal. Semua area lahir dari satu alur market yang sama.
@@ -312,7 +312,7 @@ Misalnya market masih bullish kuat di Daily.
 
 * target **BSL** di atas belum tercapai
 * tetapi di M5 muncul Bearish FVG kecil
-* ada resistance minor
+* ada [[Resistance|resistance]] minor
 * ada CE kecil
 * trader melihat semuanya menumpuk lalu berkata ini confluence untuk sell
 

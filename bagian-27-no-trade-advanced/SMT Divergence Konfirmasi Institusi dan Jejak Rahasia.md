@@ -8,7 +8,7 @@ Bagian 27 — Intermarket & SMT Confirmation
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
-Salah satu dilema terbesar dalam *Smart Money Concepts* (SMC/ICT) adalah membedakan antara penembusan *Break of Structure* (BOS) yang sah dan *[[Liquidity Sweep]]* (manipulasi). Seringkali, pergerakan harga pada satu *pair* mata uang terlihat sangat meyakinkan menembus sebuah *Resistance*, dan trader ritel akan langsung melompat untuk posisi *Buy*. Namun beberapa saat kemudian, harga anjlok tajam.
+Salah satu dilema terbesar dalam *Smart Money Concepts* (SMC/ICT) adalah membedakan antara penembusan *Break of Structure* (BOS) yang sah dan *[[Liquidity Sweep]]* (manipulasi). Seringkali, pergerakan harga pada satu *pair* mata uang terlihat sangat meyakinkan menembus sebuah *[[Resistance]]*, dan trader ritel akan langsung melompat untuk posisi *Buy*. Namun beberapa saat kemudian, harga anjlok tajam.
 
 Di sinilah **Smart Money Tool (SMT) Divergence** menjadi penyelamat. SMT bukanlah indikator matematika yang *lagging* seperti MACD atau RSI. SMT adalah analisis perbandingan langsung (komparatif) antara dua instrumen yang memiliki korelasi sangat tinggi. Melalui SMT, kita bisa memergoki saat institusi sedang melakukan akumulasi posisi diam-diam di tengah kepanikan ritel. Bab ini akan mengajarkan kamu cara membaca "kebocoran" ini untuk menyaring *setup* probabilitas tinggi (Grade A+).
 

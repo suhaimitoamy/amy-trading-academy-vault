@@ -14,14 +14,14 @@ Memahami BSL adalah kunci untuk mengetahui di mana institusi besar akan melakuka
 
 ![Gambar materi](images/materi/bagian-04-liquidity/02-buy-side-liquidity-1782179780279-2.jpg)
 
-Secara definisi, **[[Buy Side Liquidity]]** adalah sebuah area di atas harga saat ini (biasanya di atas level-level *Resistance* atau *Old Highs*) di mana terdapat tumpukan order untuk **MEMBELI (BUY)**. Ingat, disebut "Buy Side" bukan karena ini adalah tempat yang bagus untuk kita melakukan Buy, melainkan karena di area tersebut *banyak order Buy milik trader lain yang sedang menunggu (pending)*.
+Secara definisi, **[[Buy Side Liquidity]]** adalah sebuah area di atas harga saat ini (biasanya di atas level-level *[[Resistance]]* atau *Old Highs*) di mana terdapat tumpukan order untuk **MEMBELI (BUY)**. Ingat, disebut "Buy Side" bukan karena ini adalah tempat yang bagus untuk kita melakukan Buy, melainkan karena di area tersebut *banyak order Buy milik trader lain yang sedang menunggu (pending)*.
 
 Dari mana datangnya tumpukan order Buy ini? Ada dua kelompok besar trader ritel yang menyumbang order Buy di area tersebut:
 
-1. **Trader yang Sedang Sell (Stop Loss):** Bayangkan seorang trader ritel yang melihat harga membentur resistance lalu memutuskan untuk open posisi Sell. Di mana dia akan meletakkan Stop Loss-nya? Tentu saja di atas level resistance tersebut. Karena posisi awalnya adalah Sell, maka untuk menutup (melikuidasi) posisi tersebut secara paksa, sistem harus melakukan aksi *Buy*. Oleh karena itu, Stop Loss bagi para Seller sebenarnya adalah order **Buy Stop**.
-2. **Trader Breakout:** Kelompok kedua adalah trader yang suka trading saat harga menembus level penting (breakout). Mereka beranggapan, "Kalau harga berhasil menjebol resistance ini, harganya pasti akan terbang lebih tinggi lagi." Mereka kemudian menempatkan *pending order* berupa **Buy Stop** di atas level resistance.
+1. **Trader yang Sedang Sell (Stop Loss):** Bayangkan seorang trader ritel yang melihat harga membentur [[Resistance|resistance]] lalu memutuskan untuk open posisi Sell. Di mana dia akan meletakkan Stop Loss-nya? Tentu saja di atas level [[Resistance|resistance]] tersebut. Karena posisi awalnya adalah Sell, maka untuk menutup (melikuidasi) posisi tersebut secara paksa, sistem harus melakukan aksi *Buy*. Oleh karena itu, Stop Loss bagi para Seller sebenarnya adalah order **Buy Stop**.
+2. **Trader Breakout:** Kelompok kedua adalah trader yang suka trading saat harga menembus level penting (breakout). Mereka beranggapan, "Kalau harga berhasil menjebol [[Resistance|resistance]] ini, harganya pasti akan terbang lebih tinggi lagi." Mereka kemudian menempatkan *pending order* berupa **Buy Stop** di atas level [[Resistance|resistance]].
 
-Jadi, di atas sebuah Swing High atau Resistance, selalu terdapat dua kubu trader (penjual yang menaruh SL, dan pembeli yang menunggu breakout) yang sama-sama menghasilkan order Buy. Inilah yang menciptakan kolam [[Buy Side Liquidity]] yang sangat besar.
+Jadi, di atas sebuah Swing High atau [[Resistance]], selalu terdapat dua kubu trader (penjual yang menaruh SL, dan pembeli yang menunggu breakout) yang sama-sama menghasilkan order Buy. Inilah yang menciptakan kolam [[Buy Side Liquidity]] yang sangat besar.
 
 ## Mengapa Smart Money Memburu BSL?
 
@@ -33,9 +33,9 @@ Jika sebuah bank besar ingin menjual (Sell) dengan volume masif untuk membalikka
 
 Untuk menjual dalam jumlah besar pada harga premium (harga yang tinggi), Smart Money membutuhkan pihak yang bersedia membeli (Buy) barang mereka dalam jumlah yang sama besarnya di harga tersebut. Di mana mereka bisa menemukan pembeli sebanyak itu? Betul sekali, di kolam **[[Buy Side Liquidity]]**.
 
-Oleh karena itu, algoritma akan dengan sengaja memanipulasi harga untuk naik (push price up) menembus resistance atau Old High. Tujuannya adalah:
+Oleh karena itu, algoritma akan dengan sengaja memanipulasi harga untuk naik (push price up) menembus [[Resistance|resistance]] atau Old High. Tujuannya adalah:
 
-* Memicu (trigger) semua Stop Loss milik para Seller yang ada di atas resistance (memaksa mereka membeli).
+* Memicu (trigger) semua Stop Loss milik para Seller yang ada di atas [[Resistance|resistance]] (memaksa mereka membeli).
 * Memancing masuk para trader breakout yang memasang Buy Stop (membuat mereka membeli pucuk).
 
 Ketika semua trader ritel ini beramai-ramai mengeksekusi order Buy secara otomatis, Smart Money akan dengan santai memberikan barangnya kepada mereka. Smart Money melakukan **Sell** secara masif ke arah order Buy ritel tersebut. Setelah order raksasa institusi terpenuhi, harga akan tiba-tiba berbalik arah (reversal) dan turun drastis, meninggalkan para trader ritel dalam keadaan rugi.
@@ -62,7 +62,7 @@ Sebagai trader yang memahami ICT/SMC, tugas kita adalah berhenti menjadi korban 
 
 Ketika harga mendekati level High lama (BSL), jangan terburu-buru entry Buy dengan harapan terjadi breakout. Sebaliknya, bersabarlah. Tunggu hingga harga menembus level tersebut sedikit (menyapu likuiditas), lalu perhatikan reaksi harga setelahnya di time frame yang lebih kecil (seperti M5 atau M1).
 
-Jika setelah harga melewati BSL, harga tiba-tiba berbalik turun dengan momentum yang kuat (terjadi Market Structure Shift dan meninggalkan [[Fair Value Gap]]), itu adalah sinyal bahwa Smart Money telah selesai melakukan aksi Sell mereka. Di situlah kita ikut menumpang arus dengan mencari peluang entry **Sell**.
+Jika setelah harga melewati BSL, harga tiba-tiba berbalik turun dengan momentum yang kuat (terjadi [[Market Structure Shift]] dan meninggalkan [[Fair Value Gap]]), itu adalah sinyal bahwa Smart Money telah selesai melakukan aksi Sell mereka. Di situlah kita ikut menumpang arus dengan mencari peluang entry **Sell**.
 
 Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
 

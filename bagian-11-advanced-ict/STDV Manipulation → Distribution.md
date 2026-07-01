@@ -14,7 +14,7 @@ Dalam algoritma ICT, besaran energi yang dikeluarkan untuk memanipulasi pasar bi
 
 ### Langkah-Langkah Mengukur Distribusi:
 
-1. **Tunggu SMR Terkonfirmasi:** Pastikan manipulasi sudah benar-benar selesai, ditandai dengan adanya *Market Structure Shift (MSS)* ke arah yang berlawanan.
+1. **Tunggu SMR Terkonfirmasi:** Pastikan manipulasi sudah benar-benar selesai, ditandai dengan adanya *[[Market Structure Shift]] (MSS)* ke arah yang berlawanan.
 2. **Tandai Kaki Manipulasi ([[Judas Swing]]):** Cari titik awal di mana harga mulai bermanuver palsu (misalnya: harga pembukaan sesi London), sampai ke titik ujung (ujung jarum/wick) tempat harga berbalik. Inilah satu *leg* (kaki) manipulasi.
 3. **Tarik Fibo STDV:** Tarik alat ukur dari awal manipulasi ke ujung manipulasi.
    * Jika manipulasi **turun** (menjebak *seller*, lalu berbalik naik): Tarik fibo dari **High ke Low** kaki manipulasi tersebut.

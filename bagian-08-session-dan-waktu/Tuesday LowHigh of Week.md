@@ -19,7 +19,7 @@ Jika analisa makro Anda (dari timeframe Weekly/Daily) menunjukkan bahwa minggu i
 3. **Masuk ke Area Diskon:** Penurunan ini akan membawa harga masuk ke area *Point of Interest* (POI) seperti [[Order Block]] harian yang berada di zona diskon.
 4. **Reversal (Pembalikan):** Setelah menyentuh POI tersebut, harga berbalik arah dan mulai naik kencang. Titik terendah yang baru saja dicetak itulah yang akan menjadi **Low of the Week (LOTW)**. Harga tidak akan pernah kembali ke titik itu lagi di sisa minggu tersebut.
 
-**Peluang Swing Emas:** Jika Anda berhasil mendapatkan konfirmasi entry BUY (seperti Market Structure Shift) tepat di titik terendah hari Selasa ini, Anda bisa memegang (hold) posisi tersebut dengan tenang hingga hari Kamis tanpa takut terseret floating minus yang dalam.
+**Peluang Swing Emas:** Jika Anda berhasil mendapatkan konfirmasi entry BUY (seperti [[Market Structure Shift]]) tepat di titik terendah hari Selasa ini, Anda bisa memegang (hold) posisi tersebut dengan tenang hingga hari Kamis tanpa takut terseret floating minus yang dalam.
 
 ### Mekanisme Tuesday High (Untuk Minggu Bearish)
 

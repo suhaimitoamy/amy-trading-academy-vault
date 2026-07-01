@@ -174,11 +174,11 @@ Artinya, grab sering lebih cocok dibaca sebagai:
 
 **Patokan singkat:**
 
-* ****Kematangan**** — **[[Liquidity Grab]]:** Reaksi awal, masih rapuh | **MSS (Market Structure Shift):** Konfirmasi lebih matang
-* ****Struktur**** — **[[Liquidity Grab]]:** Belum tentu mematahkan swing penting | **MSS (Market Structure Shift):** Mematahkan struktur relevan
-* ****Tenaga**** — **[[Liquidity Grab]]:** Sering masih terbatas | **MSS (Market Structure Shift):** Biasanya ada displacement
-* ****Fungsi**** — **[[Liquidity Grab]]:** Warning / tanda awal | **MSS (Market Structure Shift):** Konfirmasi perubahan dominasi
-* ****Psikologi**** — **[[Liquidity Grab]]:** Menguji kesabaran trader | **MSS (Market Structure Shift):** Memberi keyakinan lebih tinggi
+* ****Kematangan**** — **[[Liquidity Grab]]:** Reaksi awal, masih rapuh | **MSS ([[Market Structure Shift]]):** Konfirmasi lebih matang
+* ****Struktur**** — **[[Liquidity Grab]]:** Belum tentu mematahkan swing penting | **MSS ([[Market Structure Shift]]):** Mematahkan struktur relevan
+* ****Tenaga**** — **[[Liquidity Grab]]:** Sering masih terbatas | **MSS ([[Market Structure Shift]]):** Biasanya ada displacement
+* ****Fungsi**** — **[[Liquidity Grab]]:** Warning / tanda awal | **MSS ([[Market Structure Shift]]):** Konfirmasi perubahan dominasi
+* ****Psikologi**** — **[[Liquidity Grab]]:** Menguji kesabaran trader | **MSS ([[Market Structure Shift]]):** Memberi keyakinan lebih tinggi
 
 Tabel ini sangat penting karena banyak trader menganggap grab sebagai MSS.  
 Padahal tidak semua grab akan berkembang menjadi shift yang valid.
@@ -376,7 +376,7 @@ Padahal ini sangat umum.
 * **Initial Reaction:** Reaksi awal market setelah menyentuh level kunci.
 * **Warning Signal:** Sinyal awal yang meminta trader waspada tetapi belum bertindak penuh.
 * **Double Sweep:** Kejadian ketika market menyapu level liquidity lebih dari satu kali.
-* **MSS (Market Structure Shift):** Pergeseran struktur yang memberi konfirmasi perubahan dominasi.
+* **MSS ([[Market Structure Shift]]):** Pergeseran struktur yang memberi konfirmasi perubahan dominasi.
 * **Delivery:** Fase ketika market benar-benar bergerak menuju objective berikutnya.
 
 ## 16. Ringkasan Bab

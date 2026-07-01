@@ -24,7 +24,7 @@ Bursa Eropa mulai buka dan beroperasi. Volume uang nyata mulai masuk ke *order b
 
 1. **Tandai Kotak Sesi Asia:** Buka chart M15. Tarik garis kotak yang melingkupi pergerakan harga tertinggi (Asian High) dan terendah (Asian Low) dari jam 06.00 hingga 13.00 WIB.
 2. **Tunggu Jebakan [[Judas Swing]]:** Karena bias kita hari ini adalah *Bearish* (mencari Sell), kita sangat menginginkan harga bergerak NAIK lebih dulu untuk menipu *buyer* ritel. Kita tunggu dengan sabar sampai harga memecahkan batas atas *Asian High* untuk mengumpulkan bahan bakar (Sweep Buy-Side Liquidity).
-3. **Eksekusi (Jika Ada):** Jika harga benar menyapu *Asian High* dengan bentuk jarum, lalu segera terjun keras (Displacement) hingga mematahkan struktur *Support* (MSS) di M5, dan meninggalkan celah FVG merah, maka pasanglah *Sell Limit* di FVG tersebut.
+3. **Eksekusi (Jika Ada):** Jika harga benar menyapu *Asian High* dengan bentuk jarum, lalu segera terjun keras (Displacement) hingga mematahkan struktur *[[Support]]* (MSS) di M5, dan meninggalkan celah FVG merah, maka pasanglah *Sell Limit* di FVG tersebut.
 
 *\*Penting: Jika tidak ada bentuk setup (Sweep + MSS + FVG) yang rapi di Sesi London ini, JANGAN dipaksakan. Matikan kembali chart-mu, istirahat sore, dan tunggu pertunjukan utamanya di Sesi New York.*
 

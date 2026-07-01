@@ -4,13 +4,13 @@ Bagian 06 — ICT Core
 
 # [[Sweep lalu MSS]]
 
-Salah satu pola *setup* paling probabilitas tinggi (High Probability) dalam konsep ICT adalah pola **[[Sweep lalu MSS]]** (Menyapu Likuiditas, kemudian terjadi Market Structure Shift). Ini adalah pola yang sering dicari oleh para trader profesional.
+Salah satu pola *setup* paling probabilitas tinggi (High Probability) dalam konsep ICT adalah pola **[[Sweep lalu MSS]]** (Menyapu Likuiditas, kemudian terjadi [[Market Structure Shift]]). Ini adalah pola yang sering dicari oleh para trader profesional.
 
 ## Mengapa Setup ini Sangat Kuat?
 
 Market membutuhkan bahan bakar untuk bergerak. Bahan bakar itu bernama Likuiditas (Stop Loss dari trader ritel). Pola "[[Sweep lalu MSS]]" menceritakan kisah yang sempurna tentang bagaimana institusi / algoritma bekerja:
 
-1. **Tahap 1 - Jebakan (The Sweep):** Algoritma sengaja mendorong harga melewati level Support atau Resistance penting. Tujuannya memicu Stop Loss dan mengundang *breakout trader* untuk masuk. Di chart, ini terlihat seperti penembusan palsu (Fakeout), biasanya hanya meninggalkan sumbu panjang (Wick).
+1. **Tahap 1 - Jebakan (The Sweep):** Algoritma sengaja mendorong harga melewati level [[Support]] atau [[Resistance]] penting. Tujuannya memicu Stop Loss dan mengundang *breakout trader* untuk masuk. Di chart, ini terlihat seperti penembusan palsu (Fakeout), biasanya hanya meninggalkan sumbu panjang (Wick).
 2. **Tahap 2 - Perubahan Arah (The MSS):** Setelah berhasil mengumpulkan pesanan (bahan bakar), harga tiba-tiba berbalik arah dengan sangat keras (Displacement) dan memecah Swing Structure yang berlawanan (terjadi MSS).
 3. **Tahap 3 - Kesempatan Kita (The Retrace):** Trader ritel yang tadi terkena jebakan sedang panik. Saat harga kembali sedikit ke area FVG (Retrace), itulah tempat kita untuk masuk (Entry) dengan arah yang benar.
 

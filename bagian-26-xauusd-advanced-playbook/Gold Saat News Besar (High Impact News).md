@@ -39,7 +39,7 @@ Ini adalah \*setup\* favorit jika sebelum berita dirilis, harga berada sangat de
 1. **Persiapan:** Tandai kolam likuiditas mayor (\*major liquidity pools\*) dan area *Point of Interest (POI)* dari \*Higher Timeframe\* (H1 atau H4) yang belum tersentuh.
 2. **Observasi Detik Rilis:** Biarkan berita dirilis. Jika harga melesat tajam dan sekadar "menusuk" (meninggalkan \*wick/tail\* panjang) menembus kolam likuiditas atau masuk tepat ke HTF POI Anda (misalnya sebuah Bearish [[Order Block]] di H4).
 3. **Konfirmasi:** Pindah ke \*Lower Timeframe\* (M1 atau M5). Tunggu sampai harga gagal menembus lebih jauh dan tiba-tiba berbalik arah ke dalam \*range\* dengan sangat kencang.
-4. **Eksekusi:** Tunggu terjadinya *Market Structure Shift* (MSS) di LTF yang meninggalkan *[[Fair Value Gap]]* (FVG). \*Entry\* limit di area FVG tersebut setelah kehebohan mereda (biasanya 5 hingga 15 menit setelah rilis berita), dan targetkan likuiditas di sisi sebaliknya.
+4. **Eksekusi:** Tunggu terjadinya *[[Market Structure Shift]]* (MSS) di LTF yang meninggalkan *[[Fair Value Gap]]* (FVG). \*Entry\* limit di area FVG tersebut setelah kehebohan mereda (biasanya 5 hingga 15 menit setelah rilis berita), dan targetkan likuiditas di sisi sebaliknya.
 
 ### Playbook 2: The Continuation (NFP / CPI Trend Day)
 

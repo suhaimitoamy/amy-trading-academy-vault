@@ -6,7 +6,7 @@ Bagian 03 — Fondasi Market
 
 ![Gambar materi](images/materi/bagian-03-fondasi-market/06-market-cycle-1782104571812-1.jpg)
 
-Kalau sebelumnya kita membedah market dari skala kecil (seperti *Power of Three* di dalam satu candle), sekarang kita akan mundur sedikit (*zoom out*). Kalau kita melihat chart dari kacamata burung (timeframe besar seperti H4 atau Daily), kita akan melihat sebuah pola raksasa yang terus berulang sepanjang masa. Ini disebut **Market Cycle** atau Siklus Market.
+Kalau sebelumnya kita membedah market dari skala kecil (seperti *[[Power of Three]]* di dalam satu candle), sekarang kita akan mundur sedikit (*zoom out*). Kalau kita melihat chart dari kacamata burung (timeframe besar seperti H4 atau Daily), kita akan melihat sebuah pola raksasa yang terus berulang sepanjang masa. Ini disebut **Market Cycle** atau Siklus Market.
 
 ## Musim dalam Trading
 

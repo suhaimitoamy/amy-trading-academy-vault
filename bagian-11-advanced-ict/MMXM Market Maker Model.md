@@ -33,15 +33,15 @@ Siklus dimulai dengan harga yang bergerak sideways/ranging. Di sinilah ritel tra
 
 ### 2. Tahap Ekspansi (Engineering Liquidity)
 
-Harga keluar dari konsolidasi. Di tahap ini, market akan membentuk level-level support/resistance baru, atau tren kecil. Ritel trader akan berpikir, "Wah, tren sudah jelas nih!" dan ikut masuk. Fase ini terjadi di sisi kiri kurva.
+Harga keluar dari konsolidasi. Di tahap ini, market akan membentuk level-level [[Support|support]]/[[Resistance|resistance]] baru, atau tren kecil. Ritel trader akan berpikir, "Wah, tren sudah jelas nih!" dan ikut masuk. Fase ini terjadi di sisi kiri kurva.
 
 ### 3. [[Smart Money Reversal (SMR)]]
 
-Ini adalah klimaksnya. Harga mencapai sebuah level kunci di Timeframe Besar (seperti Daily [[Order Block]], Weekly FVG, atau area Stop Run HTF). Di sinilah *Smart Money* secara masif masuk ke market, menyebabkan perubahan karakter (MSS - Market Structure Shift). Ini menandai pergantian dari sisi kiri kurva ke sisi kanan kurva.
+Ini adalah klimaksnya. Harga mencapai sebuah level kunci di Timeframe Besar (seperti Daily [[Order Block]], Weekly FVG, atau area Stop Run HTF). Di sinilah *Smart Money* secara masif masuk ke market, menyebabkan perubahan karakter (MSS - [[Market Structure Shift]]). Ini menandai pergantian dari sisi kiri kurva ke sisi kanan kurva.
 
 ### 4. Tahap Distribusi Balik (Kembali)
 
-Harga sekarang berada di sisi kanan kurva, dan bergerak kembali ke arah awal. Di tahap ini, harga biasanya akan menggunakan level-level yang dibentuk di sisi kiri kurva sebagai target ([[Liquidity Pool]]). Pergerakan di sisi kanan ini biasanya jauh lebih cepat dan mulus (low resistance [[Liquidity Run]]).
+Harga sekarang berada di sisi kanan kurva, dan bergerak kembali ke arah awal. Di tahap ini, harga biasanya akan menggunakan level-level yang dibentuk di sisi kiri kurva sebagai target ([[Liquidity Pool]]). Pergerakan di sisi kanan ini biasanya jauh lebih cepat dan mulus (low [[Resistance|resistance]] [[Liquidity Run]]).
 
 ### 5. Kembali ke Original Consolidation
 

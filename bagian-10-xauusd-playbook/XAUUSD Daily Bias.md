@@ -22,7 +22,7 @@ Seperti yang dibahas di bab karakter dasar, Gold umumnya bergerak terbalik denga
 
 * Jika struktur DXY sedang *Bullish* (membuat *Higher High*) dan sedang mengejar area Resisten atau *[[Liquidity Pool]]* di atas, maka kemungkinan besar USD akan kuat hari ini.
 * **Kesimpulan Bias Gold:** **Bearish** (Fokus cari Sell).
-* Sebaliknya, jika DXY sedang *Bearish* (turun menuju *Support*), maka bias Gold hari ini kemungkinan besar adalah **Bullish** (Fokus cari Buy).
+* Sebaliknya, jika DXY sedang *Bearish* (turun menuju *[[Support]]*), maka bias Gold hari ini kemungkinan besar adalah **Bullish** (Fokus cari Buy).
 
 ### 2. Identifikasi "[[Draw on Liquidity]]" di Timeframe Besar (D1 & H4)
 
@@ -50,9 +50,9 @@ Jika bias kamu hari ini adalah **Bullish**, maka ekspektasi bentuk *candle* Dail
 
 ## Bagaimana Jika Bias Kita Ternyata Salah?
 
-Terkadang, kamu sudah yakin menetapkan bias *Bullish*, tapi harga di sesi London dan awal New York malah terus merosot menembus *Support* dengan *candle momentum* merah pekat yang besar. Apa yang harus dilakukan?
+Terkadang, kamu sudah yakin menetapkan bias *Bullish*, tapi harga di sesi London dan awal New York malah terus merosot menembus *[[Support]]* dengan *candle momentum* merah pekat yang besar. Apa yang harus dilakukan?
 
-**Jangan dilawan.** Jika *Market Structure* di Timeframe menengah (H1 atau M15) sudah patah dan terjadi *Market Structure Shift* kuat yang melawan biasmu, terimalah fakta bahwa biasmu hari ini salah. Tidak perlu malu. Duduklah di pinggir lapangan (jangan masuk posisi), atau ubah biasmu dan ikuti arus yang baru jika *setup* balikan-nya (reversal) memenuhi syarat.
+**Jangan dilawan.** Jika *Market Structure* di Timeframe menengah (H1 atau M15) sudah patah dan terjadi *[[Market Structure Shift]]* kuat yang melawan biasmu, terimalah fakta bahwa biasmu hari ini salah. Tidak perlu malu. Duduklah di pinggir lapangan (jangan masuk posisi), atau ubah biasmu dan ikuti arus yang baru jika *setup* balikan-nya (reversal) memenuhi syarat.
 
 Mempunyai Daily Bias yang ketat akan menyelamatkanmu dari penyakit *overtrading* (tekan Buy kena SL, lalu marah balas tekan Sell kena SL lagi). Disiplinlah pada biasmu, dan biarkan Gold melakukan pergerakan liarnya sampai *setup* yang searah dengan biasmu muncul di layar dengan jelas.
 

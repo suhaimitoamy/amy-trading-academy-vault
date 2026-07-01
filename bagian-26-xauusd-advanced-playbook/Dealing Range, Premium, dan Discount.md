@@ -117,7 +117,7 @@ Ini bagian yang sangat penting. Banyak trader paham premium-discount secara teor
 * **Swing High** dan **Swing Low** yang jelas
 * leg impulsif yang baru saja terbentuk
 * range yang relevan dengan struktur aktif
-* pergerakan yang menyebabkan **Market Structure Shift (MSS)** atau continuation penting
+* pergerakan yang menyebabkan **[[Market Structure Shift]] (MSS)** atau continuation penting
 
 Artinya, kamu tidak boleh asal menarik Fibonacci dari sembarang high dan low. Range harus punya hubungan yang jelas dengan narasi market saat ini.
 
@@ -302,7 +302,7 @@ Kalau pertanyaan-pertanyaan ini bisa dijawab dengan jelas, kualitas entry kamu a
 * **Equilibrium**: titik tengah atau level 50% dari [[Dealing Range]]
 * **[[Draw on Liquidity]]**: target liquidity yang sedang dibidik harga
 * **POI (Point of Interest)**: area yang dianggap layak untuk menunggu reaksi harga
-* **Market Structure Shift (MSS)**: perubahan struktur pasar yang mengonfirmasi perubahan arah
+* **[[Market Structure Shift]] (MSS)**: perubahan struktur pasar yang mengonfirmasi perubahan arah
 * **Delivery**: proses market bergerak menuju target liquidity
 
 ## 16. Ringkasan Bab

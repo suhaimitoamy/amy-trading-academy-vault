@@ -32,7 +32,7 @@ Konsep terpenting dalam SMC/ICT adalah **[[Draw on Liquidity]] (DOL)**. Harga se
 
 Sama pentingnya dengan kemampuan *Hold*, mengetahui kapan harus keluar dari pasar lebih awal (Close Manual) adalah bentuk pertahanan diri (defensive trade management). Kamu tidak boleh bersikap kaku (rigid). Jika market mengubah ceritanya, kamu juga harus mengubah rencanamu. Berikut adalah sinyal kuat untuk melakukan *Close Manual* sebelum harga mengenai SL atau BE:
 
-### A. Terjadi Market Structure Shift (MSS) Berlawanan di Timeframe Eksekusi
+### A. Terjadi [[Market Structure Shift]] (MSS) Berlawanan di Timeframe Eksekusi
 
 Misalnya, kamu sedang *hold* posisi Buy dan targetnya masih jauh. Namun tiba-tiba, di timeframe tempat kamu eksekusi (contoh: M5), harga gagal menembus *Higher High*, lalu turun dengan kuat menembus *Higher Low* terakhir (terjadi MSS Bearish), dan bahkan meninggalkan FVG bearish. Ini adalah sinyal bahwa *Order Flow* jangka pendek telah berbalik. Daripada menunggu harga turun lebih jauh menyentuh Stop Loss, lebih baik potong kerugian (atau ambil sisa profit) secara manual.
 

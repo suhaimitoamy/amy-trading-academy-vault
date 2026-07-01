@@ -16,10 +16,10 @@ Membaca Market Structure adalah *skill level dewa* yang membedakan seorang trade
 
 Harga di market tidak bergerak secara acak. Mereka mengikuti sebuah siklus kehidupan yang terus berulang seperti musim (Semi, Panas, Gugur, Dingin). Ada empat fase utama dalam Market Structure:
 
-1. **Fase Akumulasi (Sideways di Bawah):** Musim Semi. Harga sedang mondar-mandir di area Support (lantai) bawah. Di sinilah para institusi besar (Smart Money) sedang diam-diam mengumpulkan barang (membeli) pelan-pelan tanpa membuat harga loncat. Bagi pemula, ini terlihat membosankan.
-2. **Fase Mark-Up (Uptrend):** Musim Panas! Setelah bensin penuh, harga akhirnya menjebol Resistance (atap) dan melesat ke atas. Terbentuklah struktur *Higher High (HH)* dan *Higher Low (HL)* yang rapi. Di fase inilah kita sebagai trader ritel masuk dan ikut pesta dengan mencari posisi Buy. Setiap kali Resistance dijebol, ia berubah menjadi Support baru (RBS).
+1. **Fase Akumulasi (Sideways di Bawah):** Musim Semi. Harga sedang mondar-mandir di area [[Support]] (lantai) bawah. Di sinilah para institusi besar (Smart Money) sedang diam-diam mengumpulkan barang (membeli) pelan-pelan tanpa membuat harga loncat. Bagi pemula, ini terlihat membosankan.
+2. **Fase Mark-Up (Uptrend):** Musim Panas! Setelah bensin penuh, harga akhirnya menjebol [[Resistance]] (atap) dan melesat ke atas. Terbentuklah struktur *Higher High (HH)* dan *Higher Low (HL)* yang rapi. Di fase inilah kita sebagai trader ritel masuk dan ikut pesta dengan mencari posisi Buy. Setiap kali [[Resistance]] dijebol, ia berubah menjadi [[Support]] baru (RBS).
 3. **Fase Distribusi (Sideways di Atas):** Musim Gugur. Harga mulai kehabisan bensin. Pembeli mulai ragu, dan institusi besar mulai diam-diam mencairkan profit (menjual/distribusi barang). Harga terjebak lagi di kotak kemacetan (Sideways), tapi kali ini di posisi puncak.
-4. **Fase Mark-Down (Downtrend):** Musim Dingin. Tembok Support (lantai) terakhir akhirnya jebol. Kepanikan terjadi, dan harga terjun bebas membentuk struktur *Lower Low (LL)* dan *Lower High (LH)*. Di sinilah kita mencari posisi Sell. Setiap kali Support dijebol, ia berubah menjadi Resistance baru (SBR).
+4. **Fase Mark-Down (Downtrend):** Musim Dingin. Tembok [[Support]] (lantai) terakhir akhirnya jebol. Kepanikan terjadi, dan harga terjun bebas membentuk struktur *Lower Low (LL)* dan *Lower High (LH)*. Di sinilah kita mencari posisi Sell. Setiap kali [[Support]] dijebol, ia berubah menjadi [[Resistance]] baru (SBR).
 
 ## Dua Kata Sandi Utama: BOS dan CHoCH
 

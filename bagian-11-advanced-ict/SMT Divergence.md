@@ -12,7 +12,7 @@ Dalam ICT, kita **tidak** menggunakan indikator matematis untuk mencari Divergen
 
 Mari gunakan contoh korelasi positif antara **EUR/USD** dan **GBP/USD**. Kedua pasangan mata uang ini ibarat saudara kembar; jika EUR/USD naik, GBP/USD biasanya juga akan naik.
 
-Namun, terkadang terjadi sebuah "Retakan Korelasi" (*Crack in Correlation*) di area-area penting (Support/Resistance Kuat).  
+Namun, terkadang terjadi sebuah "Retakan Korelasi" (*Crack in Correlation*) di area-area penting ([[Support]]/[[Resistance]] Kuat).  
 Bayangkan EUR/USD turun menembus *Low* kemarin (membuat *Lower Low*). Secara logika, GBP/USD seharusnya juga ikut menembus *Low* kemarin. **TAPI**, saat kamu melihat chart GBP/USD, harga malah tertahan dan membuat *Higher Low* (tidak berhasil menembus *Low* sebelumnya).
 
 Mengapa ini terjadi? Karena **Smart Money** sedang melakukan akumulasi pesanan *Buy* besar-besaran pada GBP/USD. Pesanan beli yang begitu besar tersebut menahan harga agar tidak jatuh lebih dalam, meskipun secara keseluruhan pasar sedang tertekan ke bawah.

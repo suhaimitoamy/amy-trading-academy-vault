@@ -28,11 +28,11 @@ Pertanyaan terpenting berikutnya adalah: Di mana biasanya banyak order terkumpul
 
 Ketika trader ritel (seperti kita sebelum belajar SMC) melihat level [[Support dan Resistance]], apa yang biasanya diajarkan?
 
-* Kalau harga turun ke Support, beli (Buy), dan letakkan Stop Loss (SL) di bawah Support.
-* Kalau harga naik ke Resistance, jual (Sell), dan letakkan Stop Loss (SL) di atas Resistance.
-* Kalau harga berhasil menembus (breakout) Resistance, letakkan Buy Stop (order beli otomatis) di atas Resistance untuk ikutan naik.
+* Kalau harga turun ke [[Support]], beli (Buy), dan letakkan Stop Loss (SL) di bawah [[Support]].
+* Kalau harga naik ke [[Resistance]], jual (Sell), dan letakkan Stop Loss (SL) di atas [[Resistance]].
+* Kalau harga berhasil menembus (breakout) [[Resistance]], letakkan Buy Stop (order beli otomatis) di atas [[Resistance]] untuk ikutan naik.
 
-Karena hampir semua trader ritel di seluruh dunia membaca buku yang sama dan diajarkan hal yang sama, maka area di bawah Support (Old Lows) dan di atas Resistance (Old Highs) menjadi tempat berkumpulnya jutaan order Stop Loss dan Buy/Sell Stop. Kumpulan order inilah yang kita sebut sebagai **[[Liquidity Pool]]** (kolam likuiditas).
+Karena hampir semua trader ritel di seluruh dunia membaca buku yang sama dan diajarkan hal yang sama, maka area di bawah [[Support]] (Old Lows) dan di atas [[Resistance]] (Old Highs) menjadi tempat berkumpulnya jutaan order Stop Loss dan Buy/Sell Stop. Kumpulan order inilah yang kita sebut sebagai **[[Liquidity Pool]]** (kolam likuiditas).
 
 **Ingat ini:** Stop Loss dari trader yang Sell adalah order Buy. Stop Loss dari trader yang Buy adalah order Sell. Institusi memburu Stop Loss ritel bukan karena mereka "jahat", tapi karena mereka butuh order kamu untuk mengeksekusi posisi mereka.
 
@@ -53,9 +53,9 @@ Jadi, harga akan terus bergerak dari satu kolam liquidity ke kolam liquidity lai
 
 Jika kamu tidak tahu di mana liquidity berada, besar kemungkinan **kamu** lah yang akan menjadi liquidity tersebut. Berapa kali kamu mengalami kejadian di mana kamu pasang Stop Loss, harga turun menjemput SL kamu, dan langsung terbang berbalik arah sesuai analisamu? Itu bukan kebetulan, dan broker tidak sedang "mengintip" layarmu. Itu terjadi karena harga memang sengaja dirancang turun untuk mengambil liquidity (menjemput SL) sebelum bisa bergerak ke tujuan aslinya.
 
-Dengan memahami konsep liquidity, kamu tidak akan lagi asal entry hanya karena harga menyentuh Support atau Resistance. Kamu akan mulai berpikir seperti Smart Money: "Oh, harga sedang mencoba mengambil uang trader ritel di level ini. Saya akan tunggu sampai mereka selesai mengambilnya, baru saya ikut masuk ke arah yang sebenarnya."
+Dengan memahami konsep liquidity, kamu tidak akan lagi asal entry hanya karena harga menyentuh [[Support]] atau [[Resistance]]. Kamu akan mulai berpikir seperti Smart Money: "Oh, harga sedang mencoba mengambil uang trader ritel di level ini. Saya akan tunggu sampai mereka selesai mengambilnya, baru saya ikut masuk ke arah yang sebenarnya."
 
-**Jangan Gegabah:** Mengetahui adanya liquidity bukan berarti kamu bisa langsung menebak pembalikan arah dengan pasti. Liquidity adalah area yang ditargetkan, namun kita tetap butuh konfirmasi (seperti Market Structure Shift) setelah liquidity diambil, sebelum memutuskan untuk entry.
+**Jangan Gegabah:** Mengetahui adanya liquidity bukan berarti kamu bisa langsung menebak pembalikan arah dengan pasti. Liquidity adalah area yang ditargetkan, namun kita tetap butuh konfirmasi (seperti [[Market Structure Shift]]) setelah liquidity diambil, sebelum memutuskan untuk entry.
 
 Di bab-bab selanjutnya, kita akan membahas lebih spesifik tentang jenis-jenis liquidity, seperti [[Buy Side Liquidity]] (BSL), [[Sell Side Liquidity]] (SSL), serta bagaimana cara memanfaatkan momentum ketika liquidity ini sedang diambil atau disapu (sweep). Pahami konsep dasarnya di sini: Liquidity adalah uang, dan harga akan selalu mencari uang.
 

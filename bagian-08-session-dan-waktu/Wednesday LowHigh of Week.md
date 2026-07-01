@@ -31,6 +31,6 @@ Saat berita keluar, harga akan bergerak liar ke satu arah (menyapu likuiditas), 
 
 Sebagai trader, Anda harus fleksibel. Jika hari Selasa setup Anda gagal atau tidak muncul, jangan paksa market. Beritahu diri Anda: *"Oke, mungkin Smart Money menunda manipulasinya sampai hari Rabu."*
 
-Tetap pantau area *Point of Interest* (POI) Anda. Jika pada hari Rabu harga akhirnya menembus level likuiditas penting (seperti High hari Selasa) dan kemudian memberikan konfirmasi pembalikan arah (Market Structure Shift), maka itulah peluang emas Anda. Entry di hari Rabu dengan posisi searah tren mingguan masih menyisakan ruang profit yang sangat besar hingga hari Kamis atau Jumat pagi.
+Tetap pantau area *Point of Interest* (POI) Anda. Jika pada hari Rabu harga akhirnya menembus level likuiditas penting (seperti High hari Selasa) dan kemudian memberikan konfirmasi pembalikan arah ([[Market Structure Shift]]), maka itulah peluang emas Anda. Entry di hari Rabu dengan posisi searah tren mingguan masih menyisakan ruang profit yang sangat besar hingga hari Kamis atau Jumat pagi.
 
 Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.

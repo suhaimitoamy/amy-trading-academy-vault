@@ -16,7 +16,7 @@ Memahami konsep [[Liquidity Grab]] akan sangat membantu psikologi tradingmu, ter
 
 Secara teknis di atas chart, hasil akhirnya sama: harga menembus level likuiditas (seperti Old High atau Equal Lows), mengambil Stop Loss, lalu berbalik arah dan meninggalkan ekor (wick). Namun, perbedaannya ada pada *cara* harga melakukannya.
 
-Jika *Sweep* bisa terjadi secara perlahan—harga merayap naik menembus resistance, bertahan di sana selama beberapa candle, lalu perlahan turun—maka **Grab** adalah pergerakan yang sangat brutal. Harga tiba-tiba melonjak tajam (spike) dalam satu atau dua candle besar, merampas likuiditas dengan paksa, dan detik berikutnya harga sudah runtuh kembali ke tempat asalnya.
+Jika *Sweep* bisa terjadi secara perlahan—harga merayap naik menembus [[Resistance|resistance]], bertahan di sana selama beberapa candle, lalu perlahan turun—maka **Grab** adalah pergerakan yang sangat brutal. Harga tiba-tiba melonjak tajam (spike) dalam satu atau dua candle besar, merampas likuiditas dengan paksa, dan detik berikutnya harga sudah runtuh kembali ke tempat asalnya.
 
 [[Liquidity Grab]] adalah manuver agresif algoritma institusi untuk mendapatkan order dalam jumlah masif dalam waktu sesingkat mungkin.
 
@@ -26,8 +26,8 @@ Jika *Sweep* bisa terjadi secara perlahan—harga merayap naik menembus resistan
 
 Untuk bisa menghindari jebakan ini, kita harus tahu skenario standar bagaimana Smart Money melakukan [[Liquidity Grab]]. Proses ini biasanya terdiri dari tiga fase:
 
-1. **Fase Setup (Build-up):** Market bergerak lambat dan "jinak". Harga membentuk pola-pola klasik yang rapi seperti garis Support yang kuat, atau pola bendera (flag pattern). Tujuannya adalah meyakinkan trader ritel untuk masuk posisi dan meletakkan Stop Loss mereka di area yang mudah ditebak.
-2. **Fase Grab (Manipulasi):** Tiba-tiba, tanpa peringatan, muncul candle raksasa yang menembus level Support atau Resistance tersebut. Pergerakan ini terlihat sangat meyakinkan seperti *breakout* sejati. Trader ritel yang melihat ini akan panik jika posisinya berlawanan, atau malah FOMO dan ikut-ikutan entry (mengejar harga). Di sinilah "perampasan" uang ritel terjadi.
+1. **Fase Setup (Build-up):** Market bergerak lambat dan "jinak". Harga membentuk pola-pola klasik yang rapi seperti garis [[Support]] yang kuat, atau pola bendera (flag pattern). Tujuannya adalah meyakinkan trader ritel untuk masuk posisi dan meletakkan Stop Loss mereka di area yang mudah ditebak.
+2. **Fase Grab (Manipulasi):** Tiba-tiba, tanpa peringatan, muncul candle raksasa yang menembus level [[Support]] atau [[Resistance]] tersebut. Pergerakan ini terlihat sangat meyakinkan seperti *breakout* sejati. Trader ritel yang melihat ini akan panik jika posisinya berlawanan, atau malah FOMO dan ikut-ikutan entry (mengejar harga). Di sinilah "perampasan" uang ritel terjadi.
 3. **Fase Reversal (Pembalikan Berdarah):** Segera setelah order raksasa institusi terpenuhi dari Stop Loss dan order FOMO ritel, Smart Money langsung membalikkan arah harga. Candle yang tadinya terlihat sangat Bullish/Bearish tiba-tiba ditarik balik dan ditutup menjadi sebuah ekor (wick) panjang. Trader ritel yang terlanjur FOMO kini terjebak dalam posisi rugi (floating minus) yang sangat dalam.
 
 ## Mengapa Grab Sering Terjadi Saat News?
@@ -46,7 +46,7 @@ Algoritma memanfaatkan kepanikan rilis news ini untuk melakukan [[Liquidity Grab
 
 Aturan emas dalam menghadapi market yang agresif adalah: **Jangan Pernah Mengejar Harga (Don't Chase Price).**
 
-Saat kamu melihat candle bergerak liar dan panjang menembus sebuah level penting, tahan tanganmu. Biarkan Smart Money menyelesaikan "perampasan" mereka. Tugas kita adalah menunggu debu mereda (wait for the dust to settle). Setelah harga berbalik arah dan memberikan konfirmasi berupa patahan struktur (Market Structure Shift), barulah kita bisa menumpang masuk ke arah yang sebenarnya dengan risiko yang jauh lebih terukur.
+Saat kamu melihat candle bergerak liar dan panjang menembus sebuah level penting, tahan tanganmu. Biarkan Smart Money menyelesaikan "perampasan" mereka. Tugas kita adalah menunggu debu mereda (wait for the dust to settle). Setelah harga berbalik arah dan memberikan konfirmasi berupa patahan struktur ([[Market Structure Shift]]), barulah kita bisa menumpang masuk ke arah yang sebenarnya dengan risiko yang jauh lebih terukur.
 
 Pahami bahwa [[Liquidity Grab]] dirancang secara psikologis untuk memicu emosi ketakutan (fear) dan keserakahan (greed). Dengan menyadari ini, kamu akan bisa menonton pergerakan liar tersebut dengan tenang tanpa harus kehilangan uangmu.
 

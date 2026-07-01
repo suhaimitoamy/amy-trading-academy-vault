@@ -58,7 +58,7 @@ Level **0.705** adalah angka rata-rata antara 0.62 dan 0.79. Dalam algoritma pas
 
 Jangan pernah melakukan *entry* hanya karena harga menyentuh level 0.705. OTE harus selalu didukung oleh:
 
-* **Market Structure Shift (MSS):** Memastikan arah sudah berubah.
+* **[[Market Structure Shift]] (MSS):** Memastikan arah sudah berubah.
 * **[[Liquidity Sweep]]:** Memastikan bahan bakar sudah diambil.
 * **Time:** Terjadi di dalam *Kill Zone*.
 * **POI:** Ada FVG, OB, atau Breaker di dalam zona OTE tersebut.

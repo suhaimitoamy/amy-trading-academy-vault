@@ -21,9 +21,9 @@ Bagaimana cara melihatnya secara visual? Kuncinya ada pada melihat *body candle*
 * **Jika harga sedang turun (Down Trend):** Perhatikan candle bearish (merah/hitam) terakhir. Saat ada candle bullish (hijau/putih) yang berhasil **ditutup (Close) di atas harga open/high candle bearish terakhir tersebut**, itulah yang disebut [[CISD Bullish]]. Algoritma telah berhenti menjual dan mulai membeli.
 * **Jika harga sedang naik (Up Trend):** Perhatikan candle bullish terakhir. Saat ada candle bearish yang **ditutup (Close) di bawah harga open/low candle bullish terakhir tersebut**, itu adalah [[CISD Bearish]]. Algoritma beralih ke mode jual.
 
-## Perbedaan CISD dan MSS (Market Structure Shift)
+## Perbedaan CISD dan MSS ([[Market Structure Shift]])
 
-Banyak trader bingung antara CISD dan Market Structure Shift (MSS) yang akan kita pelajari nanti. Sederhananya:
+Banyak trader bingung antara CISD dan [[Market Structure Shift]] (MSS) yang akan kita pelajari nanti. Sederhananya:
 
 **CISD terjadi LEBIH CEPAT daripada MSS.** CISD hanya melihat pecahnya satu atau dua candle spesifik ([[Order Block]]), sedangkan MSS harus menembus Swing High atau Swing Low (Struktur Pasar). Oleh karena itu, CISD adalah tanda-tanda pertama bahwa market ingin berbalik arah, sebelum strukturnya benar-benar bergeser.
 

@@ -275,7 +275,7 @@ Banyak trader sering mencampuradukkan **MSS** dan **BOS** saat membaca London.
 
 ### MSS lebih penting untuk reversal
 
-Jika London menyapu salah satu sisi Asia lalu berbalik, trader perlu melihat **Market Structure Shift** yang menunjukkan arah awal gagal dipertahankan.
+Jika London menyapu salah satu sisi Asia lalu berbalik, trader perlu melihat **[[Market Structure Shift]]** yang menunjukkan arah awal gagal dipertahankan.
 
 Contohnya:
 
@@ -388,7 +388,7 @@ Dengan urutan ini, trader tidak lagi sekadar menebak dari candle pertama London.
 * **London Continuation**: kelanjutan arah di sesi London ketika market melanjutkan delivery tanpa manipulasi besar ke sisi lawan
 * **Asia Range**: range yang dibentuk sesi Asia dan sering menjadi sumber liquidity awal London
 * **[[Liquidity Sweep]]**: sapuan terhadap area liquidity yang jelas
-* **MSS (Market Structure Shift)**: perubahan struktur yang membantu menandai potensi reversal
+* **MSS ([[Market Structure Shift]])**: perubahan struktur yang membantu menandai potensi reversal
 * **BOS (Break of Structure)**: penembusan struktur yang searah dengan arah dominan atau continuation
 * **BSL ([[Buy Side Liquidity]])**: liquidity di atas high
 * **SSL ([[Sell Side Liquidity]])**: liquidity di bawah low

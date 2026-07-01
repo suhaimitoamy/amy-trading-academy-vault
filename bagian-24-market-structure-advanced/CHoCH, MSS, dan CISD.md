@@ -6,7 +6,7 @@ Bagian 24 — Market Structure Advanced
 
 Halo kembali di [[Amy FX Academy]]! Setelah di materi sebelumnya kita membedah perbedaan antara BOS valid dan BOS palsu ([[Liquidity Sweep]]), kini saatnya kita melangkah lebih dalam ke topik transisi arah market. Pada materi **[[CHoCH, MSS, dan CISD]]** ini, kita akan membahas tiga konsep krusial dalam *Market Structure Advanced* yang berfungsi sebagai sinyal paling awal bahwa tren sedang bersiap untuk berbalik arah.
 
-Banyak trader pemula sering kali terlambat menyadari bahwa tren sudah berakhir. Mereka terus mencari peluang \*Buy\* padahal market sudah secara diam-diam berbalik ke bawah (Downtrend). Akibatnya? Stop Loss mereka menjadi langganan tersapu pasar. Dengan memahami konsep CHoCH (Change of Character), MSS (Market Structure Shift), dan CISD (Change in State of Delivery), kamu akan memiliki kacamata \*X-Ray\* untuk melihat pergeseran aliran dana (order flow) institusional bahkan sebelum tren besar itu terlihat oleh mayoritas publik.
+Banyak trader pemula sering kali terlambat menyadari bahwa tren sudah berakhir. Mereka terus mencari peluang \*Buy\* padahal market sudah secara diam-diam berbalik ke bawah (Downtrend). Akibatnya? Stop Loss mereka menjadi langganan tersapu pasar. Dengan memahami konsep CHoCH (Change of Character), MSS ([[Market Structure Shift]]), dan CISD (Change in State of Delivery), kamu akan memiliki kacamata \*X-Ray\* untuk melihat pergeseran aliran dana (order flow) institusional bahkan sebelum tren besar itu terlihat oleh mayoritas publik.
 
 ## 1. CHoCH (Change of Character)
 
@@ -22,9 +22,9 @@ Bayangkan sebuah mobil yang sedang melaju kencang di jalan tol (Uptrend). Mobil 
 
 **Penting:** CHoCH yang terjadi di tengah-tengah chart (tanpa menyentuh POI HTF yang jelas) sangat berisiko tinggi menjadi \*Fake CHoCH\* atau sekadar pergerakan \*pullback\* (koreksi) dari tren utama. Selalu pastikan CHoCH terjadi **setelah** harga bereaksi terhadap zona supply/demand atau [[Order Block]] yang kuat di HTF.
 
-## 2. MSS (Market Structure Shift)
+## 2. MSS ([[Market Structure Shift]])
 
-Jika CHoCH adalah "lampu kuning" peringatan, maka **Market Structure Shift (MSS)** adalah "lampu hijau" konfirmasi bahwa struktur market memang telah bergeser. Konsep MSS ini sangat populer di kalangan trader aliran Inner Circle Trader (ICT).
+Jika CHoCH adalah "lampu kuning" peringatan, maka **[[Market Structure Shift]] (MSS)** adalah "lampu hijau" konfirmasi bahwa struktur market memang telah bergeser. Konsep MSS ini sangat populer di kalangan trader aliran Inner Circle Trader (ICT).
 
 MSS terjadi ketika harga tidak hanya menembus level High/Low terakhir (seperti CHoCH), tetapi juga menunjukkan **Displacement (Momentum Kuat)** yang signifikan, yang sering kali meninggalkan celah inefisiensi harga atau yang dikenal sebagai *[[Fair Value Gap]] (FVG)*.
 

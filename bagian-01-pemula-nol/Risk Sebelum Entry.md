@@ -30,7 +30,7 @@ Jangan pernah menekan tombol Order di MetaTrader sebelum kamu bisa menjawab tiga
 
 ### 1. Di mana Invalidation Point (Titik Batal Analisa)?
 
-Sebelum tahu SL-nya di mana, kamu harus tahu di harga berapa analisamu dianggap GAGAL. Misalnya kamu Buy karena ada area Support di harga $2000. Maka titik batalnya adalah kalau harga tembus ke bawah $1995. Nah, titik $1995 inilah yang menjadi letak Stop Loss (SL) kamu.
+Sebelum tahu SL-nya di mana, kamu harus tahu di harga berapa analisamu dianggap GAGAL. Misalnya kamu Buy karena ada area [[Support]] di harga $2000. Maka titik batalnya adalah kalau harga tembus ke bawah $1995. Nah, titik $1995 inilah yang menjadi letak Stop Loss (SL) kamu.
 
 ### 2. Berapa jarak dalam satuan Pips?
 

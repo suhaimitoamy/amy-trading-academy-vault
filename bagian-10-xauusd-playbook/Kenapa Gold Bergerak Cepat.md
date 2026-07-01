@@ -16,7 +16,7 @@ Karena ukurannya yang masif, pesanan (order) mereka tidak bisa diserap secara in
 
 ## 2. Efek Domino dari Stop Loss (Liquidation Cascade)
 
-Bayangkan ada ribuan trader ritel yang menaruh *Stop Loss* (SL) di bawah sebuah *Support* penting. Dalam kacamata *Smart Money Concepts* (SMC), area ini disebut sebagai kolam likuiditas ([[Liquidity Pool]]).
+Bayangkan ada ribuan trader ritel yang menaruh *Stop Loss* (SL) di bawah sebuah *[[Support]]* penting. Dalam kacamata *Smart Money Concepts* (SMC), area ini disebut sebagai kolam likuiditas ([[Liquidity Pool]]).
 
 Ketika harga didorong sedikit saja hingga menyentuh area tersebut, jutaan pesanan SL akan terpicu secara otomatis. Ingat prinsip dasarnya: SL dari posisi *Buy* adalah pesanan *Sell Market*. Rentetan eksekusi pesanan *Sell* massal ini akan menciptakan efek domino (cascade) yang menekan harga turun lebih dalam, lebih cepat, dan lebih agresif tanpa ada perlawanan dari *buyer*.
 

@@ -223,7 +223,7 @@ Jadi displacement adalah salah satu tanda paling penting bahwa run sudah mulai m
 
 ## 9. [[Liquidity Run]] dan MSS
 
-**Market Structure Shift (MSS)** juga sangat erat dengan [[Liquidity Run]].
+**[[Market Structure Shift]] (MSS)** juga sangat erat dengan [[Liquidity Run]].
 
 Sering kali run menjadi lebih meyakinkan ketika:
 

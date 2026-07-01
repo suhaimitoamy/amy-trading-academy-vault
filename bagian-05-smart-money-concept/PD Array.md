@@ -25,16 +25,16 @@ Berikut adalah urutan elemen [[PD Array]], dari yang paling luar (ujung pergerak
 4. **[[Fair Value Gap]] (FVG)**  
    Sebuah ketidakseimbangan (imbalance) di market yang ditandai dengan gap antara sumbu candle ke-1 dan ke-3. Harga punya kecenderungan sangat kuat untuk kembali mengisi kekosongan ini.
 5. **[[Breaker Block]] & [[Mitigation Block]]**  
-   Sebuah [[Order Block]] yang sudah tertembus (gagal menahan harga) dan kini berubah fungsi (mirip konsep Support Become Resistance, tapi lebih spesifik).
+   Sebuah [[Order Block]] yang sudah tertembus (gagal menahan harga) dan kini berubah fungsi (mirip konsep [[Support]] Become [[Resistance]], tapi lebih spesifik).
 
 ## Bagaimana Cara Menggunakan [[PD Array]]?
 
 Elemen-elemen [[PD Array]] ini tidak boleh digunakan sembarangan. Aturan utamanya selalu terikat pada **[[Premium dan Discount]]**.
 
 * **Di Zona Premium (Di atas 50% [[Dealing Range]]):**  
-  Kamu hanya mencari [[PD Array]] yang berfungsi sebagai area **Tahanan/Resistance (Premium Arrays)**. Misalnya: Bearish [[Order Block]], Bearish FVG, atau Bearish Breaker. Ini adalah tempat di mana kamu akan mencari peluang **Sell**.
+  Kamu hanya mencari [[PD Array]] yang berfungsi sebagai area **Tahanan/[[Resistance]] (Premium Arrays)**. Misalnya: Bearish [[Order Block]], Bearish FVG, atau Bearish Breaker. Ini adalah tempat di mana kamu akan mencari peluang **Sell**.
 * **Di Zona Discount (Di bawah 50% [[Dealing Range]]):**  
-  Kamu hanya mencari [[PD Array]] yang berfungsi sebagai area **Dukungan/Support (Discount Arrays)**. Misalnya: Bullish [[Order Block]], Bullish FVG, atau Bullish Breaker. Ini adalah tempat di mana kamu akan mencari peluang **Buy**.
+  Kamu hanya mencari [[PD Array]] yang berfungsi sebagai area **Dukungan/[[Support]] (Discount Arrays)**. Misalnya: Bullish [[Order Block]], Bullish FVG, atau Bullish Breaker. Ini adalah tempat di mana kamu akan mencari peluang **Buy**.
 
 **Jangan Tertukar:** Kesalahan fatal adalah mencoba Buy di Bullish [[Order Block]] yang posisinya berada di zona Premium. Meskipun wujud candlenya terlihat seperti [[Order Block]] yang valid, namun letaknya di harga "mahal", sehingga probabilitasnya sangat rendah. Smart Money akan dengan mudah menembus area tersebut.
 

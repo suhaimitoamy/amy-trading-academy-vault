@@ -31,7 +31,7 @@ Ada dua "kaki" utama yang sering digunakan ICT untuk menarik STDV:
 
 Ini adalah cara yang paling sering digunakan, terutama saat *[[Smart Money Reversal (SMR)]]* terjadi.
 
-* Tunggu sampai terjadi SMR dan harga telah melakukan MSS (Market Structure Shift).
+* Tunggu sampai terjadi SMR dan harga telah melakukan MSS ([[Market Structure Shift]]).
 * Cari kaki manipulasi terakhir (ayunan terakhir yang menyapu likuiditas sebelum harga berbalik).
 * Tarik fibo dari titik tertinggi ke titik terendah (High to Low) dari kaki manipulasi tersebut.
 * Level -1, -2, dan -2.5 akan muncul sebagai target di arah yang baru.

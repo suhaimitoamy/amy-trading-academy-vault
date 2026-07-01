@@ -4,7 +4,7 @@ Bagian 09 — Entry Model
 
 # [[Liquidity Grab, MSS, FVG]]
 
-Kini kita mulai masuk ke jantung strategi yang paling banyak diperbincangkan di era modern ini: *Smart Money Concepts (SMC)* dan *Inner Circle Trader (ICT)*. Dari sekian banyak istilah teknikal yang bertebaran di internet, sebenarnya hanya ada tiga komponen inti yang membentuk model *entry* probabilitas tinggi. Tiga serangkai ini adalah: **[[Liquidity Grab]], Market Structure Shift (MSS), dan [[Fair Value Gap]] (FVG)**. Mari kita bedah pelan-pelan tanpa menggunakan bahasa dewa yang rumit.
+Kini kita mulai masuk ke jantung strategi yang paling banyak diperbincangkan di era modern ini: *Smart Money Concepts (SMC)* dan *Inner Circle Trader (ICT)*. Dari sekian banyak istilah teknikal yang bertebaran di internet, sebenarnya hanya ada tiga komponen inti yang membentuk model *entry* probabilitas tinggi. Tiga serangkai ini adalah: **[[Liquidity Grab]], [[Market Structure Shift]] (MSS), dan [[Fair Value Gap]] (FVG)**. Mari kita bedah pelan-pelan tanpa menggunakan bahasa dewa yang rumit.
 
 Agar konsep ini mudah dicerna, bayangkanlah pergerakan market ini seperti sebuah mobil balap yang sedang bersiap melaju kencang di jalanan. Agar mobil tersebut bisa melesat jauh dan aman sampai ke tujuan, ia membutuhkan tiga hal yang saling berkaitan erat. Pertama, mobil itu butuh **Bahan Bakar ([[Liquidity Grab]])**. Kedua, mobil itu harus **Berpindah Gigi dan Putar Balik dengan Mantap (MSS)**. Ketiga, mobil itu butuh sebuah **Jalan Tol yang Kosong dan Mulus (FVG)** agar bisa melesat cepat tanpa macet atau halangan dari mobil lain.
 
@@ -12,15 +12,15 @@ Agar konsep ini mudah dicerna, bayangkanlah pergerakan market ini seperti sebuah
 
 Di pasar finansial, institusi besar (seperti bank sentral, *hedge fund*, dan pemain raksasa lainnya) tidak bisa sembarangan masuk dan mengeklik tombol Buy/Sell seperti kita para *retail trader*. Mengapa? Karena volume pesanan mereka sangat raksasa (miliaran dolar). Jika mereka asal tekan beli, harga akan langsung melonjak ke atas sebelum semua pesanan mereka terpenuhi, sehingga harga rata-rata mereka menjadi sangat buruk.
 
-Karena itu, institusi butuh "kumpulan korban" (likuiditas). Jika mereka ingin membeli dalam jumlah besar, mereka butuh orang-orang yang mau menjual dalam jumlah besar pada harga yang murah. Di mana mereka bisa menemukan kumpulan orang tersebut? Jawabannya ada di bawah level *Support* (tempat orang menaruh Stop Loss Buy) atau di atas level *Resistance* (tempat orang menaruh Stop Loss Sell).
+Karena itu, institusi butuh "kumpulan korban" (likuiditas). Jika mereka ingin membeli dalam jumlah besar, mereka butuh orang-orang yang mau menjual dalam jumlah besar pada harga yang murah. Di mana mereka bisa menemukan kumpulan orang tersebut? Jawabannya ada di bawah level *[[Support]]* (tempat orang menaruh Stop Loss Buy) atau di atas level *[[Resistance]]* (tempat orang menaruh Stop Loss Sell).
 
 Saat harga dengan sengaja didorong untuk menembus level-level tersebut—membuat retail trader panik karena Stop Loss mereka tersentuh, atau memancing mereka *breakout* ke arah yang salah—di saat yang sama institusi besar menyerap semua pesanan itu secara diam-diam. Fenomena menyapu bersih kantong likuiditas ini kita sebut sebagai **[[Liquidity Grab]]** atau sapuan likuiditas. Inilah momen saat tangki bensin mobil sudah terisi penuh dan siap berangkat.
 
-## 2. Market Structure Shift / MSS (Ganti Gigi & Putar Balik)
+## 2. [[Market Structure Shift]] / MSS (Ganti Gigi & Putar Balik)
 
-Setelah tangki bensin terisi penuh, pertanyaannya adalah: dari mana kita tahu bahwa si mobil sudah bersiap untuk putar balik dan melaju ke arah yang benar? Ingat, market bisa saja terus turun (*downtrend*) setelah menyapu *support*. Di sinilah peran elemen kedua muncul.
+Setelah tangki bensin terisi penuh, pertanyaannya adalah: dari mana kita tahu bahwa si mobil sudah bersiap untuk putar balik dan melaju ke arah yang benar? Ingat, market bisa saja terus turun (*downtrend*) setelah menyapu *[[Support|support]]*. Di sinilah peran elemen kedua muncul.
 
-Kita butuh bukti nyata bahwa institusi telah selesai mengisi bensin dan sekarang membalikkan arah. Bukti ini ditandai dengan struktur pasar yang mendadak patah secara ekstrem. Inilah yang dinamakan **Market Structure Shift (MSS)** atau perpindahan struktur *market*.
+Kita butuh bukti nyata bahwa institusi telah selesai mengisi bensin dan sekarang membalikkan arah. Bukti ini ditandai dengan struktur pasar yang mendadak patah secara ekstrem. Inilah yang dinamakan **[[Market Structure Shift]] (MSS)** atau perpindahan struktur *market*.
 
 Sebagai contoh, jika tren mikronya sebelumnya sedang turun tajam, membuat pijakan *Lower High* lalu *Lower Low*, lalu tiba-tiba harga melonjak naik dengan *candle* hijau yang sangat panjang dan mematahkan pijakan *Lower High* terakhir yang solid. Patahan inilah (MSS) yang menjadi konfirmasi visual bahwa transmisi telah bergeser ke gigi maju, dan injeksi dana besar telah benar-benar masuk untuk melawan tren mikro tersebut.
 

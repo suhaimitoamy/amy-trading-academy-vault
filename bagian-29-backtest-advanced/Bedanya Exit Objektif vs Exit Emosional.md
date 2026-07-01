@@ -18,7 +18,7 @@ Memahami perbedaan antara *exit* objektif dan *exit* emosional adalah kunci untu
 
 * **Target Tercapai:** Harga menyentuh level liquidity (BSL/SSL) yang sudah direncanakan.
 * **Continuation Gagal:** Harga gagal menembus *high/low* sebelumnya dan menunjukkan tanda pembalikan.
-* **Structure Berubah:** Terjadi *Market Structure Shift* (MSS) yang berlawanan dengan posisi kamu.
+* **Structure Berubah:** Terjadi *[[Market Structure Shift]]* (MSS) yang berlawanan dengan posisi kamu.
 * **Sesi Berganti:** Konteks market berubah karena pergantian jam aktif (misal: London ke New York).
 * **Rule Terpenuhi:** Protokol manajemen risiko kamu (seperti *Partial TP* atau *Trailing Stop*) meminta kamu untuk keluar.
 

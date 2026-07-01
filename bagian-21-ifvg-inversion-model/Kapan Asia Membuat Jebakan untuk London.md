@@ -50,7 +50,7 @@ Kadang jebakannya berbentuk:
 * pergerakan naik pelan yang terlihat bullish
 * penurunan pelan yang terlihat bearish
 * range yang terlalu bersih
-* high atau low yang tampak seperti support atau resistance yang "pasti" akan jebol
+* high atau low yang tampak seperti [[Support|support]] atau [[Resistance|resistance]] yang "pasti" akan jebol
 
 Justru karena terlihat rapi, trader mudah percaya.
 
@@ -309,7 +309,7 @@ Saat kamu mulai memahami kapan Asia membangun jebakan untuk London, chart akan t
 
 Dan dari pertanyaan itulah kualitas panduan market naik. Trader tidak lagi hanya melihat breakout, tetapi mulai membaca fungsi breakout tersebut dalam narasi liquidity yang lebih besar.
 
-Di bab berikutnya, pembahasan bisa masuk ke **Silver Bullet Session**, yaitu jendela waktu yang sering dipakai untuk mencari setup yang lebih presisi setelah market menyingkap liquidity yang dibutuhkannya.
+Di bab berikutnya, pembahasan bisa masuk ke **[[Silver Bullet Session]]**, yaitu jendela waktu yang sering dipakai untuk mencari setup yang lebih presisi setelah market menyingkap liquidity yang dibutuhkannya.
 
 ## Catatan
 

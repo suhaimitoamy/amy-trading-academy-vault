@@ -14,7 +14,7 @@ Sebuah **Valid Win** terjadi ketika Anda mengeksekusi sebuah \*trade\* secara se
 
 * Anda menunggu konfirmasi dari \*Higher Timeframe\* (HTF).
 * Harga masuk ke \*Point of Interest\* (POI) yang tepat.
-* Konfirmasi di \*Lower Timeframe\* (LTF) seperti *[[Liquidity Sweep]]* dan *Market Structure Shift* terjadi dengan jelas.
+* Konfirmasi di \*Lower Timeframe\* (LTF) seperti *[[Liquidity Sweep]]* dan *[[Market Structure Shift]]* terjadi dengan jelas.
 * Anda menggunakan manajemen risiko yang benar (misal: hanya merisikokan 1% dari modal).
 * Emosi Anda stabil, tidak ada keraguan, dan Anda membiarkan probabilitas bekerja.
 

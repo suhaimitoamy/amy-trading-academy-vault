@@ -14,12 +14,12 @@ Secara sederhana, jika institusi butuh orang untuk membeli barang mereka, mereka
 
 ![Gambar materi](images/materi/bagian-04-liquidity/03-sell-side-liquidity-1782180042562-2.jpg)
 
-**[[Sell Side Liquidity]]** adalah area di bawah harga saat ini (umumnya di bawah level *Support* atau *Old Lows*) di mana terdapat jumlah pesanan **MENJUAL (SELL)** yang sangat besar dan sedang tertunda (pending). Sama seperti BSL, kata "Sell Side" di sini bukan bermakna ini tempat yang disarankan untuk entry Sell, melainkan tempat berkumpulnya order Sell milik trader ritel.
+**[[Sell Side Liquidity]]** adalah area di bawah harga saat ini (umumnya di bawah level *[[Support]]* atau *Old Lows*) di mana terdapat jumlah pesanan **MENJUAL (SELL)** yang sangat besar dan sedang tertunda (pending). Sama seperti BSL, kata "Sell Side" di sini bukan bermakna ini tempat yang disarankan untuk entry Sell, melainkan tempat berkumpulnya order Sell milik trader ritel.
 
 Ada dua jenis trader ritel yang memberikan sumbangan order Sell secara besar-besaran di area ini:
 
-1. **Trader yang Sedang Buy (Stop Loss):** Ketika harga turun mendekati level Support yang kuat, buku-buku teknikal klasik mengajarkan kita untuk open posisi Buy. Trader yang melakukan Buy ini tentu tidak ingin rugi besar jika prediksinya salah, sehingga mereka meletakkan pelindung berupa Stop Loss (SL) tepat di bawah garis Support tersebut. Nah, perlu diingat, untuk menutup posisi Buy secara paksa, sistem harus melakukan eksekusi *Sell*. Artinya, Stop Loss milik jutaan buyer tersebut secara teknis adalah order **Sell Stop**.
-2. **Trader Breakout (Support Breakers):** Di kubu lain, ada trader yang tidak percaya Support akan bertahan. Mereka menunggu momen "Support Breakdown". Mereka memasang jebakan berupa *pending order* **Sell Stop** di bawah level Support, dengan harapan saat harga menembus Support, mereka otomatis ikut terjun dalam posisi Sell.
+1. **Trader yang Sedang Buy (Stop Loss):** Ketika harga turun mendekati level [[Support]] yang kuat, buku-buku teknikal klasik mengajarkan kita untuk open posisi Buy. Trader yang melakukan Buy ini tentu tidak ingin rugi besar jika prediksinya salah, sehingga mereka meletakkan pelindung berupa Stop Loss (SL) tepat di bawah garis [[Support]] tersebut. Nah, perlu diingat, untuk menutup posisi Buy secara paksa, sistem harus melakukan eksekusi *Sell*. Artinya, Stop Loss milik jutaan buyer tersebut secara teknis adalah order **Sell Stop**.
+2. **Trader Breakout ([[Support]] Breakers):** Di kubu lain, ada trader yang tidak percaya [[Support]] akan bertahan. Mereka menunggu momen "[[Support]] Breakdown". Mereka memasang jebakan berupa *pending order* **Sell Stop** di bawah level [[Support]], dengan harapan saat harga menembus [[Support]], mereka otomatis ikut terjun dalam posisi Sell.
 
 Kombinasi antara Stop Loss dari para pembeli dan order masuk dari para trader breakout inilah yang menciptakan kolam raksasa bernama [[Sell Side Liquidity]].
 
@@ -31,7 +31,7 @@ Mari kita pakai logika pedagang besar. Jika kamu punya modal miliaran dolar dan 
 
 Di mana kamu bisa menemukan jutaan orang yang bersedia menjual barangnya di harga murah secara bersamaan? Jawabannya: di area **[[Sell Side Liquidity]]**.
 
-Maka, apa yang dilakukan oleh algoritma pasar (IPDA)? Algoritma akan menekan harga turun hingga menembus level Support atau Old Low. Tujuannya sangat jelas:
+Maka, apa yang dilakukan oleh algoritma pasar (IPDA)? Algoritma akan menekan harga turun hingga menembus level [[Support]] atau Old Low. Tujuannya sangat jelas:
 
 * Menyapu bersih Stop Loss para pembeli, membuat mereka terpaksa menjual posisi mereka dalam keadaan rugi (cut loss).
 * Memasukkan trader breakout ke pasar dalam posisi Sell di harga paling bawah (pucuk bawah).
@@ -56,9 +56,9 @@ Sama halnya dengan BSL, area SSL dapat dilacak dengan mencari titik-titik terend
 
 ![Gambar materi](images/materi/bagian-04-liquidity/03-sell-side-liquidity-1782180042562-5.jpg)
 
-Pengetahuan tentang SSL mengubah caramu melihat Support. Dulu, penembusan Support berarti sinyal Sell yang kuat. Sekarang, dalam lensa SMC/ICT, penembusan Support adalah peringatan untuk bersiap mencari peluang **Buy**.
+Pengetahuan tentang SSL mengubah caramu melihat [[Support]]. Dulu, penembusan [[Support]] berarti sinyal Sell yang kuat. Sekarang, dalam lensa SMC/ICT, penembusan [[Support]] adalah peringatan untuk bersiap mencari peluang **Buy**.
 
-Langkah yang benar adalah: biarkan harga turun mengambil SSL. Jangan ikut panik, jangan ikut sell di ujung bawah. Pantau saja reaksinya di time frame kecil. Jika setelah harga turun ke bawah Old Low (menyapu SSL), harga langsung bereaksi kuat ke atas, mematahkan struktur ke atas (Market Structure Shift) dan menciptakan [[Fair Value Gap]] (FVG), maka itu adalah sidik jari bahwa Smart Money baru saja memborong order Buy. Di titik itulah kita bisa mencari peluang entry Buy (long), mengikuti pergerakan sebenarnya dari market.
+Langkah yang benar adalah: biarkan harga turun mengambil SSL. Jangan ikut panik, jangan ikut sell di ujung bawah. Pantau saja reaksinya di time frame kecil. Jika setelah harga turun ke bawah Old Low (menyapu SSL), harga langsung bereaksi kuat ke atas, mematahkan struktur ke atas ([[Market Structure Shift]]) dan menciptakan [[Fair Value Gap]] (FVG), maka itu adalah sidik jari bahwa Smart Money baru saja memborong order Buy. Di titik itulah kita bisa mencari peluang entry Buy (long), mengikuti pergerakan sebenarnya dari market.
 
 Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
 

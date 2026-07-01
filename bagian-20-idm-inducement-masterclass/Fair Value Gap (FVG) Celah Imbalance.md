@@ -8,7 +8,7 @@ Bagian 20 — FVG, OB, CE & IFVG Decision Model
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
-Banyak trader ritel merasa bingung ketika harga tiba-tiba melesat tanpa menyentuh *Support* atau *Resistance* yang mereka gambar. Mereka merasa ketinggalan gerakan, lalu mencoba mengejar harga dalam kondisi yang sudah terlalu jauh. Padahal, pergerakan impulsif seperti itu biasanya meninggalkan jejak yang sangat jelas, yaitu **[[Fair Value Gap]] (FVG)**.
+Banyak trader ritel merasa bingung ketika harga tiba-tiba melesat tanpa menyentuh *[[Support]]* atau *[[Resistance]]* yang mereka gambar. Mereka merasa ketinggalan gerakan, lalu mencoba mengejar harga dalam kondisi yang sudah terlalu jauh. Padahal, pergerakan impulsif seperti itu biasanya meninggalkan jejak yang sangat jelas, yaitu **[[Fair Value Gap]] (FVG)**.
 
 Dalam pendekatan ICT/SMC, FVG bukan sekadar “ruang kosong” di chart. FVG adalah bukti bahwa market baru saja bergerak terlalu cepat sehingga terjadi **imbalance**, yaitu kondisi ketika transaksi dua arah tidak terjadi secara seimbang. Saat market bergerak dengan **Displacement**, harga sering meninggalkan area yang belum sepenuhnya “dirapikan”. Area inilah yang kemudian sering menjadi tempat **price rebalancing**, retracement, atau titik lanjutan **delivery**.
 

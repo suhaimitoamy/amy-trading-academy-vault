@@ -27,7 +27,7 @@ Yang penting dipahami sejak awal:
 
 * OB bukan penyebab harga bergerak
 * OB adalah **jejak** dari perpindahan order besar
-* OB baru berarti jika terkait dengan **[[Liquidity Sweep]]**, **Displacement**, dan **Market Structure Shift (MSS)**
+* OB baru berarti jika terkait dengan **[[Liquidity Sweep]]**, **Displacement**, dan **[[Market Structure Shift]] (MSS)**
 
 Dalam bahasa sederhana, OB adalah area di mana market sempat “mengisi” order sebelum bergerak cepat. Saat harga kembali ke area itu, market kadang bereaksi lagi karena area tersebut masih memiliki fungsi **mitigation** atau masih menjadi bagian dari jalur delivery.
 
@@ -85,7 +85,7 @@ Ciri displacement:
 
 Displacement menunjukkan bahwa market benar-benar berpindah dari fase pengambilan liquidity ke fase delivery. Tanpa displacement, reaksi dari area OB sering terlalu lemah untuk dipercaya.
 
-### 3. Market Structure Shift (MSS)
+### 3. [[Market Structure Shift]] (MSS)
 
 Setelah displacement, market idealnya mematahkan struktur terdekat.
 
@@ -283,7 +283,7 @@ Jika jawaban dari pertanyaan-pertanyaan ini tidak jelas, maka OB tersebut belum 
 * **[[Liquidity Sweep]]**: pengambilan liquidity di area BSL atau SSL
 * **Displacement**: dorongan harga yang kuat, cepat, dan tegas
 * **FVG ([[Fair Value Gap]])**: imbalance harga akibat gerakan impulsif
-* **MSS (Market Structure Shift)**: perubahan struktur setelah sweep dan displacement
+* **MSS ([[Market Structure Shift]])**: perubahan struktur setelah sweep dan displacement
 * **Fresh OB**: [[Order Block]] yang belum disentuh kembali oleh harga
 * **Mitigated OB**: [[Order Block]] yang sudah pernah dikunjungi kembali
 * **[[Mean Threshold]]**: titik tengah atau 50% dari body [[Order Block]]

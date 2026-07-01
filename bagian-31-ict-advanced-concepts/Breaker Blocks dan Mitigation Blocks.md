@@ -8,7 +8,7 @@ Bagi *trader* ritel pemula, ini disebut *Stop Out* (kerugian). Namun dalam konse
 
 ![Chart Breaker Block](../assets/images/breaker_block.svg)
 
-Sebuah *[[Breaker Block]]* adalah [[Order Block]] yang gagal menahan harga, di mana kegagalan tersebut sekaligus menciptakan sebuah *Market Structure Shift* (MSS) dengan terlebih dahulu menyapu likuiditas ([[Liquidity Sweep]]).
+Sebuah *[[Breaker Block]]* adalah [[Order Block]] yang gagal menahan harga, di mana kegagalan tersebut sekaligus menciptakan sebuah *[[Market Structure Shift]]* (MSS) dengan terlebih dahulu menyapu likuiditas ([[Liquidity Sweep]]).
 
 ### Anatomi Bullish Breaker:
 1. Harga bergerak naik membentuk sebuah puncak baru (*High*), lalu turun. Penurunan ini adalah tempat di mana *Bullish [[Order Block]]* klasik terbentuk.
@@ -16,7 +16,7 @@ Sebuah *[[Breaker Block]]* adalah [[Order Block]] yang gagal menahan harga, di m
 3. Setelah menyapu likuiditas di bawah, harga berbalik arah dan **naik secara agresif dengan momentum yang kuat**, menembus puncak tertinggi sebelumnya (menciptakan [[Market Structure Shift]] ke arah atas).
 4. Penembusan ke atas ini secara otomatis **menghancurkan Bearish [[Order Block]] terakhir** yang berada di puncak (yang awalnya bertanggung jawab atas penurunan tadi).
 5. **Bearish [[Order Block]] yang hancur inilah yang kini berubah wujud menjadi Bullish [[Breaker Block]].** 
-6. Ketika harga kembali turun (*pullback*) menguji balok yang hancur ini, balok tersebut kini berfungsi sebagai pijakan *support* yang sangat kuat untuk *Buy*.
+6. Ketika harga kembali turun (*pullback*) menguji balok yang hancur ini, balok tersebut kini berfungsi sebagai pijakan *[[Support|support]]* yang sangat kuat untuk *Buy*.
 
 Kunci utama sebuah [[Breaker Block]] adalah **harus ada penyapuan likuiditas (Sweep) sebelum struktur pasar berubah.**
 

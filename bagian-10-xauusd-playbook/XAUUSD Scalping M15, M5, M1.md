@@ -27,7 +27,7 @@ Setelah harga akhirnya bergerak mendekati dan menyentuh kotak POI M15 milikmu, b
 
 Setelah kamu melihat konfirmasi tanda reaksi yang valid di M5, turunlah selangkah lagi ke **TF M1** untuk mencari *entry* eksekusi (The Sniper Entry). Tujuan utama kita turun hingga ke M1 adalah agar kita mendapatkan jarak *Stop Loss* sekecil dan seketat mungkin, sehingga potensi rasio untung-rugi (Risk:Reward Ratio / RR) kita menjadi sangat besar.
 
-* Di chart M1, cari pola eksekusi sakti kita: **Sweep -> MSS (Market Structure Shift) -> FVG**.
+* Di chart M1, cari pola eksekusi sakti kita: **Sweep -> MSS ([[Market Structure Shift]]) -> FVG**.
 * Karena ini chart M1, FVG yang terbentuk ukurannya akan sangat sempit. Tempatkan *Limit Order*-mu di dalam FVG mungil ini.
 * Dengan *entry* setajam M1, jarak *Stop Loss* di Gold mungkin hanya sekitar 15-20 pips, namun target Take Profit-mu (kembali mengincar level likuiditas di TF M15) bisa mencapai 60-150 pips. Rasio RR 1:4 hingga 1:7 bukanlah hal yang mustahil dengan metode ini.
 

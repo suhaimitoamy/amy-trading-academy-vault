@@ -8,7 +8,7 @@ Bagian 23 — ICT Macro & Silver Bullet Model
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
-Banyak trader sudah memahami konsep *support* dan *resistance* horizontal, tetapi masih sering mengabaikan level yang lahir dari **waktu**. Padahal dalam pendekatan ICT, ada level-level tertentu yang menjadi sangat penting justru karena ia menandai awal sebuah fase waktu. Salah satu level yang paling sering dipakai dalam pembacaan intraday adalah **Midnight Open**.
+Banyak trader sudah memahami konsep *[[Support|support]]* dan *[[Resistance|resistance]]* horizontal, tetapi masih sering mengabaikan level yang lahir dari **waktu**. Padahal dalam pendekatan ICT, ada level-level tertentu yang menjadi sangat penting justru karena ia menandai awal sebuah fase waktu. Salah satu level yang paling sering dipakai dalam pembacaan intraday adalah **Midnight Open**.
 
 Tanpa memahami level pembukaan waktu seperti ini, trader sering melakukan kesalahan yang terlihat kecil tetapi berdampak besar, misalnya:
 

@@ -45,7 +45,7 @@ Ketika tren pasar secara keseluruhan sedang naik, dan baru saja terjadi dorongan
 
 ### Skenario Setup Sell (Bearish)
 
-Sebaliknya, saat tren sedang bergerak turun tajam, dan terjadi terjunan ke bawah yang memecahkan struktur dukungan (Support), kita akan mencari peluang Sell di harga yang mahal.
+Sebaliknya, saat tren sedang bergerak turun tajam, dan terjadi terjunan ke bawah yang memecahkan struktur dukungan ([[Support]]), kita akan mencari peluang Sell di harga yang mahal.
 
 1. **Identifikasi Impulse Leg:** Temukan pergerakan terjun bebas (dorongan turun) yang agresif dan signifikan, yang dengan jelas menjebol Low sebelumnya.
 2. **Tarikan Fibonacci:** Klik alat Fibonacci mulai dari titik tertinggi pergerakan tersebut (**Swing High**), tahan, dan seret ke titik terendah sementara (**Swing Low**) sebelum harga mulai merangkak naik untuk koreksi.

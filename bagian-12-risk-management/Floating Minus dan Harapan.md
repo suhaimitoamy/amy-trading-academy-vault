@@ -14,7 +14,7 @@ Di dunia nyata, memiliki harapan adalah sesuatu yang baik dan positif. Harapan m
 
 Market tidak peduli dengan harapanmu. Market tidak peduli seberapa besar kamu butuh uang tersebut untuk membayar cicilan bulan depan. Market bergerak berdasarkan likuiditas, algoritma, dan transaksi bank-bank besar dunia (Institusi). Kalau tren sedang turun, menatap layar monitor dan berdoa, *"Ayo dong naik, naik dikit lagi aja buat balik modal"*, tidak akan membuat *candle* tiba-tiba berubah warna menjadi hijau.
 
-Ketika kamu berada dalam kondisi *floating minus* yang dalam, itu artinya analisamu sejak awal sudah salah. Harga telah menjebol area *support* atau area *[[Order Block]]* yang kamu yakini. Fakta di chart sudah dengan jelas meneriakkan: **Tren Sudah Berubah!** Sayangnya, egomu menolak fakta tersebut.
+Ketika kamu berada dalam kondisi *floating minus* yang dalam, itu artinya analisamu sejak awal sudah salah. Harga telah menjebol area *[[Support|support]]* atau area *[[Order Block]]* yang kamu yakini. Fakta di chart sudah dengan jelas meneriakkan: **Tren Sudah Berubah!** Sayangnya, egomu menolak fakta tersebut.
 
 ## Kenapa Kita Begitu Betah Menahan Floating Minus?
 

@@ -10,7 +10,7 @@ Bagian 18 — Advanced Sweep & Delivery Model
 
 Banyak trader bingung bukan karena mereka tidak melihat chart, tetapi karena mereka melihat setiap gerakan harga sebagai kejadian yang berdiri sendiri. Saat harga melakukan *Sweep*, mereka langsung masuk. Saat ada *Breakout*, mereka langsung mengejar. Padahal, satu gerakan harga hampir selalu merupakan bagian dari urutan yang lebih besar.
 
-Di sinilah pentingnya memahami **[[Delivery Sequence]]**. Konsep ini membantu kita menyatukan apa yang sebelumnya terlihat terpisah: **Build**, **[[Liquidity Sweep]]**, **[[Liquidity Grab]]**, **Market Structure Shift**, **Displacement**, **Retracement**, dan **[[Liquidity Run]]**. Dengan memahami urutan ini, trader tidak lagi bertindak hanya karena satu candle terlihat menarik, tetapi karena ia tahu market sedang berada di fase apa.
+Di sinilah pentingnya memahami **[[Delivery Sequence]]**. Konsep ini membantu kita menyatukan apa yang sebelumnya terlihat terpisah: **Build**, **[[Liquidity Sweep]]**, **[[Liquidity Grab]]**, **[[Market Structure Shift]]**, **Displacement**, **Retracement**, dan **[[Liquidity Run]]**. Dengan memahami urutan ini, trader tidak lagi bertindak hanya karena satu candle terlihat menarik, tetapi karena ia tahu market sedang berada di fase apa.
 
 Masalah yang sering terjadi adalah banyak kesalahan entry terjadi akibat salah membaca tahapan. Trader masuk terlalu cepat sebelum konfirmasi muncul, atau masuk terlalu lambat ketika delivery sudah hampir selesai. Jika kamu memahami [[Delivery Sequence]], kamu mulai melihat bahwa market tidak hanya bergerak, tetapi **mengirim harga dari satu sumber liquidity menuju target liquidity berikutnya**.
 
@@ -92,7 +92,7 @@ Di tahap ini, banyak trader tertipu karena mereka mengira penembusan awal itu ad
 
 ## 6. Tahap 3 — Shift
 
-Setelah sweep, market yang serius sering menunjukkan **Shift**, biasanya dalam bentuk **Market Structure Shift (MSS)** atau perubahan struktur minor.
+Setelah sweep, market yang serius sering menunjukkan **Shift**, biasanya dalam bentuk **[[Market Structure Shift]] (MSS)** atau perubahan struktur minor.
 
 Ini penting karena sweep saja belum cukup. Harga bisa saja sweep lalu tetap lanjut ke arah sapuan. Karena itu, trader perlu melihat apakah setelah sweep market benar-benar menunjukkan perubahan niat.
 
@@ -238,7 +238,7 @@ Jika pertanyaan-pertanyaan ini dijawab secara runtut, chart akan terasa jauh leb
 * **Build**: fase pembentukan kondisi dan liquidity
 * **Sweep**: sapuan liquidity pada salah satu sisi
 * **Shift**: perubahan struktur yang menunjukkan perubahan niat
-* **Market Structure Shift (MSS)**: pergeseran struktur minor setelah sweep
+* **[[Market Structure Shift]] (MSS)**: pergeseran struktur minor setelah sweep
 * **Displacement**: dorongan harga yang kuat dan tegas
 * **Retracement**: koreksi sementara ke area value
 * **Run**: kelanjutan delivery menuju target

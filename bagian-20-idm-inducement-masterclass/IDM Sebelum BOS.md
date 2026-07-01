@@ -4,7 +4,7 @@ Bagian 20 — IDM / [[Inducement]] Masterclass
 
 # [[IDM Sebelum BOS]]
 
-Selamat datang di materi **[[IDM Sebelum BOS]]**. Pembahasan ini merupakan gerbang utama menuju pemahaman tingkat lanjut dalam **IDM / [[Inducement]] Masterclass**. Pada tahap ini, kita tidak lagi hanya melihat market dari kacamata *support* dan *resistance* tradisional, melainkan menukik jauh ke dalam mekanika sejati yang menggerakkan harga: *Liquidity* dan jebakan (*trap*) yang dipasang oleh *Smart Money*.
+Selamat datang di materi **[[IDM Sebelum BOS]]**. Pembahasan ini merupakan gerbang utama menuju pemahaman tingkat lanjut dalam **IDM / [[Inducement]] Masterclass**. Pada tahap ini, kita tidak lagi hanya melihat market dari kacamata *[[Support|support]]* dan *[[Resistance|resistance]]* tradisional, melainkan menukik jauh ke dalam mekanika sejati yang menggerakkan harga: *Liquidity* dan jebakan (*trap*) yang dipasang oleh *Smart Money*.
 
 ## Apa Itu [[Inducement]] (IDM)?
 
@@ -18,7 +18,7 @@ Konsep *Break of Structure* (BOS) adalah fondasi dalam menentukan tren. Namun, i
 
 Mari kita bongkar mekanismenya lebih detail. Ketika harga sedang dalam tren naik (Bullish), pasar akan mencetak serangkaian *Higher High* (HH) dan *Higher Low* (HL). Tetapi, di antara titik A (Low) dan titik B (High) yang sebenarnya, harga sering kali membuat pergerakan kecil (*internal structure*) berupa *pullback* minor yang tampak seperti anak tangga kecil.
 
-Trader ritel sering kali menganggap *pullback* minor ini sebagai *Higher Low* yang valid atau area \*support\* baru. Mereka mulai menempatkan *Buy Limit* atau langsung masuk pasar (*market execution*) di area *pullback* tersebut saat harga kembali, dan meletakkan *Stop Loss* tepat di bawahnya. Area berkumpulnya *Stop Loss* ini menjadi kolam likuiditas yang sangat tebal. Area inilah yang kita sebut sebagai IDM.
+Trader ritel sering kali menganggap *pullback* minor ini sebagai *Higher Low* yang valid atau area \*[[Support|support]]\* baru. Mereka mulai menempatkan *Buy Limit* atau langsung masuk pasar (*market execution*) di area *pullback* tersebut saat harga kembali, dan meletakkan *Stop Loss* tepat di bawahnya. Area berkumpulnya *Stop Loss* ini menjadi kolam likuiditas yang sangat tebal. Area inilah yang kita sebut sebagai IDM.
 
 Sebelum *Smart Money* melanjutkan dorongan harga ke atas untuk memecahkan *Higher High* dan mengkonfirmasi BOS yang sesungguhnya, mereka WAJIB mengumpulkan bahan bakar. Bahan bakar itu adalah *Stop Loss* dari para trader ritel tadi. Harga akan turun tajam secara tiba-tiba, menyapu area *pullback* minor (IDM), memakan semua *Stop Loss*, dan seketika berbalik arah melesat ke atas untuk mencetak BOS.
 
@@ -30,7 +30,7 @@ Institusi perbankan tidak bisa sekadar menekan tombol "Buy" di platform trading 
 
 Ketika harga menyapu IDM ke arah bawah, apa yang terjadi di bursa?   
 1. Trader yang melakukan "Buy" lebih awal akan terkena Stop Loss. Ingat, Stop Loss dari posisi Buy adalah **Sell Order otomatis**.  
-2. Trader bergaya *Breakout* yang melihat harga turun menembus *support* kecil akan mengira tren sudah berubah menjadi *Bearish* (mereka menyebutnya *Breakdown*), sehingga mereka secara agresif membuka posisi "Sell".
+2. Trader bergaya *Breakout* yang melihat harga turun menembus *[[Support|support]]* kecil akan mengira tren sudah berubah menjadi *Bearish* (mereka menyebutnya *Breakdown*), sehingga mereka secara agresif membuka posisi "Sell".
 
 Banjir pesanan "Sell" (likuiditas jual) dari kedua kelompok ritel inilah yang diborong oleh institusi untuk memenuhi pesanan "Buy" raksasa mereka secara instan tanpa menggeser harga. Setelah pesanan terpenuhi di area harga murah (*discount*), harga ditarik naik dengan cepat ke arah tren asli, meninggalkan *retail trader* dalam keadaan rugi, kebingungan, dan putus asa.
 
@@ -49,9 +49,9 @@ Untuk menghindari jebakan berulang ini, Anda harus melatih mata Anda memetakan g
 
 ## Mitos "[[Support dan Resistance]]" dalam Konteks IDM
 
-Sering kali, level IDM bertepatan persis dengan area yang oleh buku teks klasik disebut sebagai *Minor Support* atau *Minor Resistance*. Selama puluhan tahun, buku teks mengajarkan satu mantra: "Beli saat harga menyentuh support, Jual saat harga menyentuh resistance". Di era algoritma modern, inilah jebakan terbesarnya.
+Sering kali, level IDM bertepatan persis dengan area yang oleh buku teks klasik disebut sebagai *Minor [[Support]]* atau *Minor [[Resistance]]*. Selama puluhan tahun, buku teks mengajarkan satu mantra: "Beli saat harga menyentuh [[Support|support]], Jual saat harga menyentuh [[Resistance|resistance]]". Di era algoritma modern, inilah jebakan terbesarnya.
 
-Dalam kacamata *Smart Money Concepts* (SMC), sebuah *minor support* bukanlah lantai beton tebal yang dirancang untuk menahan harga. Sebaliknya, ia adalah lantai kaca tipis yang sengaja dipasang agar kerumunan orang beramai-ramai melangkah dan berdiri di atasnya. Ketika beban sudah dirasa cukup berat (akumulasi order), lantai kaca itu dipecahkan. Pemahaman bahwa IDM adalah ilusi *support/resistance* yang didesain secara spesifik untuk ditembus akan mengubah total cara pandang Anda melihat pergerakan *candlestick*.
+Dalam kacamata *Smart Money Concepts* (SMC), sebuah *minor [[Support|support]]* bukanlah lantai beton tebal yang dirancang untuk menahan harga. Sebaliknya, ia adalah lantai kaca tipis yang sengaja dipasang agar kerumunan orang beramai-ramai melangkah dan berdiri di atasnya. Ketika beban sudah dirasa cukup berat (akumulasi order), lantai kaca itu dipecahkan. Pemahaman bahwa IDM adalah ilusi *[[Support|support]]/[[Resistance|resistance]]* yang didesain secara spesifik untuk ditembus akan mengubah total cara pandang Anda melihat pergerakan *candlestick*.
 
 ## Contoh Kasus Pergerakan di Chart
 

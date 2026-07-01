@@ -14,8 +14,8 @@ Mari kita bedah secara perlahan agar tidak bingung. Kita ambil contoh **Bullish 
 
 1. **Tahap 1 (Menciptakan Liquidity):** Harga naik membentuk *High* sementara, lalu turun membentuk *Low*.
 2. **Tahap 2 (Stop Run / Manipulasi):** Harga tiba-tiba anjlok dengan cepat, menembus *Low* sebelumnya. Tujuannya adalah untuk menyapu *Stop Loss* ([[Sell Side Liquidity]]) dari para pembeli awal.
-3. **Tahap 3 (Displacement / SMR):** Setelah menyapu *Low*, harga langsung berbalik arah (reversal) dengan sangat kuat menggunakan candle momentum berbadan besar (Displacement). Dorongan ini begitu kuat hingga menembus *High* sementara tadi, menciptakan **Market Structure Shift (MSS)**.
-4. **Tahap 4 (Lahirnya Unicorn):** Dorongan kuat tadi meninggalkan celah kosong (Bullish FVG). Pada saat yang sama, candle naik terakhir sebelum harga anjlok (yang dulunya adalah *Resistance*/[[Order Block]]) kini telah ditembus dan berubah fungsi menjadi **[[Breaker Block]]**.
+3. **Tahap 3 (Displacement / SMR):** Setelah menyapu *Low*, harga langsung berbalik arah (reversal) dengan sangat kuat menggunakan candle momentum berbadan besar (Displacement). Dorongan ini begitu kuat hingga menembus *High* sementara tadi, menciptakan **[[Market Structure Shift]] (MSS)**.
+4. **Tahap 4 (Lahirnya Unicorn):** Dorongan kuat tadi meninggalkan celah kosong (Bullish FVG). Pada saat yang sama, candle naik terakhir sebelum harga anjlok (yang dulunya adalah *[[Resistance]]*/[[Order Block]]) kini telah ditembus dan berubah fungsi menjadi **[[Breaker Block]]**.
      
      
    **Di sinilah keajaibannya:** Kotak FVG tersebut tercetak PERSIS di dalam atau tumpang tindih dengan kotak [[Breaker Block]].

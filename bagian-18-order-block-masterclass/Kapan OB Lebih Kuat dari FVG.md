@@ -42,7 +42,7 @@ Jika pergerakan impulsif yang menciptakan FVG berasal dari pergerakan biasa (tid
 
 ### 2. Harga Berada dalam Fase Konsolidasi atau Range-Bound
 
-Ketika pasar sedang ranging atau bergerak menyamping, FVG kehilangan hampir seluruh kekuatannya. Dalam kondisi ranging, institusi cenderung membiarkan harga bergerak dari ekstrem atas ke ekstrem bawah berulang kali. Ini berarti FVG akan diisi secara penuh dan diabaikan, sementara [[Order Block]] di ujung atas (Resistance Sejati) dan ujung bawah (Support Sejati) dari range tersebut akan menjadi tembok pantulan yang sebenarnya.
+Ketika pasar sedang ranging atau bergerak menyamping, FVG kehilangan hampir seluruh kekuatannya. Dalam kondisi ranging, institusi cenderung membiarkan harga bergerak dari ekstrem atas ke ekstrem bawah berulang kali. Ini berarti FVG akan diisi secara penuh dan diabaikan, sementara [[Order Block]] di ujung atas ([[Resistance]] Sejati) dan ujung bawah ([[Support]] Sejati) dari range tersebut akan menjadi tembok pantulan yang sebenarnya.
 
 ### 3. Konfluensi "OB + FVG" (The Holy Grail)
 

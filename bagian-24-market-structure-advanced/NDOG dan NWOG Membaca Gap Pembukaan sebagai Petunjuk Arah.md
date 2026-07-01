@@ -39,7 +39,7 @@ Dalam praktik, [[NDOG]] penting karena ia bisa menunjukkan:
 * adanya imbalance awal hari
 * perubahan sentimen semalam
 * area yang mungkin menarik harga kembali
-* level yang mungkin dihormati sebagai support atau resistance intraday
+* level yang mungkin dihormati sebagai [[Support|support]] atau [[Resistance|resistance]] intraday
 
 Karena itu, [[NDOG]] relevan untuk pembacaan:
 
@@ -57,8 +57,8 @@ Karena itu, [[NDOG]] relevan untuk pembacaan:
 Area ini lalu bisa berfungsi sebagai:
 
 * magnet yang menarik harga turun untuk mengisi gap
-* support jika harga datang dari atas
-* resistance jika harga datang dari bawah
+* [[Support|support]] jika harga datang dari atas
+* [[Resistance|resistance]] jika harga datang dari bawah
 * atau area yang diabaikan jika momentum sangat kuat
 
 ## 2. Apa Itu [[NWOG]]?
@@ -79,7 +79,7 @@ Karena itu, [[NWOG]] sangat berguna untuk pembacaan:
 * bias awal minggu
 * swing context
 * area repricing yang lebih besar
-* support atau resistance mingguan
+* [[Support|support]] atau [[Resistance|resistance]] mingguan
 
 ### Contoh sederhana
 
@@ -89,7 +89,7 @@ Karena itu, [[NWOG]] sangat berguna untuk pembacaan:
 
 Area ini kemudian bisa menjadi:
 
-* resistance jika market datang dari bawah
+* [[Resistance|resistance]] jika market datang dari bawah
 * magnet jika market ingin menyeimbangkan harga
 * atau area yang diabaikan jika arah minggu sangat kuat
 
@@ -125,7 +125,7 @@ Di situlah kualitas pembacaan naik.
 * ****Periode**** — **[[NDOG]]:** Harian | **[[NWOG]]:** Mingguan
 * ****Konteks utama**** — **[[NDOG]]:** Intraday dan daily bias | **[[NWOG]]:** [[Weekly Profile]] dan swing context
 * ****Bobot**** — **[[NDOG]]:** Menengah | **[[NWOG]]:** Lebih besar
-* ****Fungsi umum**** — **[[NDOG]]:** Magnet, support/resistance intraday, area repricing harian | **[[NWOG]]:** Magnet, support/resistance mingguan, area repricing awal minggu
+* ****Fungsi umum**** — **[[NDOG]]:** Magnet, [[Support|support]]/[[Resistance|resistance]] intraday, area repricing harian | **[[NWOG]]:** Magnet, [[Support|support]]/[[Resistance|resistance]] mingguan, area repricing awal minggu
 * ****Relevansi**** — **[[NDOG]]:** Sesi London, New York, dan awal hari | **[[NWOG]]:** Awal minggu, profile mingguan, dan target swing
 
 Tabel ini membantu trader melihat bahwa keduanya sama-sama gap pembukaan, tetapi bobot dan konteks penggunaannya berbeda.
@@ -151,8 +151,8 @@ Ini sering terjadi ketika:
 
 Ini terjadi ketika harga datang ke tepi gap lalu bereaksi dan berbalik. Dalam kondisi ini, gap mulai berfungsi sebagai:
 
-* support
-* resistance
+* [[Support|support]]
+* [[Resistance|resistance]]
 * area reaksi
 * batas sementara delivery
 
@@ -190,9 +190,9 @@ Jika gap masih dekat dengan harga aktif, market sering tertarik kembali ke area 
 
 [[NDOG]] bisa menjadi area yang dipakai market untuk retrace sehat, terutama jika selaras dengan *discount* atau *premium* harian.
 
-### Sebagai support atau resistance intraday
+### Sebagai [[Support|support]] atau [[Resistance|resistance]] intraday
 
-Kalau harga datang dari atas lalu menghormati [[NDOG]], area itu bisa berfungsi seperti support. Kalau harga datang dari bawah dan gagal menembusnya, [[NDOG]] bisa berfungsi seperti resistance.
+Kalau harga datang dari atas lalu menghormati [[NDOG]], area itu bisa berfungsi seperti [[Support|support]]. Kalau harga datang dari bawah dan gagal menembusnya, [[NDOG]] bisa berfungsi seperti [[Resistance|resistance]].
 
 ### Sebagai petunjuk bias
 
@@ -209,7 +209,7 @@ Dalam banyak kasus, [[NWOG]] bisa membantu trader membaca:
 * apakah minggu dibuka dengan perubahan sentimen
 * apakah market ingin repricing lebih dulu
 * apakah gap mingguan menjadi target awal minggu
-* apakah area gap akan dihormati sebagai resistance atau support mingguan
+* apakah area gap akan dihormati sebagai [[Resistance|resistance]] atau [[Support|support]] mingguan
 
 [[NWOG]] sangat berguna jika digabung dengan:
 
@@ -223,7 +223,7 @@ Dalam banyak kasus, [[NWOG]] bisa membantu trader membaca:
 
 * market membuka minggu dengan gap turun
 * [[NWOG]] berada di atas harga aktif
-* jika area itu lalu dihormati sebagai resistance dan bias mingguan bearish, maka [[NWOG]] bisa menjadi petunjuk bahwa market belum ingin menutup gap cepat
+* jika area itu lalu dihormati sebagai [[Resistance|resistance]] dan bias mingguan bearish, maka [[NWOG]] bisa menjadi petunjuk bahwa market belum ingin menutup gap cepat
 
 Sebaliknya:
 
@@ -313,7 +313,7 @@ Yang paling penting bukan hanya keberadaan gap, tetapi bagaimana market bereaksi
 
 * apakah gap diisi?
 * apakah dihormati?
-* apakah ditembus lalu dipakai sebagai support/resistance?
+* apakah ditembus lalu dipakai sebagai [[Support|support]]/[[Resistance|resistance]]?
 * apakah diabaikan begitu saja?
 
 ### Langkah 5 — gabungkan dengan POI dan timing
@@ -372,7 +372,7 @@ Di sinilah gap menjadi menarik. Ia memberi informasi tentang hubungan antara har
 * **Daily Bias**: kecenderungan arah yang lebih masuk akal untuk hari itu
 * **[[Weekly Profile]]**: narasi mingguan yang membantu membaca fungsi tiap hari dalam seminggu
 * **Magnet**: area yang cenderung menarik harga untuk kembali mendekat
-* **Support / Resistance**: area yang berpotensi menahan atau memantulkan harga
+* **[[Support]] / [[Resistance]]**: area yang berpotensi menahan atau memantulkan harga
 * **Delivery**: proses market bergerak menuju target liquidity tertentu
 
 ## 14. Ringkasan Bab
@@ -382,7 +382,7 @@ Inti bab ini adalah:
 * [[NDOG]] dan [[NWOG]] adalah gap pembukaan harian dan mingguan yang memberi konteks penting
 * [[NDOG]] lebih relevan untuk intraday dan daily bias
 * [[NWOG]] lebih relevan untuk [[Weekly Profile]] dan konteks mingguan
-* gap bisa berfungsi sebagai magnet, support, resistance, atau area repricing
+* gap bisa berfungsi sebagai magnet, [[Support|support]], [[Resistance|resistance]], atau area repricing
 * tidak semua gap harus diisi
 * yang terpenting bukan hanya ada gap, tetapi bagaimana harga bereaksi saat mendekatinya
 * [[NDOG]] dan [[NWOG]] paling berguna jika digabung dengan bias, struktur, liquidity, dan timing sesi

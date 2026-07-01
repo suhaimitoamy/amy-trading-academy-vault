@@ -15,7 +15,7 @@ Vault ini menampung ratusan catatan materi mendalam yang terbagi dalam lebih dar
 - **Fundamental & Basic:** [[Market Structure Dasar|Market structure dasar]], likuiditas, pengenalan platform, dsb.
 - **ICT Core Concepts:** [[Fair Value Gap]] (FVG), [[Order Block]] (OB), [[Inducement]] (IDM), Inversion, dll.
 - **Advanced Mastery:** FVG Masterclass, OB Masterclass, Market Maker Models (MMXM), Advanced Premium/Discount, dll.
-- **Trading Models & Playbooks:** XAUUSD Playbooks, Silver Bullet Session, Turtle Soup, Session Entry Models, dll.
+- **Trading Models & Playbooks:** XAUUSD Playbooks, [[Silver Bullet Session]], [[Turtle Soup]], Session Entry Models, dll.
 - **Manajemen & Psikologi:** Risk Management, Trading Psychology, panduan Backtesting, hingga Checklist Eksekusi Mandiri.
 
 ## 💡 Fitur

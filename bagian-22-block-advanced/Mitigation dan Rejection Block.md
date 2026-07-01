@@ -8,9 +8,9 @@ Selamat datang di materi **[[Mitigation dan Rejection Block]]**. Setelah sebelum
 
 ## Apa itu [[Mitigation Block]]?
 
-**[[Mitigation Block]]** pada pandangan pertama terlihat sangat mirip dengan *[[Breaker Block]]*. Sama-sama merupakan [[Order Block]] yang gagal dan tertembus, yang kemudian difungsikan kembali sebagai level Support/Resistance. Namun, perbedaan krusialnya terletak pada **ketiadaan [[Liquidity Sweep]]** (sapuan likuiditas) sebelum penembusan struktur.
+**[[Mitigation Block]]** pada pandangan pertama terlihat sangat mirip dengan *[[Breaker Block]]*. Sama-sama merupakan [[Order Block]] yang gagal dan tertembus, yang kemudian difungsikan kembali sebagai level [[Support]]/[[Resistance]]. Namun, perbedaan krusialnya terletak pada **ketiadaan [[Liquidity Sweep]]** (sapuan likuiditas) sebelum penembusan struktur.
 
-Pada [[Breaker Block]], sebelum *Market Structure Shift* (MSS) terjadi, harga terlebih dahulu menyapu High atau Low sebelumnya (membentuk *Higher High* di tren naik, atau *Lower Low* di tren turun) untuk menjebak *retail trader*. Sementara pada **[[Mitigation Block]]**, harga **gagal** membuat *Higher High* (membentuk *Lower High*) atau *Lower Low* (membentuk *Higher Low*) sebelum akhirnya berbalik arah dan menembus [[Order Block]].
+Pada [[Breaker Block]], sebelum *[[Market Structure Shift]]* (MSS) terjadi, harga terlebih dahulu menyapu High atau Low sebelumnya (membentuk *Higher High* di tren naik, atau *Lower Low* di tren turun) untuk menjebak *retail trader*. Sementara pada **[[Mitigation Block]]**, harga **gagal** membuat *Higher High* (membentuk *Lower High*) atau *Lower Low* (membentuk *Higher Low*) sebelum akhirnya berbalik arah dan menembus [[Order Block]].
 
 **Catatan Amy:** Jika kamu melihat pola *Head and Shoulders* (H&S) dalam teknikal klasik, "Bahu Kiri" (Left Shoulder) yang gagal menahan harga dan tertembus turun sering kali adalah letak **[[Mitigation Block]]**. Harga gagal membuat puncak baru di "Bahu Kanan" (Right Shoulder), lalu turun memecah *neckline* dan memantul di area [[Mitigation Block]].
 

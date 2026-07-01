@@ -19,7 +19,7 @@ Ini adalah skenario yang paling sering terjadi (high probability) dan paling nya
 1. Sesi London sebelumnya telah berhasil membuat manipulasi ke bawah (Low of the Day) lalu mulai bergerak naik dengan momentum kuat (Bullish).
 2. Menjelang Sesi New York buka (sekitar jam 18.00 - 19.30 WIB), harga biasanya akan melambat dan melakukan koreksi turun (pullback/retracement).
 3. Koreksi Sesi New York ini bertujuan murni untuk mencari area "harga murah" (Discount) atau menjemput pesanan di *[[Fair Value Gap]] (FVG)* yang ditinggalkan oleh dorongan harga London tadi.
-4. **Cara Eksekusi:** Begitu *New York [[Killzone]]* buka, tunggu harga menyentuh FVG bentukan London tersebut. Cari konfirmasi MSS (Market Structure Shift) kecil di M1/M5, lalu *Buy*. Harga biasanya akan kembali melesat naik searah tren London untuk mencapai target likuiditas harian.
+4. **Cara Eksekusi:** Begitu *New York [[Killzone]]* buka, tunggu harga menyentuh FVG bentukan London tersebut. Cari konfirmasi MSS ([[Market Structure Shift]]) kecil di M1/M5, lalu *Buy*. Harga biasanya akan kembali melesat naik searah tren London untuk mencapai target likuiditas harian.
 
 ### Skenario 2: New York Reversal (Pembalikan Arah)
 
@@ -27,7 +27,7 @@ Skenario Reversal ini rawan mengecoh trader pemula. Kondisi ini terjadi jika per
 
 1. Misalnya, Sesi London bergerak naik sangat kencang bagai roket dan langsung menyapu batas atas hari kemarin (*Previous Daily High* / PDH).
 2. Karena bensin (likuiditas) di PDH sudah habis dimakan di Sesi London, algoritma tidak punya alasan ([[Draw on Liquidity]]) lagi untuk memaksa harga terus naik di sesi malamnya.
-3. Saat Sesi New York buka, harga tiba-tiba *drop* sangat keras ke bawah, mematahkan struktur *Support* (MSS Bearish), dan menghancurkan semua *buyer* ritel yang baru masuk siang hari karena FOMO melihat tren kuat.
+3. Saat Sesi New York buka, harga tiba-tiba *drop* sangat keras ke bawah, mematahkan struktur *[[Support]]* (MSS Bearish), dan menghancurkan semua *buyer* ritel yang baru masuk siang hari karena FOMO melihat tren kuat.
 4. **Cara Eksekusi:** Jika kamu melihat harga sudah menyentuh target HTF penting di ujung Sesi London, JANGAN paksa *follow trend* di New York. Ubah bias-mu! Tunggu terjadinya MSS *Bearish* yang valid, lalu ikutlah gelombang arus pembalikan (Reversal) ke bawah tersebut.
 
 ## Faktor Berita (News Injection)

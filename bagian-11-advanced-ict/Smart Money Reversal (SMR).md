@@ -30,7 +30,7 @@ SMR tidak terjadi dalam satu kedipan mata. Ada proses atau "jejak" yang ditingga
 1. **Stop Run ([[Judas Swing]]):** Harga melakukan dorongan terakhir ke arah tren lama. Gerakan ini dirancang sangat agresif untuk memancing ritel trader agar *breakout trading* dan sekaligus menyapu *Stop Loss* (Liquidity) di area tersebut. Dorongan terakhir inilah yang menyentuh HTF POI.
 2. **Rejection (Penolakan Kuat):** Setelah menyentuh HTF POI dan mengambil likuiditas, harga langsung ditolak keras. Candle akan meninggalkan sumbu (wick) yang panjang.
 3. **Displacement (Dorongan Kuat Balik Arah):** Ini adalah konfirmasi utamanya. Harga bergerak berlawanan dengan sangat cepat menggunakan candle berbadan besar (momentum), menciptakan FVG baru.
-4. **Market Structure Shift (MSS):** Dorongan kuat tadi berhasil menembus *Higher Low* atau *Lower High* terakhir, mengubah struktur market secara resmi.
+4. **[[Market Structure Shift]] (MSS):** Dorongan kuat tadi berhasil menembus *Higher Low* atau *Lower High* terakhir, mengubah struktur market secara resmi.
 
 ## Cara Entry di Area SMR
 
@@ -40,7 +40,7 @@ Trader ICT yang cerdas tidak peduli dengan titik absolut terbawah atau teratas. 
 
 1. Tandai HTF POI kamu (misal: Daily FVG).
 2. Tunggu harga masuk ke area tersebut.
-3. Jangan lakukan apa-apa sampai terjadi **Displacement** dan **MSS (Market Structure Shift)** di timeframe eksekusimu (misal: M5).
+3. Jangan lakukan apa-apa sampai terjadi **Displacement** dan **MSS ([[Market Structure Shift]])** di timeframe eksekusimu (misal: M5).
 4. Setelah MSS terjadi, harga telah resmi beralih ke "Sisi Kanan Kurva". Sekarang, kamu tinggal menunggu harga *pullback* (retrace) ke FVG atau [[Order Block]] yang baru saja dibuat oleh dorongan tersebut.
 5. Lakukan entry di sana dengan Stop Loss di bawah ayunan terendah SMR. Targetkan Original Consolidation.
 

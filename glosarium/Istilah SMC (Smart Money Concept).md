@@ -12,11 +12,11 @@ Bahan bakar penggerak harga. Di mana ada banyak tumpukan Stop Loss atau Pending 
 
 ## [[Buy Side Liquidity]] (BSL)
 
-Likuiditas yang berada di **atas** resistance atau swing high. BSL berisi tumpukan Buy Stop (dari trader breakout) dan Buy Stop Loss (dari trader yang sedang posisi Sell). Smart Money sering mendorong harga ke area ini untuk mengeksekusi order Sell mereka.
+Likuiditas yang berada di **atas** [[Resistance|resistance]] atau swing high. BSL berisi tumpukan Buy Stop (dari trader breakout) dan Buy Stop Loss (dari trader yang sedang posisi Sell). Smart Money sering mendorong harga ke area ini untuk mengeksekusi order Sell mereka.
 
 ## [[Sell Side Liquidity]] (SSL)
 
-Likuiditas yang berada di **bawah** support atau swing low. SSL berisi tumpukan Sell Stop (dari trader breakout) dan Sell Stop Loss (dari trader yang sedang posisi Buy). Smart Money sering menekan harga ke area ini untuk mengeksekusi order Buy mereka.
+Likuiditas yang berada di **bawah** [[Support|support]] atau swing low. SSL berisi tumpukan Sell Stop (dari trader breakout) dan Sell Stop Loss (dari trader yang sedang posisi Buy). Smart Money sering menekan harga ke area ini untuk mengeksekusi order Buy mereka.
 
 ## Equal Highs (EQH)
 
@@ -28,7 +28,7 @@ Dua atau lebih swing low yang dalamnya hampir sama (Double Bottom). Area ini dip
 
 ## Sweep ([[Liquidity Sweep]])
 
-Pergerakan harga yang secara sengaja menembus level support/resistance (atau EQH/EQL) hanya sesaat, mengambil stop loss (liquidity), lalu harga berbalik arah dengan cepat meninggalkan jarum (wick) panjang.
+Pergerakan harga yang secara sengaja menembus level [[Support|support]]/[[Resistance|resistance]] (atau EQH/EQL) hanya sesaat, mengambil stop loss (liquidity), lalu harga berbalik arah dengan cepat meninggalkan jarum (wick) panjang.
 
 ## [[Fair Value Gap]] (FVG)
 

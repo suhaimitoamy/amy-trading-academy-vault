@@ -43,6 +43,6 @@ Agar strategi ini berhasil, Anda harus disiplin. Berikut adalah aturan yang waji
 1. **Setup Harus Terjadi DI DALAM Waktu [[Killzone]]:** Jika Anda melihat pola yang sangat bagus (misalnya [[Order Block]] yang sempurna) tetapi muncul 2 jam sebelum [[Killzone]] dimulai, abaikan saja. Probabilitasnya rendah karena belum ada volume institusional yang mem-*backing* pergerakan tersebut.
 2. **Jangan Paksa Menarik Pelatuk:** Jika jendela waktu [[Killzone]] sudah habis (misal sudah lewat jam 10 pagi waktu NY) dan tidak ada setup yang masuk akal, tutup laptop Anda. Jangan mencari-cari alasan untuk masuk posisi. Besok market masih buka.
 
-**Ingat:** Waktu adalah filter terbaik. Level Support/Resistance atau Supply/Demand sehebat apa pun akan mudah tembus jika diuji pada waktu yang salah, namun akan sangat kuat jika dihormati tepat di dalam [[Killzone]].
+**Ingat:** Waktu adalah filter terbaik. Level [[Support]]/[[Resistance]] atau Supply/Demand sehebat apa pun akan mudah tembus jika diuji pada waktu yang salah, namun akan sangat kuat jika dihormati tepat di dalam [[Killzone]].
 
 Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.

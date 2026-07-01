@@ -154,7 +154,7 @@ Dalam market trending, kamu lebih baik bertanya:
 
 Contoh sederhana:
 
-Jika market bullish di H4 dan Daily, lalu harga retrace ke Bullish OB di area Discount setelah sebelumnya sweep SSL, maka area itu jauh lebih menarik untuk buy dibanding mencoba sell kecil di resistance minor yang melawan trend.
+Jika market bullish di H4 dan Daily, lalu harga retrace ke Bullish OB di area Discount setelah sebelumnya sweep SSL, maka area itu jauh lebih menarik untuk buy dibanding mencoba sell kecil di [[Resistance|resistance]] minor yang melawan trend.
 
 Jadi, dalam trend, POI terbaik biasanya adalah area yang membantu kamu **ikut arus**, bukan melawan arus.
 
@@ -186,7 +186,7 @@ Dalam market ranging, POI biasanya lebih menarik jika:
 * muncul setelah **[[Liquidity Sweep]]**
 * didukung penolakan harga yang jelas
 * berada di area **Premium** atau **Discount** dari range aktif
-* tidak ada **Market Structure Shift** valid yang keluar dari range
+* tidak ada **[[Market Structure Shift]]** valid yang keluar dari range
 * targetnya realistis, misalnya ke sisi lawan range atau ke **Equilibrium**
 
 Contohnya:

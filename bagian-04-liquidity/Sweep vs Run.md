@@ -25,7 +25,7 @@ Mengapa membedakan keduanya sangat krusial? Mari kita lihat skenario kesalahan y
 
 **Kasus 1: Menganggap Run sebagai Sweep.** Harga melesat naik dengan kuat menembus Previous Day High. Kamu melihatnya sekilas dan langsung berasumsi, "Wah ini pasti Sweep, mau turun nih, saya Sell sekarang ah!" Ternyata, candle ditutup full body di atas batas ([[Liquidity Run]]). Apa yang terjadi? Kamu baru saja melakukan *counter-trend* (melawan arus) di tengah momentum yang sangat besar. Posisi Sell kamu akan langsung tersapu bersih (terkena SL) karena harga lanjut naik.
 
-**Kasus 2: Menganggap Sweep sebagai Run.** Harga menembus Resistance. Kamu mengira itu Breakout / Run. Kamu langsung entry Buy di pucuk. Beberapa detik kemudian harga ditarik turun drastis, candle ditutup meninggalkan ekor panjang ke atas (Sweep). Kamu pun terjebak membeli di harga paling mahal tepat sebelum market berbalik arah turun (reversal).
+**Kasus 2: Menganggap Sweep sebagai Run.** Harga menembus [[Resistance]]. Kamu mengira itu Breakout / Run. Kamu langsung entry Buy di pucuk. Beberapa detik kemudian harga ditarik turun drastis, candle ditutup meninggalkan ekor panjang ke atas (Sweep). Kamu pun terjebak membeli di harga paling mahal tepat sebelum market berbalik arah turun (reversal).
 
 ## Aturan Emas (SOP): Tunggu Candle Close!
 

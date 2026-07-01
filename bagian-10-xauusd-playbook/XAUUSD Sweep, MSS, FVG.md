@@ -13,15 +13,15 @@ Ini adalah sebuah pola mekanis. Artinya, ia bekerja seperti daftar periksa (chec
 Semuanya dimulai dari jebakan ini. **Sweep** adalah kondisi di mana harga menembus sebuah area likuiditas penting (seperti *Previous Daily High/Low*, *Session High/Low*, atau *Equal Highs/Lows*), namun **hanya menembusnya dengan ekor/jarum (wick) *candle* saja**, dan gagal menutup *body candle* melewati garis tersebut.
 
 * Gerakan penembusan palsu ini dirancang khusus oleh institusi untuk memancing *breakout trader* agar masuk ke arah yang salah, sekaligus menyapu bersih *Stop Loss* dari para *trader* yang mencoba berlindung di balik area penting tersebut.
-* Di Gold, jarum *Sweep* ini biasanya sangat panjang, tajam, dan terjadi dalam sekejap mata. Inilah alasan mendasar mengapa kita **tidak disarankan** memasang *Buy Limit* atau *Sell Limit* langsung di area *Support/Resistance* tanpa konfirmasi. Kita harus dengan sabar menunggu sapuan ini terjadi lebih dulu.
+* Di Gold, jarum *Sweep* ini biasanya sangat panjang, tajam, dan terjadi dalam sekejap mata. Inilah alasan mendasar mengapa kita **tidak disarankan** memasang *Buy Limit* atau *Sell Limit* langsung di area *[[Support]]/[[Resistance]]* tanpa konfirmasi. Kita harus dengan sabar menunggu sapuan ini terjadi lebih dulu.
 
 **Checklist 1:** Apakah harga baru saja menembus dan menyapu level likuiditas penting, tapi hanya meninggalkan ekor jarum panjang? (Jika Ya, bersiaplah lanjut ke langkah 2).
 
-## 2. MSS (Market Structure Shift) dengan Displacement
+## 2. MSS ([[Market Structure Shift]]) dengan Displacement
 
 Setelah jarum *Sweep* puas memakan *Stop Loss* ritel, apa yang dilakukan harga selanjutnya? Jika itu benar-benar sebuah manipulasi *Smart Money*, harga harus segera **berbalik arah dengan sangat agresif dan keras.**
 
-Gerakan berbalik arah seketika inilah yang akan mematahkan struktur ayunan harga terakhir (merusak tren kecil sebelumnya). Kejadian ini disebut **Market Structure Shift (MSS)**.
+Gerakan berbalik arah seketika inilah yang akan mematahkan struktur ayunan harga terakhir (merusak tren kecil sebelumnya). Kejadian ini disebut **[[Market Structure Shift]] (MSS)**.
 
 * **Displacement (Dorongan Kuat):** Pematahan struktur (MSS) ini TIDAK BOLEH terjadi secara pelan-pelan (merangkak dengan *candle* kecil). Harus ada 1 atau 2 *candle* besar, solid, panjang yang bergerak ke arah pembalikan. Ini adalah bukti sahih bahwa uang besar (institusional) benar-benar telah menyuntikkan pesanan ke pasar.
 * Di chart M5 atau M1 XAUUSD, formasi *Sweep + MSS* biasanya akan terlihat seperti huruf V-Shape (untuk Buy) atau A-Shape (untuk Sell) yang sangat runcing.

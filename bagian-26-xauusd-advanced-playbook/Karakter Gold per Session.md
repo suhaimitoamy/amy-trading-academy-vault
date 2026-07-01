@@ -8,7 +8,7 @@ Selamat datang di materi **[[Karakter Gold per Session]]**. Pembahasan ini adala
 
 Artinya, menganalisis "Harga" (Price) saja tanpa mempertimbangkan "Waktu" (Time) akan sering kali membuat Anda terjebak dalam manipulasi pasar. Di modul ini, kita akan mengupas secara mendalam bagaimana pergerakan Gold berubah-ubah karakteristiknya pada setiap sesi perdagangan (Asia, London, dan New York).
 
-**Catatan Amy:** Banyak *retail trader* di luar sana hanya terpaku pada pola *support & resistance* konvensional atau indikator \*lagging\* seperti MA/RSI. Mereka melakukan entry tanpa mempedulikan *kapan* mereka masuk. Padahal, waktu adalah kunci kapan likuiditas diciptakan dan kapan likuiditas itu dimanipulasi.
+**Catatan Amy:** Banyak *retail trader* di luar sana hanya terpaku pada pola *[[Support|support]] & [[Resistance|resistance]]* konvensional atau indikator \*lagging\* seperti MA/RSI. Mereka melakukan entry tanpa mempedulikan *kapan* mereka masuk. Padahal, waktu adalah kunci kapan likuiditas diciptakan dan kapan likuiditas itu dimanipulasi.
 
 ## Konsep Dasar: Time and Price di XAUUSD
 
@@ -22,7 +22,7 @@ Ketika Anda berhadapan dengan XAUUSD, Anda tidak bisa memaksakan setup pada semb
 
 Pada sesi Asia, bank-bank utama di Tokyo dan Sydney mulai beroperasi. Namun, dibandingkan dengan volume dari Eropa atau Amerika, volume transaksi di Asia relatif rendah. Oleh karena itu, karakteristik Gold pada sesi Asia umumnya adalah **Konsolidasi** atau membangun *Asian Range*.
 
-Tujuan utama dari fase ini dalam algoritma harga adalah untuk **mengakumulasi pesanan** dan membangun likuiditas di atas (Buy Stops) maupun di bawah (Sell Stops) rentang tersebut. *retail trader* sering kali menganggap \*Asian Range\* ini sebagai area \*support\* dan \*resistance\* yang kuat, menempatkan order \*breakout\* di kedua sisi.
+Tujuan utama dari fase ini dalam algoritma harga adalah untuk **mengakumulasi pesanan** dan membangun likuiditas di atas (Buy Stops) maupun di bawah (Sell Stops) rentang tersebut. *retail trader* sering kali menganggap \*Asian Range\* ini sebagai area \*[[Support|support]]\* dan \*[[Resistance|resistance]]\* yang kuat, menempatkan order \*breakout\* di kedua sisi.
 
 **Ciri-ciri dan Aturan Main di Sesi Asia:**
 
@@ -49,7 +49,7 @@ Namun, pergerakan ini hanyalah jebakan! Setelah likuiditas atas tersapu, harga t
 * Sering kali bertugas menyapu likuiditas (\*[[Liquidity Sweep]]\*) dari Asian High atau Asian Low.
 * **Saran:** Jika arah bias harian Anda adalah *Bearish*, tunggu sampai London melakukan dorongan ke atas untuk menyapu \*Asian High\* dan masuk ke \*Premium POI\* (seperti Bearish [[Order Block]] atau FVG) sebelum mencari setup Sell. Jangan pernah buy pucuk saat London sedang \*rally\* tajam melawan \*bias\* Anda!
 
-**Penting:** XAUUSD adalah instrumen yang sangat manipulatif pada [[London Session]]. Pergerakannya sering kali memanjang (\*extended\*). Apa yang terlihat seperti [[Order Block]] yang valid bagi instrumen Forex seperti EURUSD, bisa dengan mudah ditembus oleh \*wick\* panjang di Gold hanya untuk mengambil likuiditas yang lebih dalam. Gunakan konfirmasi *Lower Timeframe* (LTF) seperti Market Structure Shift (MSS) sebelum Anda entry.
+**Penting:** XAUUSD adalah instrumen yang sangat manipulatif pada [[London Session]]. Pergerakannya sering kali memanjang (\*extended\*). Apa yang terlihat seperti [[Order Block]] yang valid bagi instrumen Forex seperti EURUSD, bisa dengan mudah ditembus oleh \*wick\* panjang di Gold hanya untuk mengambil likuiditas yang lebih dalam. Gunakan konfirmasi *Lower Timeframe* (LTF) seperti [[Market Structure Shift]] (MSS) sebelum Anda entry.
 
 ## Karakteristik [[New York Session]] (Sesi New York)
 
@@ -76,7 +76,7 @@ Ini adalah pola klasik yang sering menjebak trader. Terjadi jika [[London Sessio
 Sebagai trader XAUUSD profesional, jadwal Anda harus selaras dengan perputaran algoritma (IPDA) ini:
 
 1. **Observasi Sesi Asia:** Jangan terlalu memaksakan \*trade\*. Biarkan market mencetak \*range\* harganya. Tandai garis *[[Buy Side Liquidity]]* (Asian High) dan *[[Sell Side Liquidity]]* (Asian Low).
-2. **Antisipasi Sesi London:** Tunggu dengan sabar hingga salah satu \*range\* tersebut dijebol (manipulasi). Jika harga menembus ke atas dan masuk ke zona \*Resistance/[[Order Block]]\* yang lebih tinggi, tunggu adanya *Market Structure Shift* di timeframe M5 atau M1 ke arah bawah. Jika ya, ini adalah peluang *sell* yang \*high probability\*!
+2. **Antisipasi Sesi London:** Tunggu dengan sabar hingga salah satu \*range\* tersebut dijebol (manipulasi). Jika harga menembus ke atas dan masuk ke zona \*[[Resistance]]/[[Order Block]]\* yang lebih tinggi, tunggu adanya *[[Market Structure Shift]]* di timeframe M5 atau M1 ke arah bawah. Jika ya, ini adalah peluang *sell* yang \*high probability\*!
 3. **Eksekusi / Kelola di Sesi New York:** Jika Anda melewatkan pergerakan London, Anda bisa menunggu *pullback* (koreksi) di awal sesi New York ke area \*[[Order Block]]\* atau FVG bentukan sesi London untuk menunggangi tren utamanya. Jika target keuntungan sudah tercapai, lebih baik segera keluar dari market sebelum PM session yang sering tidak tertebak.
 
 Dengan menguasai karakteristik Gold di setiap sesinya, Anda mengubah cara pandang Anda dari seorang *retail trader* yang mengejar harga (FOMO), menjadi seorang \*sniper\* yang sabar menunggu \*Killzones\* diaktifkan dan *Smart Money* menunjukkan tangan mereka yang sebenarnya.

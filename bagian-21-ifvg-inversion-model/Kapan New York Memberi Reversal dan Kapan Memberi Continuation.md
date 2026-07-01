@@ -369,7 +369,7 @@ Dengan pendekatan ini, trader membaca New York sebagai bagian dari narasi, bukan
 * **Extended Move**: pergerakan harga yang sudah terlalu jauh tanpa koreksi sehat
 * **Overlap**: periode ketika London dan New York aktif bersamaan
 * **High London / Low London**: level penting yang dibentuk sesi London dan sering menjadi referensi New York
-* **MSS (Market Structure Shift)**: perubahan struktur yang membantu menandai potensi reversal
+* **MSS ([[Market Structure Shift]])**: perubahan struktur yang membantu menandai potensi reversal
 * **Delivery**: proses market bergerak menuju target liquidity tertentu
 * **[[Draw on Liquidity]]**: target liquidity yang sedang dituju harga
 * **Displacement**: dorongan harga yang tegas dan efisien

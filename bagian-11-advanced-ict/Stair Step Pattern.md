@@ -14,21 +14,21 @@ Bayangkan kamu sedang menaiki tangga. Kamu melangkah naik, kaki berpijak datar s
 
 ### 1. Bullish Stair Step (Tangga Naik)
 
-Dalam kondisi bullish, harga akan melakukan ekspansi (dorongan naik yang kuat menembus *Resistance/High* sebelumnya). Setelah itu, harga akan turun sedikit (pullback) untuk menjemput pijakan. Pijakan ini bisa berupa:
+Dalam kondisi bullish, harga akan melakukan ekspansi (dorongan naik yang kuat menembus *[[Resistance]]/High* sebelumnya). Setelah itu, harga akan turun sedikit (pullback) untuk menjemput pijakan. Pijakan ini bisa berupa:
 
 * **Bullish [[Order Block]]:** Candle turun terakhir sebelum dorongan naik.
 * **[[Fair Value Gap]] (FVG):** Celah kosong yang ditinggalkan saat harga naik agresif.
-* **[[Breaker Block]]:** Resistance/High lama yang sudah ditembus, kini diuji kembali sebagai Support.
+* **[[Breaker Block]]:** [[Resistance]]/High lama yang sudah ditembus, kini diuji kembali sebagai [[Support]].
 
 Setelah menyentuh pijakan tersebut, harga langsung memantul naik lagi membuat pijakan tangga berikutnya.
 
 ### 2. Bearish Stair Step (Tangga Turun)
 
-Sebaliknya, dalam tren turun, harga akan jatuh tajam menembus *Support/Low*. Lalu ia akan naik sedikit untuk mencari pijakan (seperti Bearish [[Order Block]] atau FVG) sebelum akhirnya terjun kembali. Ini membentuk anak tangga yang mengarah ke bawah.
+Sebaliknya, dalam tren turun, harga akan jatuh tajam menembus *[[Support]]/Low*. Lalu ia akan naik sedikit untuk mencari pijakan (seperti Bearish [[Order Block]] atau FVG) sebelum akhirnya terjun kembali. Ini membentuk anak tangga yang mengarah ke bawah.
 
 ## Kenapa Pola Ini Sangat Menguntungkan?
 
-[[Stair Step Pattern]] adalah kondisi market yang memiliki **Low Resistance [[Liquidity Run]] (LRLR)**. Artinya, jalur yang dilewati harga sangat mulus karena tidak ada *support* atau *resistance* berarti dari Timeframe Besar yang menghalangi.
+[[Stair Step Pattern]] adalah kondisi market yang memiliki **Low [[Resistance]] [[Liquidity Run]] (LRLR)**. Artinya, jalur yang dilewati harga sangat mulus karena tidak ada *[[Support|support]]* atau *[[Resistance|resistance]]* berarti dari Timeframe Besar yang menghalangi.
 
 Keuntungannya bagi kita sebagai trader:
 

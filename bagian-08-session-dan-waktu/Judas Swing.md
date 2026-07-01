@@ -6,7 +6,7 @@ Bagian 08 — Session dan Waktu
 
 ## [[Judas Swing]]: Jebakan Mematikan Smart Money
 
-Pernahkah Anda menganalisa bahwa harga akan naik, lalu tiba-tiba saat sesi London buka, harga anjlok tajam menembus *Support*? Anda panik, mengira analisa Anda salah, lalu buru-buru cut loss (jual rugi) dan ganti posisi menjadi Sell. Namun, tepat setelah Anda melakukan Sell, harga malah berbalik melesat naik ke arah analisa awal Anda, meninggalkan Anda dalam kerugian.
+Pernahkah Anda menganalisa bahwa harga akan naik, lalu tiba-tiba saat sesi London buka, harga anjlok tajam menembus *[[Support]]*? Anda panik, mengira analisa Anda salah, lalu buru-buru cut loss (jual rugi) dan ganti posisi menjadi Sell. Namun, tepat setelah Anda melakukan Sell, harga malah berbalik melesat naik ke arah analisa awal Anda, meninggalkan Anda dalam kerugian.
 
 Selamat, Anda baru saja menjadi korban dari **[[Judas Swing]]**.
 
@@ -19,8 +19,8 @@ Smart Money atau institusi finansial tidak menggerakkan harga secara acak. Untuk
 Misalnya institusi ingin menggerakkan harga NAIK (Bullish). Mereka butuh pesanan SELL dalam jumlah besar agar mereka bisa MEMBELI (BUY). Bagaimana cara memancing pesanan Sell?
 
 1. Mereka mendorong harga turun dengan cepat menembus batas bawah Sesi Asia (Asian Low).
-2. Trader retail yang melihat *support* jebol akan mengira tren berubah menjadi turun, lalu membuka posisi SELL (Breakout traders).
-3. Trader retail yang sudah membuka posisi BUY sebelumnya akan terkena *Stop Loss* mereka yang berada di bawah support. (Ingat, Stop Loss dari Buy adalah Sell Order).
+2. Trader retail yang melihat *[[Support|support]]* jebol akan mengira tren berubah menjadi turun, lalu membuka posisi SELL (Breakout traders).
+3. Trader retail yang sudah membuka posisi BUY sebelumnya akan terkena *Stop Loss* mereka yang berada di bawah [[Support|support]]. (Ingat, Stop Loss dari Buy adalah Sell Order).
 4. Kepanikan ini menghasilkan banjir pesanan SELL di pasar. Institusi yang sudah menunggu di bawah langsung menyerap semua pesanan SELL tersebut untuk posisi BUY mereka. Setelah barang terkumpul, mereka langsung mendorong harga naik tinggi.
 
 ### Anatomi [[Judas Swing]]
@@ -41,7 +41,7 @@ Bagi pemula, strategi terbaik adalah tidak melawan [[Judas Swing]] secara langsu
 1. **Tentukan Bias:** Lakukan top-down analysis dan tentukan arah hari ini (misal: Bullish).
 2. **Tandai Area Jebakan:** Tandai Asian Low dan POI (seperti FVG di timeframe 1 Jam) yang berada di bawah harga saat ini.
 3. **Tunggu dan Amati:** Saat London [[Killzone]] dimulai, perhatikan apakah harga turun tajam mengambil Asian Low dan masuk ke POI Anda.
-4. **Cari Konfirmasi Pembalikan:** Jangan langsung tangkap pisau jatuh. Pindah ke timeframe kecil (5 atau 15 menit), tunggu sampai harga berbalik arah dan mematahkan struktur *downtrend* (terjadi Market Structure Shift / MSS ke atas).
+4. **Cari Konfirmasi Pembalikan:** Jangan langsung tangkap pisau jatuh. Pindah ke timeframe kecil (5 atau 15 menit), tunggu sampai harga berbalik arah dan mematahkan struktur *downtrend* (terjadi [[Market Structure Shift]] / MSS ke atas).
 5. **Entry:** Masuklah saat harga kembali (pullback) menguji area FVG atau [[Order Block]] yang baru saja terbentuk oleh pergerakan pembalikan tersebut.
 
 **Peringatan Penting:** Jika pergerakan awal sesi searah dengan bias Anda tanpa ada manipulasi sama sekali, waspadalah. Tren yang sehat biasanya membutuhkan "bahan bakar" likuiditas. Jika harga naik tanpa mengambil likuiditas di bawah, ada kemungkinan itu sendirilah jebakannya.

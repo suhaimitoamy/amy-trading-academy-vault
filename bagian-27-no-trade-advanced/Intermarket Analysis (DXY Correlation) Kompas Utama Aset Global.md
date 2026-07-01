@@ -40,9 +40,9 @@ Dalam Bab 2, kita membahas [[SMT Divergence]] antara dua mata uang yang searah (
 
 Ini adalah konfirmasi pembalikan (SMR) yang sangat dahsyat:
 
-1. **DXY membuat Higher High (HH):** Dolar AS menembus level *Resistance* harian, menumbuhkan euforia bahwa Dolar sangat kuat.
-2. **EURUSD seharusnya membuat Lower Low (LL):** Jika korelasi sempurna, Euro harus anjlok menembus *Support*.
-3. **Realita (SMT):** EURUSD gagal menembus *Support* dan tertahan membentuk *Higher Low (HL)*.
+1. **DXY membuat Higher High (HH):** Dolar AS menembus level *[[Resistance]]* harian, menumbuhkan euforia bahwa Dolar sangat kuat.
+2. **EURUSD seharusnya membuat Lower Low (LL):** Jika korelasi sempurna, Euro harus anjlok menembus *[[Support]]*.
+3. **Realita (SMT):** EURUSD gagal menembus *[[Support]]* dan tertahan membentuk *Higher Low (HL)*.
 
 Kondisi asimetris ini (DXY tembus ke atas, EUR menolak tembus ke bawah) menandakan bahwa akumulasi Institusional (Uang Pintar) sedang terjadi di EURUSD. Dolar AS sebentar lagi akan jatuh, dan EURUSD siap terbang.
 
@@ -53,7 +53,7 @@ Untuk mengintegrasikan konsep ini ke dalam operasional harian kamu, ubah urutan 
 1. **Langkah 1 (Makro Kompas): Buka Chart DXY.**
    Tentukan apakah hari/minggu ini Dolar sedang menuju [[Liquidity Pool]] Atas (Bullish DXY) atau Bawah (Bearish DXY).
 2. **Langkah 2 (Saring Skenario):**
-   Jika kesimpulan Langkah 1 adalah "DXY Bearish (Melemah) ke area Support," maka otak kamu secara otomatis men-set mode operasi: "Cari Setup BUY di EURUSD/GBPUSD/Emas." Abaikan semua sinyal *Sell* pada aset tersebut.
+   Jika kesimpulan Langkah 1 adalah "DXY Bearish (Melemah) ke area [[Support]]," maka otak kamu secara otomatis men-set mode operasi: "Cari Setup BUY di EURUSD/GBPUSD/Emas." Abaikan semua sinyal *Sell* pada aset tersebut.
 3. **Langkah 3 (Eksekusi Lokal):** Buka chart EURUSD/Emas. Cari *[[Order Block]]*, *FVG*, atau terapkan *Silver Bullet* untuk masuk *Buy* sesuai dengan bias yang diizinkan oleh kompas DXY.
 
 ## 5. Glosarium Bab 6

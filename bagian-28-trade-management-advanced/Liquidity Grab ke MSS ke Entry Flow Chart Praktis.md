@@ -34,7 +34,7 @@ Jangan pernah mencari *entry* di tengah rentang harga yang tidak jelas. Kamu har
 
 ## 3. Tahap 2: Menunggu "Proof" (The Validation)
 
-Setelah liquidity diambil, kita butuh bukti bahwa institusi benar-benar ingin membalikkan harga. Bukti ini adalah **Market Structure Shift (MSS)**.
+Setelah liquidity diambil, kita butuh bukti bahwa institusi benar-benar ingin membalikkan harga. Bukti ini adalah **[[Market Structure Shift]] (MSS)**.
 
 * **Apa yang dicari:** Penembusan *swing* terakhir yang menciptakan *[[Fair Value Gap]]*.
 * **Pesan Pasar:** "Kontrol pasar telah berpindah tangan, tren jangka pendek telah berubah."

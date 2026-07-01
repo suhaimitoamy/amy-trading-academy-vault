@@ -16,18 +16,18 @@ Reaksi pertama dan yang paling dicari oleh trader SMC adalah **[[Liquidity Sweep
 
 **[[Liquidity Sweep]]** terjadi ketika harga bergerak menembus sebuah level penting (seperti Old High atau Old Low) hanya untuk menyapu Stop Loss yang ada di sana, tetapi harga **gagal bertahan** di luar level tersebut. Bukannya terus melaju, harga malah ditarik balik dengan cepat dan candle ditutup (close) kembali di dalam batas level sebelumnya.
 
-Secara visual di chart, sebuah Sweep akan meninggalkan jejak berupa **ekor candle (wick) yang panjang** yang menusuk keluar dari level Support/Resistance, sementara badan candle (body) tertutup rapi di dalam.
+Secara visual di chart, sebuah Sweep akan meninggalkan jejak berupa **ekor candle (wick) yang panjang** yang menusuk keluar dari level [[Support]]/[[Resistance]], sementara badan candle (body) tertutup rapi di dalam.
 
 ## Mengapa Sweep Terjadi? Ini Adalah Jejak Smart Money
 
 ![Gambar materi](images/materi/bagian-04-liquidity/06-liquidity-sweep-1782201054708-3.jpg)
 
-Bayangkan kamu adalah institusi besar yang ingin melakukan *Sell* besar-besaran. Kamu butuh pembeli ([[Buy Side Liquidity]]) yang ada di atas level Resistance. Kamu sengaja menyuntikkan sedikit dana untuk mendorong harga sedikit menembus Resistance.
+Bayangkan kamu adalah institusi besar yang ingin melakukan *Sell* besar-besaran. Kamu butuh pembeli ([[Buy Side Liquidity]]) yang ada di atas level [[Resistance]]. Kamu sengaja menyuntikkan sedikit dana untuk mendorong harga sedikit menembus [[Resistance]].
 
-Apa yang terjadi saat harga menembus Resistance?
+Apa yang terjadi saat harga menembus [[Resistance]]?
 
 1. Stop Loss para penjual (yang berupa order Buy) otomatis tereksekusi.
-2. Trader breakout yang melihat harga menembus Resistance bersemangat dan klik tombol Buy.
+2. Trader breakout yang melihat harga menembus [[Resistance]] bersemangat dan klik tombol Buy.
 
 Tiba-tiba, ada lonjakan order Buy yang sangat besar. Di detik itulah, kamu (sebagai Smart Money) membuang seluruh posisi Sell raksasamu ke pasar. Karena order Sell milikmu jauh lebih masif daripada kekuatan Buy ritel, harga langsung tertekan turun dengan sangat kuat dan cepat.
 
@@ -53,10 +53,10 @@ Mengetahui adanya Sweep bukan berarti kamu langsung klik Buy atau Sell. Kita but
 1. **Tandai [[Liquidity Pool]]:** Di Time Frame besar (misalnya H1 atau M15), tandai garis horizontal pada Previous Day High (BSL).
 2. **Tunggu Sweep:** Pantau saat harga mendekati garis tersebut. Biarkan harga menembusnya. Jangan entry breakout!
 3. **Konfirmasi Wick:** Tunggu candle tersebut close. Pastikan ia meninggalkan wick di atas garis dan body-nya close di bawah garis.
-4. **Cari Konfirmasi di LTF (Lower Time Frame):** Turun ke time frame yang lebih kecil (misalnya M5 atau M1). Cari pola pembalikan arah, yaitu Market Structure Shift (MSS) ke bawah, yang meninggalkan [[Fair Value Gap]] (FVG).
+4. **Cari Konfirmasi di LTF (Lower Time Frame):** Turun ke time frame yang lebih kecil (misalnya M5 atau M1). Cari pola pembalikan arah, yaitu [[Market Structure Shift]] (MSS) ke bawah, yang meninggalkan [[Fair Value Gap]] (FVG).
 5. **Entry:** Entry posisi Sell di area FVG tersebut, dengan target [[Liquidity Pool]] terdekat di bawah ([[Sell Side Liquidity]]).
 
-**Pesan Penting:** Di ICT/SMC, kita sering mendengar mantra *"Turtle Soup"*. Ini adalah istilah dari buku legendaris Street Smarts untuk menggambarkan strategi trading yang mengeksploitasi false breakout ([[Liquidity Sweep]]) ini. Jangan jadi ritel yang terjebak breakout palsu, jadilah trader yang menunggangi pembalikan arahnya.
+**Pesan Penting:** Di ICT/SMC, kita sering mendengar mantra *"[[Turtle Soup]]"*. Ini adalah istilah dari buku legendaris Street Smarts untuk menggambarkan strategi trading yang mengeksploitasi false breakout ([[Liquidity Sweep]]) ini. Jangan jadi ritel yang terjebak breakout palsu, jadilah trader yang menunggangi pembalikan arahnya.
 
 Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
 

@@ -2,13 +2,13 @@
 tags:
   - advanced-concept
   - draft
-aliases: ["Power of Three Weekly"]
+aliases: ["[[Power of Three]] Weekly"]
 ---
 
-# Power of Three Weekly
+# [[Power of Three]] Weekly
 
 > [!info] Ikhtisar
-> Penjelasan singkat tentang apa itu **Power of Three Weekly** dalam ekosistem ICT.
+> Penjelasan singkat tentang apa itu **[[Power of Three]] Weekly** dalam ekosistem ICT.
 > *(Ketik definisi dasar di sini...)*
 
 ## 🧠 Konsep Utama

@@ -10,7 +10,7 @@ Bagian 18 — Advanced Sweep & Delivery Model
 
 Salah satu pengalaman paling membuat frustrasi dalam trading adalah melihat harga menembus level penting dengan sangat meyakinkan, lalu tidak lama kemudian berbalik arah dengan tajam. Banyak trader merasa seolah-olah pasar “sengaja” menargetkan posisi mereka. Dalam sudut pandang ICT/SMC, kejadian seperti ini bukan kebetulan. Ini adalah proses yang sangat logis.
 
-Trader ritel biasanya diajarkan aturan sederhana: resistance tembus berarti buy, support pecah berarti sell. Masalahnya, market tidak bergerak berdasarkan logika sesederhana itu. Di balik level-level yang obvious, selalu ada kumpulan order, dan justru kumpulan order itulah yang dicari oleh market.
+Trader ritel biasanya diajarkan aturan sederhana: [[Resistance|resistance]] tembus berarti buy, [[Support|support]] pecah berarti sell. Masalahnya, market tidak bergerak berdasarkan logika sesederhana itu. Di balik level-level yang obvious, selalu ada kumpulan order, dan justru kumpulan order itulah yang dicari oleh market.
 
 Memahami mengapa breakout sering menipu akan mengubah cara pandang kamu. Kamu tidak lagi hanya melihat candle yang menembus level, tetapi mulai membaca fungsi dari penembusan itu: apakah harga sedang **mengambil liquidity**, **menjebak partisipan**, atau benar-benar sedang **melanjutkan delivery** ke target berikutnya.
 
@@ -33,29 +33,29 @@ Masalahnya, justru karena semua orang melihat level yang sama, area itu menjadi 
 
 ## 2. Apa yang Sebenarnya Berkumpul di Area Breakout?
 
-Di balik level breakout, yang dilihat pelaku besar bukan sekadar garis support atau resistance. Yang mereka lihat adalah order.
+Di balik level breakout, yang dilihat pelaku besar bukan sekadar garis [[Support|support]] atau [[Resistance|resistance]]. Yang mereka lihat adalah order.
 
-### Di atas resistance atau swing high
+### Di atas [[Resistance|resistance]] atau swing high
 
 Biasanya terkumpul:
 
 * **BSL ([[Buy Side Liquidity]])**  
-  liquidity buy yang berada di atas high, equal highs, atau resistance
+  liquidity buy yang berada di atas high, equal highs, atau [[Resistance|resistance]]
 * **Stop Loss penjual**  
-  Trader yang sell dari resistance biasanya menaruh stop di atas level
+  Trader yang sell dari [[Resistance|resistance]] biasanya menaruh stop di atas level
 * **Buy stop breakout trader**  
   Trader breakout menunggu harga menembus level agar order buy mereka aktif
 
 Semua ini membuat area di atas high menjadi tempat yang kaya liquidity.
 
-### Di bawah support atau swing low
+### Di bawah [[Support|support]] atau swing low
 
 Biasanya terkumpul:
 
 * **SSL ([[Sell Side Liquidity]])**  
-  liquidity sell yang berada di bawah low, equal lows, atau support
+  liquidity sell yang berada di bawah low, equal lows, atau [[Support|support]]
 * **Stop Loss pembeli**  
-  Trader yang buy dari support menaruh stop di bawah level
+  Trader yang buy dari [[Support|support]] menaruh stop di bawah level
 * **Sell stop breakout trader**  
   Trader breakout bearish menunggu harga pecah ke bawah agar ikut sell
 

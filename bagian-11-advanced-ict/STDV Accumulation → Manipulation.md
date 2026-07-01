@@ -30,9 +30,9 @@ Namun, ingat aturan emas dari bab sebelumnya: **Konfluensi itu wajib!**
 
 Jangan langsung asal *Buy* saat harga jatuh menembus ke level -1.5 STDV. Cek sebelah kiri chart. Apakah level -1.5 STDV tersebut bertepatan dengan sebuah **H4 Bullish [[Order Block]]**? Atau apakah ia persis berada di bawah **Low Hari Sebelumnya (Previous Day Low)**?
 
-Jika ya, maka probabilitas bahwa gerakan turun itu HANYALAH manipulasi ([[Judas Swing]]) menjadi sangat tinggi. Kamu bisa bersiap mencari konfirmasi (Market Structure Shift) di area tersebut untuk ikut *Buy* bersama Smart Money.
+Jika ya, maka probabilitas bahwa gerakan turun itu HANYALAH manipulasi ([[Judas Swing]]) menjadi sangat tinggi. Kamu bisa bersiap mencari konfirmasi ([[Market Structure Shift]]) di area tersebut untuk ikut *Buy* bersama Smart Money.
 
-**Manfaat Teknik Ini:** Teknik ini mencegah kamu tersapu oleh gerakan palsu (fakeout). Saat ritel trader panik karena melihat harga menembus support dengan kuat, kamu tetap tenang karena tahu harga sedang menuju target STDV Manipulasinya sebelum akhirnya berbalik.
+**Manfaat Teknik Ini:** Teknik ini mencegah kamu tersapu oleh gerakan palsu (fakeout). Saat ritel trader panik karena melihat harga menembus [[Support|support]] dengan kuat, kamu tetap tenang karena tahu harga sedang menuju target STDV Manipulasinya sebelum akhirnya berbalik.
 
 Setelah manipulasi selesai dan harga berbalik arah, fase selanjutnya adalah **Distribusi**. Bagaimana cara mengukur target akhir distribusi? Kita bahas di bab berikutnya.
 

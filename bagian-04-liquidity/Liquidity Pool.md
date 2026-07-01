@@ -26,9 +26,9 @@ Harga di market jarang sekali bergerak ke area kosong tanpa alasan. Algoritma (I
 
 Kamu mungkin bertanya, "Kenapa order-order itu bisa menumpuk di satu tempat? Kenapa tidak menyebar rata saja?" Jawabannya terletak pada bagaimana industri edukasi trading ritel bekerja selama puluhan tahun.
 
-Hampir semua trader ritel di dunia membaca buku teknikal analisis yang sama. Mereka diajarkan teori yang sama persis: "Beli di support, jual di resistance, letakkan Stop Loss 10-20 pips di bawah/atas level tersebut." Karena jutaan orang di seluruh dunia dilatih untuk berpikir dan bertindak dengan cara yang persis sama, mereka menempatkan uang mereka (berupa Stop Loss) di koordinat harga yang sama persis.
+Hampir semua trader ritel di dunia membaca buku teknikal analisis yang sama. Mereka diajarkan teori yang sama persis: "Beli di [[Support|support]], jual di [[Resistance|resistance]], letakkan Stop Loss 10-20 pips di bawah/atas level tersebut." Karena jutaan orang di seluruh dunia dilatih untuk berpikir dan bertindak dengan cara yang persis sama, mereka menempatkan uang mereka (berupa Stop Loss) di koordinat harga yang sama persis.
 
-Keseragaman inilah yang menciptakan kantong-kantong (pools) likuiditas yang sangat padat. Smart Money tidak perlu repot mencari di mana uang ritel berada; mereka cukup melihat chart dan mencari area Support/Resistance atau pola klasik lainnya, karena di situlah [[Liquidity Pool]] terbentuk.
+Keseragaman inilah yang menciptakan kantong-kantong (pools) likuiditas yang sangat padat. Smart Money tidak perlu repot mencari di mana uang ritel berada; mereka cukup melihat chart dan mencari area [[Support]]/[[Resistance]] atau pola klasik lainnya, karena di situlah [[Liquidity Pool]] terbentuk.
 
 ## Bentuk-Bentuk Klasik [[Liquidity Pool]]
 

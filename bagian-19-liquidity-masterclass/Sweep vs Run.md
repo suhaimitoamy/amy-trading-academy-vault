@@ -6,13 +6,13 @@ Bagian 19 — Liquidity Masterclass
 
 Selamat datang di materi **[[Sweep vs Run]]**. Dalam **Liquidity Masterclass** ini, kita akan mempertajam kemampuan analisis Anda ke level yang lebih presisi. Salah satu tantangan terbesar yang sering dihadapi oleh para *trader* ritel pemula maupun menengah adalah membedakan antara penembusan harga palsu (*fakeout*) dan penembusan harga sungguhan (*breakout*). Di dalam terminologi *Smart Money Concepts* (SMC) dan ICT, konsep ini dikenal dengan pemahaman tingkat tinggi antara **[[Liquidity Sweep]] (Sapu)** dan **[[Liquidity Run]] (Lari/Ekspansi)**.
 
-Coba bayangkan skenario ini: Anda sedang melihat pergerakan harga yang perlahan menembus level *Resistance* yang sangat kuat. Jantung Anda berdebar, Anda berpikir, "Ini dia, saatnya harga terbang \*to the moon\*!" Anda pun menekan tombol *Buy* (atau \*Buy Stop\* Anda terpicu). Namun, hanya lima menit kemudian, harga berbalik arah secara brutal, jatuh tajam, dan menyentuh level Stop Loss Anda dengan cepat. Apa yang sebenarnya terjadi? Anda baru saja terjebak dalam sebuah *Sweep*. Memahami perbedaan mendasar antara *Sweep* dan *Run* secara *real-time* akan menyelamatkan akun Anda dari kerugian yang tidak perlu dan secara otomatis menempatkan Anda di sisi yang benar bersama Smart Money.
+Coba bayangkan skenario ini: Anda sedang melihat pergerakan harga yang perlahan menembus level *[[Resistance]]* yang sangat kuat. Jantung Anda berdebar, Anda berpikir, "Ini dia, saatnya harga terbang \*to the moon\*!" Anda pun menekan tombol *Buy* (atau \*Buy Stop\* Anda terpicu). Namun, hanya lima menit kemudian, harga berbalik arah secara brutal, jatuh tajam, dan menyentuh level Stop Loss Anda dengan cepat. Apa yang sebenarnya terjadi? Anda baru saja terjebak dalam sebuah *Sweep*. Memahami perbedaan mendasar antara *Sweep* dan *Run* secara *real-time* akan menyelamatkan akun Anda dari kerugian yang tidak perlu dan secara otomatis menempatkan Anda di sisi yang benar bersama Smart Money.
 
 ## [[Apa Itu Liquidity]] Sweep?
 
 **[[Liquidity Sweep]]** (sering juga diistilahkan sebagai *Raid*, *Purge*, atau *Stop Run*) adalah kondisi di mana harga menembus sebuah level penting (seperti *Old Highs*, *Old Lows*, atau *Equal Highs/Lows*) untuk waktu yang sangat singkat, semata-mata dengan tujuan mengambil likuiditas (memakan Stop Loss dan menjebak Breakout Orders) di area tersebut. Segera setelah likuiditas ini disapu bersih, harga ditolak (*rejected*) dengan sangat keras dan berbalik arah kembali ke rentang (*range*) sebelumnya.
 
-Niat utama (*intent*) dari pergerakan ini **bukanlah** untuk melanjutkan tren ke arah penembusan tersebut, melainkan murni sebagai sebuah jebakan manipulatif. Institusi besar membutuhkan likuiditas Anda di luar batas *support/resistance* tersebut untuk bisa mengeksekusi pesanan besar mereka ke arah yang berlawanan tanpa menggeser harga terlalu parah.
+Niat utama (*intent*) dari pergerakan ini **bukanlah** untuk melanjutkan tren ke arah penembusan tersebut, melainkan murni sebagai sebuah jebakan manipulatif. Institusi besar membutuhkan likuiditas Anda di luar batas *[[Support|support]]/[[Resistance|resistance]]* tersebut untuk bisa mengeksekusi pesanan besar mereka ke arah yang berlawanan tanpa menggeser harga terlalu parah.
 
 Secara visual pada grafik, terutama pada *timeframe* menengah hingga besar (seperti H1, H4, atau Daily), sebuah *Sweep* sering kali terlihat sebagai sebuah **sumbu panjang (wick)**. Harga mungkin menembus batas atas dengan ujung ekor *candlestick*, tetapi harga penutupannya (*close*) berada kembali dengan aman di bawah level tersebut. Ini adalah indikasi jejak kaki yang kuat bahwa tidak ada minat dari institusi untuk mempertahankan harga di atas level itu; mereka hanya mampir sebentar untuk "mengambil uang" dan segera pergi ke arah sebaliknya.
 
@@ -37,11 +37,11 @@ Ini adalah aturan emas pertama yang tidak boleh dilanggar. Ketika harga mendekat
 * Jika *candle* ditutup jauh di luar level tersebut dengan *body* yang tebal dan solid, kemungkinan besar itu adalah **Run**. Harga sedang dalam mode ekspansi, dan aman bagi Anda untuk mencari posisi \*Buy\* di area diskon setelahnya (menunggu \*pullback\*).
 * Jika *candle* menembus level tersebut secara liar, tetapi pada detik-detik akhir sebelum \*close\* justru tertekan kembali dan meninggalkan sumbu (*wick*) yang panjang, lalu ditutup di dalam atau di bawah level tersebut, itu adalah sirene tanda bahaya. Itu adalah **Sweep**. Bersiaplah untuk mencari peluang *Sell*, karena probabilitas pembalikan arah (*reversal*) sangat tinggi.
 
-### 2. Cari Konfirmasi di Timeframe Kecil (Market Structure Shift)
+### 2. Cari Konfirmasi di Timeframe Kecil ([[Market Structure Shift]])
 
 Setelah Anda melihat potensi *Sweep* dengan adanya \*wick\* di H1 atau M15, jangan pernah langsung membuka posisi tanpa konfirmasi lanjutan. \*Smart Money\* bisa saja melakukan \*Sweep\* berulang kali sebelum benar-benar berbalik. Turunlah ke *timeframe* yang lebih kecil (*Lower Timeframe* / LTF) seperti M5 atau M1. Apa jejak yang ditinggalkan di sana?
 
-Pada *Sweep* sejati yang diorkestrasikan oleh algoritma, segera setelah likuiditas disapu, Anda akan melihat perubahan struktur pasar (*Market Structure Shift* atau MSS) yang sangat agresif di LTF ke arah yang berlawanan. Harga akan menembus *Swing Low* terdekat dengan cepat dan meninggalkan celah yang disebut *[[Fair Value Gap]]* (FVG). Penurunan impulsif yang meninggalkan FVG ini adalah konfirmasi paling valid bahwa penembusan sebelumnya (yang meninggalkan \*wick\* di \*timeframe\* besar) hanyalah sebuah sapuan likuiditas, dan Smart Money sekarang dengan sengaja mengarahkan harga ke sisi sebaliknya.
+Pada *Sweep* sejati yang diorkestrasikan oleh algoritma, segera setelah likuiditas disapu, Anda akan melihat perubahan struktur pasar (*[[Market Structure Shift]]* atau MSS) yang sangat agresif di LTF ke arah yang berlawanan. Harga akan menembus *Swing Low* terdekat dengan cepat dan meninggalkan celah yang disebut *[[Fair Value Gap]]* (FVG). Penurunan impulsif yang meninggalkan FVG ini adalah konfirmasi paling valid bahwa penembusan sebelumnya (yang meninggalkan \*wick\* di \*timeframe\* besar) hanyalah sebuah sapuan likuiditas, dan Smart Money sekarang dengan sengaja mengarahkan harga ke sisi sebaliknya.
 
 ### 3. Konteks Harga Selalu Menjadi Raja (Premium vs Discount)
 
@@ -49,7 +49,7 @@ Di mana tepatnya penembusan ini terjadi? Konteks \*range\* harga menentukan sega
 
 Sebaliknya, jika harga sedang berada dalam tren makro naik yang sangat kuat, harga telah terkoreksi ke area Diskon, dan kemudian menembus sebuah *High* lokal, penembusan ke atas ini lebih cenderung menjadi sebuah **Run**, karena merupakan bagian dari fase ekspansi tren makro yang sah.
 
-**Penting:** Jangan pernah membeli tepat pada saat harga menembus batas atas (*Resistance*) secara membabi buta (bermain *Breakout*), atau menjual tepat saat harga menembus batas bawah (*Support*). Biarkan *candlestick* ditutup terlebih dahulu untuk mengungkapkan niat aslinya. Ingat pepatah abadi ini: *Amateurs open the market, professionals close it*. Penutupan *candle* menceritakan kisah yang sebenarnya.
+**Penting:** Jangan pernah membeli tepat pada saat harga menembus batas atas (*[[Resistance]]*) secara membabi buta (bermain *Breakout*), atau menjual tepat saat harga menembus batas bawah (*[[Support]]*). Biarkan *candlestick* ditutup terlebih dahulu untuk mengungkapkan niat aslinya. Ingat pepatah abadi ini: *Amateurs open the market, professionals close it*. Penutupan *candle* menceritakan kisah yang sebenarnya.
 
 ## Kesimpulan Eksekusi
 

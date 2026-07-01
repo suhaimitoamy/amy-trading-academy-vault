@@ -290,7 +290,7 @@ Stop Out: kondisi ketika posisi ditutup karena harga menyentuh Stop Loss
 Averaging Down: menambah posisi saat harga bergerak melawan arah entry sebelumnya
 
 * POI (Point of Interest): area penting tempat trader menunggu reaksi harga
-* MSS (Market Structure Shift): perubahan struktur yang menunjukkan potensi pergeseran arah
+* MSS ([[Market Structure Shift]]): perubahan struktur yang menunjukkan potensi pergeseran arah
 * Delivery: cara market mengantarkan harga dari satu kondisi ke target berikutnya
 * BSL (Buy-Side Liquidity): kumpulan liquidity di atas high penting
 * SSL (Sell-Side Liquidity): kumpulan liquidity di bawah low penting

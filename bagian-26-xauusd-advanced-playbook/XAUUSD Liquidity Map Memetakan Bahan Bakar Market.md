@@ -24,19 +24,19 @@ Untuk menyusun Liquidity Map di chart Gold Anda, Anda harus memahami dua kategor
 
 Ini adalah area di mana terdapat banyak pesanan *Buy* yang tertunda. Pesanan buy ini berasal dari dua kelompok:
 
-* **Sellers' Stop Loss:** Orang yang sedang posisi *Sell* menaruh *Stop Loss* (yang merupakan pesanan *Buy Stop*) di atas level \*Resistance\* atau puncak harga (\*Swing High\*).
-* **Breakout Traders:** Orang yang akan melakukan *Buy* jika harga menembus level \*Resistance\* tersebut.
+* **Sellers' Stop Loss:** Orang yang sedang posisi *Sell* menaruh *Stop Loss* (yang merupakan pesanan *Buy Stop*) di atas level \*[[Resistance]]\* atau puncak harga (\*Swing High\*).
+* **Breakout Traders:** Orang yang akan melakukan *Buy* jika harga menembus level \*[[Resistance]]\* tersebut.
 
-Smart money akan menggerakkan harga menembus level BSL ini. Saat *Stop Loss* tersentuh, ratusan pesanan *Buy* otomatis masuk ke pasar. Saat itulah Smart Money menggunakan pesanan *Buy* tersebut untuk mengisi pesanan **Sell masif** mereka secara diam-diam. Inilah alasan mengapa setelah harga menembus level \*Resistance\* penting, ia sering kali jatuh seketika (*Fakeout*).
+Smart money akan menggerakkan harga menembus level BSL ini. Saat *Stop Loss* tersentuh, ratusan pesanan *Buy* otomatis masuk ke pasar. Saat itulah Smart Money menggunakan pesanan *Buy* tersebut untuk mengisi pesanan **Sell masif** mereka secara diam-diam. Inilah alasan mengapa setelah harga menembus level \*[[Resistance]]\* penting, ia sering kali jatuh seketika (*Fakeout*).
 
 ### 2. [[Sell Side Liquidity]] (SSL)
 
 Ini adalah kebalikan dari BSL. Ini adalah area di mana terdapat banyak pesanan *Sell* yang tertunda:
 
-* **Buyers' Stop Loss:** Orang yang sedang posisi *Buy* menaruh *Stop Loss* (yang merupakan pesanan *Sell Stop*) di bawah level \*Support\* atau lembah harga (\*Swing Low\*).
-* **Breakout Traders:** Orang yang akan melakukan *Sell* jika harga menembus level \*Support\* tersebut.
+* **Buyers' Stop Loss:** Orang yang sedang posisi *Buy* menaruh *Stop Loss* (yang merupakan pesanan *Sell Stop*) di bawah level \*[[Support]]\* atau lembah harga (\*Swing Low\*).
+* **Breakout Traders:** Orang yang akan melakukan *Sell* jika harga menembus level \*[[Support]]\* tersebut.
 
-Smart money mendorong harga ke bawah menembus \*Support\* (SSL). \*Retail trader\* panik dan \*Stop Loss\* mereka tereksekusi menjadi pesanan *Sell* ke pasar. Smart money "menangkap" semua pesanan *Sell* itu dan menjadikannya sebagai pasangan transaksi untuk mengeksekusi pesanan **Buy masif** mereka. Harga pun melesat naik (sering kita sebut sebagai \*[[Liquidity Sweep]]\* atau \*Turtle Soup\*).
+Smart money mendorong harga ke bawah menembus \*[[Support]]\* (SSL). \*Retail trader\* panik dan \*Stop Loss\* mereka tereksekusi menjadi pesanan *Sell* ke pasar. Smart money "menangkap" semua pesanan *Sell* itu dan menjadikannya sebagai pasangan transaksi untuk mengeksekusi pesanan **Buy masif** mereka. Harga pun melesat naik (sering kita sebut sebagai \*[[Liquidity Sweep]]\* atau \*[[Turtle Soup]]\*).
 
 ## Elemen-elemen Penting dalam [[XAUUSD Liquidity Map]]
 
@@ -48,7 +48,7 @@ Titik tertinggi dan terendah dari hari sebelumnya adalah target likuiditas terku
 
 ### 2. Equal Highs (EQH) dan Equal Lows (EQL)
 
-Di dunia retail, \*Equal Highs\* disebut sebagai *Double Top* atau \*Resistance\* yang kuat, dan \*Equal Lows\* disebut sebagai *Double Bottom* atau \*Support\* yang kuat. Namun, di mata algoritma IPDA, itu adalah **magnet likuiditas**. Mengapa? Karena semakin "rata" sebuah \*support/resistance\*, semakin banyak \*retail trader\* yang yakin akan level tersebut dan menumpuk \*Stop Loss\* mereka tepat di baliknya. Cepat atau lambat, Gold akan menyapu bersih level EQH/EQL tersebut.
+Di dunia retail, \*Equal Highs\* disebut sebagai *Double Top* atau \*[[Resistance]]\* yang kuat, dan \*Equal Lows\* disebut sebagai *Double Bottom* atau \*[[Support]]\* yang kuat. Namun, di mata algoritma IPDA, itu adalah **magnet likuiditas**. Mengapa? Karena semakin "rata" sebuah \*[[Support|support]]/[[Resistance|resistance]]\*, semakin banyak \*retail trader\* yang yakin akan level tersebut dan menumpuk \*Stop Loss\* mereka tepat di baliknya. Cepat atau lambat, Gold akan menyapu bersih level EQH/EQL tersebut.
 
 ### 3. Session Highs & Lows (Asian, London, NY)
 
@@ -69,7 +69,7 @@ Pemetaan likuiditas bukan berarti Anda asal \*Buy\* saat SSL tersapu, atau \*Sel
 3. Tandai juga \*[[Buy Side Liquidity]]\* (BSL) di atas harga saat ini (seperti \*Previous Day High\* atau \*Equal Highs\*). BSL ini akan menjadi target *Take Profit* Anda.
 4. Tunggu dengan sabar (jangan masuk posisi dulu) hingga algoritma harga menjatuhkan harga (Manipulasi) untuk menyapu SSL yang telah Anda tandai.
 5. Setelah SSL tersapu, perhatikan apakah harga masuk ke area \*Discount\* atau menyentuh \*[[Order Block]] Bullish\* dari HTF.
-6. Pindah ke \*Lower Timeframe\* (M1/M5). Cari *Market Structure Shift (MSS)* ke arah Bullish (perubahan karakter dari turun menjadi naik).
+6. Pindah ke \*Lower Timeframe\* (M1/M5). Cari *[[Market Structure Shift]] (MSS)* ke arah Bullish (perubahan karakter dari turun menjadi naik).
 7. Masuk posisi (\*Entry\*) di area \*[[Fair Value Gap]] (FVG)\* yang baru terbentuk dari pergerakan MSS tersebut.
 8. Letakkan *Take Profit* Anda pada garis BSL yang telah Anda tandai di awal. Mengapa? Karena saat harga sudah selesai mengakumulasi \*Buy orders\*, target algoritma selanjutnya adalah \*Stop Loss\* dari para \*Sellers\* yang berada di BSL.
 

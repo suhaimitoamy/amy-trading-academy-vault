@@ -393,7 +393,7 @@ Padahal justru ada keteraturan yang lebih halus di dalamnya.
 * **Sub-Structure / Internal Structure:** Struktur internal yang berada di dalam satu leg atau range struktur utama.
 * **Trading Range:** Area antara high dan low utama yang sedang aktif.
 * **CHoCH (Change of Character):** Perubahan karakter awal pada struktur kecil yang bisa menandai potensi shift lokal.
-* **MSS (Market Structure Shift):** Pergeseran struktur yang menunjukkan perpindahan dominasi.
+* **MSS ([[Market Structure Shift]]):** Pergeseran struktur yang menunjukkan perpindahan dominasi.
 * **Fraktal:** Sifat market yang membuat pola serupa muncul di berbagai skala.
 * **Internal Move:** Pergerakan harga yang terjadi sepenuhnya di dalam range struktur utama.
 * **[[Internal Liquidity]] / [[External Liquidity]]:** liquidity kecil di dalam range vs liquidity besar di luar range.

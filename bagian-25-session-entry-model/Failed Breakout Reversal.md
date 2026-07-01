@@ -1,6 +1,6 @@
 [Beranda](../index.html) › [Bagian 25 — Turtle Soup & Smart Money Reversal](index.html)
 
-Bagian 25 — Turtle Soup & Smart Money Reversal
+Bagian 25 — [[Turtle Soup]] & Smart Money Reversal
 
 # [[Failed Breakout Reversal]]
 

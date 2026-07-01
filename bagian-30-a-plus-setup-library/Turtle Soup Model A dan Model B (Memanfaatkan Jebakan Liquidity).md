@@ -4,7 +4,7 @@ Bagian 30 — A+ Setup Library & Full Checklist
 
 # [[Turtle Soup Model A dan Model B (Memanfaatkan Jebakan Liquidity)]]
 
-**Analogi Amy:** "Turtle Soup bukan tentang melawan pasar, tetapi tentang memahami siapa yang sedang dijebak. Ketika breakout trader masuk, liquidity terbentuk—dan di situlah peluang muncul."
+**Analogi Amy:** "[[Turtle Soup]] bukan tentang melawan pasar, tetapi tentang memahami siapa yang sedang dijebak. Ketika breakout trader masuk, liquidity terbentuk—dan di situlah peluang muncul."
 
 ## Reversal yang Bagus Tidak Muncul Sembarangan
 
@@ -16,7 +16,7 @@ Hal ini terjadi karena market membutuhkan liquidity. Area seperti **Old High**, 
 * *Pending order*
 * *Breakout entry*
 
-**Turtle Soup** adalah pendekatan yang memanfaatkan kondisi ini. Alih-alih mengikuti breakout, trader menunggu penembusan terjadi, lalu mencari tanda bahwa penembusan tersebut gagal.
+**[[Turtle Soup]]** adalah pendekatan yang memanfaatkan kondisi ini. Alih-alih mengikuti breakout, trader menunggu penembusan terjadi, lalu mencari tanda bahwa penembusan tersebut gagal.
 
 Masalah yang sering terjadi adalah :
 
@@ -24,7 +24,7 @@ Masalah yang sering terjadi adalah :
 * memberikan model entry berbasis manipulasi
 * menghubungkan konsep **Sweep, Displacement, MSS, dan Reversal**
 
-## 1. Logika Dasar Turtle Soup
+## 1. Logika Dasar [[Turtle Soup]]
 
 Market membutuhkan lawan transaksi.
 
@@ -51,9 +51,9 @@ Setelah itu:
 
 Inilah inti dari **[[Liquidity Sweep]] → Reversal**.
 
-## 2. Apa Itu Turtle Soup?
+## 2. Apa Itu [[Turtle Soup]]?
 
-**Turtle Soup** adalah strategi yang:
+**[[Turtle Soup]]** adalah strategi yang:
 
 * menunggu harga menembus level liquidity
 * lalu mencari tanda kegagalan breakout
@@ -69,7 +69,7 @@ Model A adalah pendekatan cepat dan langsung setelah sweep.
 
 ### Karakteristik
 
-* tidak menunggu **Market Structure Shift (MSS)**
+* tidak menunggu **[[Market Structure Shift]] (MSS)**
 * entry berdasarkan *rejection*
 * lebih cepat, tetapi lebih berisiko
 
@@ -112,7 +112,7 @@ Model B menunggu konfirmasi sebelum entry.
 
 1. Harga melakukan **[[Liquidity Sweep]]**
 2. Harga berbalik dengan **Displacement**
-3. Terjadi **Market Structure Shift (MSS)**
+3. Terjadi **[[Market Structure Shift]] (MSS)**
 4. Harga melakukan **Retracement**
 5. Entry di area **FVG / [[Order Block]]**
 
@@ -145,7 +145,7 @@ Model B menunggu konfirmasi sebelum entry.
 * ****Win Rate**** — **Model A:** Lebih rendah | **Model B:** Lebih tinggi
 * ****Konteks**** — **Model A:** Situasi tertentu | **Model B:** Kondisi normal
 
-## 6. Level yang Cocok untuk Turtle Soup
+## 6. Level yang Cocok untuk [[Turtle Soup]]
 
 Tidak semua level layak digunakan.
 
@@ -162,7 +162,7 @@ Semakin jelas liquiditynya, semakin besar potensi reaksi.
 
 ## 7. Hubungan dengan Liquidity dan Sweep
 
-Turtle Soup adalah implementasi langsung dari:
+[[Turtle Soup]] adalah implementasi langsung dari:
 
 * **[[Liquidity Sweep]]**
 * **Stop Loss Liquidity**
@@ -170,7 +170,7 @@ Turtle Soup adalah implementasi langsung dari:
 
 Artinya:
 
-* tanpa sweep → tidak ada Turtle Soup
+* tanpa sweep → tidak ada [[Turtle Soup]]
 * tanpa liquidity → tidak ada alasan reversal
 
 ## 8. Hubungan dengan SMR Model
@@ -185,7 +185,7 @@ Artinya:
 
 Perbedaannya:
 
-* Turtle Soup fokus pada level spesifik
+* [[Turtle Soup]] fokus pada level spesifik
 * SMR fokus pada perubahan delivery secara umum
 
 ## 9. Peran Displacement
@@ -202,7 +202,7 @@ Tanpa displacement, setup lebih lemah.
 
 Waktu sangat mempengaruhi kualitas setup.
 
-Turtle Soup lebih valid saat:
+[[Turtle Soup]] lebih valid saat:
 
 * **London Open**
 * **New York Open**
@@ -238,10 +238,10 @@ Hindari jika:
 
 ## 13. Glosarium Bab 12
 
-* **Turtle Soup**: strategi memanfaatkan kegagalan breakout
+* **[[Turtle Soup]]**: strategi memanfaatkan kegagalan breakout
 * **[[Liquidity Sweep]]**: pengambilan liquidity
 * **Rejection**: penolakan harga cepat
-* **MSS (Market Structure Shift)**: perubahan struktur
+* **MSS ([[Market Structure Shift]])**: perubahan struktur
 * **FVG**: imbalance harga
 * **BSL / SSL**: area liquidity
 * **[[Killzone]]**: waktu dengan volume tinggi
@@ -249,7 +249,7 @@ Hindari jika:
 
 ## 14. Ringkasan Bab
 
-* Turtle Soup memanfaatkan kegagalan breakout
+* [[Turtle Soup]] memanfaatkan kegagalan breakout
 * Model A lebih agresif, Model B lebih konfirmatif
 * Kunci utama adalah menunggu sweep, bukan menebak
 * Level liquidity menentukan kualitas setup
@@ -257,7 +257,7 @@ Hindari jika:
 
 ## Penutup
 
-Dengan memahami **Turtle Soup**, kamu tidak lagi bereaksi terhadap breakout. Kamu mulai menunggu jebakan terbentuk, lalu memanfaatkannya. Ini membuat kamu berpindah dari trader reaktif menjadi trader yang membaca fungsi market.
+Dengan memahami **[[Turtle Soup]]**, kamu tidak lagi bereaksi terhadap breakout. Kamu mulai menunggu jebakan terbentuk, lalu memanfaatkannya. Ini membuat kamu berpindah dari trader reaktif menjadi trader yang membaca fungsi market.
 
 Di bab berikutnya, kita akan merangkum seluruh konsep dalam **CISD (Change in State of Delivery)** untuk melihat perubahan arah market secara lebih menyeluruh.
 
@@ -269,7 +269,7 @@ Buka chart kamu dan tandai **PDH** dan **PDL**. Perhatikan bagaimana harga berea
 * rejection
 * MSS
 
-Dari situ kamu akan mulai melihat pola Turtle Soup secara langsung.
+Dari situ kamu akan mulai melihat pola [[Turtle Soup]] secara langsung.
 
 ## Kesalahan Pemula yang Perlu Dihindari
 

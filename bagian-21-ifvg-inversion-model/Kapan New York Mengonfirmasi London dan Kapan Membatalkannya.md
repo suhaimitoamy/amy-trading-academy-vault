@@ -339,7 +339,7 @@ Jangan fanatik pada satu arah. Biarkan New York menunjukkan apakah London sah at
 * **Break Even**: kondisi ketika risiko posisi sudah dipindahkan ke titik masuk atau area tanpa rugi
 * **Overlap**: periode ketika sesi London dan New York aktif bersamaan
 * **Extended Move**: pergerakan yang sudah terlalu jauh tanpa koreksi sehat
-* **MSS (Market Structure Shift)**: perubahan struktur yang membantu membaca potensi pembatalan
+* **MSS ([[Market Structure Shift]])**: perubahan struktur yang membantu membaca potensi pembatalan
 * **Delivery**: proses market bergerak menuju target liquidity
 * **[[Draw on Liquidity]]**: target liquidity yang sedang dituju harga
 

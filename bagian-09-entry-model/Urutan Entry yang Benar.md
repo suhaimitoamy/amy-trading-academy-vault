@@ -35,7 +35,7 @@ Langkah pertama ini adalah misi utamamu, dan ini tidak boleh dilewati. Buka *tim
 * **Ke mana arus harga sedang bergerak secara mayor?** (Apakah pasar sedang didominasi oleh pembeli atau penjual?)
 * **Di mana letak target utamanya ([[Draw on Liquidity]])?** (Level mana yang menjadi magnet harga selanjutnya?)
 
-Sebagai contoh, jika pada peta besar kamu melihat harga jelas-jelas sedang bergerak turun dengan deras untuk menyapu (*sweep*) kumpulan likuiditas di bawah *support* kuat, maka misi utamamu pada hari itu adalah HANYA mencari posisi **Sell**. Jangan pernah mencari Buy untuk melawan arus besar yang sedang turun kencang, secantik apa pun setup Buy itu terlihat di timeframe kecil.
+Sebagai contoh, jika pada peta besar kamu melihat harga jelas-jelas sedang bergerak turun dengan deras untuk menyapu (*sweep*) kumpulan likuiditas di bawah *[[Support|support]]* kuat, maka misi utamamu pada hari itu adalah HANYA mencari posisi **Sell**. Jangan pernah mencari Buy untuk melawan arus besar yang sedang turun kencang, secantik apa pun setup Buy itu terlihat di timeframe kecil.
 
 ### 2. Mencari Tempat Sembunyi (Point of Interest / POI)
 
@@ -53,7 +53,7 @@ Hanya karena harga masuk ke dalam kotakan gambaranmu, bukan berarti harga otomat
 
 Jika harga mulai menunjukkan perlambatan (reaksi penolakan) di dalam POI, sekarang saatnya kamu membidik lewat teropong senapan. Lakukan *Zoom-in* pada *chart*-mu ke *timeframe* yang jauh lebih kecil (misalnya M5, M3, atau M15). Di sinilah kamu mengamati struktur pergerakan harga mikronya.
 
-Apa yang harus dicari lewat teropong ini? Kamu wajib menunggu munculnya konfirmasi berupa patahnya struktur pasar, atau yang biasa kita kenal dengan **Market Structure Shift (MSS)**. MSS adalah tanda bukti yang sangat valid bahwa *Smart Money* atau institusi raksasa mulai berbalik arah dan menginjeksi dana di pasar skala kecil, agar sejalan dengan tren skala besar (HTF).
+Apa yang harus dicari lewat teropong ini? Kamu wajib menunggu munculnya konfirmasi berupa patahnya struktur pasar, atau yang biasa kita kenal dengan **[[Market Structure Shift]] (MSS)**. MSS adalah tanda bukti yang sangat valid bahwa *Smart Money* atau institusi raksasa mulai berbalik arah dan menginjeksi dana di pasar skala kecil, agar sejalan dengan tren skala besar (HTF).
 
 Dengan menunggu konfirmasi MSS di LTF, kamu mendapatkan keuntungan ganda: probabilitas menangnya meningkat tajam, dan jarak *Stop Loss*-mu akan menjadi sangat sempit, sehingga *Risk:Reward Ratio*-mu meledak besar.
 

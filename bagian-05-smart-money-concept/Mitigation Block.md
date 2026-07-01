@@ -6,7 +6,7 @@ Bagian 05 — Smart Money Concept
 
 Jika kamu sudah paham konsep *[[Breaker Block]]* di bab sebelumnya, maka memahami **[[Mitigation Block]]** akan sangat mudah. Keduanya sangat mirip, hampir seperti saudara kembar. Bedanya hanya ada pada satu detail kecil, namun detail ini sangat menentukan cara kita membaca struktur pasar (Market Structure).
 
-Sama seperti [[Breaker Block]], [[Mitigation Block]] adalah sebuah [[Order Block]] (OB) yang tertembus dan kini berbalik fungsi (mirip Support Become Resistance).
+Sama seperti [[Breaker Block]], [[Mitigation Block]] adalah sebuah [[Order Block]] (OB) yang tertembus dan kini berbalik fungsi (mirip [[Support]] Become [[Resistance]]).
 
 Lalu apa bedanya? Bedanya ada pada **Sapuan Likuiditas (Stop Hunt)**.
 

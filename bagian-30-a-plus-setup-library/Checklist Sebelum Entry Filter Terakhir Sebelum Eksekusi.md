@@ -33,7 +33,7 @@ Gunakan daftar berikut sebagai filter wajib sebelum kamu membuka posisi:
 4. **Point of Interest (POI):** Apakah harga bereaksi di area FVG, OB, atau Breaker yang valid?
 5. **Time (Kill Zone):** Apakah saat ini adalah jam aktif pasar (London/New York)?
 6. **[[Liquidity Sweep]]:** Apakah harga sudah menyapu liquidity lawan arah sebelum berbalik?
-7. **Market Structure Shift (MSS):** Apakah sudah ada penembusan struktur dengan *displacement*?
+7. **[[Market Structure Shift]] (MSS):** Apakah sudah ada penembusan struktur dengan *displacement*?
 8. **Entry Model:** Apakah ini Model 2022, Unicorn, Inversion, atau OTE?
 9. **Risk Management:** Berapa lot yang saya gunakan? Di mana SL dan TP saya?
 10. **Emotional State:** Apakah saya sedang tenang atau sedang terburu-buru/panik?

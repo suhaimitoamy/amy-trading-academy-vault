@@ -2,7 +2,7 @@
 
 Bagian 20 — FVG, OB, CE & IFVG Decision Model
 
-# Inversion [[Fair Value Gap]] (IFVG): Saat Support Menjadi Resistance
+# Inversion [[Fair Value Gap]] (IFVG): Saat [[Support]] Menjadi [[Resistance]]
 
 **Analogi Amy:** "Market tidak selalu menghormati area yang kita gambar. Namun, saat sebuah area imbalance ditembus, ia tidak hilang begitu saja—ia seringkali berubah fungsi menjadi senjata bagi arah yang berlawanan."
 
@@ -37,8 +37,8 @@ Misalnya:
 
 * sebuah **Bullish FVG** awalnya berfungsi sebagai area retracement untuk buy
 * lalu harga menembus area itu ke bawah dengan kuat
-* setelah itu, saat harga kembali ke area tersebut, FVG tadi tidak lagi berfungsi sebagai support
-* area itu kini berubah menjadi **Bearish IFVG** dan lebih layak dipakai sebagai resistance
+* setelah itu, saat harga kembali ke area tersebut, FVG tadi tidak lagi berfungsi sebagai [[Support|support]]
+* area itu kini berubah menjadi **Bearish IFVG** dan lebih layak dipakai sebagai [[Resistance|resistance]]
 
 Begitu juga sebaliknya:
 
@@ -112,7 +112,7 @@ Urutannya:
 
 * market sebelumnya bullish
 * terbentuk **Bullish FVG**
-* area itu awalnya diharapkan menjadi support
+* area itu awalnya diharapkan menjadi [[Support|support]]
 * tetapi harga justru menembusnya ke bawah dengan **Displacement**
 * struktur mulai melemah atau bahkan terjadi **MSS**
 * saat harga naik kembali ke area itu, FVG tadi berubah menjadi **Bearish IFVG**
@@ -121,7 +121,7 @@ Urutannya:
 
 Area tadi sekarang lebih menarik untuk:
 
-* resistance
+* [[Resistance|resistance]]
 * continuation sell
 * area retest setelah penurunan
 
@@ -135,7 +135,7 @@ Urutannya:
 
 * market sebelumnya bearish
 * terbentuk **Bearish FVG**
-* area itu awalnya diharapkan menjadi resistance
+* area itu awalnya diharapkan menjadi [[Resistance|resistance]]
 * tetapi harga justru menembusnya ke atas dengan displacement
 * struktur mulai bergeser
 * saat harga turun kembali ke area itu, FVG tadi berubah menjadi **Bullish IFVG**
@@ -144,7 +144,7 @@ Urutannya:
 
 Area ini sekarang lebih menarik untuk:
 
-* support
+* [[Support|support]]
 * continuation buy
 * area retest setelah breakout ke atas
 
@@ -182,9 +182,9 @@ Displacement membantu menjawab pertanyaan ini:
 
 Semakin bersih displacement-nya, semakin kuat kualitas IFVG tersebut.
 
-## 9. Hubungan IFVG dengan Market Structure Shift (MSS)
+## 9. Hubungan IFVG dengan [[Market Structure Shift]] (MSS)
 
-IFVG sering muncul dekat dengan **Market Structure Shift (MSS)**, bahkan kadang menjadi peringatan lebih awal sebelum MSS terlihat jelas.
+IFVG sering muncul dekat dengan **[[Market Structure Shift]] (MSS)**, bahkan kadang menjadi peringatan lebih awal sebelum MSS terlihat jelas.
 
 Contohnya:
 
@@ -228,7 +228,7 @@ Setelah displacement, harga sering tidak langsung terus berjalan. Ia sering kemb
 
 ### 2. Menunjukkan perubahan fungsi yang jelas
 
-Area yang tadinya support bisa berubah jadi resistance, atau sebaliknya. Ini memberi konteks entry yang lebih matang.
+Area yang tadinya [[Support|support]] bisa berubah jadi [[Resistance|resistance]], atau sebaliknya. Ini memberi konteks entry yang lebih matang.
 
 ### 3. Stop Loss lebih masuk akal
 
@@ -328,7 +328,7 @@ Kalau pertanyaan-pertanyaan ini bisa dijawab dengan jelas, area itu layak dijadi
 * **FVG ([[Fair Value Gap]])**: celah imbalance harga dalam formasi 3-candle
 * **Failed Imbalance**: area imbalance yang gagal memberikan reaksi sesuai fungsi awalnya
 * **Displacement**: dorongan harga yang kuat, cepat, dan tegas
-* **Market Structure Shift (MSS)**: perubahan struktur yang mengonfirmasi pergeseran arah
+* **[[Market Structure Shift]] (MSS)**: perubahan struktur yang mengonfirmasi pergeseran arah
 * **Retest**: kembalinya harga ke area yang baru saja ditembus
 * **Delivery**: proses market bergerak menuju target liquidity
 * **[[Draw on Liquidity]]**: target liquidity yang sedang dibidik harga
@@ -356,9 +356,9 @@ Latihan: cari 3 contoh di chart kamu di mana sebuah **Bullish FVG** ditembus ke 
 * perhatikan apakah penembusannya terjadi dengan displacement
 * lihat apakah ada perubahan struktur setelahnya
 * tunggu saat harga kembali ke area tersebut
-* amati apakah area itu kini berfungsi sebagai resistance
+* amati apakah area itu kini berfungsi sebagai [[Resistance|resistance]]
 
-Lakukan hal yang sama pada **Bearish FVG** yang berubah menjadi support.
+Lakukan hal yang sama pada **Bearish FVG** yang berubah menjadi [[Support|support]].
 
 ## Kesalahan Pemula yang Perlu Dihindari
 

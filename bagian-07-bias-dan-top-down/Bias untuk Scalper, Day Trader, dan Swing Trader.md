@@ -34,7 +34,7 @@ Scalper adalah sniper yang bergerak cepat. Mereka mengincar profit kecil-kecil (
 * **Cara Pakai:** Apakah Scalper butuh Daily Bias? **Iya, tapi sebagai konteks tambahan.** Bagi Scalper, struktur di M15 adalah "raja"-nya. Jika Daily Bullish, tapi M15 saat ini sedang Bearish tajam menuju area Discount H1, seorang Scalper *boleh* mengambil posisi *Sell* pendek (*counter-trend intraday*). Namun, probabilitas tertinggi tetap ada saat M15 selaras dengan H1 dan Daily.
 * **Risiko:** Scalping membutuhkan fokus tingkat tinggi dan kedisiplinan baja (Stop Loss ketat). Karena sangat bergantung pada *noise* dan pergerakan kecil, telat keluar beberapa menit saja bisa mengubah profit menjadi *loss* besar.
 
-**Jangan Dicampur Aduk!** Kalau kamu masuk pasar menggunakan struktur M5 dengan target 10 pips (gaya Scalper), jangan pasang Stop Loss di area Daily Support (gaya Swing). *Risk/Reward Ratio* (RR)-mu akan hancur lebur!
+**Jangan Dicampur Aduk!** Kalau kamu masuk pasar menggunakan struktur M5 dengan target 10 pips (gaya Scalper), jangan pasang Stop Loss di area Daily [[Support]] (gaya Swing). *Risk/Reward Ratio* (RR)-mu akan hancur lebur!
 
 ## Kesimpulan: Kenali Dirimu Sendiri
 

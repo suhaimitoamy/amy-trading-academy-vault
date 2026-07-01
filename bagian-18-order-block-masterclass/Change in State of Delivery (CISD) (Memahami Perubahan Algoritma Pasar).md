@@ -51,7 +51,7 @@ CISD adalah perubahan **niat market**, bukan hanya perubahan arah sementara.
 
 Keduanya sering muncul bersama, tetapi memiliki fungsi berbeda.
 
-### MSS (Market Structure Shift)
+### MSS ([[Market Structure Shift]])
 
 * fokus pada **struktur**
 * terjadi saat swing high/low ditembus

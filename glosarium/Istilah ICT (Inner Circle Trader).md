@@ -14,7 +14,7 @@ Kumpulan elemen atau alat ukur dalam analisis teknikal ICT (seperti OB, FVG, Bre
 
 Perubahan kondisi pengiriman harga. Ditandai ketika harga berbalik arah dan candle body (bukan sekadar sumbu/wick) berhasil ditutup (close) melewati titik awal dorongan terakhir dari market maker. Ini adalah sinyal paling awal dari potensi pembalikan arah.
 
-## MSS (Market Structure Shift)
+## MSS ([[Market Structure Shift]])
 
 Pergeseran struktur market. Mirip dengan Change of Character (CHoCH) di aliran SMC. Terjadi ketika harga gagal membuat Higher High dan malah menembus swing low terakhir yang valid (dalam trend naik), mengindikasikan struktur telah berubah dari Bullish ke Bearish (atau sebaliknya).
 
@@ -30,7 +30,7 @@ Titik entry paling ideal menurut ICT yang ditarik menggunakan Fibonacci Retracem
 
 Harga pembukaan pada pukul 00:00 (tengah malam) waktu New York. Garis horizontal dari harga ini sangat krusial; harga di atas NYMO dianggap mahal (premium) untuk mencari sell, sedangkan harga di bawah NYMO dianggap murah (discount) untuk mencari buy di hari itu.
 
-## PO3 (Power of Three) / AMD
+## PO3 ([[Power of Three]]) / AMD
 
 Konsep yang menyatakan bahwa siklus pergerakan harga, terutama dalam satu candle (misalnya candle harian), terdiri dari 3 fase: **Accumulation** (sideways/pengumpulan posisi), **Manipulation** (dorongan palsu untuk menyapu liquidity), lalu **Distribution** (pergerakan harga sebenarnya menuju target utama).
 

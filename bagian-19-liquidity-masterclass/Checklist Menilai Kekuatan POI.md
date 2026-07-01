@@ -158,9 +158,9 @@ Area seperti ini jauh lebih menarik daripada OB yang muncul di tengah konsolidas
 
 Jadi, area yang lahir setelah event liquidity biasanya punya nilai lebih tinggi.
 
-## 7. Apakah Ada Market Structure Shift yang Mendukung?
+## 7. Apakah Ada [[Market Structure Shift]] yang Mendukung?
 
-Sebuah POI menjadi jauh lebih kuat jika setelah area itu terbentuk, market menunjukkan **Market Structure Shift (MSS)** atau setidaknya continuation structure yang jelas.
+Sebuah POI menjadi jauh lebih kuat jika setelah area itu terbentuk, market menunjukkan **[[Market Structure Shift]] (MSS)** atau setidaknya continuation structure yang jelas.
 
 Mengapa?
 
@@ -361,7 +361,7 @@ Jadi checklist dipakai untuk **menimbang bobot**, bukan sekadar menghitung angka
 * **Checklist POI**: alat sistematis untuk menilai kualitas sebuah Point of Interest
 * **Bias Higher Timeframe (HTF)**: arah dominan market pada timeframe besar
 * **Liquidity Event**: peristiwa penting saat market mengambil liquidity, seperti sweep BSL atau SSL
-* **Market Structure Shift (MSS)**: perubahan struktur yang mengonfirmasi pergeseran arah
+* **[[Market Structure Shift]] (MSS)**: perubahan struktur yang mengonfirmasi pergeseran arah
 * **Displacement**: dorongan harga yang kuat, cepat, dan tegas
 * **Freshness**: kondisi area yang belum banyak diuji atau belum pernah disentuh kembali
 * **Confluence**: pertemuan beberapa alasan teknis di satu area

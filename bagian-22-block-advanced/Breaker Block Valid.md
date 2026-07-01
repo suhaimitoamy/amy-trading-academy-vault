@@ -10,7 +10,7 @@ Secara sederhana, [[Breaker Block]] adalah [[Order Block]] yang gagal. Namun, ja
 
 ## Apa itu [[Breaker Block]] (BB)?
 
-[[Breaker Block]] pada dasarnya adalah konsep [[Order Block]] yang tertembus oleh pergerakan impulsif, lalu harga kembali lagi (retest) ke area tersebut sebelum melanjutkan pergerakan barunya. Mirip dengan konsep *Support Become Resistance* (SBR) atau *Resistance Become Support* (RBS) pada teknikal analisis klasik, tetapi dengan fondasi logika likuiditas institusional (Smart Money Concepts).
+[[Breaker Block]] pada dasarnya adalah konsep [[Order Block]] yang tertembus oleh pergerakan impulsif, lalu harga kembali lagi (retest) ke area tersebut sebelum melanjutkan pergerakan barunya. Mirip dengan konsep *[[Support]] Become [[Resistance]]* (SBR) atau *[[Resistance]] Become [[Support]]* (RBS) pada teknikal analisis klasik, tetapi dengan fondasi logika likuiditas institusional (Smart Money Concepts).
 
 Perbedaan mendasar antara SBR/RBS klasik dengan [[Breaker Block]] terletak pada **narasi likuiditas di belakangnya**. Sebuah [[Breaker Block]] yang valid dan berkategori A+ **harus diawali oleh sebuah manipulasi likuiditas** (stop hunt / sweep). Jika tidak ada likuiditas yang disapu sebelum [[Order Block]] tersebut jebol, maka probabilitasnya sangat rendah dan kita menyebutnya hanya sebagai kegagalan struktur biasa.
 
@@ -22,11 +22,11 @@ Mari kita bayangkan anatomi dari sebuah **Bearish [[Breaker Block]]**. Kondisi i
 
 1. Harga sedang dalam tren naik dan membuat *Higher High* (HH) dan *Higher Low* (HL).
 2. Di titik HL terakhir, terdapat sebuah *Bullish [[Order Block]]* (Down candle terakhir sebelum harga naik membuat HH).
-3. Harga kemudian turun menuju Bullish [[Order Block]] tersebut, memantul sedikit, namun bukannya membuat *Higher High* baru, harga justru menembus kuat ke bawah dan menembus *Higher Low* tadi (Market Structure Shift / MSS).
+3. Harga kemudian turun menuju Bullish [[Order Block]] tersebut, memantul sedikit, namun bukannya membuat *Higher High* baru, harga justru menembus kuat ke bawah dan menembus *Higher Low* tadi ([[Market Structure Shift]] / MSS).
 4. Nah, perhatikan baik-baik: Bullish [[Order Block]] di HL yang gagal menahan harga dan akhirnya tertembus itu, sekarang beralih status menjadi **Bearish [[Breaker Block]]**.
 5. Ketika harga *pullback* (naik kembali) menuju Bearish [[Breaker Block]] tersebut, di sanalah area entry Sell terbaik kita dengan target likuiditas di bawah.
 
-Lalu di mana bagian manipulasi likuiditasnya? Ingat, sebelum harga terjun menembus HL dan Bullish OB tersebut, harga di puncak harus terlebih dahulu menyapu likuiditas ([[Liquidity Sweep]]) dari high sebelumnya. Ini yang kita sebut sebagai "Turtle Soup" atau "Stop Hunt". Tanpa sapuan likuiditas di puncak, [[Breaker Block]] tersebut memiliki probabilitas yang rendah.
+Lalu di mana bagian manipulasi likuiditasnya? Ingat, sebelum harga terjun menembus HL dan Bullish OB tersebut, harga di puncak harus terlebih dahulu menyapu likuiditas ([[Liquidity Sweep]]) dari high sebelumnya. Ini yang kita sebut sebagai "[[Turtle Soup]]" atau "Stop Hunt". Tanpa sapuan likuiditas di puncak, [[Breaker Block]] tersebut memiliki probabilitas yang rendah.
 
 ## Anatomi Bullish [[Breaker Block]]
 
@@ -46,7 +46,7 @@ Kebalikan dari Bearish [[Breaker Block]] adalah **Bullish [[Breaker Block]]**. P
 Dalam trading ICT dan SMC, kita tidak mengambil sembarang setup. Kita ingin setup dengan probabilitas tertinggi. Berikut adalah daftar periksa (checklist) untuk menentukan apakah sebuah [[Breaker Block]] sangat kuat dan layak dijadikan titik entry:
 
 * **Didahului oleh [[Liquidity Sweep]]:** Ini syarat mutlak. Sebelum harga berbalik dan menembus OB, harga harus memanipulasi high/low sebelumnya untuk mengambil likuiditas (stop loss retail trader). Manipulasi ini memberikan "bahan bakar" bagi Smart Money untuk membalikkan arah pasar dengan keras.
-* **Displacement dan Market Structure Shift (MSS):** Penembusan OB awal harus dilakukan dengan pergerakan harga yang impulsif dan cepat. Ini menandakan niat (intent) yang jelas dari institusi bahwa mereka telah berubah haluan.
+* **Displacement dan [[Market Structure Shift]] (MSS):** Penembusan OB awal harus dilakukan dengan pergerakan harga yang impulsif dan cepat. Ini menandakan niat (intent) yang jelas dari institusi bahwa mereka telah berubah haluan.
 * **Kehadiran [[Fair Value Gap]] (FVG):** [[Breaker Block]] terbaik adalah yang diiringi oleh terbentuknya FVG di area sekitarnya saat terjadi MSS. Perpaduan antara [[Breaker Block]] dan FVG menciptakan area *confluence* tingkat tinggi yang disebut "Unicorn Setup" oleh komunitas ICT.
 * **Kesesuaian dengan Bias Timeframe Besar (HTF):** Setup [[Breaker Block]] di timeframe kecil (misalnya M5 atau M15) akan jauh lebih *powerful* jika sejalan dengan bias arah (Directional Bias) di timeframe besar (seperti H1 atau H4) dan terbentuk di zona POI (Point of Interest) timeframe besar.
 * **Premium vs Discount:** Sama seperti strategi SMC lainnya, untuk Sell di Bearish Breaker, pastikan area tersebut berada di zona Premium. Untuk Buy di Bullish Breaker, pastikan area tersebut berada di zona Discount dari *[[Dealing Range]]* yang baru.

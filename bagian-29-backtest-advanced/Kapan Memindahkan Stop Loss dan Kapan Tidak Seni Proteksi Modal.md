@@ -23,7 +23,7 @@ Masalahnya, market jarang bergerak dalam garis lurus. Ia sering membutuhkan *ret
 Pemindahan *Stop Loss* yang sehat terjadi karena **market sudah memberikan alasan baru**. Beberapa kondisi yang memungkinkan pemindahan proteksi adalah:
 
 1. **Target Pertama (TP1) Tercapai:** Setelah kamu melakukan *[[Partial Take Profit]]*, risiko pada sisa posisi harus dikurangi.
-2. **Structure Baru Terbentuk:** Munculnya *Market Structure Shift* (MSS) atau *Break of Structure* (BOS) baru di *timeframe* yang lebih rendah.
+2. **Structure Baru Terbentuk:** Munculnya *[[Market Structure Shift]]* (MSS) atau *Break of Structure* (BOS) baru di *timeframe* yang lebih rendah.
 3. **Displacement Lanjutan:** Harga bergerak menjauh dari area *entry* dengan kekuatan besar dan meninggalkan FVG baru.
 4. **Sesi Berganti:** Perubahan dari sesi London ke New York seringkali membawa volatilitas baru yang memerlukan penyesuaian proteksi.
 

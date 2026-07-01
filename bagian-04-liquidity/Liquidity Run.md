@@ -19,7 +19,7 @@ Yang paling membedakan [[Liquidity Run]] dari Sweep adalah **penutupan candle (C
 Ada dua alasan utama mengapa algoritma melakukan [[Liquidity Run]]:
 
 1. **Mencari Likuiditas yang Lebih Besar:** Terkadang, satu kolam likuiditas (misalnya High pada sesi Asia) tidak memiliki cukup volume order untuk mengisi posisi institusi besar. Oleh karena itu, harga akan "berlari" menembus level tersebut tanpa ampun menuju target likuiditas berikutnya yang skalanya lebih besar (misalnya Previous Day High atau likuiditas di Time Frame H4/Daily).
-2. **Validasi Perubahan Struktur Pasar:** [[Liquidity Run]] adalah komponen utama dari *Market Structure Shift (MSS)* atau *Break of Structure (BOS)*. Ketika harga berlari menembus level penting dan body candle close di luar sana, itu adalah konfirmasi dari Smart Money bahwa mereka bersedia mempertahankan harga di area baru tersebut. Ini menandakan kelanjutan tren atau konfirmasi pembalikan tren yang sebenarnya.
+2. **Validasi Perubahan Struktur Pasar:** [[Liquidity Run]] adalah komponen utama dari *[[Market Structure Shift]] (MSS)* atau *Break of Structure (BOS)*. Ketika harga berlari menembus level penting dan body candle close di luar sana, itu adalah konfirmasi dari Smart Money bahwa mereka bersedia mempertahankan harga di area baru tersebut. Ini menandakan kelanjutan tren atau konfirmasi pembalikan tren yang sebenarnya.
 
 ## Ciri-ciri [[Liquidity Run]] yang Kuat
 

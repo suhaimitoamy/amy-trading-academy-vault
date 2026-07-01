@@ -10,7 +10,7 @@ Kebalikan dari materi sebelumnya, sekarang kita bahas **[[CISD Bearish]]** (Chan
 
 Prinsipnya sama persis dengan yang Bullish, hanya dibalik arahnya. Agar [[CISD Bearish]] valid, ikuti aturan ini:
 
-1. **Context (Lokasi yang Benar):** Harga harus sedang berada di area *Premium* pada Timeframe Besar (HTF), misalnya masuk ke FVG atau [[Order Block]] Resistance. Atau, harga baru saja menyapu Liquidity di atas (Buy-side [[Liquidity Sweep]]).
+1. **Context (Lokasi yang Benar):** Harga harus sedang berada di area *Premium* pada Timeframe Besar (HTF), misalnya masuk ke FVG atau [[Order Block]] [[Resistance]]. Atau, harga baru saja menyapu Liquidity di atas (Buy-side [[Liquidity Sweep]]).
 2. **Candle Bullish Terakhir:** Saat harga sedang asyik naik menuju puncaknya, tandai candle bullish (naik) terakhir. Candle inilah yang merepresentasikan pesanan beli terakhir dari algoritma (yang sering menjebak trader ritel untuk ikut FOMO Buy).
 3. **Penembusan (Breakout) dengan Body:** Tunggu sampai ada candle bearish (turun) kuat yang meluncur ke bawah dan **Body (badan)-nya ditutup (Close) di bawah harga Open/Low dari candle bullish terakhir tadi.**
 
@@ -31,7 +31,7 @@ Skenario ideal untuk entry setelah melihat [[CISD Bearish]] di Timeframe Kecil (
 * Tempatkan *Sell Limit* di area FVG tersebut dengan Stop Loss (SL) sedikit di atas puncak (High) sebelumnya.
 * Biarkan harga memantul naik sedikit (Retracement) ke FVG untuk menjemput order kamu, lalu menukik turun mencari Liquidity di bawah.
 
-**Peringatan Pemula:** Kesalahan paling umum adalah mencari [[CISD Bearish]] di area *Discount* (harga murah). Kalau tren harian (Daily) sedang sangat Bullish dan harga ada di Support kuat, jangan mencari setup Sell! Konteks selalu mengalahkan Pola ([[Context is King]]).
+**Peringatan Pemula:** Kesalahan paling umum adalah mencari [[CISD Bearish]] di area *Discount* (harga murah). Kalau tren harian (Daily) sedang sangat Bullish dan harga ada di [[Support]] kuat, jangan mencari setup Sell! Konteks selalu mengalahkan Pola ([[Context is King]]).
 
 Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
 

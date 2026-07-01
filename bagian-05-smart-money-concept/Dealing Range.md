@@ -24,11 +24,11 @@ Ini panduan langkah demi langkahnya:
 
 1. **Cari Break of Structure (BOS) Terakhir**  
    [[Dealing Range]] baru tercipta **setelah** ada penembusan struktur sebelumnya.  
-   Misalnya dalam tren naik (Bullish): Lihat di mana harga terakhir kali menembus Resistance/High sebelumnya dengan *body candle* yang kuat (Displacement).
+   Misalnya dalam tren naik (Bullish): Lihat di mana harga terakhir kali menembus [[Resistance]]/High sebelumnya dengan *body candle* yang kuat (Displacement).
 2. **Tandai Titik Terendah (Origin)**  
    Setelah menemukan BOS tersebut, telusuri ke belakang (ke kiri) untuk mencari titik awal (titik terendah) yang menyebabkan penembusan tersebut. Titik terendah ini menjadi **Batas Bawah** [[Dealing Range]] kamu.
 3. **Tandai Titik Tertinggi (Ending)**  
-   Setelah harga menembus Resistance, dia akan naik sampai titik tertentu sebelum akhirnya berhenti dan mulai koreksi (pullback) ke bawah. Titik tertinggi sebelum dia mulai pullback adalah **Batas Atas** [[Dealing Range]] kamu.
+   Setelah harga menembus [[Resistance]], dia akan naik sampai titik tertentu sebelum akhirnya berhenti dan mulai koreksi (pullback) ke bawah. Titik tertinggi sebelum dia mulai pullback adalah **Batas Atas** [[Dealing Range]] kamu.
 
 Sekarang, kamu punya satu garis batas di bawah dan satu garis batas di atas. Jarak di antara keduanya adalah "ruang kerja" alias [[Dealing Range]]-mu.
 

@@ -60,7 +60,7 @@ Lalu, kapan waktu yang tepat untuk memindahkan SL ke BE? Berikut panduan berbasi
 
 ### A. Ketika Harga Telah Menembus Swing Point Utama (BOS/MSS)
 
-Jangan pindahkan SL ke BE sampai harga berhasil menciptakan *Break of Structure (BOS)* atau *Market Structure Shift (MSS)* baru searah dengan posisimu. Misalnya, untuk trade Buy, tunggu sampai harga naik, turun membentuk *Higher Low (HL)*, lalu menembus *Higher High (HH)* terdekat. Begitu HH ditembus dan dikonfirmasi, barulah pindahkan SL di bawah HL terbaru, yang kemungkinan sudah berada di atas harga entry-mu.
+Jangan pindahkan SL ke BE sampai harga berhasil menciptakan *Break of Structure (BOS)* atau *[[Market Structure Shift]] (MSS)* baru searah dengan posisimu. Misalnya, untuk trade Buy, tunggu sampai harga naik, turun membentuk *Higher Low (HL)*, lalu menembus *Higher High (HH)* terdekat. Begitu HH ditembus dan dikonfirmasi, barulah pindahkan SL di bawah HL terbaru, yang kemungkinan sudah berada di atas harga entry-mu.
 
 ### B. Setelah Partial TP Pertama Diambil
 

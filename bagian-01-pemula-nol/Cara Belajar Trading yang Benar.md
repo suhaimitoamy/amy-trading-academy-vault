@@ -14,7 +14,7 @@ Di luar sana, banyak pemula yang belajar selama 3 tahun tapi tidak ada kemajuan,
 
 ![Gambar materi](images/materi/bagian-01-pemula-nol/09-cara-belajar-trading-yang-benar-1781970022566-2.jpg)
 
-Ini adalah penyakit paling umum nomor satu. Hari ini kamu belajar teknikal Support & Resistance. Besok karena kamu loss 2 kali, kamu merasa strategi itu jelek. Kamu ganti belajar indikator RSI. Lusa loss lagi, kamu ganti belajar Smart Money Concept (SMC). Minggu depannya ganti lagi belajar Elliott Wave.
+Ini adalah penyakit paling umum nomor satu. Hari ini kamu belajar teknikal [[Support]] & [[Resistance]]. Besok karena kamu loss 2 kali, kamu merasa strategi itu jelek. Kamu ganti belajar indikator RSI. Lusa loss lagi, kamu ganti belajar Smart Money Concept (SMC). Minggu depannya ganti lagi belajar Elliott Wave.
 
 Akhirnya apa? Otakmu penuh dengan ratusan istilah, tapi kamu tidak menguasai satupun (Jack of all trades, master of none). Ingat perkataan Bruce Lee: *"Aku tidak takut pada orang yang berlatih 10.000 tendangan masing-masing 1 kali. Aku takut pada orang yang berlatih 1 tendangan sebanyak 10.000 kali."*
 

@@ -29,7 +29,7 @@ Sebagai trader, kita sering melihat banyak setup yang tampak bagus. Ada [[Order 
 
 NYMO adalah filter terbaik Anda. Mari kita ambil contoh Anda memiliki bias bahwa hari ini Gold akan naik (Bullish).
 
-Pada saat Sesi London buka, Anda melihat ada pola Buy yang bagus (misalnya Market Structure Shift ke atas). Namun, ketika Anda melihat posisi harga saat itu, harganya berada jauh di ATAS garis NYMO. Berdasarkan aturan algoritma, harga ini terlalu mahal untuk dibeli oleh institusi. Kemungkinan besar, pola Buy tersebut adalah jebakan (Fake Setup).
+Pada saat Sesi London buka, Anda melihat ada pola Buy yang bagus (misalnya [[Market Structure Shift]] ke atas). Namun, ketika Anda melihat posisi harga saat itu, harganya berada jauh di ATAS garis NYMO. Berdasarkan aturan algoritma, harga ini terlalu mahal untuk dibeli oleh institusi. Kemungkinan besar, pola Buy tersebut adalah jebakan (Fake Setup).
 
 Sebaliknya, jika harga turun tajam di bawah garis NYMO (menjadi diskon), menyapu likuiditas, dan kemudian membentuk pola Buy di bawah NYMO, maka probabilitas kemenangan setup tersebut melonjak drastis. Itulah saat di mana *Smart Money* mulai melakukan akumulasi pembelian.
 

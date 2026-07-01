@@ -67,7 +67,7 @@ Tanyakan pada \*chart\*: "Harga baru saja mengambil apa?"
 * Jika harga baru saja turun dan mengisi *Internal FVG* di area Diskon, maka target harga berikutnya adalah terbang menembus *External High*.
 
 **3. Eksekusi Berdasarkan Konfirmasi:**  
-Misalkan harga turun dan menyentuh H4 FVG ([[Internal Liquidity]]). Jangan langsung \*Buy limit\* membabi buta. Turunlah ke \*timeframe\* M15 atau M5. Tunggu terjadinya *Market Structure Shift* (MSS) ke atas di \*timeframe\* kecil tersebut sebagai konfirmasi bahwa algoritma memang bereaksi terhadap IRL tersebut dan siap memulai fase ekspansi menuju ERL (Target High). Masuklah di *pullback*, dan letakkan Take Profit Anda dengan aman di atas *External High*.
+Misalkan harga turun dan menyentuh H4 FVG ([[Internal Liquidity]]). Jangan langsung \*Buy limit\* membabi buta. Turunlah ke \*timeframe\* M15 atau M5. Tunggu terjadinya *[[Market Structure Shift]]* (MSS) ke atas di \*timeframe\* kecil tersebut sebagai konfirmasi bahwa algoritma memang bereaksi terhadap IRL tersebut dan siap memulai fase ekspansi menuju ERL (Target High). Masuklah di *pullback*, dan letakkan Take Profit Anda dengan aman di atas *External High*.
 
 Sebagai penutup, berhentilah melihat pergerakan *candlestick* sebagai \*chaos\* (kekacauan) yang tidak berpola. Pasar sangat terstruktur. Ia bernapas keluar (External) dan bernapas ke dalam (Internal). Dengan mengidentifikasi siklus IRL dan ERL ini secara presisi, Anda tidak hanya memprediksi arah pasar, Anda membaca lembaran kode algoritma institusi yang sebenarnya.
 

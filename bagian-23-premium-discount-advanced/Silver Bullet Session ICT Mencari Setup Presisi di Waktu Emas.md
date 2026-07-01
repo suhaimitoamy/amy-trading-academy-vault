@@ -2,13 +2,13 @@
 
 Bagian 23 — ICT Macro & Silver Bullet Model
 
-# Silver Bullet Session ICT: Mencari Setup Presisi di Waktu Emas
+# [[Silver Bullet Session]] ICT: Mencari Setup Presisi di Waktu Emas
 
 **Analogi Amy:** "Dalam trading, *kapan* sering sama pentingnya dengan *apa* dan *di mana*. Silver Bullet adalah jendela waktu spesifik ketika market lebih sering memberi setup yang presisi, efisien, dan selaras dengan pengambilan liquidity."
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
-Banyak trader sudah memahami konsep seperti *[[Order Block]]*, *[[Fair Value Gap]]*, *[[Liquidity Sweep]]*, atau *Market Structure Shift*, tetapi hasil eksekusinya tetap buruk. Masalahnya sering bukan karena konsepnya salah, melainkan karena setup dicari di waktu yang salah.
+Banyak trader sudah memahami konsep seperti *[[Order Block]]*, *[[Fair Value Gap]]*, *[[Liquidity Sweep]]*, atau *[[Market Structure Shift]]*, tetapi hasil eksekusinya tetap buruk. Masalahnya sering bukan karena konsepnya salah, melainkan karena setup dicari di waktu yang salah.
 
 Trader sering:
 
@@ -18,7 +18,7 @@ Trader sering:
 * mencoba mencari setup bagus sepanjang hari
 * tidak sadar bahwa market punya jam-jam tertentu ketika *delivery* jauh lebih bersih
 
-Di sinilah konsep **Silver Bullet Session** menjadi penting.
+Di sinilah konsep **[[Silver Bullet Session]]** menjadi penting.
 
 Silver Bullet bukan indikator ajaib dan bukan pola yang berdiri sendiri. Silver Bullet adalah **filter waktu**. Fungsinya adalah membantu trader fokus pada jendela waktu yang lebih sering menghasilkan setup presisi, terutama setelah market:
 
@@ -29,7 +29,7 @@ Silver Bullet bukan indikator ajaib dan bukan pola yang berdiri sendiri. Silver 
 
 Dengan memahami Silver Bullet, trader tidak lagi merasa harus terus berada di depan chart sepanjang hari. Trader mulai fokus pada **waktu ketika market lebih mungkin bergerak efisien**.
 
-## 1. Apa Itu Silver Bullet Session?
+## 1. Apa Itu [[Silver Bullet Session]]?
 
 **Silver Bullet** adalah jendela waktu tertentu yang digunakan untuk mencari setup dengan probabilitas lebih tinggi, terutama setelah market selesai mengambil liquidity lalu mulai menunjukkan arah yang lebih jelas.
 
@@ -423,7 +423,7 @@ Dengan urutan ini, Silver Bullet dipakai sebagai alat baca yang disiplin, bukan 
 * **Silver Bullet**: jendela waktu tertentu untuk mencari setup probabilitas tinggi dengan entry yang lebih presisi
 * **NYT (New York Time)**: standar waktu yang dipakai untuk membaca window Silver Bullet
 * **FVG ([[Fair Value Gap]])**: imbalance harga yang sering dipakai untuk area retrace entry
-* **MSS (Market Structure Shift)**: perubahan struktur yang membantu menandai arah baru setelah sweep
+* **MSS ([[Market Structure Shift]])**: perubahan struktur yang membantu menandai arah baru setelah sweep
 * **Kill Zone**: jendela waktu aktif ketika market lebih likuid dan lebih mungkin memberi setup bermakna
 * **[[Liquidity Sweep]]**: sapuan terhadap area liquidity yang jelas
 * **[[Draw on Liquidity]]**: target liquidity yang sedang dituju market

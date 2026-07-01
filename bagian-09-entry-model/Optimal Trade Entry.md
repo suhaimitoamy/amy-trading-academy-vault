@@ -12,7 +12,7 @@ Konsep OTE hadir untuk menyelesaikan satu masalah psikologis terbesar para trade
 
 ## Mengapa OTE Sangat Penting Bagi Akunmu?
 
-Sering kali, saat tren market sedang naik tajam (bullish), emosi kita terpancing. Kita melihat rentetan candle hijau besar yang bergerak sangat kencang menembus *resistance*. Insting trader retail rata-rata adalah langsung klik tombol "Buy" saat itu juga. Mereka berpikir, "Wah, trennya kuat banget, kalau nggak beli sekarang aku bakal ketinggalan cuan!"
+Sering kali, saat tren market sedang naik tajam (bullish), emosi kita terpancing. Kita melihat rentetan candle hijau besar yang bergerak sangat kencang menembus *[[Resistance|resistance]]*. Insting trader retail rata-rata adalah langsung klik tombol "Buy" saat itu juga. Mereka berpikir, "Wah, trennya kuat banget, kalau nggak beli sekarang aku bakal ketinggalan cuan!"
 
 Padahal, secara logika market, siapa yang membuat candle hijau besar itu? Institusi besar (Smart Money). Setelah mereka menggerakkan harga sejauh itu, mereka juga butuh mengambil sebagian keuntungan (*profit taking*). Aksi ambil untung dari institusi ini akan menyebabkan harga turun sementara waktu (pullback).
 

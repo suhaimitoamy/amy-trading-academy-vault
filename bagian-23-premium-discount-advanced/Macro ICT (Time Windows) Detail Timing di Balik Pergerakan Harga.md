@@ -365,7 +365,7 @@ Karena itu, Macro bukan sekadar catatan jam. Ia adalah alat untuk membaca **deti
 * **Retracement**: koreksi harga ke area yang lebih efisien sebelum continuation atau setelah shift
 * **[[Killzone]]**: zona waktu aktif ketika market lebih likuid dan lebih mungkin membentuk setup penting
 * **Silver Bullet**: jendela waktu yang lebih spesifik untuk mencari setup presisi
-* **MSS (Market Structure Shift)**: perubahan struktur yang membantu mengonfirmasi arah baru
+* **MSS ([[Market Structure Shift]])**: perubahan struktur yang membantu mengonfirmasi arah baru
 * **[[Liquidity Grab]]**: pengambilan liquidity cepat di atas atau di bawah level penting
 * **Displacement**: dorongan harga yang tegas dan efisien setelah sweep atau shift
 

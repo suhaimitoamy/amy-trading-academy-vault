@@ -14,7 +14,7 @@ Namun, saat kita memasuki dunia Smart Money Concepts (SMC) dan Inner Circle Trad
 
 ![Gambar materi](images/materi/bagian-04-liquidity/04-equal-high-equal-low-1782180757217-2.jpg)
 
-**Equal High (EQH)** terjadi ketika harga membentuk dua (atau lebih) puncak (Swing High) pada level harga yang sama atau hampir sama persis. Di mata trader ritel, ini adalah resistance yang sangat solid karena harga gagal menembusnya dua kali. Akibatnya, mereka akan beramai-ramai melakukan entry **Sell** dan meletakkan Stop Loss mereka tepat di atas garis EQH tersebut.
+**Equal High (EQH)** terjadi ketika harga membentuk dua (atau lebih) puncak (Swing High) pada level harga yang sama atau hampir sama persis. Di mata trader ritel, ini adalah [[Resistance|resistance]] yang sangat solid karena harga gagal menembusnya dua kali. Akibatnya, mereka akan beramai-ramai melakukan entry **Sell** dan meletakkan Stop Loss mereka tepat di atas garis EQH tersebut.
 
 Ingat konsep [[Buy Side Liquidity]] (BSL) di bab sebelumnya? Ketika banyak orang meletakkan Stop Loss posisi Sell di area yang sama, itu berarti ada tumpukan order Buy Stop ([[Buy Side Liquidity]]) yang sangat padat di atas EQH.
 
@@ -24,11 +24,11 @@ Bagi algoritma pergerakan harga, tumpukan likuiditas ini berfungsi seperti **mag
 
 ![Gambar materi](images/materi/bagian-04-liquidity/04-equal-high-equal-low-1782180757217-3.jpg)
 
-Sebaliknya, **Equal Low (EQL)** terbentuk ketika ada dua (atau lebih) lembah (Swing Low) yang berada di level harga yang sama. Di dunia ritel, ini dikenal sebagai *Double Bottom*—sebuah support yang dianggap kebal. Trader ritel akan melakukan entry **Buy** dan meletakkan Stop Loss mereka dengan aman (menurut mereka) di bawah level EQL ini.
+Sebaliknya, **Equal Low (EQL)** terbentuk ketika ada dua (atau lebih) lembah (Swing Low) yang berada di level harga yang sama. Di dunia ritel, ini dikenal sebagai *Double Bottom*—sebuah [[Support|support]] yang dianggap kebal. Trader ritel akan melakukan entry **Buy** dan meletakkan Stop Loss mereka dengan aman (menurut mereka) di bawah level EQL ini.
 
 Stop Loss dari jutaan posisi Buy tersebut adalah order Sell Stop, yang berarti menciptakan kolam **[[Sell Side Liquidity]] (SSL)** yang sangat dalam. Karena ada begitu banyak likuiditas di bawah level EQL, algoritma (Smart Money) akan menargetkan area ini. Harga akan ditekan turun menembus EQL, mengaktifkan semua Stop Loss ritel, yang pada gilirannya memberikan pasokan order Sell dalam jumlah besar kepada Smart Money untuk memborong (Buy) di harga murah.
 
-Setelah likuiditas di bawah EQL tersapu bersih, harga akan terbang naik, meninggalkan trader yang menggunakan strategi Support & Resistance ritel dalam keadaan gigit jari.
+Setelah likuiditas di bawah EQL tersapu bersih, harga akan terbang naik, meninggalkan trader yang menggunakan strategi [[Support]] & [[Resistance]] ritel dalam keadaan gigit jari.
 
 **Penting: Relatif Equal (Relative Equal High/Low)**  
 Dalam praktiknya di chart nyata, dua puncak atau lembah tidak harus sejajar sempurna sampai ke angka desimal terakhir. Jika secara visual (kasat mata) mereka terlihat berada di level yang sama, kita bisa menganggapnya sebagai *Relative Equal High/Low*. Likuiditas tetap bersarang di sana.
@@ -47,7 +47,7 @@ Jika kamu sudah mengetahui bahwa EQH dan EQL adalah magnet bagi harga dan target
 
 1. **Jangan Trading Double Top / Double Bottom:** Hindari entry berdasarkan pantulan dari EQH atau EQL. Kamu hanya akan menjadi bagian dari likuiditas (menjadi "bensin") bagi pergerakan Smart Money selanjutnya.
 2. **Gunakan Sebagai Target ([[Draw on Liquidity]]):** Jika kamu sudah entry di bawah dan melihat ada EQH di atas, gunakan area EQH tersebut sebagai target Take Profit (TP) kamu, karena probabilitas harga akan menuju ke sana sangat tinggi.
-3. **Tunggu Sweep (Penyapuan):** Strategi terbaik adalah menunggu harga menembus EQH atau EQL tersebut. Biarkan harga menjemput semua Stop Loss ritel. Jika setelah menembus EQH harga menunjukkan penolakan kuat ke bawah (membentuk Market Structure Shift), barulah kamu mencari setup untuk entry Sell. Begitu juga sebaliknya untuk EQL, tunggu sapuan ke bawah, lalu cari entry Buy.
+3. **Tunggu Sweep (Penyapuan):** Strategi terbaik adalah menunggu harga menembus EQH atau EQL tersebut. Biarkan harga menjemput semua Stop Loss ritel. Jika setelah menembus EQH harga menunjukkan penolakan kuat ke bawah (membentuk [[Market Structure Shift]]), barulah kamu mencari setup untuk entry Sell. Begitu juga sebaliknya untuk EQL, tunggu sapuan ke bawah, lalu cari entry Buy.
 
 Pemahaman mengenai EQH dan EQL akan sangat membantumu menghindari jebakan klasik di pasar forex maupun kripto. Jadikan mereka penunjuk arah, bukan area perlindungan.
 

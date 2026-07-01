@@ -12,7 +12,7 @@ Inversion Model bukanlah sekadar strategi tebak-tebakan. Meskipun probabilitas k
 
 1. **Narasi Bias Arah (Directional Bias) yang Jelas**: Anda harus memiliki pandangan yang jelas dari Timeframe yang lebih besar (Higher Timeframe / HTF). Apakah HTF sedang memburu likuiditas sisi atas ([[Buy Side Liquidity]]) atau sisi bawah ([[Sell Side Liquidity]])? Anda hanya boleh mencari peluang \*entry\* IFVG yang beresonansi searah dengan tarikan magnet HTF tersebut.
 2. **FVG Ditembus dengan Displacement**: Area FVG sebelumnya harus dihancurkan oleh sebuah *candle* atau serangkaian *candle* panjang yang penuh tenaga (Displacement), bukan hanya tusukan (*wick*) sesaat. Bodi \*candle\* **harus ditutup (close)** melewati zona FVG lama.
-3. **Terjadi Market Structure Shift (MSS)**: Inversion yang Anda perdagangkan akan jauh lebih bertenaga jika proses tertembusnya FVG tersebut juga sekaligus memecahkan struktur pasar (Swing High untuk konfirmasi Bullish, atau Swing Low untuk konfirmasi Bearish). MSS memberikan kita konfirmasi ganda bahwa sentimen Smart Money telah sah berubah.
+3. **Terjadi [[Market Structure Shift]] (MSS)**: Inversion yang Anda perdagangkan akan jauh lebih bertenaga jika proses tertembusnya FVG tersebut juga sekaligus memecahkan struktur pasar (Swing High untuk konfirmasi Bullish, atau Swing Low untuk konfirmasi Bearish). MSS memberikan kita konfirmasi ganda bahwa sentimen Smart Money telah sah berubah.
 
 ## Mekanika Eksekusi Entry pada Inversion Model
 

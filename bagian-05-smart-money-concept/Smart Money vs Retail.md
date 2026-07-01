@@ -4,7 +4,7 @@ Bagian 05 — Smart Money Concept
 
 # [[Smart Money vs Retail]]
 
-Pernah nggak kamu ngerasa, "Wah, support-nya udah break, saatnya sell nih!" eh tapi tiba-tiba harga berbalik arah dengan kencang dan ngenain Stop Loss kamu? Atau, "Wah resistance tembus, buy buy buy!" tapi kemudian market malah drop gila-gilaan? Kalau kamu sering ngalamin ini, selamat datang di dunia **[[Smart Money vs Retail]]**.
+Pernah nggak kamu ngerasa, "Wah, [[Support|support]]-nya udah break, saatnya sell nih!" eh tapi tiba-tiba harga berbalik arah dengan kencang dan ngenain Stop Loss kamu? Atau, "Wah [[Resistance|resistance]] tembus, buy buy buy!" tapi kemudian market malah drop gila-gilaan? Kalau kamu sering ngalamin ini, selamat datang di dunia **[[Smart Money vs Retail]]**.
 
 Di materi Smart Money Concept (SMC), kita diajak untuk melihat market dengan kacamata yang berbeda. Bukan dari kacamata *Retail Trader* (seperti kita kebanyakan yang trading pakai uang kecil), tapi dari kacamata *Smart Money* atau institusi besar (bank, hedge fund, institusi finansial raksasa) yang punya dana triliunan.
 
@@ -14,7 +14,7 @@ Mengapa kita harus repot-repot memahami cara pandang Smart Money? Sederhana saja
 
 Retail trader adalah kita. Trader perorangan, yang buka akun di broker, deposit pakai uang pribadi, dan trading berdasarkan indikator, pola chart klasik (head and shoulders, double top, double bottom), atau garis [[Support dan Resistance]].
 
-Retail trader cenderung berpikir secara komunal, maksudnya, apa yang diajarkan di buku-buku trading klasik, itulah yang diyakini. "Buy di support, sell di resistance", "Buy kalau harga breakout resistance", "Pasang Stop Loss di bawah support". Semuanya terstruktur dan mudah ditebak.
+Retail trader cenderung berpikir secara komunal, maksudnya, apa yang diajarkan di buku-buku trading klasik, itulah yang diyakini. "Buy di [[Support|support]], sell di [[Resistance|resistance]]", "Buy kalau harga breakout [[Resistance|resistance]]", "Pasang Stop Loss di bawah [[Support|support]]". Semuanya terstruktur dan mudah ditebak.
 
 Masalahnya, karena pola pikir retail ini sangat mudah ditebak, posisi uang mereka (liquidity) juga sangat mudah dilacak oleh pemain besar.
 
@@ -42,18 +42,18 @@ Itulah persisnya yang terjadi di chart!
 
 Dalam chart, pola retail biasanya sangat "rapi" dan menggoda.
 
-* **Retail melihat:** Sebuah support kuat yang sudah disentuh 3 kali. Mereka pasang buy limit di support itu, dan menaruh Stop Loss tepat di bawahnya.
-* **Smart Money melihat:** Sebuah kolam uang ([[Liquidity Pool]]) besar di bawah support tersebut. Karena banyak Stop Loss (yang berarti order *Sell*) ngumpul di sana, Smart Money akan mendorong harga turun *menembus* support tersebut sejenak untuk memicu semua Stop Loss itu. Begitu Stop Loss tereksekusi, Smart Money menampungnya dengan order Buy besar mereka, lalu harga terbang tinggi.
+* **Retail melihat:** Sebuah [[Support|support]] kuat yang sudah disentuh 3 kali. Mereka pasang buy limit di [[Support|support]] itu, dan menaruh Stop Loss tepat di bawahnya.
+* **Smart Money melihat:** Sebuah kolam uang ([[Liquidity Pool]]) besar di bawah [[Support|support]] tersebut. Karena banyak Stop Loss (yang berarti order *Sell*) ngumpul di sana, Smart Money akan mendorong harga turun *menembus* [[Support|support]] tersebut sejenak untuk memicu semua Stop Loss itu. Begitu Stop Loss tereksekusi, Smart Money menampungnya dengan order Buy besar mereka, lalu harga terbang tinggi.
 
 **Ingat ini baik-baik:** Apa yang dianggap sebagai "Breakout" oleh Retail Trader, seringkali hanyalah "[[Liquidity Grab]]" (pengambilan likuiditas) oleh Smart Money.
 
 ## Apakah Analisa Teknikal Retail Itu Salah?
 
-Bukan berarti support, resistance, atau trendline itu salah total dan harus dibuang. Konsep-konsep itu tetap ada gunanya. Namun, di SMC, kita tidak menggunakan level-level itu sebagai tempat entry buta.
+Bukan berarti [[Support|support]], [[Resistance|resistance]], atau trendline itu salah total dan harus dibuang. Konsep-konsep itu tetap ada gunanya. Namun, di SMC, kita tidak menggunakan level-level itu sebagai tempat entry buta.
 
 Kita menggunakan level-level "klasik" tersebut untuk menandai **di mana para retail trader menaruh uang/Stop Loss mereka**. Kita menunggu sampai harga menembus level tersebut (mengambil uang retail), dan barulah kita mencari peluang untuk ikut bersama Smart Money.
 
-**Mindset Shift:** Mulai sekarang, setiap kali kamu melihat area support/resistance yang sangat jelas dan rapi di chart, jangan langsung berpikir "Wah ini tempat yang bagus buat entry". Mulailah berpikir, "Di mana kira-kira retail trader pada nyimpen Stop Loss mereka? Oh, di bawah garis ini. Berarti kemungkinan harga akan disapu dulu ke bawah sebelum naik."
+**Mindset Shift:** Mulai sekarang, setiap kali kamu melihat area [[Support|support]]/[[Resistance|resistance]] yang sangat jelas dan rapi di chart, jangan langsung berpikir "Wah ini tempat yang bagus buat entry". Mulailah berpikir, "Di mana kira-kira retail trader pada nyimpen Stop Loss mereka? Oh, di bawah garis ini. Berarti kemungkinan harga akan disapu dulu ke bawah sebelum naik."
 
 ## Ringkasan Konsep
 

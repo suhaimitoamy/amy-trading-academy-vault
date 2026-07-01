@@ -8,11 +8,11 @@ Bagian 18 — Advanced Sweep & Delivery Model
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
-Banyak trader ritel terjebak karena menganggap setiap penembusan level adalah sinyal yang valid. Mereka melihat harga melewati high, low, support, atau resistance, lalu langsung masuk, tetapi tidak lama kemudian harga justru berbalik arah. Masalahnya bukan pada level yang ditembus, tetapi pada kualitas penembusannya.
+Banyak trader ritel terjebak karena menganggap setiap penembusan level adalah sinyal yang valid. Mereka melihat harga melewati high, low, [[Support|support]], atau [[Resistance|resistance]], lalu langsung masuk, tetapi tidak lama kemudian harga justru berbalik arah. Masalahnya bukan pada level yang ditembus, tetapi pada kualitas penembusannya.
 
 Di sinilah **Displacement** menjadi sangat penting. Dalam cara baca ICT/SMC, displacement adalah salah satu filter utama untuk membedakan antara gerakan yang benar-benar memiliki tenaga dan gerakan yang hanya terlihat aktif di permukaan. Tidak semua *break* menunjukkan niat. Tidak semua candle besar berarti continuation. Tetapi ketika sebuah penembusan disertai displacement yang jelas, market sedang menunjukkan bahwa ada dominasi yang nyata dari satu sisi.
 
-Masalah yang sering terjadi adalah displacement sering menjadi jembatan antara **[[Liquidity Sweep]]**, **Market Structure Shift (MSS)**, dan **Delivery**. Tanpa displacement, sebuah shift bisa lemah. Tanpa displacement, sebuah breakout bisa berakhir menjadi fakeout. Dengan displacement, trader mendapat bukti bahwa market tidak hanya bergerak, tetapi sedang bergerak dengan dorongan yang lebih serius.
+Masalah yang sering terjadi adalah displacement sering menjadi jembatan antara **[[Liquidity Sweep]]**, **[[Market Structure Shift]] (MSS)**, dan **Delivery**. Tanpa displacement, sebuah shift bisa lemah. Tanpa displacement, sebuah breakout bisa berakhir menjadi fakeout. Dengan displacement, trader mendapat bukti bahwa market tidak hanya bergerak, tetapi sedang bergerak dengan dorongan yang lebih serius.
 
 ## 1. Apa Itu Displacement?
 
@@ -98,7 +98,7 @@ Tanpa displacement, trader lebih rentan tertipu oleh gerakan lemah yang hanya te
 
 ## 6. Displacement sebagai Validasi MSS
 
-Salah satu fungsi paling penting displacement adalah memvalidasi **Market Structure Shift (MSS)**.
+Salah satu fungsi paling penting displacement adalah memvalidasi **[[Market Structure Shift]] (MSS)**.
 
 ### MSS dengan displacement
 
@@ -225,7 +225,7 @@ Kalau jawabannya banyak “ya”, maka break itu jauh lebih layak dipercaya.
 * **[[Fair Value Gap]] (FVG)**: imbalance harga akibat gerakan impulsif
 * **Imbalance**: kondisi saat satu sisi mendominasi sehingga harga bergerak tidak seimbang
 * **Conviction**: tingkat keyakinan market terhadap arah tertentu
-* **Market Structure Shift (MSS)**: perubahan struktur minor yang menandakan perubahan niat
+* **[[Market Structure Shift]] (MSS)**: perubahan struktur minor yang menandakan perubahan niat
 * **Delivery**: proses market mengirim harga menuju target liquidity
 * **[[Draw on Liquidity]]**: target liquidity yang sedang dituju harga
 

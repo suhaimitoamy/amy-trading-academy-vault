@@ -22,7 +22,7 @@ Tahap pertama ini wujudnya persis seperti **Consolidation (sideways)**. Harga ha
 
 Di tahap ini, Smart Money sedang diam-diam menyicil mengumpulkan pesanan. Karena order mereka sangat besar, mereka tidak membelinya sekaligus supaya harga tidak langsung meledak. Ibaratnya, mereka sedang menekan sebuah pegas kuat-kuat.
 
-Apa yang dilakukan trader retail di tahap ini? Banyak yang terjebak bermain ping-pong (buy di support, sell di resistance), sambil meletakkan Stop Loss mereka persis di atas dan di bawah kotak konsolidasi tersebut.
+Apa yang dilakukan trader retail di tahap ini? Banyak yang terjebak bermain ping-pong (buy di [[Support|support]], sell di [[Resistance|resistance]]), sambil meletakkan Stop Loss mereka persis di atas dan di bawah kotak konsolidasi tersebut.
 
 ### 2. Manipulation (Manipulasi)
 
@@ -31,7 +31,7 @@ Apa yang dilakukan trader retail di tahap ini? Banyak yang terjebak bermain ping
 Ini adalah fase paling kejam sekaligus paling jenius. Setelah uang retail (likuiditas) terkumpul banyak di luar kotak, Smart Money dengan sengaja mendorong harga keluar dari kotak konsolidasi. Sering disebut sebagai *Fake Breakout* atau **[[Judas Swing]]**.
 
 **Jebakan Manipulasi:**  
-Saat harga tiba-tiba menembus support (turun ke bawah), trader retail yang main *breakout* akan berteriak, "Wih, tembus support! Ayo ikut nge-Sell!" Di saat yang sama, trader retail yang tadinya Buy akan terkena Stop Loss-nya (yang mana SL Buy adalah perintah Sell).
+Saat harga tiba-tiba menembus [[Support|support]] (turun ke bawah), trader retail yang main *breakout* akan berteriak, "Wih, tembus [[Support|support]]! Ayo ikut nge-Sell!" Di saat yang sama, trader retail yang tadinya Buy akan terkena Stop Loss-nya (yang mana SL Buy adalah perintah Sell).
 
 Akibatnya, terjadi banjir pesanan "Sell" di pasar. Nah, siapa yang menampung semua pesanan Sell tersebut? Betul sekali, Smart Money! Mereka justru membutuhkan banjir pesanan Sell itu agar mereka bisa **Membeli (Buy)** dalam jumlah masif di harga diskon.
 

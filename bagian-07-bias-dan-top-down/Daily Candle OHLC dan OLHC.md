@@ -6,9 +6,9 @@ Bagian 07 — Bias dan Top Down
 
 Jika kamu pernah belajar *candlestick* dasar, kamu pasti tahu bahwa setiap *candle* terbentuk dari 4 komponen: **Open** (Harga Buka), **High** (Harga Tertinggi), **Low** (Harga Terendah), dan **Close** (Harga Tutup). Atau sering disingkat OHLC.
 
-Tapi tahukah kamu, bahwa urutan terbentuknya 4 titik tersebut dalam *Daily Candle* (Candle Harian) adalah **rahasia terbesar bagaimana Smart Money menggerakkan harga (Power of Three / AMD)**? Kalau kamu paham rahasia ini, kamu tidak akan mudah ditipu oleh gerakan "palsu" di pagi hari.
+Tapi tahukah kamu, bahwa urutan terbentuknya 4 titik tersebut dalam *Daily Candle* (Candle Harian) adalah **rahasia terbesar bagaimana Smart Money menggerakkan harga ([[Power of Three]] / AMD)**? Kalau kamu paham rahasia ini, kamu tidak akan mudah ditipu oleh gerakan "palsu" di pagi hari.
 
-## Konsep Power of Three (AMD)
+## Konsep [[Power of Three]] (AMD)
 
 Smart Money menggerakkan harga harian dalam tiga fase utama:
 
@@ -38,7 +38,7 @@ Sebaliknya, jika **Daily Bias-mu hari ini adalah Bearish (Turun)**, kamu menghar
 Kronologinya berkebalikan:
 
 * **O (Open):** Hari dimulai, harga akumulasi.
-* **H (High):** Harga tiba-tiba meloncat naik melewatin harga *Open*. Trader ritel ikut *Buy (Breakout)*. Tapi ini adalah **Manipulasi** untuk mencapai area *Premium* (Supply / Resistance) di atas harga Open. *Smart Money* sedang menjual di harga mahal.
+* **H (High):** Harga tiba-tiba meloncat naik melewatin harga *Open*. Trader ritel ikut *Buy (Breakout)*. Tapi ini adalah **Manipulasi** untuk mencapai area *Premium* (Supply / [[Resistance]]) di atas harga Open. *Smart Money* sedang menjual di harga mahal.
 * **L (Low):** Harga dibanting turun tajam, melewati harga *Open*, dan terus meluncur membentuk titik terendah (*Low*) hari itu. (Fase **Distribusi** Bearish).
 * **C (Close):** Harga tutup di bawah, menyisakan *candle merah* besar.
 

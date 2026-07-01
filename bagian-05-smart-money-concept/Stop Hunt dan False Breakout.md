@@ -25,17 +25,17 @@ Ketika Smart Money (institusi/bank) ingin masuk posisi **Buy** dalam jumlah supe
 
 Dari mana dapat pesanan Sell yang banyak itu? Ya, dari Stop Loss orang-orang yang sebelumnya sedang Buy!
 
-Jadi, Smart Money akan "menekan" harga turun sedikit, menembus area Support yang biasa dijaga retail trader. Orang-orang panik, Stop Loss mereka (yang berupa order Sell) tersentuh. Di saat itulah Smart Money menyerap semua pesanan Sell tersebut dengan order Buy raksasa mereka. Hasilnya? Harga langsung berbalik arah dan terbang tinggi! Retail trader menangis karena harganya naik tepat setelah Stop Loss mereka kena. Inilah yang disebut Stop Hunt.
+Jadi, Smart Money akan "menekan" harga turun sedikit, menembus area [[Support]] yang biasa dijaga retail trader. Orang-orang panik, Stop Loss mereka (yang berupa order Sell) tersentuh. Di saat itulah Smart Money menyerap semua pesanan Sell tersebut dengan order Buy raksasa mereka. Hasilnya? Harga langsung berbalik arah dan terbang tinggi! Retail trader menangis karena harganya naik tepat setelah Stop Loss mereka kena. Inilah yang disebut Stop Hunt.
 
 ## Apa itu False Breakout?
 
 Sekarang kita lihat dari kacamata trader ritel yang trading pakai ilmu klasik.
 
-Ketika harga mendekati level Resistance yang kuat, trader ritel bersiap. Buku-buku trading klasik mengajarkan: "Jika harga berhasil menembus Resistance (Breakout), itu tanda trend akan berlanjut naik. Siap-siap Buy!"
+Ketika harga mendekati level [[Resistance]] yang kuat, trader ritel bersiap. Buku-buku trading klasik mengajarkan: "Jika harga berhasil menembus [[Resistance]] (Breakout), itu tanda trend akan berlanjut naik. Siap-siap Buy!"
 
-Maka, saat harga *break* ke atas Resistance tersebut, para trader ritel berbondong-bondong memencet tombol Buy. Mereka yakin harga akan to the moon. Tapi apa yang terjadi?
+Maka, saat harga *break* ke atas [[Resistance]] tersebut, para trader ritel berbondong-bondong memencet tombol Buy. Mereka yakin harga akan to the moon. Tapi apa yang terjadi?
 
-Beberapa saat setelah breakout, harga malah *stuck*, lalu tiba-tiba terjun payung kembali ke bawah Resistance, bahkan turun jauh lebih dalam. Para trader ritel yang tadi Buy saat breakout akhirnya terkena Stop Loss berjam-jam kemudian, atau bahkan Margin Call.
+Beberapa saat setelah breakout, harga malah *stuck*, lalu tiba-tiba terjun payung kembali ke bawah [[Resistance]], bahkan turun jauh lebih dalam. Para trader ritel yang tadi Buy saat breakout akhirnya terkena Stop Loss berjam-jam kemudian, atau bahkan Margin Call.
 
 Mereka akan bilang: "Wah, sialan, ternyata itu cuma **False Breakout** (Breakout Palsu)."
 
@@ -46,7 +46,7 @@ Mereka akan bilang: "Wah, sialan, ternyata itu cuma **False Breakout** (Breakout
 Lalu bagaimana cara kita mengenali pergerakan manipulatif ini? Ada beberapa tanda khas yang bisa kamu latih mata kamu untuk melihatnya:
 
 1. **Pergerakan Sangat Cepat (Spike/Wick)**  
-   Stop Hunt biasanya tidak memakan waktu lama. Harga akan bergerak tajam menembus support/resistance, lalu dalam hitungan menit (atau dalam satu candle saja), harga langsung ditarik balik (rejection keras). Di chart, ini sering meninggalkan "ekor" atau wick candle yang panjang.
+   Stop Hunt biasanya tidak memakan waktu lama. Harga akan bergerak tajam menembus [[Support|support]]/[[Resistance|resistance]], lalu dalam hitungan menit (atau dalam satu candle saja), harga langsung ditarik balik (rejection keras). Di chart, ini sering meninggalkan "ekor" atau wick candle yang panjang.
 2. **Terjadi di Level Kunci**  
    Stop Hunt jarang terjadi di tengah-tengah rentang harga yang tidak jelas. Ia selalu menargetkan level yang *obvious* atau "terlalu jelas", seperti Double Top, Double Bottom, atau Swing High / Swing Low yang mencolok. Kenapa? Karena di situlah "kolam uang" (liquidity) berada.
 3. **Muncul Momentum Berlawanan (Displacement)**  
@@ -56,11 +56,11 @@ Lalu bagaimana cara kita mengenali pergerakan manipulatif ini? Ada beberapa tand
 
 Kamu tidak bisa menghentikan Stop Hunt, karena itu hukum alam di market. Tapi kamu bisa merubah strategi kamu agar tidak terus-terusan jadi korban.
 
-**Aturan Emas:** Jangan pernah trading langsung saat harga menembus level support atau resistance yang terlalu kentara. Bersabarlah.
+**Aturan Emas:** Jangan pernah trading langsung saat harga menembus level [[Support|support]] atau [[Resistance|resistance]] yang terlalu kentara. Bersabarlah.
 
 **Pendekatan ala SMC:**
 
-* **Tandai "Kolam Uang":** Saat analisa, cari level support/resistance yang sangat rapi (misal disentuh 2-3 kali). Anggap level itu sebagai target ([[Liquidity Pool]]) yang **akan disapu**, BUKAN sebagai tempat entry.
+* **Tandai "Kolam Uang":** Saat analisa, cari level [[Support|support]]/[[Resistance|resistance]] yang sangat rapi (misal disentuh 2-3 kali). Anggap level itu sebagai target ([[Liquidity Pool]]) yang **akan disapu**, BUKAN sebagai tempat entry.
 * **Tunggu Sapuan (Sweep):** Biarkan harga menembus level tersebut. Jangan ikut panik atau [[FOMO (Fear Of Missing Out)]].
 * **Cari Konfirmasi Pembalikan:** Setelah harga menyapu level itu dan kembali masuk ke range sebelumnya dengan kuat (meninggalkan ekor panjang), barulah kamu mencari setup entry yang searah dengan pembalikan tersebut di time frame yang lebih kecil.
 

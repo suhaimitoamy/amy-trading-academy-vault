@@ -13,14 +13,14 @@ Pasar finansial bergerak secara sinkron pada aset-aset yang memiliki korelasi ti
 
 *[[SMT Divergence]]* terjadi ketika korelasi sinkron tersebut **patah** atau **gagal** terbentuk di area level likuiditas penting. 
 
-### Contoh SMT Bearish (Di Area Resistance / Premium)
-Misalkan EURUSD dan GBPUSD sama-sama sedang naik mendekati level *Resistance* kuat atau area *[[Buy Side Liquidity]]*.
+### Contoh SMT Bearish (Di Area [[Resistance]] / Premium)
+Misalkan EURUSD dan GBPUSD sama-sama sedang naik mendekati level *[[Resistance]]* kuat atau area *[[Buy Side Liquidity]]*.
 1. EURUSD berhasil menembus puncak sebelumnya dan mencetak **Higher High (HH)**.
 2. Namun di saat yang sama, GBPUSD terlihat tertahan, melemah, dan gagal menembus puncaknya sendiri, sehingga hanya mencetak **Lower High (LH)**.
 
 Ketidakmampuan GBPUSD untuk mengikuti jejak EURUSD ini adalah *[[SMT Divergence]]*. Ini menandakan bahwa pergerakan naik (Higher High) pada EURUSD kemungkinan besar **palsu** dan hanya sekadar manuver pencarian likuiditas (*[[Liquidity Grab]]*). *Smart Money* sedang melakukan distribusi (menjual) secara diam-diam. Setelah SMT ini terkonfirmasi, kita akan mencari konfirmasi [[Market Structure Shift]] (MSS) ke arah bawah untuk melakukan *entry Sell*.
 
-### Contoh SMT Bullish (Di Area Support / Discount)
+### Contoh SMT Bullish (Di Area [[Support]] / Discount)
 Misalkan NQ (Nasdaq) dan ES (S&P 500) sama-sama sedang turun tajam mendekati area *[[Sell Side Liquidity]]*.
 1. NQ menembus lembah sebelumnya dan mencetak **Lower Low (LL)**.
 2. Di waktu yang bersamaan, ES tertahan dan gagal menembus lembah sebelumnya, mencetak **Higher Low (HL)**.

@@ -6,7 +6,7 @@ Bagian 03 — Fondasi Market
 
 ![Gambar materi](images/materi/bagian-03-fondasi-market/08-displacement-dan-momentum-1782176308111-1.jpg)
 
-Di bab sebelumnya kita belajar bahwa Market Structure Shift (MSS) tidak akan sah kalau tidak ada **Displacement**. Tapi sebenarnya, apa sih wujud Displacement itu di dalam chart? Dan kenapa ini jadi kunci rahasia trader SMC/ICT?
+Di bab sebelumnya kita belajar bahwa [[Market Structure Shift]] (MSS) tidak akan sah kalau tidak ada **Displacement**. Tapi sebenarnya, apa sih wujud Displacement itu di dalam chart? Dan kenapa ini jadi kunci rahasia trader SMC/ICT?
 
 Sederhananya: Displacement adalah bukti otentik alias "sidik jari" bahwa Institusi Besar (Smart Money) baru saja masuk ke dalam pasar.
 
@@ -38,9 +38,9 @@ Asap tebal dan jejak ban itulah yang kita cari di chart. Itulah jejak kaki para 
 
 ![Gambar materi](images/materi/bagian-03-fondasi-market/08-displacement-dan-momentum-1782176308111-4.jpg)
 
-Coba ingat-ingat, berapa kali kamu melihat support atau resistance ditembus, lalu kamu ikut *entry*, eh ternyata harganya balik lagi ke arah asal (fakeout)?
+Coba ingat-ingat, berapa kali kamu melihat [[Support|support]] atau [[Resistance|resistance]] ditembus, lalu kamu ikut *entry*, eh ternyata harganya balik lagi ke arah asal (fakeout)?
 
-Kenapa itu terjadi? Karena kamu entry di penembusan yang **TIDAK memiliki Displacement**. Kalau harga menembus resistance hanya dengan candle-candle kecil, loyo, dan banyak sumbu atas-bawahnya, itu berarti bukan Smart Money yang sedang menembus harga. Itu cuma kumpulan trader retail yang sedang berebut. Akhirnya, Smart Money dengan gampang akan membalikkan arah untuk memakan Stop Loss mereka.
+Kenapa itu terjadi? Karena kamu entry di penembusan yang **TIDAK memiliki Displacement**. Kalau harga menembus [[Resistance|resistance]] hanya dengan candle-candle kecil, loyo, dan banyak sumbu atas-bawahnya, itu berarti bukan Smart Money yang sedang menembus harga. Itu cuma kumpulan trader retail yang sedang berebut. Akhirnya, Smart Money dengan gampang akan membalikkan arah untuk memakan Stop Loss mereka.
 
 **Aturan Emas SMC:**  
 No Displacement = No Trade. Kalau tidak ada ledakan harga yang nyata, lebih baik duduk diam.

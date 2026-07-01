@@ -101,7 +101,7 @@ Mereka tahu banyak trader diajarkan untuk mencari:
 * trendline break
 * triangle breakout
 * double top / double bottom
-* support / resistance klasik
+* [[Support|support]] / [[Resistance|resistance]] klasik
 * head and shoulders
 * channel breakout
 
@@ -140,8 +140,8 @@ Jadi pola ini sering bukan sinyal akhir, tetapi magnet liquidity.
 
 Ritel melihat:
 
-* trendline naik = support diagonal
-* trendline turun = resistance diagonal
+* trendline naik = [[Support|support]] diagonal
+* trendline turun = [[Resistance|resistance]] diagonal
 
 Smart Money melihat:
 
@@ -166,7 +166,7 @@ Smart Money melihat:
 
 **Patokan singkat:**
 
-* ****Trendline**** — **Perspektif Ritel:** Support / resistance diagonal yang kuat | **Perspektif Smart Money:** [[Liquidity Pool]] yang mudah dipetakan
+* ****Trendline**** — **Perspektif Ritel:** [[Support]] / [[Resistance|resistance]] diagonal yang kuat | **Perspektif Smart Money:** [[Liquidity Pool]] yang mudah dipetakan
 * ****Double Bottom**** — **Perspektif Ritel:** Sinyal buy | **Perspektif Smart Money:** EQL / SSL yang siap disapu
 * ****Double Top**** — **Perspektif Ritel:** Sinyal sell | **Perspektif Smart Money:** EQH / BSL yang siap disapu
 * ****Breakout**** — **Perspektif Ritel:** Kesempatan ikut tren | **Perspektif Smart Money:** Sering fase pengambilan order ritel

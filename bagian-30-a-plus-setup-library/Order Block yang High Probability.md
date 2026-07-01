@@ -41,7 +41,7 @@ Tetapi area yang punya alasan kuat, misalnya:
 
 * lahir setelah **[[Liquidity Sweep]]**
 * diikuti **Displacement**
-* menyebabkan **Market Structure Shift (MSS)** atau continuation yang jelas
+* menyebabkan **[[Market Structure Shift]] (MSS)** atau continuation yang jelas
 * berada di lokasi yang tepat
 * masih **fresh**
 * dan punya **[[Draw on Liquidity]]** yang masuk akal
@@ -110,7 +110,7 @@ Karena displacement menunjukkan bahwa area tersebut bukan hanya tempat harga “
 
 Kalau setelah OB harga hanya bergerak kecil, lambat, dan tanpa tenaga, maka kualitas area itu jauh lebih rendah.
 
-## 5. Didukung oleh Market Structure Shift (MSS)
+## 5. Didukung oleh [[Market Structure Shift]] (MSS)
 
 OB yang lebih kuat biasanya tidak hanya diikuti oleh impuls, tetapi juga oleh perubahan struktur.
 
@@ -303,7 +303,7 @@ Jadi memilih OB yang high probability bukan hanya soal akurasi, tetapi juga soal
 * **Mitigated OB**: [[Order Block]] yang sudah pernah diuji atau disentuh kembali oleh harga
 * **[[Liquidity Sweep]]**: pengambilan liquidity di area BSL atau SSL
 * **Displacement**: dorongan harga yang kuat, cepat, dan tegas
-* **Market Structure Shift (MSS)**: perubahan struktur yang mengonfirmasi pergeseran arah
+* **[[Market Structure Shift]] (MSS)**: perubahan struktur yang mengonfirmasi pergeseran arah
 * **Confluence**: berkumpulnya beberapa alasan teknis di area yang sama
 * **[[Draw on Liquidity]]**: target liquidity yang sedang dituju harga
 

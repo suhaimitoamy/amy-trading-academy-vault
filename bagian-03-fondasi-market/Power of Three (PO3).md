@@ -22,7 +22,7 @@ Trader retail biasanya hanya melihat body hijau (bullish) atau body merah (beari
 
 ![Gambar materi](images/materi/bagian-03-fondasi-market/04-power-of-three-1782101340652-3.jpg)
 
-Mari kita ambil contoh **Candle Harian (Daily) yang Bullish (Naik)**. Bagaimana cerita Power of Three-nya terbentuk?
+Mari kita ambil contoh **Candle Harian (Daily) yang Bullish (Naik)**. Bagaimana cerita [[Power of Three]]-nya terbentuk?
 
 1. **Open (Accumulation):** Saat jam pergantian hari (misalnya jam 4 atau 5 pagi WIB), harga dibuka. Harga biasanya akan bergerak pelan, mondar-mandir di sekitar harga Open. Di sini Smart Money sedang melakukan Akumulasi.
 2. **Low (Manipulation):** Tiba-tiba di sesi Asia atau awal sesi London, harga anjlok turun ke bawah harga Open. Trader retail panik dan ikut nge-Sell karena mengira hari itu harga akan turun (downtrend). Padahal, ini adalah **Manipulasi ([[Judas Swing]])**. Harga menyelam ke bawah hanya untuk menyentuh Stop Loss dan mengambil likuiditas. Gerakan turun inilah yang nantinya akan meninggalkan jejak berupa **Sumbu Bawah (Lower Wick)**.
@@ -37,7 +37,7 @@ Mari kita ambil contoh **Candle Harian (Daily) yang Bullish (Naik)**. Bagaimana 
 
 ![Gambar materi](images/materi/bagian-03-fondasi-market/04-power-of-three-1782101340652-4.jpg)
 
-Konsep Power of Three ini adalah senjata yang sangat mematikan jika digabungkan dengan analisa Tren (Market Structure).
+Konsep [[Power of Three]] ini adalah senjata yang sangat mematikan jika digabungkan dengan analisa Tren (Market Structure).
 
 Katakanlah kamu sudah menganalisa grafik bahwa tren besar sedang **Bullish**. Lalu hari ini berganti, dan candle Daily baru saja dibuka. Apa yang harus kamu lakukan?
 
@@ -47,7 +47,7 @@ Strategi yang benar menurut PO3 adalah: **Tunggulah harga turun ke bawah garis O
 
 Dengan entry di bawah harga Open pada hari yang Bullish, kamu benar-benar masuk tepat di ujung sumbu bawah (wick). Saat harga akhirnya terbang (Distribusi), kamu tinggal duduk manis melihat keuntunganmu membesar tanpa tergocek oleh pergerakan palsu.
 
-Inilah yang membuat Power of Three disebut sebagai rahasia entry dengan tingkat presisi tinggi layaknya penembak jitu (sniper).
+Inilah yang membuat [[Power of Three]] disebut sebagai rahasia entry dengan tingkat presisi tinggi layaknya penembak jitu (sniper).
 
 Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
 

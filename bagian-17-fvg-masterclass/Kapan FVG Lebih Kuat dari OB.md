@@ -52,7 +52,7 @@ Jika kamu masih kesulitan memutuskan, berikut adalah aturan main termudah yang b
 
 * Jika kamu menemukan \*setup\* dengan FVG dan OB yang terpisah cukup jauh: Gunakan fitur **Alert** pada \*TradingView\*. Pasang \*alert\* tepat di garis CE (50%) FVG.
 * Ketika \*alert\* berbunyi, turunlah ke \*Lower Timeframe\* (misalnya dari H1 turun ke M5).
-* Lihat reaksi harga di dalam FVG tersebut. Jika di M5 terjadi *Market Structure Shift* (MSS) yang valid, masuklah ke pasar saat itu juga (\*market execution\*)! Ini membuktikan FVG tersebut memegang kendali.
+* Lihat reaksi harga di dalam FVG tersebut. Jika di M5 terjadi *[[Market Structure Shift]]* (MSS) yang valid, masuklah ke pasar saat itu juga (\*market execution\*)! Ini membuktikan FVG tersebut memegang kendali.
 * Namun, jika harga menembus FVG di M5 dengan \*candle\* pejal tanpa ampun, biarkan saja. Itu tandanya harga memang sedang menuju \*[[Order Block]]\* di bawahnya.
 
 Dengan teknik ini, kamu menggabungkan probabilitas FVG yang agresif dengan konfirmasi presisi dari LTF. Kamu tidak akan pernah lagi ketinggalan kereta yang berhenti di stasiun transit, dan kamu tidak akan tertabrak saat kereta memutuskan melaju terus ke stasiun utama!

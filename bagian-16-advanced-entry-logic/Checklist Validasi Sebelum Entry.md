@@ -37,7 +37,7 @@ Algoritma institusional beroperasi berdasarkan waktu (*Time and Price Theory*). 
 
 Ini adalah jantung dari *Advanced Entry Logic*. Jika Anda menggunakan entry konservatif, ini adalah syarat mutlak:
 
-* **Manipulasi ([[Liquidity Sweep]]):** Apakah harga sudah menyapu likuiditas jangka pendek (misal, struktur *support/resistance* palsu di LTF) sebelum menyentuh atau masuk ke POI utama?
+* **Manipulasi ([[Liquidity Sweep]]):** Apakah harga sudah menyapu likuiditas jangka pendek (misal, struktur *[[Support|support]]/[[Resistance|resistance]]* palsu di LTF) sebelum menyentuh atau masuk ke POI utama?
 * **Momentum (Displacement):** Setelah sapuan likuiditas, apakah ada pergerakan agresif berlawanan arah yang meninggalkan jejak kekosongan (FVG) yang lebar?
 * **Perubahan Karakter (ChoCh):** Apakah momentum tersebut berhasil mematahkan ayunan struktur terakhir (*swing point*) yang menyebabkan *sweep*?
 

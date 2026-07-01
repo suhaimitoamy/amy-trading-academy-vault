@@ -160,7 +160,7 @@ POI yang paling menarik biasanya lahir dari peristiwa market yang penting, seper
 
 * **[[Liquidity Sweep]]**
 * **Displacement**
-* **Market Structure Shift (MSS)**
+* **[[Market Structure Shift]] (MSS)**
 * perubahan **Delivery**
 * atau kegagalan area penting sebelumnya
 

@@ -311,7 +311,7 @@ Padahal kadang New York Judas hanya menguji, bukan selalu membalik penuh. Karena
 * **Asia Range**: range harga yang dibentuk sesi Asia dan sering menjadi sumber liquidity bagi London
 * **Leg London**: pergerakan utama yang dibentuk selama sesi London
 * **False Breakout**: penembusan level yang tidak diikuti continuation sehat
-* **MSS (Market Structure Shift)**: perubahan struktur yang membantu membaca apakah spike itu mulai gagal
+* **MSS ([[Market Structure Shift]])**: perubahan struktur yang membantu membaca apakah spike itu mulai gagal
 * **Displacement**: dorongan harga yang tegas dan efisien setelah manipulasi selesai
 * **Distribution**: fase saat market mulai mendeliver harga menuju target liquidity
 

@@ -45,7 +45,7 @@ Jika ada Bullish OB yang terlihat sangat cantik tapi letaknya di zona Premium (h
 Bayangkan kamu melihat harga emas (XAUUSD) sedang tren turun.
 
 1. Harga tiba-tiba naik sedikit dan menyapu *Swing High* sebelumnya (Syarat 1: Sweep Liquidity).
-2. Tiba-tiba harga terjun bebas menembus support di bawahnya (Syarat 2: Break of Structure / Displacement).
+2. Tiba-tiba harga terjun bebas menembus [[Support|support]] di bawahnya (Syarat 2: Break of Structure / Displacement).
 3. Penurunan itu sangat kencang sehingga meninggalkan FVG (Syarat 3: FVG terbentuk).
 4. Kamu menarik Fibonacci, dan area awal penurunan tadi (Bearish OB) berada di atas level 50% (Syarat 4: Zona Premium).
 

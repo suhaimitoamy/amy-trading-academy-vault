@@ -26,7 +26,7 @@ Untuk mengidentifikasi FVG yang memiliki probabilitas tinggi untuk menahan harga
 
 FVG terkuat di pasar SELALU terjadi setelah harga menyapu area likuiditas. Mengapa? Karena \*Smart Money\* membutuhkan likuiditas untuk mengeksekusi order dalam jumlah masif. Setelah mereka mengambil \*stop loss\* dari \*retail trader\* (baik itu Buy Stop Liquidity maupun Sell Stop Liquidity), harga akan berbalik dengan sangat agresif. Pergerakan agresif inilah yang meninggalkan FVG Kuat. Jika FVG terjadi entah dari mana tanpa menyapu likuiditas sebelumnya (seperti \*previous daily high/low\*, \*equal highs/lows\*), maka kekuatannya perlu diragukan.
 
-### 2. Menyebabkan Market Structure Shift (MSS) atau Break of Structure (BOS)
+### 2. Menyebabkan [[Market Structure Shift]] (MSS) atau Break of Structure (BOS)
 
 FVG Kuat adalah mesin pendorong yang memecah struktur pasar. Saat harga berbalik arah setelah mengambil likuiditas, pergerakan impulsif tersebut harus mematahkan \*swing high\* atau \*swing low\* terakhir. FVG yang terbentuk pada pergerakan yang memecah struktur ini memiliki fungsi ganda: ia menunjukkan \*Displacement\* (perpindahan minat secara institusional) dan memberi tahu kita bahwa arah pergerakan yang sebenarnya sudah berubah. FVG yang tidak mampu menembus \*structure\* biasanya hanyalah jebakan \*pullback\* sesaat.
 
@@ -58,7 +58,7 @@ Banyak trader yang ragu-ragu: *"Apakah saya harus \*entry\* tepat di batas awal 
 
 Ini adalah pertanyaan luar biasa yang akan kita bahas tuntas pada materi selanjutnya mengenai **CE FVG dan Full Fill**. Namun untuk dasar pemahaman di materi ini, aturan emasnya adalah: Jika FVG itu benar-benar kuat, harga biasanya HANYA akan menyentuh batas awalnya (atau paling dalam mencapai 50%-nya) lalu bereaksi instan. Institusi tidak ingin membuang waktu menahan harga terlalu lama di area tersebut sebelum kembali mendorongnya ke arah target utama mereka.
 
-Sebagai langkah konkret yang bisa kamu lakukan hari ini: Buka chartmu, tandai 10 FVG terakhir yang gagal menahan harga dan 10 FVG yang sukses. Kamu akan terkejut melihat bahwa yang sukses hampir selalu didahului oleh *[[Liquidity Sweep]]* dan menyebabkan *Market Structure Shift*. Mulailah menyaring "jejak ban" yang kamu temukan di pasar. Pastikan kamu hanya menumpang mobil balap yang memiliki tujuan jelas, bukan mobil yang terjebak kemacetan pasar.
+Sebagai langkah konkret yang bisa kamu lakukan hari ini: Buka chartmu, tandai 10 FVG terakhir yang gagal menahan harga dan 10 FVG yang sukses. Kamu akan terkejut melihat bahwa yang sukses hampir selalu didahului oleh *[[Liquidity Sweep]]* dan menyebabkan *[[Market Structure Shift]]*. Mulailah menyaring "jejak ban" yang kamu temukan di pasar. Pastikan kamu hanya menumpang mobil balap yang memiliki tujuan jelas, bukan mobil yang terjebak kemacetan pasar.
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 

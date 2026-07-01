@@ -21,7 +21,7 @@ Untuk mengeksekusi A+ Setup yang berlandaskan likuiditas, Anda harus tahu di man
 * **[[Buy Side Liquidity]] (BSL):** Terletak di atas puncak harga (Swing High). Ini berisi kumpulan Stop Loss dari trader yang sedang mengambil posisi *Sell*, serta kumpulan *Buy Stop* dari trader yang bermain *Breakout*.
 * **[[Sell Side Liquidity]] (SSL):** Terletak di bawah lembah harga (Swing Low). Ini berisi kumpulan Stop Loss dari trader yang sedang mengambil posisi *Buy*, serta kumpulan *Sell Stop* dari breakout trader.
 
-Beberapa formasi spesifik yang menjadi target favorit institusi adalah: **Equal Highs (EQH)** dan **Equal Lows (EQL)**. Di mata retail trader konvensional, dua puncak yang sama tinggi adalah "Resistance Kuat" atau "Double Top". Namun di mata *Smart Money*, itu adalah gudang uang (likuiditas) yang sangat tebal yang siap untuk disapu bersih (*swept*).
+Beberapa formasi spesifik yang menjadi target favorit institusi adalah: **Equal Highs (EQH)** dan **Equal Lows (EQL)**. Di mata retail trader konvensional, dua puncak yang sama tinggi adalah "[[Resistance]] Kuat" atau "Double Top". Namun di mata *Smart Money*, itu adalah gudang uang (likuiditas) yang sangat tebal yang siap untuk disapu bersih (*swept*).
 
 ## Apa Itu [[Inducement]] (IDM)?
 
@@ -45,7 +45,7 @@ Biarkan harga mendekati POI Anda dengan perlahan. Namun, sebelum harga menyentuh
 
 ### 3. Penyapuan (The Sweep / Liquidity Purge)
 
-Tunggu sampai harga kembali bergerak dengan agresif untuk memakan area [[Inducement]] tersebut. Ini disebut sebagai *[[Liquidity Sweep]]* atau *Turtle Soup* (istilah populer dari ICT). Anda akan melihat harga tiba-tiba menusuk (seringkali hanya dengan *wick* panjang, atau *body* yang cepat ditarik kembali) area [[Inducement]], memakan semua Stop Loss milik retail trader. Pada saat yang bersamaan, jarum (wick) harga itu menancap pas dan presisi ke dalam POI utama kita (OB atau FVG).
+Tunggu sampai harga kembali bergerak dengan agresif untuk memakan area [[Inducement]] tersebut. Ini disebut sebagai *[[Liquidity Sweep]]* atau *[[Turtle Soup]]* (istilah populer dari ICT). Anda akan melihat harga tiba-tiba menusuk (seringkali hanya dengan *wick* panjang, atau *body* yang cepat ditarik kembali) area [[Inducement]], memakan semua Stop Loss milik retail trader. Pada saat yang bersamaan, jarum (wick) harga itu menancap pas dan presisi ke dalam POI utama kita (OB atau FVG).
 
 ### 4. Konfirmasi Reaksi dan Displacement
 
@@ -59,7 +59,7 @@ Untuk menghindari tebak-tebakan dan keraguan mental saat trading, ikuti urutan o
 2. **Spot The [[Inducement]] (Cari Pancingan):** Identifikasi di mana *smart money* kemungkinan menempatkan "keju"-nya. Cari *swing points* kecil yang terbentuk sesaat sebelum [[Order Block]] atau FVG besar yang telah Anda tandai.
 3. **Patience is The Key (Kesabaran):** JANGAN PERNAH menekan tombol Buy atau Sell sampai harga benar-benar menyapu (sweep) garis likuiditas atau IDM yang telah Anda tandai. Lebih baik Anda kehilangan kesempatan masuk pasar (miss trade) sama sekali daripada menjadi likuiditas bagi algoritma bank.
 4. **Entry Type 1 (Aggressive / Risk Entry):** Anda bisa memasang Buy Limit atau Sell Limit tepat di batas awal POI institusi dengan harapan bahwa *sweep* yang terjadi akan memicu pesanan Anda lalu harga langsung berbalik arah. Tipe eksekusi ini membutuhkan penguasaan Higher Timeframe yang mumpuni.
-5. **Entry Type 2 (Conservative / Confirmation Entry):** Tunggu sampai *sweep* terjadi, lalu turun ke timeframe yang jauh lebih kecil (misalnya 1M atau 3M) dan tunggu pembentukan pola **[[A+ FVG Setup]]** (disertai Market Structure Shift) sebagai konfirmasi arah. Eksekusi ini jauh lebih aman, menghindari *drawdown* besar, dan secara konsisten memberikan *Win Rate* yang lebih tinggi.
+5. **Entry Type 2 (Conservative / Confirmation Entry):** Tunggu sampai *sweep* terjadi, lalu turun ke timeframe yang jauh lebih kecil (misalnya 1M atau 3M) dan tunggu pembentukan pola **[[A+ FVG Setup]]** (disertai [[Market Structure Shift]]) sebagai konfirmasi arah. Eksekusi ini jauh lebih aman, menghindari *drawdown* besar, dan secara konsisten memberikan *Win Rate* yang lebih tinggi.
 6. **Stop Loss & Take Profit:** Tempatkan Stop Loss Anda dengan memberikan sedikit kelonggaran ruang (*breathing room*) di balik POI atau di luar sumbu penyapuan (sweep wick). Untuk Take Profit, targetkan kolam likuiditas besar (Liquidity Pools) berikutnya yang berada searah dengan tren utama (HTF Bias).
 
 **Catatan Amy:** Banyak trader pemula terjebak pada ChoCh (Change of Character) palsu karena mereka tidak melihat adanya [[Inducement]]. Ingat hukum emas ini: ChoCh yang valid **wajib** terjadi SETELAH harga menyapu likuiditas atau IDM utama. ChoCh yang terjadi melayang di tengah-tengah rentang harga tanpa menyapu apa pun adalah jebakan murni ([[Inducement]] itu sendiri).

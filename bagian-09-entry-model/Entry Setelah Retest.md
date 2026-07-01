@@ -4,7 +4,7 @@ Bagian 09 — Entry Model
 
 # [[Entry Setelah Retest]]
 
-Pernahkah kamu buru-buru pencet tombol "Buy" waktu melihat sebuah *candle* hijau panjang tiba-tiba menembus level *resistance* penting? Kamu takut ketinggalan kereta. Tapi begitu kamu *entry*, harganya malah langsung berbalik arah turun, menyentuh *Stop Loss*, dan baru setelah itu harga benar-benar naik meninggalkanku? Selamat, kamu baru saja menjadi korban dari **[[FOMO (Fear Of Missing Out)]]** dan *fake breakout*.
+Pernahkah kamu buru-buru pencet tombol "Buy" waktu melihat sebuah *candle* hijau panjang tiba-tiba menembus level *[[Resistance|resistance]]* penting? Kamu takut ketinggalan kereta. Tapi begitu kamu *entry*, harganya malah langsung berbalik arah turun, menyentuh *Stop Loss*, dan baru setelah itu harga benar-benar naik meninggalkanku? Selamat, kamu baru saja menjadi korban dari **[[FOMO (Fear Of Missing Out)]]** dan *fake breakout*.
 
 Di dunia trading modern, langsung masuk ke pasar saat harga baru saja "jebol" *(breakout)* adalah salah satu cara tercepat untuk kehilangan uang. Smart Money (institusi besar) tahu betul kebiasaan trader retail yang suka mengejar harga. Itulah kenapa kita harus menggunakan pendekatan yang lebih elegan, lebih aman, dan lebih masuk akal secara struktur: **[[Entry Setelah Retest]]**.
 
@@ -18,7 +18,7 @@ Harga yang menembus sebuah struktur penting membutuhkan energi besar (biasanya t
 
 ## Kenapa Tidak Boleh Entry Saat Breakout?
 
-Di grup WA, banyak yang curhat: "Kak, kok tiap kali tembus *resistance*, aku *buy*, eh harganya malah terjun?" Jawabannya simpel: kamu sedang menyediakan likuiditas buat Smart Money.
+Di grup WA, banyak yang curhat: "Kak, kok tiap kali tembus *[[Resistance|resistance]]*, aku *buy*, eh harganya malah terjun?" Jawabannya simpel: kamu sedang menyediakan likuiditas buat Smart Money.
 
 Smart Money membutuhkan banyak pesanan beli dari retail agar mereka bisa menjual posisi mereka, atau sebaliknya. Saat terjadi *breakout* buatan (fakeout), algoritma institusi dengan sengaja mendorong harga menembus level penting untuk memancing *breakout trader* masuk. Begitu banyak trader retail masuk dan menaruh *Stop Loss* tepat di bawah level *breakout* tersebut, Smart Money langsung menghantam harga ke arah sebaliknya. *Stop Loss* retail tersapu bersih (ini namanya *[[Liquidity Grab]]*).
 
@@ -30,7 +30,7 @@ Tidak semua mundurnya harga itu adalah *Retest* yang aman untuk kita *entry*. Da
 
 * **[[Fair Value Gap]] (FVG):** Ketika harga melesat cepat dan meninggalkan ruang kosong, alam bawah sadar market selalu ingin mengisi ruang kosong itu agar harga seimbang (*fair value*). Retest sering kali hanya menyentuh area FVG sebelum melesat kembali.
 * **[[Order Block]] (OB):** *Candle* terakhir sebelum pergerakan impulsif (ledakan harga) terjadi. Di sinilah Smart Money menyisakan pesanan *(orders)* mereka. Harga kembali untuk menjemput sisa pesanan ini.
-* **[[Breaker Block]]:** Level *support/resistance* struktural yang berhasil dihancurkan, lalu diuji kembali sebagai batasan arah baru.
+* **[[Breaker Block]]:** Level *[[Support|support]]/[[Resistance|resistance]]* struktural yang berhasil dihancurkan, lalu diuji kembali sebagai batasan arah baru.
 
 ## Cara Eksekusi [[Entry Setelah Retest]]
 
@@ -38,7 +38,7 @@ Bagaimana langkah-langkah praktisnya saat *live trading*? Ikuti *blueprint* sede
 
 ### 1. Temukan Bukti Niat Smart Money (MSS / BoS)
 
-Langkah pertama, tunggu sampai harga memberikan bukti nyata bahwa tren ingin berubah atau berlanjut. Ini ditandai dengan *Market Structure Shift (MSS)* atau *Break of Structure (BoS)*. Syarat mutlak: penembusan ini harus memiliki **Displacement** (candle berbadan besar dan tegas), bukan sekadar ekor *(wick)* tipis yang menyapu likuiditas.
+Langkah pertama, tunggu sampai harga memberikan bukti nyata bahwa tren ingin berubah atau berlanjut. Ini ditandai dengan *[[Market Structure Shift]] (MSS)* atau *Break of Structure (BoS)*. Syarat mutlak: penembusan ini harus memiliki **Displacement** (candle berbadan besar dan tegas), bukan sekadar ekor *(wick)* tipis yang menyapu likuiditas.
 
 ### 2. Petakan Area Penjemputan (POI - Point of Interest)
 

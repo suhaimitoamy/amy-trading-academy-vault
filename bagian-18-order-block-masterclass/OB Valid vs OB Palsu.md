@@ -26,7 +26,7 @@ Untuk memisahkan OB yang valid (asli) dari OB yang palsu, ada beberapa kriteria 
 
 Ini adalah syarat mutlak yang paling sering diabaikan. Sebuah OB yang sangat kuat **harus** diawali dengan penyapuan likuiditas. Mengapa? Karena institusi butuh likuiditas (stop loss dari retail trader) untuk mengisi pesanan besar mereka. Jika sebuah OB terbentuk *tanpa* menyapu likuiditas sebelumnya (seperti equal highs/lows atau swing point sebelumnya), maka kemungkinan besar OB tersebut malah *akan menjadi* likuiditas yang disapu nantinya.
 
-### 2. Menyebabkan Market Structure Shift (MSS) atau Break of Structure (BOS)
+### 2. Menyebabkan [[Market Structure Shift]] (MSS) atau Break of Structure (BOS)
 
 Setelah menumpuk pesanan di [[Order Block]], institusi akan menggerakkan harga dengan sangat kencang hingga berhasil mematahkan struktur pasar terdekat. Jika sebuah candle tampak seperti OB tetapi pergerakan setelahnya *gagal* menembus swing high/low sebelumnya, maka itu bukanlah OB yang valid. Itu hanya sekadar retracement biasa. Kekuatan dorongan dari OB harus terbukti dengan terjadinya BOS atau MSS.
 
@@ -48,7 +48,7 @@ Berikut adalah ciri-ciri [[Order Block]] Palsu yang harus Anda waspadai:
 
 1. **OB Terbentuk Terlalu Cepat ([[Inducement]]).** Seringkali setelah sebuah BOS, harga akan membuat OB kecil pertama kali sebelum mencapai area diskon/premium yang sebenarnya. OB pertama ini biasanya adalah *[[Inducement]]* (pancingan). Trader yang tidak sabar akan entry di sini, dan harga akan menembus OB tersebut dengan mudah untuk menjemput OB asli yang berada lebih ekstrem di bawah (atau di atas).
 2. **Berada di Area yang Salah (Mispriced).** Sebuah Bullish [[Order Block]] yang berada di zona *Premium* adalah SMT. Institusi tidak akan memborong barang saat harganya sedang mahal. Begitu pula sebaliknya, Bearish [[Order Block]] di area *Discount* sangat rawan ditembus. Gunakan Fibonacci Retracement (level 0.5) untuk memastikan OB Anda berada di zona yang tepat: OB Buy harus di Discount, OB Sell harus di Premium.
-3. **Menjadi Bagian dari Trendline Liquidity.** Jika Anda melihat deretan [[Order Block]] yang membentuk sebuah garis tren (trendline support/resistance yang rapi), berhati-hatilah. Market maker melihat garis tersebut sebagai kolam likuiditas besar. Mereka akan menyapu bersih semua OB di sepanjang garis tren tersebut sekaligus.
+3. **Menjadi Bagian dari Trendline Liquidity.** Jika Anda melihat deretan [[Order Block]] yang membentuk sebuah garis tren (trendline [[Support|support]]/[[Resistance|resistance]] yang rapi), berhati-hatilah. Market maker melihat garis tersebut sebagai kolam likuiditas besar. Mereka akan menyapu bersih semua OB di sepanjang garis tren tersebut sekaligus.
 
 ## Analogi OB Valid vs Palsu
 

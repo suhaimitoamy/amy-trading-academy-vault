@@ -26,15 +26,15 @@ Mengapa waktu sangat penting? Karena tanpa suntikan dana (volume) dari bank besa
 
 Setelah kita berada di dalam jam [[Killzone]], apa yang kita tunggu? Kita menunggu pergerakan manipulasi yang disebut *[[Liquidity Sweep]]*.
 
-Bayangkan algoritma institusi sebagai sebuah mobil balap raksasa yang butuh bahan bakar beroktan tinggi. Bahan bakar itu adalah *Stop Loss* dari para trader retail. Di atas sebuah *Resistance* lama (Swing High), ada tumpukan *Buy Stop* dan *Stop Loss* dari mereka yang melakukan sell. Di bawah *Support* lama (Swing Low), ada tumpukan *Sell Stop* dan *Stop Loss* dari mereka yang melakukan buy.
+Bayangkan algoritma institusi sebagai sebuah mobil balap raksasa yang butuh bahan bakar beroktan tinggi. Bahan bakar itu adalah *Stop Loss* dari para trader retail. Di atas sebuah *[[Resistance]]* lama (Swing High), ada tumpukan *Buy Stop* dan *Stop Loss* dari mereka yang melakukan sell. Di bawah *[[Support]]* lama (Swing Low), ada tumpukan *Sell Stop* dan *Stop Loss* dari mereka yang melakukan buy.
 
 Market akan dengan sengaja bergerak menembus level-level tersebut untuk memicu (menyapu) tumpukan order tersebut. Bagi trader pemula, mereka akan mengira ini adalah "Breakout". Namun, tak lama setelah level itu tertembus, harga tiba-tiba berbalik arah dengan tajam! Sapuan likuiditas ini adalah tanda awal bahwa jebakan institusi telah bekerja.
 
-### 3. Displacement & Market Structure Shift (MSS)
+### 3. Displacement & [[Market Structure Shift]] (MSS)
 
 Setelah menyapu likuiditas, harga tidak boleh hanya diam atau bergerak pelan. Harga harus segera berbalik arah dengan kecepatan dan tenaga yang besar. Pergerakan impulsif yang bertenaga ini kita sebut sebagai **Displacement**.
 
-Secara visual di dalam chart, Displacement ditandai dengan munculnya candle-candle berbadan besar (seringkali marubozu) yang bergerak searah dan panjang. Pergerakan kuat inilah yang akhirnya mematahkan struktur market terdekat, alias membentuk **Market Structure Shift (MSS)**.
+Secara visual di dalam chart, Displacement ditandai dengan munculnya candle-candle berbadan besar (seringkali marubozu) yang bergerak searah dan panjang. Pergerakan kuat inilah yang akhirnya mematahkan struktur market terdekat, alias membentuk **[[Market Structure Shift]] (MSS)**.
 
 Jika harga hanya perlahan-lahan berbalik setelah menyapu likuiditas, itu artinya institusi belum benar-benar tertarik untuk mengubah tren. Kita butuh bukti berupa kekuatan (Displacement) untuk memastikan bahwa "uang besar" (Smart Money) benar-benar sudah masuk ke market.
 

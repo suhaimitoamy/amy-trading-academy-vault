@@ -12,15 +12,15 @@ Symmetrical Return adalah prinsip bahwa cara harga turun (di sisi kiri kurva) ak
 
 Algoritma tidak suka membuang-buang energi. Saat mereka menggerakkan harga kembali ke titik awal (Original Consolidation), mereka akan melihat "peta" yang sudah mereka buat sebelumnya di sisi kiri kurva. Mari kita lihat dua skenario utamanya:
 
-### 1. Simetri Ruang Kosong (Low Resistance)
+### 1. Simetri Ruang Kosong (Low [[Resistance]])
 
 Katakanlah pada hari Selasa, harga emas (XAUUSD) anjlok $20 hanya dalam dua candle H1, meninggalkan FVG besar dan tidak ada struktur pendukung. Jatuhnya sangat cepat.
 
 Lalu pada hari Kamis, terjadi *Smart Money Reversal* di bawah. Harga kini berada di sisi kanan kurva dan mulai naik. Apa yang akan terjadi saat harga memasuki area "anjlok $20" tadi?
 
-Harga akan **naik dengan kecepatan yang sama** saat ia turun! Karena tidak ada *support/resistance* atau blok pesanan yang terbentuk di sisi kiri, area itu adalah ruang hampa (Low Resistance [[Liquidity Run]]). Harga akan menembusnya seperti pisau panas memotong mentega.
+Harga akan **naik dengan kecepatan yang sama** saat ia turun! Karena tidak ada *[[Support|support]]/[[Resistance|resistance]]* atau blok pesanan yang terbentuk di sisi kiri, area itu adalah ruang hampa (Low [[Resistance]] [[Liquidity Run]]). Harga akan menembusnya seperti pisau panas memotong mentega.
 
-### 2. Simetri Konsolidasi (High Resistance)
+### 2. Simetri Konsolidasi (High [[Resistance]])
 
 Sekarang bayangkan skenario lain. Di sisi kiri kurva, harga turun perlahan. Ia turun, lalu *sideways* panjang, turun lagi, lalu *sideways* lagi yang sangat berantakan (choppy). Banyak jarum (wick) di mana-mana.
 

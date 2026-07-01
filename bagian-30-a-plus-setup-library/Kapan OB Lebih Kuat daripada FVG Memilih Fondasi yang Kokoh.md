@@ -52,7 +52,7 @@ Itulah sebabnya, saat market membutuhkan retracement yang lebih penuh, OB sering
 [[Order Block]] bisa lebih kuat daripada FVG karena market tidak selalu ingin melakukan mitigasi dangkal. Kadang market perlu kembali lebih dalam ke area yang benar-benar menjadi asal dorongan, terutama jika:
 
 * sebelumnya ada **[[Liquidity Sweep]]** yang penting
-* terjadi **Market Structure Shift (MSS)** yang jelas
+* terjadi **[[Market Structure Shift]] (MSS)** yang jelas
 * market sedang menata ulang order flow
 * atau retracement dangkal belum cukup untuk menyeimbangkan posisi
 
@@ -301,7 +301,7 @@ Kalau banyak jawaban “ya”, maka OB lebih layak dijadikan area utama.
 * **[[Order Block]] (OB)**: area candle terakhir sebelum pergerakan impulsif yang menunjukkan jejak komitmen institusional
 * **[[Fair Value Gap]] (FVG)**: area imbalance harga yang terbentuk akibat displacement cepat
 * **[[Liquidity Sweep]]**: pengambilan liquidity di area BSL atau SSL
-* **Market Structure Shift (MSS)**: perubahan struktur yang mengonfirmasi pergeseran arah
+* **[[Market Structure Shift]] (MSS)**: perubahan struktur yang mengonfirmasi pergeseran arah
 * **[[Mean Threshold]]**: titik tengah atau 50% dari [[Order Block]]
 * **Displacement**: dorongan harga yang kuat, cepat, dan tegas
 * **Delivery**: proses market bergerak menuju target liquidity

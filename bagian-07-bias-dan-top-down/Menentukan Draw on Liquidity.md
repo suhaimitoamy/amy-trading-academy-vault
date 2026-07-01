@@ -20,7 +20,7 @@ Harga ditarik ke luar untuk "berburu" *Stop Loss* yang terkumpul di area-area pu
 
 * **Old Highs / Old Lows:** Puncak atau dasar yang terbentuk beberapa hari, minggu, atau bulan yang lalu.
 * **Previous Day High / Low (PDH/PDL):** Puncak dan dasar hari kemarin (sudah dibahas di bab sebelumnya).
-* **Equal Highs / Equal Lows (EQH/EQL):** Dua pucuk atau dua dasar yang tingginya hampir sama rata (sering disebut sebagai *Double Top* atau *Double Bottom* oleh trader ritel). Trader ritel sangat percaya level ini "kuat" sebagai *Support/Resistance*, sehingga mereka menaruh jutaan dolar *Stop Loss* tepat di baliknya. Bagi Smart Money, EQH/EQL adalah **prasmanan likuiditas** yang sangat lezat!
+* **Equal Highs / Equal Lows (EQH/EQL):** Dua pucuk atau dua dasar yang tingginya hampir sama rata (sering disebut sebagai *Double Top* atau *Double Bottom* oleh trader ritel). Trader ritel sangat percaya level ini "kuat" sebagai *[[Support]]/[[Resistance]]*, sehingga mereka menaruh jutaan dolar *Stop Loss* tepat di baliknya. Bagi Smart Money, EQH/EQL adalah **prasmanan likuiditas** yang sangat lezat!
 
 ### 2. Rebalance ([[Internal Liquidity]])
 
@@ -33,7 +33,7 @@ Harga ditarik kembali ke "dalam" untuk mengisi area yang pengiriman harganya tid
 Menentukan DOL adalah langkah pamungkas setelah kamu menentukan *Daily Bias*. Jika kamu tahu biasnya naik, pertanyaan selanjutnya adalah: "Naik sampai mana?"
 
 1. **Lihat Sebelah Kiri Chart (Look Left):** Jika harga sedang naik kencang, geser layarmu ke kiri. Apa hal paling menarik yang ada di atas harga saat ini? Apakah ada *Old High* dari minggu lalu? Apakah ada sebuah FVG Daily yang sangat besar dan belum terisi?
-2. **Identifikasi Titik Resistensi Terlemah:** Harga selalu memilih jalan yang paling sedikit hambatannya (*path of least resistance*). Ia akan tertarik ke level likuiditas yang paling dekat dan paling "menggoda".
+2. **Identifikasi Titik Resistensi Terlemah:** Harga selalu memilih jalan yang paling sedikit hambatannya (*path of least [[Resistance|resistance]]*). Ia akan tertarik ke level likuiditas yang paling dekat dan paling "menggoda".
 3. **Gunakan Sebagai Take Profit (TP):** DOL adalah tempat terbaik, teraman, dan paling logis untuk meletakkan target Take Profit-mu. Jangan pernah berkhayal harga akan terus naik selamanya. Begitu harga menyentuh DOL, tugasmu selesai. Ambil profitmu dan tutup laptop.
 
 ## Kesimpulan
