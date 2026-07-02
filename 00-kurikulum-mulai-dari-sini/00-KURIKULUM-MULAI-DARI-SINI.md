@@ -55,3 +55,37 @@ Gunakan halaman ini sebagai **GPS Belajar** Anda. Ikuti jalurnya dari Level 1 sa
 ---
 > [!tip] Cara Menggunakan Kurikulum Ini
 > Klik *link* biru di atas satu per satu. **Tandai atau ceklis** jika Anda sudah merasa menguasai materi tersebut. Jangan melompat ke Level 3 jika Level 1 dan 2 belum fasih! Selamat belajar! 🚀
+
+---
+
+## 🧠 Deep Dive Tambahan
+
+Gunakan bagian ini setelah Level 4 mulai terasa stabil.
+
+- [[NWOG dan NDOG]]
+- [[LV vs FVG]]
+- [[Seasonal Tendency dan COT Report Gold]]
+- [[Rebalance Berhasil dan Gagal]]
+- [[FVG Presisi vs FVG Luas]]
+- [[Narrative Bias]]
+- [[Analysis Freeze]]
+- [[Backtest Bias]]
+- [[Overexplaining Market]]
+- [[Pindah Metode]]
+
+## 🥋 Sistem Sabuk (Gamifikasi)
+
+Sistem Level 1–6 tetap menjadi jalur utama. Sistem sabuk ini hanya layer tambahan agar progres belajar lebih terasa.
+
+| Sabuk | Fokus | Syarat Lulus |
+|---|---|---|
+| 🟢 Putih | Mekanik market dasar | Paham struktur pasar, support/resistance, supply-demand |
+| 🟡 Kuning | Bahasa liquidity | Bisa menandai BSL, SSL, internal dan external liquidity |
+| 🟠 Oranye | SMC inti | Paham OB, FVG, inducement, sweep, dan grab |
+| 🔵 Biru | Narasi dan waktu | Paham PO3, session, killzone, daily/weekly open |
+| 🟣 Ungu | Eksekusi lanjutan | Paham SMT, MMXM, IFVG, IPDA, dan PD Array |
+| 🔴 Merah | Risk, news, psikologi | Punya jurnal dan checklist sebelum market |
+| ⚫ Hitam | Trader mandiri | Minimal 20 jurnal + 5 live case study pribadi |
+
+> [!important] Catatan Kelulusan
+> Naik sabuk bukan karena sudah membaca, tetapi karena sudah membuktikan pemahaman lewat chart marking, jurnal, dan case study.
