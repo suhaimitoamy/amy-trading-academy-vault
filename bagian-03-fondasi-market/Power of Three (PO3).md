@@ -4,7 +4,7 @@ Bagian 03 — Fondasi Market
 
 # [[Power of Three (PO3)]]
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/04-power-of-three-1782101340652-1.jpg)
+![[04-power-of-three-1782101340652-1.jpg]]
 
 Di bab sebelumnya kita sudah membahas tentang siklus AMD (Accumulation, Manipulation, Distribution). Nah, **[[Power of Three (PO3)]]** adalah wujud nyata dari siklus AMD tersebut yang tercetak di dalam satu batang *Candlestick*. Konsep ini pertama kali dipopulerkan dalam metodologi ICT (Inner Circle Trader).
 
@@ -12,7 +12,7 @@ Dengan memahami PO3, kamu bisa membedah anatomi sebuah candle dan memprediksi pe
 
 ## Anatomi Candle: OHLC
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/04-power-of-three-1782101340652-2.jpg)
+![[04-power-of-three-1782101340652-2.jpg]]
 
 Sebelum masuk ke PO3, ingat kembali bahwa satu batang candle terdiri dari 4 titik harga utama: **Open** (Buka), **High** (Tertinggi), **Low** (Terendah), dan **Close** (Tutup).
 
@@ -20,7 +20,7 @@ Trader retail biasanya hanya melihat body hijau (bullish) atau body merah (beari
 
 ## Membaca AMD di Dalam PO3
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/04-power-of-three-1782101340652-3.jpg)
+![[04-power-of-three-1782101340652-3.jpg]]
 
 Mari kita ambil contoh **Candle Harian (Daily) yang Bullish (Naik)**. Bagaimana cerita [[Power of Three]]-nya terbentuk?
 
@@ -35,7 +35,7 @@ Mari kita ambil contoh **Candle Harian (Daily) yang Bullish (Naik)**. Bagaimana 
 
 ## Cara Menggunakan PO3 dalam Trading
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/04-power-of-three-1782101340652-4.jpg)
+![[04-power-of-three-1782101340652-4.jpg]]
 
 Konsep [[Power of Three]] ini adalah senjata yang sangat mematikan jika digabungkan dengan analisa Tren (Market Structure).
 

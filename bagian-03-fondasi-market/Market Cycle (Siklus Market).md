@@ -4,13 +4,13 @@ Bagian 03 — Fondasi Market
 
 # [[Market Cycle (Siklus Market)]]
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/06-market-cycle-1782104571812-1.jpg)
+![[06-market-cycle-1782104571812-1.jpg]]
 
 Kalau sebelumnya kita membedah market dari skala kecil (seperti *[[Power of Three]]* di dalam satu candle), sekarang kita akan mundur sedikit (*zoom out*). Kalau kita melihat chart dari kacamata burung (timeframe besar seperti H4 atau Daily), kita akan melihat sebuah pola raksasa yang terus berulang sepanjang masa. Ini disebut **Market Cycle** atau Siklus Market.
 
 ## Musim dalam Trading
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/06-market-cycle-1782104571812-2.jpg)
+![[06-market-cycle-1782104571812-2.jpg]]
 
 Market tidak bergerak secara acak. Ia bergerak mengikuti pola musiman layaknya musim di alam (semi, panas, gugur, dingin). Dalam metodologi Wyckoff dan Smart Money Concepts, ada 4 fase utama yang membentuk satu siklus penuh pergerakan harga:
 
@@ -44,7 +44,7 @@ Bayangkan tengkulak beras. Mereka akan menimbun beras di gudang saat harga sedan
 
 ## Cara Menggunakan Siklus Ini
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/06-market-cycle-1782104571812-3.jpg)
+![[06-market-cycle-1782104571812-3.jpg]]
 
 Kesalahan terbesar trader retail adalah tidak tahu mereka sedang berada di fase apa. **Kamu tidak boleh menggunakan strategi yang sama di fase yang berbeda.**
 

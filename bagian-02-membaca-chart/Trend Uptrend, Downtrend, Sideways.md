@@ -4,7 +4,7 @@ Bagian 02 — Membaca Chart
 
 # Trend: Uptrend, Downtrend, Sideways
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/07-trend-uptrend-downtrend-sideways-1782021925412-1.jpg)
+![[07-trend-uptrend-downtrend-sideways-1782021925412-1.jpg]]
 
 Ada pepatah paling legendaris di dunia trading yang berbunyi: *"Trend is your friend until it bends"* (Trend adalah temanmu sampai dia berbelok). Pepatah ini bukan cuma kata-kata bijak, tapi hukum alam di market. Melawan trend sama konyolnya dengan berenang melawan arus sungai yang deras; kamu hanya akan buang-buang tenaga dan akhirnya tenggelam.
 
@@ -12,7 +12,7 @@ Di bab sebelumnya, kita sudah belajar cara menemukan "pos istirahat" yaitu **Swi
 
 ## 1. Uptrend (Trend Naik)
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/07-trend-uptrend-downtrend-sideways-1782021925412-2.jpg)
+![[07-trend-uptrend-downtrend-sideways-1782021925412-2.jpg]]
 
 Sebuah pasar dikatakan sedang **Uptrend** jika ia membentuk tangga yang menanjak ke atas. Syarat sah sebuah Uptrend adalah munculnya formasi:
 
@@ -25,7 +25,7 @@ Sebuah pasar dikatakan sedang **Uptrend** jika ia membentuk tangga yang menanjak
 
 ## 2. Downtrend (Trend Turun)
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/07-trend-uptrend-downtrend-sideways-1782021925412-3.jpg)
+![[07-trend-uptrend-downtrend-sideways-1782021925412-3.jpg]]
 
 Kebalikannya, sebuah pasar dikatakan sedang **Downtrend** jika ia membentuk tangga yang menurun ke bawah. Syarat sah Downtrend adalah formasi:
 
@@ -38,7 +38,7 @@ Kebalikannya, sebuah pasar dikatakan sedang **Downtrend** jika ia membentuk tang
 
 ## 3. Sideways / Ranging (Pasar Datar)
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/07-trend-uptrend-downtrend-sideways-1782021925412-4.jpg)
+![[07-trend-uptrend-downtrend-sideways-1782021925412-4.jpg]]
 
 Sayangnya, market tidak selamanya bergerak lurus ke atas atau ke bawah. Faktanya, 70% waktu market dihabiskan untuk bergerak ke samping alias **Sideways**.
 
@@ -50,7 +50,7 @@ Sebuah pasar dikatakan Sideways jika rangkaian [[Swing High dan Swing Low]]-nya 
 
 ## Membaca Peta Sebelum Berjalan
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/07-trend-uptrend-downtrend-sideways-1782021925412-5.jpg)
+![[07-trend-uptrend-downtrend-sideways-1782021925412-5.jpg]]
 
 Sekarang kamu punya alat untuk membaca "peta jalan" di chart. Langkah pertama sebelum kamu masuk ke market adalah bertanya pada dirimu sendiri: *"Kita lagi ada di jalan yang mana nih? Tangga naik, tangga turun, atau lagi macet-macetan di kotak?"*
 

@@ -4,7 +4,7 @@ Bagian 04 — Liquidity
 
 # [[Liquidity Pool]]
 
-![Gambar materi](images/materi/bagian-04-liquidity/05-liquidity-pool-1782200461674-1.jpg)
+![[05-liquidity-pool-1782200461674-1.jpg]]
 
 Di bab-bab sebelumnya, kita sudah membedah likuiditas secara spesifik: [[Buy Side Liquidity]] (BSL) di atas harga, dan [[Sell Side Liquidity]] (SSL) di bawah harga. Kita juga sudah membahas bentuk ekstremnya, yaitu [[Equal High dan Equal Low]]. Sekarang, mari kita satukan konsep-konsep tersebut ke dalam satu istilah payung besar yang sering disebut sebagai **[[Liquidity Pool]]**.
 
@@ -12,7 +12,7 @@ Memahami [[Liquidity Pool]] akan mengubah caramu melihat pergerakan harga. Kamu 
 
 ## [[Apa Itu Liquidity]] Pool?
 
-![Gambar materi](images/materi/bagian-04-liquidity/05-liquidity-pool-1782200461674-2.jpg)
+![[05-liquidity-pool-1782200461674-2.jpg]]
 
 Bayangkan sebuah padang pasir yang luas. Di padang pasir tersebut, hewan-hewan tidak tersebar secara merata. Mereka akan berkumpul di satu tempat: **sumber air (oasis)**, karena mereka membutuhkannya untuk bertahan hidup. Di dunia trading, institusi raksasa (Smart Money) adalah "hewan besar" yang butuh bertahan hidup, dan tumpukan order (uang) trader ritel adalah sumber airnya.
 
@@ -22,7 +22,7 @@ Harga di market jarang sekali bergerak ke area kosong tanpa alasan. Algoritma ([
 
 ## Mengapa [[Liquidity Pool]] Terbentuk?
 
-![Gambar materi](images/materi/bagian-04-liquidity/05-liquidity-pool-1782200461674-3.jpg)
+![[05-liquidity-pool-1782200461674-3.jpg]]
 
 Kamu mungkin bertanya, "Kenapa order-order itu bisa menumpuk di satu tempat? Kenapa tidak menyebar rata saja?" Jawabannya terletak pada bagaimana industri edukasi trading ritel bekerja selama puluhan tahun.
 
@@ -32,7 +32,7 @@ Keseragaman inilah yang menciptakan kantong-kantong (pools) likuiditas yang sang
 
 ## Bentuk-Bentuk Klasik [[Liquidity Pool]]
 
-![Gambar materi](images/materi/bagian-04-liquidity/05-liquidity-pool-1782200461674-4.jpg)
+![[05-liquidity-pool-1782200461674-4.jpg]]
 
 Berdasarkan pembahasan kita sejauh ini, berikut adalah lokasi-lokasi favorit di mana [[Liquidity Pool]] terbentuk:
 
@@ -43,7 +43,7 @@ Berdasarkan pembahasan kita sejauh ini, berikut adalah lokasi-lokasi favorit di 
 
 ## Cara Menggunakan [[Liquidity Pool]] dalam Trading
 
-![Gambar materi](images/materi/bagian-04-liquidity/05-liquidity-pool-1782200461674-5.jpg)
+![[05-liquidity-pool-1782200461674-5.jpg]]
 
 Setelah kamu bisa mengidentifikasi di mana [[Liquidity Pool]] berada, apa yang harus kamu lakukan? Dalam metodologi SMC/ICT, kita menggunakan [[Liquidity Pool]] untuk dua fungsi krusial:
 

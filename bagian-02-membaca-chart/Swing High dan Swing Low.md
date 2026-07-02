@@ -4,7 +4,7 @@ Bagian 02 — Membaca Chart
 
 # [[Swing High dan Swing Low]]
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/06-swing-high-swing-low-1782019246904-1.jpg)
+![[06-swing-high-swing-low-1782019246904-1.jpg]]
 
 Kalau kamu perhatikan baik-baik, harga di pasar itu tidak pernah bergerak dalam satu garis lurus yang mulus seperti roket. Harga lebih mirip seperti gelombang lautan, atau seperti orang yang sedang kelelahan mendaki tangga: naik beberapa langkah, berhenti, mundur sedikit untuk ambil napas, lalu naik lagi.
 
@@ -12,7 +12,7 @@ Titik-titik tempat harga "berhenti dan berbalik arah" inilah yang kita sebut seb
 
 ## Analogi Mendaki Gunung
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/06-swing-high-swing-low-1782019246904-2.jpg)
+![[06-swing-high-swing-low-1782019246904-2.jpg]]
 
 Bayangkan kamu sedang mendaki sebuah gunung tinggi. Tentu kamu nggak mungkin berjalan terus-terusan dari bawah sampai ke puncak tanpa berhenti, kan?
 
@@ -22,7 +22,7 @@ Chart trading beroperasi persis seperti itu. Swing High adalah titik harga berhe
 
 ## Cara Mengenali [[Swing High dan Swing Low]]
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/06-swing-high-swing-low-1782019246904-3.jpg)
+![[06-swing-high-swing-low-1782019246904-3.jpg]]
 
 Lalu, bagaimana cara memastikan bahwa sebuah titik itu benar-benar Swing High atau Swing Low, bukan sekadar riak-riak kecil yang menipu mata? Secara teknikal, kita menggunakan aturan tiga candle (3-candle formation):
 
@@ -50,7 +50,7 @@ Bentuknya menyerupai huruf "V" atau sebuah mangkok.
 
 ## Tulang Punggung Pergerakan Market
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/06-swing-high-swing-low-1782019246904-4.jpg)
+![[06-swing-high-swing-low-1782019246904-4.jpg]]
 
 Kenapa kita repot-repot belajar mencari [[Swing High dan Swing Low]]? Karena kedua titik inilah yang menjadi **tulang punggung** atau pondasi utama pergerakan harga.
 

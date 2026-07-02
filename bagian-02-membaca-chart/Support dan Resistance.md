@@ -4,7 +4,7 @@ Bagian 02 — Membaca Chart
 
 # [[Support dan Resistance]]
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/08-support-resistance-1782022763800-1.jpg)
+![[08-support-resistance-1782022763800-1.jpg]]
 
 Pernahkah kamu memperhatikan sebuah chart, lalu menyadari bahwa harga sering kali memantul-mantul di angka yang itu-itu saja? Harga turun ke angka X, lalu memantul naik. Bulan depannya turun lagi ke angka X, eh memantul naik lagi seolah-olah ada tembok tak kasat mata di sana. Fenomena inilah yang disebut dengan **[[Support]]** dan **[[Resistance]] (SnR)**.
 
@@ -12,7 +12,7 @@ Pernahkah kamu memperhatikan sebuah chart, lalu menyadari bahwa harga sering kal
 
 ## Analogi: Bola Karet di Dalam Kamar
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/08-support-resistance-1782022763800-2.jpg)
+![[08-support-resistance-1782022763800-2.jpg]]
 
 Bayangkan kamu memegang sebuah bola karet (ini adalah harga), dan kamu sedang berdiri di dalam sebuah kamar tertutup.
 
@@ -26,7 +26,7 @@ Sekarang, lemparkan bola karet tadi kuat-kuat ke atas. Saat bola menabrak **Plaf
 
 ## Pertukaran Peran (Role Reversal)
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/08-support-resistance-1782022763800-3.jpg)
+![[08-support-resistance-1782022763800-3.jpg]]
 
 Nah, cerita si bola karet ini tidak berhenti di situ saja. Dalam kondisi pasar yang sedang trending kencang, tembok-tembok ini bisa saja hancur diterjang! Ini yang kita sebut dengan **Breakout**.
 
@@ -38,7 +38,7 @@ Dalam bahasa trading, fenomena luar biasa ini disebut *[[Resistance]] Becomes [[
 
 ## Kesalahan Fatal Pemula dalam SnR
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/08-support-resistance-1782022763800-4.jpg)
+![[08-support-resistance-1782022763800-4.jpg]]
 
 **Mitos Terbesar:** [[Support dan Resistance]] adalah sebuah *Garis Tipis* (Line).
 

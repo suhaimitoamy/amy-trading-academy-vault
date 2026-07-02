@@ -4,7 +4,7 @@ Bagian 01 — Pemula Nol
 
 # [[Lot, Pip, Point, dan Spread]]
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/05-lot-pip-point-spread-1781963206347-1.jpg)
+![[05-lot-pip-point-spread-1781963206347-1.jpg]]
 
 Di bab sebelumnya kamu sudah paham bagaimana cara mendapat untung dari pasar naik (Buy) maupun turun (Sell). Nah, pertanyaan selanjutnya adalah: *Bagaimana cara menghitung keuntungannya ke dalam bentuk Dolar?*
 
@@ -12,7 +12,7 @@ Untuk bisa menghitung itu, kamu wajib kenalan dengan empat istilah yang paling s
 
 ## 1. LOT (Ukuran Transaksi)
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/05-lot-pip-point-spread-1781963206347-2.jpg)
+![[05-lot-pip-point-spread-1781963206347-2.jpg]]
 
 Kalau kamu pergi ke pasar beli beras, kamu tidak mungkin bilang, "Bu, beli beras 1 biji." Kamu pasti menggunakan satuan ukuran seperti liter, kilogram, atau karung. Di dunia trading, satuan ukuran barang yang kamu beli atau jual disebut **Lot**.
 
@@ -26,7 +26,7 @@ Semakin besar Lot yang kamu gunakan, semakin besar potensi Profitmu. TAPI, poten
 
 ## 2. PIP dan POINT (Jarak Pergerakan Harga)
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/05-lot-pip-point-spread-1781963206347-3.jpg)
+![[05-lot-pip-point-spread-1781963206347-3.jpg]]
 
 Kalau jarak antar kota diukur dengan satuan Kilometer, maka jarak pergerakan harga di chart diukur dengan satuan **Pip** (Percentage in Point) dan **Point**. Ini penting agar trader di seluruh dunia punya bahasa yang sama. Daripada bilang "harga emas naik 2 dolar", trader lebih suka bilang "Gold naik 20 Pips".
 
@@ -43,7 +43,7 @@ Menghitung Pip di Gold itu sangat gampang! Pergerakan harga sebesar $1 di Gold s
 
 ## Cara Menghitung Profit (Lot x Pip)
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/05-lot-pip-point-spread-1781963206347-4.jpg)
+![[05-lot-pip-point-spread-1781963206347-4.jpg]]
 
 Sekarang, mari kita gabungkan Lot dan Pip untuk melihat berapa uang yang kita dapat (atau hilang).
 
@@ -61,7 +61,7 @@ Terlihat menggiurkan pakai Lot besar? Ingat, hitungan itu **berlaku juga untuk L
 
 ## 3. SPREAD (Biaya Broker)
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/05-lot-pip-point-spread-1781963206347-5.jpg)
+![[05-lot-pip-point-spread-1781963206347-5.jpg]]
 
 Pernahkah kamu menukar uang Rupiah ke Dolar di Money Changer? Pasti ada perbedaan antara "Harga Beli" dan "Harga Jual" yang ditetapkan oleh toko tersebut. Selisih itulah yang menjadi keuntungan si pemilik Money Changer. Di dunia trading, ini disebut **Spread**.
 
@@ -76,7 +76,7 @@ Saat kamu melihat harga di aplikasi MetaTrader (MT4/MT5), sebenarnya ada dua gar
 
 ## Kesimpulan
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/05-lot-pip-point-spread-1781963206347-6.jpg)
+![[05-lot-pip-point-spread-1781963206347-6.jpg]]
 
 Sebagai trader, kamu tidak boleh asal menebak-nebak ukuran transaksi. Sebelum masuk market, pastikan kamu selalu tahu **berapa Lot** yang akan dipakai, **berapa Pips** jarak target keuntungannya, dan **berapa Spread** di broker yang kamu gunakan (hindari trading saat ada berita besar karena Spread bisa melebar drastis).
 

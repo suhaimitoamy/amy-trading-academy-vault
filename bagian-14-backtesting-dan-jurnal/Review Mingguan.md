@@ -43,7 +43,7 @@ Baca kembali catatan psikologimu. Apakah minggu ini kamu sering merasa marah? Ap
 
 [[Review Mingguan]] tidak hanya soal melihat ke belakang, tapi juga mempersiapkan diri ke depan. Setelah mengevaluasi minggu lalu, buatlah **1 atau 2 aturan baru** untuk memperbaiki kesalahanmu di minggu depan.
 
-Misalnya, dari review minggu ini kamu menyadari bahwa kamu rugi besar karena nekat trading 15 menit sebelum berita *Non-Farm Payroll (NFP)* rilis. Maka, *Action Plan* kamu untuk minggu depan adalah: *"Saya tidak akan membuka posisi baru 1 jam sebelum berita warna merah (High Impact) rilis."* Tulis aturan ini besar-besar dan tempel di dekat monitormu!
+Misalnya, dari review minggu ini kamu menyadari bahwa kamu rugi besar karena nekat trading 15 menit sebelum berita *[[Non-Farm Payroll (NFP)]]* rilis. Maka, *Action Plan* kamu untuk minggu depan adalah: *"Saya tidak akan membuka posisi baru 1 jam sebelum berita warna merah (High Impact) rilis."* Tulis aturan ini besar-besar dan tempel di dekat monitormu!
 
 ## Kesimpulan
 

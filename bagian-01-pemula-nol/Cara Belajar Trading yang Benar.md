@@ -4,7 +4,7 @@ Bagian 01 — Pemula Nol
 
 # [[Cara Belajar Trading yang Benar]]
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/09-cara-belajar-trading-yang-benar-1781970022566-1.jpg)
+![[09-cara-belajar-trading-yang-benar-1781970022566-1.jpg]]
 
 Selamat! Kamu sudah sampai di bab terakhir dari Bagian 01. Sebelum kita benar-benar masuk ke "daging" materi seperti cara membaca candlestick dan pola harga (Price Action) di bagian selanjutnya, kita harus menyepakati satu hal: **Bagaimana cara belajar trading yang efektif agar waktu dan uangmu tidak terbuang sia-sia?**
 
@@ -12,7 +12,7 @@ Di luar sana, banyak pemula yang belajar selama 3 tahun tapi tidak ada kemajuan,
 
 ## 1. Jangan Jadi "Si Kutu Loncat" (System Hopper)
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/09-cara-belajar-trading-yang-benar-1781970022566-2.jpg)
+![[09-cara-belajar-trading-yang-benar-1781970022566-2.jpg]]
 
 Ini adalah penyakit paling umum nomor satu. Hari ini kamu belajar teknikal [[Support]] & [[Resistance]]. Besok karena kamu loss 2 kali, kamu merasa strategi itu jelek. Kamu ganti belajar indikator RSI. Lusa loss lagi, kamu ganti belajar Smart Money Concept (SMC). Minggu depannya ganti lagi belajar Elliott Wave.
 
@@ -22,7 +22,7 @@ Pilih SATU metode (di [[Amy FX Academy]] kita akan fokus pada Price Action dan S
 
 ## 2. Latihan Backtest dan Forward Test
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/09-cara-belajar-trading-yang-benar-1781970022566-3.jpg)
+![[09-cara-belajar-trading-yang-benar-1781970022566-3.jpg]]
 
 Belajar teori dari membaca website atau menonton video saja tidak akan membuatmu bisa trading. Kamu butuh jam terbang. Bagaimana cara mendapatkan jam terbang tanpa kehilangan uang asli?
 
@@ -31,7 +31,7 @@ Belajar teori dari membaca website atau menonton video saja tidak akan membuatmu
 
 ## 3. [[Jurnal Trading]]: Guru Terbaikmu Adalah Kesalahanmu Sendiri
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/09-cara-belajar-trading-yang-benar-1781970022566-4.jpg)
+![[09-cara-belajar-trading-yang-benar-1781970022566-4.jpg]]
 
 Tidak ada trader hebat yang tidak punya jurnal. [[Jurnal Trading]] bukanlah sekadar mencatat "Hari ini untung $5" atau "Hari ini rugi $10". [[Jurnal Trading]] yang benar harus berisi alasan *mengapa* kamu melakukan Buy atau Sell.
 
@@ -56,7 +56,7 @@ Kalau kamu merasakan adrenalin yang luar biasa saat trading, jantung berdebar ke
 
 ## Langkah Selanjutnya...
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/09-cara-belajar-trading-yang-benar-1781970022566-5.jpg)
+![[09-cara-belajar-trading-yang-benar-1781970022566-5.jpg]]
 
 Sekarang kamu sudah memiliki fondasi dasar yang sangat kuat. Kamu tahu bedanya investasi dan trading, kamu tahu apa itu Pip dan Lot, kamu tahu fungsi krusial dari Stop Loss, dan kamu tahu cara belajar yang benar.
 

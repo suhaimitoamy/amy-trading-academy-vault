@@ -4,7 +4,7 @@ Bagian 03 — Fondasi Market
 
 # [[Expansion, Retracement, Reversal, Consolidation]]
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/02-expansion-retracement-reversal-consolidation-1782042656063-1.jpg)
+![[02-expansion-retracement-reversal-consolidation-1782042656063-1.jpg]]
 
 Market itu ibarat makhluk hidup, dia punya cara bernafas dan ritme geraknya sendiri. Salah satu kesalahan terbesar trader pemula adalah mengira harga akan bergerak naik atau turun seperti garis lurus yang digambar pakai penggaris. Kenyataannya, harga bergerak secara dinamis melewati empat fase utama.
 
@@ -12,7 +12,7 @@ Dalam ilmu *Smart Money Concepts (SMC)*, kita membagi pergerakan market menjadi 
 
 ## 1. Consolidation (Konsolidasi)
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/02-expansion-retracement-reversal-consolidation-1782042656063-2.jpg)
+![[02-expansion-retracement-reversal-consolidation-1782042656063-2.jpg]]
 
 Konsolidasi adalah kondisi di mana harga hanya mondar-mandir di area sempit, naik turun secara terbatas tanpa arah yang jelas (sideways). Di sini belum ada pemenang antara kubu Pembeli (Buyer) dan Penjual (Seller).
 
@@ -23,7 +23,7 @@ Ini adalah fase *Build-up* atau pengumpulan energi. Smart Money sedang diam-diam
 
 ## 2. Expansion (Ekspansi / Momentum)
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/02-expansion-retracement-reversal-consolidation-1782042656063-3.jpg)
+![[02-expansion-retracement-reversal-consolidation-1782042656063-3.jpg]]
 
 Expansion adalah momen ketika harga "meledak" dan melesat cepat ke satu arah (naik tajam atau turun tajam), menembus area Consolidation tadi. Gerakan ini sangat kencang dan meninggalkan *candle-candle* besar (sering disebut marubozu atau momentum candle).
 
@@ -32,7 +32,7 @@ Smart Money akhirnya mengeksekusi pesanan besar mereka. Mereka menekan pedal gas
 
 ## 3. Retracement (Pullback / Koreksi)
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/02-expansion-retracement-reversal-consolidation-1782042656063-4.jpg)
+![[02-expansion-retracement-reversal-consolidation-1782042656063-4.jpg]]
 
 Setelah berlari kencang (Expansion), market pasti akan kehabisan tenaga sejenak. Retracement adalah pergerakan berlawanan arah sementara untuk "mengambil napas" sebelum melanjutkan arah utamanya yang tadi.
 
@@ -46,7 +46,7 @@ Tugas kita sebagai trader SMC adalah masuk (entry) justru pada saat harga memant
 
 ## 4. Reversal (Pembalikan Arah)
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/02-expansion-retracement-reversal-consolidation-1782042656063-5.jpg)
+![[02-expansion-retracement-reversal-consolidation-1782042656063-5.jpg]]
 
 Reversal terjadi ketika harga tidak sekadar mengambil napas (Retracement), tapi benar-benar putar balik 180 derajat membentuk tren baru. Misalnya, dari yang tadinya sedang uptrend kuat, tiba-tiba patah arah menjadi downtrend.
 

@@ -4,7 +4,7 @@ Bagian 03 — Fondasi Market
 
 # [[Displacement dan Momentum]]
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/08-displacement-dan-momentum-1782176308111-1.jpg)
+![[08-displacement-dan-momentum-1782176308111-1.jpg]]
 
 Di bab sebelumnya kita belajar bahwa [[Market Structure Shift]] (MSS) tidak akan sah kalau tidak ada **Displacement**. Tapi sebenarnya, apa sih wujud Displacement itu di dalam chart? Dan kenapa ini jadi kunci rahasia trader SMC/ICT?
 
@@ -12,7 +12,7 @@ Sederhananya: Displacement adalah bukti otentik alias "sidik jari" bahwa Institu
 
 ## Mengenal Displacement (Dorongan Kuat)
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/08-displacement-dan-momentum-1782176308111-2.jpg)
+![[08-displacement-dan-momentum-1782176308111-2.jpg]]
 
 Displacement terjadi ketika harga meledak ke satu arah dengan tenaga yang sangat besar dan sangat cepat. Trader retail dengan modal $1.000 atau bahkan $100.000 tidak akan pernah bisa membuat Displacement. Hanya Bank Sentral atau institusi dengan modal miliaran dolar yang bisa melakukannya.
 
@@ -25,7 +25,7 @@ Displacement terjadi ketika harga meledak ke satu arah dengan tenaga yang sangat
 
 ## Apa Bedanya dengan Momentum?
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/08-displacement-dan-momentum-1782176308111-3.jpg)
+![[08-displacement-dan-momentum-1782176308111-3.jpg]]
 
 Momentum adalah kecepatan. Jika Displacement adalah aksi "menginjak pedal gas", maka Momentum adalah angka di speedometer kamu (kecepatannya).
 
@@ -36,7 +36,7 @@ Asap tebal dan jejak ban itulah yang kita cari di chart. Itulah jejak kaki para 
 
 ## Jangan Tertipu Breakout Palsu
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/08-displacement-dan-momentum-1782176308111-4.jpg)
+![[08-displacement-dan-momentum-1782176308111-4.jpg]]
 
 Coba ingat-ingat, berapa kali kamu melihat [[Support|support]] atau [[Resistance|resistance]] ditembus, lalu kamu ikut *entry*, eh ternyata harganya balik lagi ke arah asal (fakeout)?
 
@@ -47,7 +47,7 @@ No Displacement = No Trade. Kalau tidak ada ledakan harga yang nyata, lebih baik
 
 ## Cara Memanfaatkannya
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/08-displacement-dan-momentum-1782176308111-5.jpg)
+![[08-displacement-dan-momentum-1782176308111-5.jpg]]
 
 Sebagai trader retail yang cerdas, kita tidak bertugas memicu ledakan harga. Kita adalah peselancar. Kita menunggu sampai ombak besar (Displacement) itu muncul di chart.
 

@@ -50,7 +50,7 @@ Sebaliknya, kalau harga hanya bergerak naik turun di tengah range, tidak mengamb
 * Apakah [[Stop Loss dan Take Profit]] objektif?
 * Apakah ada alasan kuat untuk tidak trade?
 
-![Gambar materi](https://i.ibb.co/nNs556b1/0f1625eaed29.jpg)
+![[0f1625eaed29.jpg]]
 
 Materi ini disusun ulang dari Materi Trading Amy untuk bagian advanced 16–30, dengan gaya bahasa [[Amy FX Academy]] dan istilah teknis trading tetap dipertahankan.
 

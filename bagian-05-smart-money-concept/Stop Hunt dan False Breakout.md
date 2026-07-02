@@ -12,6 +12,8 @@ Mari kita bedah pelan-pelan agar kamu tidak lagi jadi korban yang "ditipu" oleh 
 
 ## Apa itu Stop Hunt?
 
+![[02-stop-hunt-dan-false-breakout-1782957537230-1.jpg]]
+
 Bayangkan kamu sedang memancing. Kamu butuh umpan, kan? Nah, di market finansial, Smart Money sedang memancing likuiditas, dan umpannya adalah pergerakan harga yang seolah-olah "menjanjikan".
 
 **Stop Hunt** (perburuan Stop Loss) adalah pergerakan harga yang disengaja dan cepat untuk menyentuh area di mana banyak trader ritel meletakkan Stop Loss mereka.
@@ -29,6 +31,8 @@ Jadi, Smart Money akan "menekan" harga turun sedikit, menembus area [[Support]] 
 
 ## Apa itu False Breakout?
 
+![[02-stop-hunt-dan-false-breakout-1782957537230-2.jpg]]
+
 Sekarang kita lihat dari kacamata trader ritel yang trading pakai ilmu klasik.
 
 Ketika harga mendekati level [[Resistance]] yang kuat, trader ritel bersiap. Buku-buku trading klasik mengajarkan: "Jika harga berhasil menembus [[Resistance]] (Breakout), itu tanda trend akan berlanjut naik. Siap-siap Buy!"
@@ -43,6 +47,8 @@ Mereka akan bilang: "Wah, sialan, ternyata itu cuma **False Breakout** (Breakout
 
 ## Ciri-ciri Stop Hunt / False Breakout di Chart
 
+![[02-stop-hunt-dan-false-breakout-1782957537230-3.jpg]]
+
 Lalu bagaimana cara kita mengenali pergerakan manipulatif ini? Ada beberapa tanda khas yang bisa kamu latih mata kamu untuk melihatnya:
 
 1. **Pergerakan Sangat Cepat (Spike/Wick)**  
@@ -53,6 +59,8 @@ Lalu bagaimana cara kita mengenali pergerakan manipulatif ini? Ada beberapa tand
    Setelah harga menyapu level tersebut, pergerakan balik arahnya biasanya sangat kuat dan meyakinkan (ada momentum besar). Harga tidak ragu-ragu untuk lari menjauh dari area manipulasi tadi.
 
 ## Bagaimana Cara Menghindarinya? (Atau Malah Memanfaatkannya)
+
+![[02-stop-hunt-dan-false-breakout-1782957537230-4.jpg]]
 
 Kamu tidak bisa menghentikan Stop Hunt, karena itu hukum alam di market. Tapi kamu bisa merubah strategi kamu agar tidak terus-terusan jadi korban.
 

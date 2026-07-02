@@ -4,7 +4,7 @@ Bagian 01 — Pemula Nol
 
 # [[Leverage, Margin, Equity, dan Balance]]
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/06-leverage-margin-equity-balance-1781963571247-1.jpg)
+![[06-leverage-margin-equity-balance-1781963571247-1.jpg]]
 
 Pernahkah kamu bertanya-tanya, bagaimana mungkin modal cuma Rp1.500.000 ($100) tapi bisa dipakai untuk bertransaksi emas yang nilai aslinya bernilai puluhan juta rupiah? Jawabannya ada pada empat "Mantra Sakti" yang ada di aplikasi tradingmu: **[[Leverage, Margin, Equity, dan Balance]].**
 
@@ -12,7 +12,7 @@ Istilah-istilah ini selalu muncul di layar aplikasi MetaTrader (MT4/MT5) bagian 
 
 ## 1. Leverage: "Dongkrak" Modal dari Broker
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/06-leverage-margin-equity-balance-1781963571247-2.jpg)
+![[06-leverage-margin-equity-balance-1781963571247-2.jpg]]
 
 Bayangkan kamu ingin membeli mobil bekas seharga Rp100 juta untuk dijual lagi. Tapi uang di dompetmu cuma ada Rp1 juta. Mustahil kan? Kecuali... ada orang kaya (Broker) yang bersedia meminjamkanmu sisa Rp99 juta, asalkan kamu titipkan Rp1 jutamu itu sebagai jaminan.
 
@@ -26,7 +26,7 @@ Leverage besar membuatmu bisa membuka lot yang besar meski modalmu kecil. Potens
 
 ## 2. Margin: Uang Jaminan yang Ditahan
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/06-leverage-margin-equity-balance-1781963571247-3.jpg)
+![[06-leverage-margin-equity-balance-1781963571247-3.jpg]]
 
 Masih ingat cerita beli mobil bekas tadi? Uang Rp1 juta milikmu yang harus **ditahan/dititipkan** ke Broker sebagai jaminan transaksi disebut **Margin** (atau Used Margin).
 
@@ -36,7 +36,7 @@ Setiap kali kamu menekan tombol Buy atau Sell, broker akan langsung menahan seba
 
 ## 3. Balance: Uang Mati di Akunmu
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/06-leverage-margin-equity-balance-1781963571247-4.jpg)
+![[06-leverage-margin-equity-balance-1781963571247-4.jpg]]
 
 **Balance** adalah total saldo uangmu *saat kamu tidak punya posisi terbuka (tidak sedang floating)*. Atau dengan kata lain, ini adalah modal awalku ditambah profit/loss dari posisi-posisi yang **sudah ditutup**.
 
@@ -46,7 +46,7 @@ Loh, kenapa tetap? Karena posisinya belum resmi ditutup. Balance hanya akan beru
 
 ## 4. Equity: Uang Nyata di Detik Ini (Real-Time)
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/06-leverage-margin-equity-balance-1781963571247-5.jpg)
+![[06-leverage-margin-equity-balance-1781963571247-5.jpg]]
 
 Kalau Balance itu uang yang sudah resmi hak milikmu, maka **Equity** adalah nilai nyata akunmu detik ini juga, termasuk posisi yang sedang berjalan (floating).
 
@@ -66,7 +66,7 @@ Banyak trader pemula berbohong pada dirinya sendiri. Mereka punya Balance $1000,
 
 ## Kesimpulan
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/06-leverage-margin-equity-balance-1781963571247-6.jpg)
+![[06-leverage-margin-equity-balance-1781963571247-6.jpg]]
 
 Saat kamu sedang trading, biasakan matamu melihat ke arah **Equity** dan **Free Margin**, bukan Balance. Equity adalah cermin kejujuran dari kondisi akunmu hari ini. Jangan pernah menggunakan Leverage terlalu besar yang membuat Margin-mu terkunci maksimal, karena itu artinya kamu sedang mengemudi di jalan tol dengan rem blong.
 

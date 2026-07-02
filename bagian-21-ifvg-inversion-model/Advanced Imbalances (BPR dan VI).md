@@ -1,7 +1,7 @@
 # Advanced Imbalances (BPR dan VI)
 
 > [!info] Ikhtisar
-> Di luar [[Fair Value Gap]] (FVG) reguler, terdapat struktur ketidakseimbangan (imbalance) yang sangat kuat karena menunjukkan urgensi tinggi dari Smart Money. Mari kita bedah dua senjata rahasia: **Balanced Price Range (BPR)** dan **Volume Imbalance (VI)**.
+> Di luar [[Fair Value Gap]] (FVG) reguler, terdapat struktur ketidakseimbangan (imbalance) yang sangat kuat karena menunjukkan urgensi tinggi dari Smart Money. Mari kita bedah dua senjata rahasia: **[[Balanced Price Range (BPR)]]** dan **Volume Imbalance (VI)**.
 
 ## 1. [[Balanced Price Range (BPR)]]
 **Apa itu?**

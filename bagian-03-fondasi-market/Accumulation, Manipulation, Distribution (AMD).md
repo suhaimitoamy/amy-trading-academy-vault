@@ -4,7 +4,7 @@ Bagian 03 — Fondasi Market
 
 # [[Accumulation, Manipulation, Distribution (AMD)]]
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/03-accumulation-manipulation-distribution-1782043689017-1.jpg)
+![[03-accumulation-manipulation-distribution-1782043689017-1.jpg]]
 
 Pernah nggak kamu ngalamin ini: Kamu pasang posisi Buy karena yakin harga mau naik. Kamu taruh Stop Loss di bawah. Tiba-tiba harga turun tajam sedikit menyentuh Stop Loss kamu, lalu sekejap kemudian terbang tinggi persis ke arah yang kamu tebak?
 
@@ -16,7 +16,7 @@ Institusi besar tidak bisa sembarangan masuk pasar. Mereka butuh memanipulasi em
 
 ### 1. Accumulation (Akumulasi)
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/03-accumulation-manipulation-distribution-1782043689017-2.jpg)
+![[03-accumulation-manipulation-distribution-1782043689017-2.jpg]]
 
 Tahap pertama ini wujudnya persis seperti **Consolidation (sideways)**. Harga hanya bergerak datar di dalam sebuah kotak sempit.
 
@@ -26,7 +26,7 @@ Apa yang dilakukan trader retail di tahap ini? Banyak yang terjebak bermain ping
 
 ### 2. Manipulation (Manipulasi)
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/03-accumulation-manipulation-distribution-1782043689017-3.jpg)
+![[03-accumulation-manipulation-distribution-1782043689017-3.jpg]]
 
 Ini adalah fase paling kejam sekaligus paling jenius. Setelah uang retail (likuiditas) terkumpul banyak di luar kotak, Smart Money dengan sengaja mendorong harga keluar dari kotak konsolidasi. Sering disebut sebagai *Fake Breakout* atau **[[Judas Swing]]**.
 
@@ -37,7 +37,7 @@ Akibatnya, terjadi banjir pesanan "Sell" di pasar. Nah, siapa yang menampung sem
 
 ### 3. Distribution (Distribusi)
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/03-accumulation-manipulation-distribution-1782043689017-4.jpg)
+![[03-accumulation-manipulation-distribution-1782043689017-4.jpg]]
 
 Begitu "bensin" sudah penuh dari hasil memakan Stop Loss dan menjebak trader retail di fase Manipulasi, barulah harga bergerak ke arah yang **sebenarnya**. Inilah fase Distribusi (sering wujudnya berupa *Expansion* yang kencang).
 
@@ -52,7 +52,7 @@ Bayangkan kamu mau memukul bola kasti ke depan sejauh mungkin. Apa yang harus ka
 
 ## Cara Menggunakan Ilmu Ini
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/03-accumulation-manipulation-distribution-1782043689017-5.jpg)
+![[03-accumulation-manipulation-distribution-1782043689017-5.jpg]]
 
 Setelah kamu tahu rahasia dapur ini, strategi trading kamu harus berubah total.
 

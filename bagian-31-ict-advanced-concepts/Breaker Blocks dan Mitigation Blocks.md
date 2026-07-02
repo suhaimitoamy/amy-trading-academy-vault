@@ -6,7 +6,7 @@ Bagi *trader* ritel pemula, ini disebut *Stop Out* (kerugian). Namun dalam konse
 
 ## 1. [[Breaker Block]] (BRK)
 
-![Chart Breaker Block](../assets/images/breaker_block.svg)
+![[breaker_block.svg]]
 
 Sebuah *[[Breaker Block]]* adalah [[Order Block]] yang gagal menahan harga, di mana kegagalan tersebut sekaligus menciptakan sebuah *[[Market Structure Shift]]* (MSS) dengan terlebih dahulu menyapu likuiditas ([[Liquidity Sweep]]).
 

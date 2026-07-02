@@ -4,7 +4,7 @@ Bagian 02 — Membaca Chart
 
 # [[Wick, Body, dan Momentum]]
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/04-wick-body-dan-momentum-1782015130138-1.jpg)
+![[04-wick-body-dan-momentum-1782015130138-1.jpg]]
 
 Setelah kita tahu bahwa candle punya warna (Bullish dan Bearish) serta elemen dasar (Open, High, Low, Close), sekarang saatnya kita belajar membaca "nada suara" dari candle tersebut. Apakah pasarnya sedang berteriak penuh semangat? Ataukah pasarnya sedang berbisik ragu-ragu?
 
@@ -12,7 +12,7 @@ Untuk mengetahui hal itu, kita menggunakan konsep **Momentum**. Momentum adalah 
 
 ## Body = Gas (Kekuatan & Dominasi)
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/04-wick-body-dan-momentum-1782015130138-2.jpg)
+![[04-wick-body-dan-momentum-1782015130138-2.jpg]]
 
 Coba bayangkan kamu sedang mengendarai mobil di jalan tol. **Body candle itu ibarat pedal gas.** Semakin besar dan tebal body-nya, berarti semakin dalam gasnya diinjak.
 
@@ -23,7 +23,7 @@ Coba bayangkan kamu sedang mengendarai mobil di jalan tol. **Body candle itu iba
 
 ## Wick = Rem (Penolakan / Rejection)
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/04-wick-body-dan-momentum-1782015130138-3.jpg)
+![[04-wick-body-dan-momentum-1782015130138-3.jpg]]
 
 Jika body adalah gas, maka **Wick (Sumbu) adalah pedal rem atau tembok penolakan.** Sumbu menceritakan jejak sejauh mana harga sempat pergi sebelum akhirnya dipukul mundur oleh pihak lawan.
 
@@ -34,7 +34,7 @@ Mari kita gunakan analogi penjaga benteng:
 
 ## Membaca Cerita Gabungan: Body + Wick
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/04-wick-body-dan-momentum-1782015130138-4.jpg)
+![[04-wick-body-dan-momentum-1782015130138-4.jpg]]
 
 Sekarang, mari kita gabungkan keduanya. Apa yang terjadi kalau kamu melihat sebuah candle yang awalnya berwarna merah pekat turun ke bawah, tapi tiba-tiba di akhir sesi harga ditarik naik drastis sampai body merahnya habis, dan berubah menjadi body hijau kecil dengan sumbu panjang di bawah (sering disebut Hammer atau Pinbar)?
 
@@ -44,7 +44,7 @@ Ini adalah sinyal **Rejection** yang sangat berharga. Sumbu panjang menceritakan
 
 ## Jangan Terjebak Penampilan Luar
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/04-wick-body-dan-momentum-1782015130138-5.jpg)
+![[04-wick-body-dan-momentum-1782015130138-5.jpg]]
 
 **Perhatian:** Jangan cuma menghafal bentuk candle (seperti Doji, Hammer, Engulfing). Hafalkan **konsepnya**.
 

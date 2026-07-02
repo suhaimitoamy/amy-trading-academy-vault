@@ -4,7 +4,7 @@ Bagian 02 — Membaca Chart
 
 # Candlestick: Open, High, Low, Close
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/02-candlestick-open-high-low-close-1782012644890-1.jpg)
+![[02-candlestick-open-high-low-close-1782012644890-1.jpg]]
 
 Kalau di bab sebelumnya kita ibaratkan chart sebagai jejak kaki, maka **Candlestick** adalah cetakan spesifik dari satu langkah jejak tersebut. Candlestick adalah bahasa utama yang dipakai oleh hampir semua trader profesional di seluruh dunia. Kenapa? Karena candlestick itu seperti mesin X-Ray; ia bisa memperlihatkan dengan jelas pertempuran yang terjadi antara pembeli (buyer) dan penjual (seller) dalam periode waktu tertentu.
 
@@ -12,7 +12,7 @@ Bentuknya memang mirip seperti lilin, lengkap dengan badan yang tebal dan sumbu 
 
 ## Analogi Sederhana: Cerita Harga Cabai di Pasar
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/02-candlestick-open-high-low-close-1782012644890-2.jpg)
+![[02-candlestick-open-high-low-close-1782012644890-2.jpg]]
 
 Untuk memahami Candlestick, mari kita gunakan analogi harga cabai merah di pasar tradisional dari pagi hingga sore hari.
 
@@ -25,7 +25,7 @@ Jika kita mengubah cerita di atas menjadi sebuah candlestick harian (Daily), mak
 
 ## Anatomi Candlestick: Body dan Wick
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/02-candlestick-open-high-low-close-1782012644890-3.jpg)
+![[02-candlestick-open-high-low-close-1782012644890-3.jpg]]
 
 Sekarang, bagaimana cara menggambar angka-angka tadi menjadi sebuah lilin? Candlestick terbagi menjadi dua bagian utama:
 
@@ -47,7 +47,7 @@ Wick adalah garis tipis yang menjulur ke atas atau ke bawah dari body. Ini adala
 
 ## Kenapa Harga "Close" Adalah Raja?
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/02-candlestick-open-high-low-close-1782012644890-4.jpg)
+![[02-candlestick-open-high-low-close-1782012644890-4.jpg]]
 
 Dari keempat elemen OHLC (Open, High, Low, Close), harga **Close** adalah yang paling penting. Kenapa?
 

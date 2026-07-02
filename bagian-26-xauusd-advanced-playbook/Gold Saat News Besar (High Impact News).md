@@ -23,7 +23,7 @@ Saat berita dirilis, terjadilah ledakan volatilitas. Biasanya, pergerakan pertam
 Sebagai trader XAUUSD, Anda tidak perlu memperhatikan setiap pidato anggota bank sentral atau berita kecil. Namun, tiga berita makroekonomi AS ini wajib Anda tandai di kalender dengan tinta merah:
 
 1. **Non-Farm Payrolls (NFP):** Dirilis pada hari Jumat pertama setiap bulan. Berita ketenagakerjaan ini adalah yang paling ditunggu. Sering kali menciptakan *whipsaw* ekstrem (pergerakan tajam ke atas dan ke bawah dalam satu \*candle\* M1).
-2. **Consumer Price Index (CPI):** Data inflasi. Dalam beberapa tahun terakhir, CPI sering kali memberikan volatilitas yang mengalahkan NFP, mencetak pergerakan searah yang sangat agresif.
+2. **[[Consumer Price Index (CPI)]]:** Data inflasi. Dalam beberapa tahun terakhir, CPI sering kali memberikan volatilitas yang mengalahkan NFP, mencetak pergerakan searah yang sangat agresif.
 3. **FOMC Rate Decision & Press Conference:** Pengumuman suku bunga oleh Bank Sentral AS (The Fed) dan pidato ketuanya (Jerome Powell). Volatilitas pada FOMC sering kali terjadi dalam dua tahap: tahap pertama saat suku bunga diumumkan, dan tahap kedua (yang sering kali membalikkan arah awal) saat sesi tanya jawab dimulai 30 menit kemudian.
 
 ## Playbook Eksekusi: Bagaimana SMC Trading Saat News?

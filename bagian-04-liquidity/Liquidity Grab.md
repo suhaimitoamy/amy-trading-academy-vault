@@ -4,7 +4,7 @@ Bagian 04 — Liquidity
 
 # [[Liquidity Grab]]
 
-![Gambar materi](images/materi/bagian-04-liquidity/07-liquidity-grab-1782201502699-1.jpg)
+![[07-liquidity-grab-1782201502699-1.jpg]]
 
 Dalam komunitas trader Smart Money Concepts (SMC), kamu akan sering mendengar istilah **[[Liquidity Grab]]**. Bagi pemula, istilah ini kadang membingungkan karena terdengar mirip dengan *[[Liquidity Sweep]]* yang sudah kita bahas sebelumnya. Pada dasarnya, kedua istilah ini memang menggambarkan fenomena yang sama, namun kata "Grab" (merampas/mencengkeram) memberikan nuansa penekanan pada **kecepatan dan agresivitas** pergerakan harga tersebut.
 
@@ -12,7 +12,7 @@ Memahami konsep [[Liquidity Grab]] akan sangat membantu psikologi tradingmu, ter
 
 ## Sweep vs Grab: Apa Bedanya?
 
-![Gambar materi](images/materi/bagian-04-liquidity/07-liquidity-grab-1782201502699-2.jpg)
+![[07-liquidity-grab-1782201502699-2.jpg]]
 
 Secara teknis di atas chart, hasil akhirnya sama: harga menembus level likuiditas (seperti Old High atau Equal Lows), mengambil Stop Loss, lalu berbalik arah dan meninggalkan ekor (wick). Namun, perbedaannya ada pada *cara* harga melakukannya.
 
@@ -22,7 +22,7 @@ Jika *Sweep* bisa terjadi secara perlahan—harga merayap naik menembus [[Resist
 
 ## Anatomi Sebuah [[Liquidity Grab]]
 
-![Gambar materi](images/materi/bagian-04-liquidity/07-liquidity-grab-1782201502699-3.jpg)
+![[07-liquidity-grab-1782201502699-3.jpg]]
 
 Untuk bisa menghindari jebakan ini, kita harus tahu skenario standar bagaimana Smart Money melakukan [[Liquidity Grab]]. Proses ini biasanya terdiri dari tiga fase:
 
@@ -32,7 +32,7 @@ Untuk bisa menghindari jebakan ini, kita harus tahu skenario standar bagaimana S
 
 ## Mengapa Grab Sering Terjadi Saat News?
 
-![Gambar materi](images/materi/bagian-04-liquidity/07-liquidity-grab-1782201502699-4.jpg)
+![[07-liquidity-grab-1782201502699-4.jpg]]
 
 [[Liquidity Grab]] paling sering (dan paling brutal) terjadi pada saat rilis berita ekonomi berkaliber tinggi (High Impact News), seperti [[Non-Farm Payroll (NFP)]], data inflasi (CPI), atau pengumuman suku bunga (FOMC).
 
@@ -42,7 +42,7 @@ Algoritma memanfaatkan kepanikan rilis news ini untuk melakukan [[Liquidity Grab
 
 ## Sikap Trader Menghadapi Grab
 
-![Gambar materi](images/materi/bagian-04-liquidity/07-liquidity-grab-1782201623681-1.jpg)
+![[07-liquidity-grab-1782201623681-1.jpg]]
 
 Aturan emas dalam menghadapi market yang agresif adalah: **Jangan Pernah Mengejar Harga (Don't Chase Price).**
 

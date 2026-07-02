@@ -4,7 +4,7 @@ Bagian 01 — Pemula Nol
 
 # [[Risk Sebelum Entry]]
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/08-risk-sebelum-entry-1781967161429-1.jpg)
+![[08-risk-sebelum-entry-1781967161429-1.jpg]]
 
 Ada satu kebiasaan buruk yang menular di kalangan trader pemula: mereka melihat chart, merasa harga "pasti" naik, lalu buru-buru menekan tombol Buy karena takut ketinggalan kereta (FOMO). Setelah tombol diklik, baru mereka bingung, *"Aduh, Stop Loss-nya ditaruh di mana ya? Kalau turun sampai sini, aku rugi berapa dolar nih?"*
 
@@ -12,7 +12,7 @@ Kalau kamu masih melakukan hal seperti itu, selamat, kamu bukan sedang trading. 
 
 ## Kenapa Harus Hitung Risk Duluan?
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/08-risk-sebelum-entry-1781967161429-2.jpg)
+![[08-risk-sebelum-entry-1781967161429-2.jpg]]
 
 Trading itu adalah permainan probabilitas. Tidak ada strategi teknikal di dunia ini—entah itu SMC, ICT, SnD, atau indikator termahal sekalipun—yang bisa memberikan Win Rate (tingkat kemenangan) 100%. Kamu PASTI akan mengalami Loss (kerugian). Pertanyaannya bukan "Apakah aku akan Loss?", tapi **"Berapa banyak uang yang rela aku korbankan kalau analisa ini salah?"**
 
@@ -24,7 +24,7 @@ Menghitung risiko sebelum entry memberikanmu tiga kekuatan super:
 
 ## Langkah Praktis: Checklist Sebelum Klik Buy/Sell
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/08-risk-sebelum-entry-1781967161429-3.jpg)
+![[08-risk-sebelum-entry-1781967161429-3.jpg]]
 
 Jangan pernah menekan tombol Order di MetaTrader sebelum kamu bisa menjawab tiga pertanyaan ini dengan pasti:
 
@@ -54,7 +54,7 @@ Boom! Sekarang kamu tahu dengan pasti bahwa kamu harus membuka posisi sebesar **
 
 ## Jangan Trading Pakai Hati
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/08-risk-sebelum-entry-1781967161429-4.jpg)
+![[08-risk-sebelum-entry-1781967161429-4.jpg]]
 
 Kalau setelah dihitung ternyata jarak SL-nya terlalu jauh, dan untuk mencapai risiko $10 kamu harus pakai ukuran Lot di bawah 0.01 (yang mana tidak bisa dilakukan), apa yang harus dilakukan?
 
@@ -64,7 +64,7 @@ Market tidak pernah tutup peluang. Akan selalu ada setup baru besok, lusa, atau 
 
 ## Kesimpulan
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/08-risk-sebelum-entry-1781967161429-5.jpg)
+![[08-risk-sebelum-entry-1781967161429-5.jpg]]
 
 Trader yang sukses bukanlah trader yang analisanya selalu benar. Trader yang sukses adalah trader yang sangat ahli dalam mengukur, mengontrol, dan membatasi kerugiannya. Jadikan "Menghitung Risk" sebagai kebiasaan reflek, sama seperti kamu reflek memakai sabuk pengaman saat masuk ke dalam mobil.
 

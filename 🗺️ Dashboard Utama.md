@@ -546,6 +546,22 @@ Selamat datang di beranda utama otak kedua Anda! Gunakan halaman ini sebagai pet
 - [[Target dan Partial Take Profit Mengelola Hasil Secara Objektif|Target Dan Partial Take Profit Mengelola Hasil Secara Objektif]]
 - [[Valid Win dan Invalid Win|Valid Win Dan Invalid Win]]
 
+### Trading Tools Setup
+- [[Cara Setting TradingView untuk SMC|Cara Setting TradingView Untuk Smc]]
+- [[Rekomendasi Indikator ICT Killzones|Rekomendasi Indikator Ict Killzones]]
+
+### Live Case Studies
+- [[Studi Kasus 1 - XAUUSD London Killzone|Studi Kasus 1 - Xauusd London Killzone]]
+- [[Bedah Kegagalan Setup A Plus|Bedah Kegagalan Setup A Plus]]
+
+### Prop Firm Mastery
+- [[Apa Itu Prop Firm dan Cara Kerjanya|Apa Itu Prop Firm Dan Cara Kerjanya]]
+- [[Aturan Drawdown dan Cara Menghitungnya|Aturan Drawdown Dan Cara Menghitungnya]]
+- [[Manajemen Risiko Khusus Prop Firm|Manajemen Risiko Khusus Prop Firm]]
+
+### Trading Plan Template
+- [[SOP Trading 1-Halaman (Printable)|Sop Trading 1 Halaman (Printable)]]
+
 ---
 
 ## 📝 Jurnal Harian & Evaluasi

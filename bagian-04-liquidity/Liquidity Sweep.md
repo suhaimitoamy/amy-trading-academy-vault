@@ -4,7 +4,7 @@ Bagian 04 — Liquidity
 
 # [[Liquidity Sweep]]
 
-![Gambar materi](images/materi/bagian-04-liquidity/06-liquidity-sweep-1782201054708-1.jpg)
+![[06-liquidity-sweep-1782201054708-1.jpg]]
 
 Setelah kita tahu di mana uang ([[Liquidity Pool]]) disembunyikan, pertanyaan selanjutnya adalah: apa yang terjadi ketika harga akhirnya menyentuh area tersebut? Dalam metodologi SMC/ICT, cara harga bereaksi saat menembus [[Liquidity Pool]] akan menentukan apakah kita akan mendapatkan peluang entry yang bagus atau tidak.
 
@@ -12,7 +12,7 @@ Reaksi pertama dan yang paling dicari oleh trader SMC adalah **[[Liquidity Sweep
 
 ## [[Apa Itu Liquidity]] Sweep?
 
-![Gambar materi](images/materi/bagian-04-liquidity/06-liquidity-sweep-1782201054708-2.jpg)
+![[06-liquidity-sweep-1782201054708-2.jpg]]
 
 **[[Liquidity Sweep]]** terjadi ketika harga bergerak menembus sebuah level penting (seperti Old High atau Old Low) hanya untuk menyapu Stop Loss yang ada di sana, tetapi harga **gagal bertahan** di luar level tersebut. Bukannya terus melaju, harga malah ditarik balik dengan cepat dan candle ditutup (close) kembali di dalam batas level sebelumnya.
 
@@ -20,7 +20,7 @@ Secara visual di chart, sebuah Sweep akan meninggalkan jejak berupa **ekor candl
 
 ## Mengapa Sweep Terjadi? Ini Adalah Jejak Smart Money
 
-![Gambar materi](images/materi/bagian-04-liquidity/06-liquidity-sweep-1782201054708-3.jpg)
+![[06-liquidity-sweep-1782201054708-3.jpg]]
 
 Bayangkan kamu adalah institusi besar yang ingin melakukan *Sell* besar-besaran. Kamu butuh pembeli ([[Buy Side Liquidity]]) yang ada di atas level [[Resistance]]. Kamu sengaja menyuntikkan sedikit dana untuk mendorong harga sedikit menembus [[Resistance]].
 
@@ -35,7 +35,7 @@ Karena proses ini terjadi dalam waktu singkat (hanya untuk mengisi order institu
 
 ## Ciri-ciri [[Liquidity Sweep]] yang Valid
 
-![Gambar materi](images/materi/bagian-04-liquidity/06-liquidity-sweep-1782201054708-4.jpg)
+![[06-liquidity-sweep-1782201054708-4.jpg]]
 
 Tidak semua ekor candle adalah Sweep yang bisa ditradingkan. Berikut adalah ciri-ciri Sweep yang berkualitas tinggi:
 
@@ -46,7 +46,7 @@ Tidak semua ekor candle adalah Sweep yang bisa ditradingkan. Berikut adalah ciri
 
 ## Cara Trading Menggunakan [[Liquidity Sweep]]
 
-![Gambar materi](images/materi/bagian-04-liquidity/06-liquidity-sweep-1782201054708-5.jpg)
+![[06-liquidity-sweep-1782201054708-5.jpg]]
 
 Mengetahui adanya Sweep bukan berarti kamu langsung klik Buy atau Sell. Kita butuh konfirmasi. Berikut adalah alur (SOP) standarnya:
 

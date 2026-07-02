@@ -4,7 +4,7 @@ Bagian 02 — Membaca Chart
 
 # [[Apa Itu Chart]]
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/01-apa-itu-chart-1782011786497-1.jpg)
+![[01-apa-itu-chart-1782011786497-1.jpg]]
 
 Pernahkah kamu melihat grafik rumah sakit yang naik turun? Atau mungkin grafik detak jantung di film-film? Di dunia trading, kita juga punya grafik semacam itu yang biasa kita sebut sebagai **Chart**. Bagi orang awam, melihat chart trading itu seperti melihat bahasa alien: pusing, rumit, dan bikin sakit mata. Tapi tenang saja, setelah kamu paham cara kerjanya, chart itu nggak lebih dari sebuah buku cerita.
 
@@ -12,7 +12,7 @@ Ibaratnya begini: bayangkan kamu sedang berada di sebuah pasar tradisional. Kamu
 
 ## Chart: Jejak Kaki Para Pelaku Pasar
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/01-apa-itu-chart-1782011786497-2.jpg)
+![[01-apa-itu-chart-1782011786497-2.jpg]]
 
 Chart itu sebenarnya bukan sekadar kumpulan garis, warna-warni merah hijau, atau angka-angka yang bergerak. **Chart adalah visualisasi dari emosi dan keputusan manusia.** Di balik setiap pergerakan harga yang naik, ada orang-orang (atau institusi) yang merasa optimis dan membeli karena yakin harga akan lebih mahal. Di balik setiap pergerakan harga yang turun, ada kepanikan atau pesimisme yang membuat orang-orang menjual aset mereka.
 
@@ -20,7 +20,7 @@ Kalau kita analogikan, chart itu seperti jejak kaki di pasir pantai. Kita memang
 
 ## Dua Sumbu Penting di Chart
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/01-apa-itu-chart-1782011786497-3.jpg)
+![[01-apa-itu-chart-1782011786497-3.jpg]]
 
 Untuk membaca chart, kamu cuma perlu memperhatikan dua hal mendasar yang selalu ada di setiap grafik trading:
 
@@ -31,7 +31,7 @@ Jadi, kalau kamu melihat sebuah garis di chart bergerak dari pojok kiri bawah me
 
 ## Jenis-Jenis Chart yang Sering Dipakai
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/01-apa-itu-chart-1782011786497-4.jpg)
+![[01-apa-itu-chart-1782011786497-4.jpg]]
 
 Di dunia trading, ada banyak cara untuk menggambar jejak harga ini. Tapi umumnya, ada tiga jenis chart yang paling sering ditemui:
 
@@ -49,7 +49,7 @@ Nah, inilah primadona di dunia trading! Candlestick memberikan data yang sama pe
 
 ## Kesalahan Fatal Pemula Saat Melihat Chart
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/01-apa-itu-chart-1782011786497-5.jpg)
+![[01-apa-itu-chart-1782011786497-5.jpg]]
 
 **Perhatian:** Jangan pernah memperlakukan chart seperti alat ramal bola kristal!
 
@@ -59,7 +59,7 @@ Chart hanya memberitahu kita apa yang *sedang* terjadi sekarang, dan apa yang *s
 
 ## Cara Memulai: Jangan Zoom-In Terlalu Dekat!
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/01-apa-itu-chart-1782011786497-6.jpg)
+![[01-apa-itu-chart-1782011786497-6.jpg]]
 
 Kalau kamu baru pertama kali buka chart, saran terbaiknya adalah: **Mundur sedikit, dan Zoom Out.**
 

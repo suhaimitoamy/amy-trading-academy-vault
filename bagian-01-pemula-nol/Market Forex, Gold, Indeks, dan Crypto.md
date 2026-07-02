@@ -4,7 +4,7 @@ Bagian 01 — Pemula Nol
 
 # [[Market Forex, Gold, Indeks, dan Crypto]]
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/03-market-forex-gold-indeks-crypto-1781956261399-1.jpg)
+![[03-market-forex-gold-indeks-crypto-1781956261399-1.jpg]]
 
 Di dunia finansial, ada banyak "lapak" tempat kamu bisa berdagang. Sama seperti di dunia nyata, ada pasar tradisional yang jualan sayur, ada bursa mobil bekas, ada juga mall mewah yang jualan barang bermerek. Masing-masing tempat punya karakter pembeli dan pergerakan harga yang berbeda-beda.
 
@@ -12,7 +12,7 @@ Dalam trading, kita menyebut "lapak-lapak" ini sebagai **Market** atau **Instrum
 
 ## 1. Forex (Foreign Exchange / Valas)
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/03-market-forex-gold-indeks-crypto-1781956261399-2.jpg)
+![[03-market-forex-gold-indeks-crypto-1781956261399-2.jpg]]
 
 Forex adalah pasar pertukaran mata uang asing. Ini adalah pasar finansial terbesar dan paling likuid (paling banyak uang berputar) di dunia. Volume transaksinya mencapai triliunan dolar setiap harinya. Kamu tidak trading satu mata uang sendirian, melainkan berpasangan (Pair).
 
@@ -22,7 +22,7 @@ Contohnya: **EUR/USD** (Euro melawan US Dollar). Kalau kamu memprediksi ekonomi 
 
 ## 2. Komoditas: Sang Raja Bernama GOLD (XAU/USD)
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/03-market-forex-gold-indeks-crypto-1781956261399-3.jpg)
+![[03-market-forex-gold-indeks-crypto-1781956261399-3.jpg]]
 
 Komoditas mencakup barang-barang mentah fisik seperti Emas, Perak, Minyak Bumi, hingga Kopi dan Gandum. Namun, dalam dunia trading ritel, **Gold (XAU/USD)** adalah primadonanya.
 
@@ -34,7 +34,7 @@ Emas diperdagangkan dengan simbol XAU, dan dipasangkan dengan US Dollar (USD). J
 
 ## 3. Indeks Saham (Indices)
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/03-market-forex-gold-indeks-crypto-1781956261399-4.jpg)
+![[03-market-forex-gold-indeks-crypto-1781956261399-4.jpg]]
 
 Indeks adalah gabungan atau rata-rata dari nilai beberapa saham perusahaan besar. Daripada kamu pusing memilih satu saham perusahaan mana yang bagus (misal: pusing milih mau beli saham Apple atau Microsoft), kamu bisa langsung mentradingkan kelompok saham tersebut sekaligus.
 
@@ -48,7 +48,7 @@ Contoh yang paling populer:
 
 ## 4. Cryptocurrency (Kripto)
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/03-market-forex-gold-indeks-crypto-1781956261399-5.jpg)
+![[03-market-forex-gold-indeks-crypto-1781956261399-5.jpg]]
 
 Ini adalah anak baru yang paling berisik di blok finansial. Cryptocurrency seperti Bitcoin (BTC) dan Ethereum (ETH) adalah mata uang digital yang berjalan di atas teknologi blockchain.
 
@@ -56,7 +56,7 @@ Ini adalah anak baru yang paling berisik di blok finansial. Cryptocurrency seper
 
 ## Pilih yang Mana untuk Pemula?
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/03-market-forex-gold-indeks-crypto-1781956261399-6.jpg)
+![[03-market-forex-gold-indeks-crypto-1781956261399-6.jpg]]
 
 Saran terbaik untuk pemula: **Pilih SATU saja dan kuasai sampai mahir.**
 

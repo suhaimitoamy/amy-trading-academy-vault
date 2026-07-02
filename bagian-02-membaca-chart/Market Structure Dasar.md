@@ -4,7 +4,7 @@ Bagian 02 — Membaca Chart
 
 # [[Market Structure Dasar]]
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/09-market-structure-dasar-1782023397630-1.jpg)
+![[09-market-structure-dasar-1782023397630-1.jpg]]
 
 Selamat! Kamu telah mencapai bab puncak dari Bagian 02. Jika di bab-bab sebelumnya kita telah mengumpulkan potongan-potongan puzzle—mulai dari anatomi Candlestick, lekukan [[Swing High dan Swing Low]], arah Trend, hingga tembok-tembok [[Support dan Resistance]]—maka sekarang saatnya kita menyusun semua potongan itu menjadi satu lukisan utuh yang disebut dengan **Market Structure** (Struktur Pasar).
 
@@ -12,7 +12,7 @@ Membaca Market Structure adalah *skill level dewa* yang membedakan seorang trade
 
 ## Siklus Kehidupan Harga (The Market Cycle)
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/09-market-structure-dasar-1782023397630-2.jpg)
+![[09-market-structure-dasar-1782023397630-2.jpg]]
 
 Harga di market tidak bergerak secara acak. Mereka mengikuti sebuah siklus kehidupan yang terus berulang seperti musim (Semi, Panas, Gugur, Dingin). Ada empat fase utama dalam Market Structure:
 
@@ -23,7 +23,7 @@ Harga di market tidak bergerak secara acak. Mereka mengikuti sebuah siklus kehid
 
 ## Dua Kata Sandi Utama: BOS dan CHoCH
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/09-market-structure-dasar-1782023397630-3.jpg)
+![[09-market-structure-dasar-1782023397630-3.jpg]]
 
 Untuk membaca kapan siklus ini berlanjut dan kapan ia berputar balik, ada dua istilah modern yang sangat sering dipakai oleh trader saat membaca struktur:
 
@@ -37,7 +37,7 @@ CHoCH adalah peringatan dini bahwa **karakter pasar mulai berubah arah** (awal m
 
 ## Tugasmu Selanjutnya
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/09-market-structure-dasar-1782023397630-4.jpg)
+![[09-market-structure-dasar-1782023397630-4.jpg]]
 
 **Pesan Mentor:** Jangan terburu-buru mencari indikator ajaib yang warnanya kelap-kelip. Jangan terburu-buru mencari titik "Buy di sini, Sell di situ".
 

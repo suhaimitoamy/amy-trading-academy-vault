@@ -339,7 +339,7 @@ Lalu bandingkan dengan 5 OB lain yang lebih lemah. Dari sana kamu akan mulai mel
 
 Entry hanya karena melihat OB atau FVG, tanpa mengecek bias, premium-discount, session, dan target liquidity.
 
-![Gambar materi](https://i.ibb.co/CNGNCtB/9e0b215a37d4.jpg)
+![[9e0b215a37d4.jpg]]
 
 Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
 

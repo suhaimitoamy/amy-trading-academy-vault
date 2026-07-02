@@ -4,7 +4,7 @@ Bagian 04 — Liquidity
 
 # [[Sell Side Liquidity]]
 
-![Gambar materi](images/materi/bagian-04-liquidity/03-sell-side-liquidity-1782180042562-1.jpg)
+![[03-sell-side-liquidity-1782180042562-1.jpg]]
 
 Jika pada bab sebelumnya kita sudah membahas tentang [[Buy Side Liquidity]] (BSL) yang berada di atas level High, sekarang kita akan membahas kebalikannya, yaitu **[[Sell Side Liquidity]] (SSL)** yang letaknya berada di bawah level Low. Memahami kedua sisi likuiditas ini ibarat memahami dua sisi mata uang; kamu harus tahu kapan institusi butuh pembeli, dan kapan mereka butuh penjual.
 
@@ -12,7 +12,7 @@ Secara sederhana, jika institusi butuh orang untuk membeli barang mereka, mereka
 
 ## Apa Itu [[Sell Side Liquidity]] (SSL)?
 
-![Gambar materi](images/materi/bagian-04-liquidity/03-sell-side-liquidity-1782180042562-2.jpg)
+![[03-sell-side-liquidity-1782180042562-2.jpg]]
 
 **[[Sell Side Liquidity]]** adalah area di bawah harga saat ini (umumnya di bawah level *[[Support]]* atau *Old Lows*) di mana terdapat jumlah pesanan **MENJUAL (SELL)** yang sangat besar dan sedang tertunda (pending). Sama seperti BSL, kata "Sell Side" di sini bukan bermakna ini tempat yang disarankan untuk entry Sell, melainkan tempat berkumpulnya order Sell milik trader ritel.
 
@@ -25,7 +25,7 @@ Kombinasi antara Stop Loss dari para pembeli dan order masuk dari para trader br
 
 ## Mengapa Smart Money Memburu SSL?
 
-![Gambar materi](images/materi/bagian-04-liquidity/03-sell-side-liquidity-1782180042562-3.jpg)
+![[03-sell-side-liquidity-1782180042562-3.jpg]]
 
 Mari kita pakai logika pedagang besar. Jika kamu punya modal miliaran dolar dan ingin membeli (Buy) sebuah aset karena kamu tahu harganya akan naik panjang (bullish trend), kamu butuh orang-orang yang mau menjual aset mereka kepadamu dalam jumlah yang sama besarnya, dan di harga yang semurah mungkin (discount).
 
@@ -42,7 +42,7 @@ Saat trader ritel sedang panik menjual (karena kena SL) dan agresif menjual (kar
 
 ## Di Mana Saja Letak SSL?
 
-![Gambar materi](images/materi/bagian-04-liquidity/03-sell-side-liquidity-1782180042562-4.jpg)
+![[03-sell-side-liquidity-1782180042562-4.jpg]]
 
 Sama halnya dengan BSL, area SSL dapat dilacak dengan mencari titik-titik terendah yang sangat jelas terlihat oleh semua orang di chart, contohnya:
 
@@ -54,7 +54,7 @@ Sama halnya dengan BSL, area SSL dapat dilacak dengan mencari titik-titik terend
 
 ## Bagaimana Cara Kita Memanfaatkannya?
 
-![Gambar materi](images/materi/bagian-04-liquidity/03-sell-side-liquidity-1782180042562-5.jpg)
+![[03-sell-side-liquidity-1782180042562-5.jpg]]
 
 Pengetahuan tentang SSL mengubah caramu melihat [[Support]]. Dulu, penembusan [[Support]] berarti sinyal Sell yang kuat. Sekarang, dalam lensa SMC/ICT, penembusan [[Support]] adalah peringatan untuk bersiap mencari peluang **Buy**.
 

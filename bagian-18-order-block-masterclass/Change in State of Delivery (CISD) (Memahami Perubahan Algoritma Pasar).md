@@ -12,7 +12,7 @@ Banyak trader kesulitan membedakan antara *retracement* dan *reversal*. Mereka m
 
 Masalah utamanya adalah tidak memahami **kapan arah delivery benar-benar berubah**.
 
-**Change in State of Delivery (CISD)** adalah konsep yang membantu membaca perubahan tersebut. Ini bukan hanya tentang struktur, tetapi tentang **perubahan perilaku harga terhadap liquidity dan area teknis**.
+**[[Change in State of Delivery (CISD)]]** adalah konsep yang membantu membaca perubahan tersebut. Ini bukan hanya tentang struktur, tetapi tentang **perubahan perilaku harga terhadap liquidity dan area teknis**.
 
 Masalah yang sering terjadi adalah :
 
@@ -21,7 +21,7 @@ Masalah yang sering terjadi adalah :
 * menjadi konfirmasi sebelum entry reversal
 * meningkatkan akurasi dalam membaca niat market
 
-## 1. Apa Itu Change in State of Delivery (CISD)?
+## 1. Apa Itu [[Change in State of Delivery (CISD)]]?
 
 **CISD (Change in State of Delivery)** adalah kondisi ketika market berubah dari satu arah delivery ke arah yang berlawanan.
 

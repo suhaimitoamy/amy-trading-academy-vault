@@ -4,7 +4,7 @@ Bagian 03 — Fondasi Market
 
 # [[Harga Bergerak karena Apa]]
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/01-harga-bergerak-karena-apa-1782042229052-1.jpg)
+![[01-harga-bergerak-karena-apa-1782042229052-1.jpg]]
 
 Pernah nggak kamu duduk mandangin chart, ngeliat harga naik turun, terus kepikiran: "Sebenarnya, siapa sih yang mindahin harga ini? Kok bisa tiba-tiba terbang, kok bisa tiba-tiba terjun bebas?"
 
@@ -14,7 +14,7 @@ Indikator tidak menggerakkan harga. Indikator cuma alat bantu matematika yang me
 
 ## Hukum Dasar: Supply dan Demand
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/01-harga-bergerak-karena-apa-1782042229052-2.jpg)
+![[01-harga-bergerak-karena-apa-1782042229052-2.jpg]]
 
 Di semua pasar keuangan di dunia—entah itu Forex, Kripto, Saham, atau bahkan pasar tradisional—harga hanya bergerak karena satu alasan mendasar: **Penawaran (Supply) dan Permintaan (Demand)**.
 
@@ -29,7 +29,7 @@ Harga cabai naik karena pembeli (Demand) lebih agresif daripada penjual (Supply)
 
 ## Siapa Penggerak Asli di Market?
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/01-harga-bergerak-karena-apa-1782042229052-3.jpg)
+![[01-harga-bergerak-karena-apa-1782042229052-3.jpg]]
 
 Di pasar finansial seperti Forex, prinsipnya sama persis. Bedanya, transaksinya terjadi dalam hitungan milidetik secara digital. Saat jumlah pembeli (Buyer) yang mau beli di harga pasar (market order) lebih besar daripada ketersediaan barang di harga tersebut, harga **terpaksa** naik mencari penjual (Seller) di harga yang lebih tinggi.
 
@@ -39,7 +39,7 @@ Yang bisa menggerakkan harga adalah mereka yang punya dana super jumbo. Kita men
 
 ## Bahan Bakar Market: Likuiditas (Liquidity)
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/01-harga-bergerak-karena-apa-1782042229052-4.jpg)
+![[01-harga-bergerak-karena-apa-1782042229052-4.jpg]]
 
 Nah, masalahnya begini. Institusi besar tidak bisa asal klik tombol "Buy" sesuka hati mereka.
 

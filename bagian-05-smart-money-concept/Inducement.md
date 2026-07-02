@@ -4,6 +4,8 @@ Bagian 05 — Smart Money Concept
 
 # [[Inducement]]
 
+![[03-inducement-1782957914336-1.jpg]]
+
 Pernah dengar istilah **[[Inducement]]** (IDM)? Dalam bahasa Indonesia, [[Inducement]] artinya "bujukan" atau "pancingan". Di market, [[Inducement]] adalah jebakan atau pancingan yang sengaja dibuat oleh Smart Money untuk menggiring retail trader agar masuk ke pasar terlalu cepat (early entry) atau menaruh Stop Loss di tempat yang salah.
 
 Kalau di bab sebelumnya kita membahas Stop Hunt (menyapu Stop Loss yang sudah ada), [[Inducement]] adalah cara Smart Money **menciptakan** kumpulan Stop Loss baru itu.
@@ -11,6 +13,8 @@ Kalau di bab sebelumnya kita membahas Stop Hunt (menyapu Stop Loss yang sudah ad
 Mereka memancing kita dengan pola-pola yang kelihatan "sempurna" menurut buku-buku trading klasik, padahal sebenarnya itu cuma setup jebakan agar likuiditas terkumpul di satu area sebelum harga benar-benar bergerak ke arah yang dituju.
 
 ## Mengapa Market Membutuhkan [[Inducement]]?
+
+![[03-inducement-1782957914336-1.jpg]]
 
 Ingat selalu hukum dasar pergerakan harga: Smart Money butuh **bensin** (likuiditas/Stop Loss) untuk bergerak.
 
@@ -26,6 +30,8 @@ Contoh sederhananya begini:
 
 ## [[Inducement]] vs True Market Structure
 
+![[03-inducement-1782957914336-2.jpg]]
+
 Salah satu tantangan terbesar bagi trader pemula yang belajar SMC adalah membedakan mana struktur market yang asli (True Structure) dan mana yang sekadar [[Inducement]].
 
 **Struktur Ritel (Jebakan):**  
@@ -35,6 +41,8 @@ Biasanya sangat rapi. Trendline yang disentuh berulang kali, [[Support|support]]
 Biasanya baru tervalidasi *setelah* [[Inducement]] diambil. Dalam aturan SMC yang ketat, sebuah *Lower Low* baru dianggap valid HANYA JIKA harga sudah naik dan mengambil *[[Inducement]]* (High terdekat). Kenapa? Karena pergerakan turun yang sehat butuh bahan bakar. Kalau dia turun tanpa ngambil bahan bakar ([[Inducement]]), kemungkinan besar turunnya tidak akan jauh, dan dia akan balik naik lagi untuk mencari bahan bakar.
 
 ## Tipe-tipe [[Inducement]] di Chart
+
+![[03-inducement-1782957914336-3.jpg]]
 
 1. **Trendline Liquidity**  
    Harga membentuk trendline naik yang disentuh 3-4 kali. Retail trader mengira ini adalah [[Support|support]] kuat dan terus mem-buy di trendline. Smart Money membiarkan ini terjadi sampai likuiditas (Stop Loss) di bawah trendline menumpuk. Lalu BAM! Harga menembus trendline dengan tajam ke bawah.
@@ -46,6 +54,8 @@ Biasanya baru tervalidasi *setelah* [[Inducement]] diambil. Dalam aturan SMC yan
 **Aturan Penting:** Di mana ada POI (seperti [[Order Block]] atau FVG) yang **TIDAK** memiliki [[Inducement]] di dekatnya, POI itu berisiko tinggi gagal. Karena POI tersebut sendirilah yang akan menjadi [[Inducement]] untuk POI di atas/bawahnya!
 
 ## Cara Trading Menggunakan Konsep [[Inducement]]
+
+![[03-inducement-1782957914336-4.jpg]]
 
 Jangan pernah trading di setup yang terlalu "bersih" atau belum mengambil pancingan apa pun.
 

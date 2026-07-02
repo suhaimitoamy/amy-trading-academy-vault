@@ -9,7 +9,7 @@ Ini adalah siklus pengiriman harga lengkap yang menggambarkan bagaimana Smart Mo
 Untuk **MMSM (Sell Model)**:
 1. **Original Consolidation:** Harga berada di kisaran (range) akumulasi awal.
 2. **Buy Side of the Curve:** Harga perlahan naik, menciptakan serangkaian higher highs, mengundang retail untuk membeli. Sering ditandai dengan Reaccumulation.
-3. **Smart Money Reversal (SMR):** Harga mencapai POI HTF (Premium [[PD Array]]) dan berbalik arah. Sering disertai [[SMT Divergence]].
+3. **[[Smart Money Reversal (SMR)]]:** Harga mencapai POI HTF (Premium [[PD Array]]) dan berbalik arah. Sering disertai [[SMT Divergence]].
 4. **Sell Side of the Curve:** Harga mulai turun secara agresif. FVG dan [[Order Block]] ditembus (menjadi Inversion).
 5. **[[Draw on Liquidity]] (Target Utama):** Harga kembali ke Original Consolidation dan mengambil likuiditas di bawahnya.
 

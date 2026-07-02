@@ -4,7 +4,7 @@ Bagian 04 — Liquidity
 
 # [[Apa Itu Liquidity]]
 
-![Gambar materi](images/materi/bagian-04-liquidity/01-apa-itu-liquidity-1782179492153-1.jpg)
+![[01-apa-itu-liquidity-1782179492153-1.jpg]]
 
 Dalam dunia trading, terutama jika kita belajar konsep Smart Money Concepts (SMC) atau Inner Circle Trader (ICT), kata "Liquidity" atau likuiditas akan sangat sering disebut. Sayangnya, bagi pemula, konsep ini seringkali terdengar seperti bahasa alien. Mari kita bedah pelan-pelan supaya kamu paham betul [[Apa Itu Liquidity]] dan mengapa ini sangat penting.
 
@@ -12,7 +12,7 @@ Secara bahasa, liquidity berarti ketersediaan dana atau order di market. Dalam k
 
 ## Analoginya: Bahan Bakar Market
 
-![Gambar materi](images/materi/bagian-04-liquidity/01-apa-itu-liquidity-1782179492153-2.jpg)
+![[01-apa-itu-liquidity-1782179492153-2.jpg]]
 
 Coba bayangkan market sebagai sebuah mobil besar, dan liquidity adalah bensinnya. Mobil tidak akan bisa bergerak dari titik A ke titik B kalau tidak ada bensin. Begitu juga dengan market; harga tidak akan bisa naik atau turun secara signifikan jika tidak ada uang atau order di sana.
 
@@ -22,7 +22,7 @@ Oleh karena itu, institusi besar ini harus mencari tempat di mana banyak trader 
 
 ## Di Mana Letak Liquidity?
 
-![Gambar materi](images/materi/bagian-04-liquidity/01-apa-itu-liquidity-1782179492153-3.jpg)
+![[01-apa-itu-liquidity-1782179492153-3.jpg]]
 
 Pertanyaan terpenting berikutnya adalah: Di mana biasanya banyak order terkumpul? Jawabannya sederhana: di tempat-tempat yang diajarkan oleh buku-buku teknikal analisis klasik.
 
@@ -38,7 +38,7 @@ Karena hampir semua trader ritel di seluruh dunia membaca buku yang sama dan dia
 
 ## Algoritma Harga ([[IPDA]])
 
-![Gambar materi](images/materi/bagian-04-liquidity/01-apa-itu-liquidity-1782179492153-4.jpg)
+![[01-apa-itu-liquidity-1782179492153-4.jpg]]
 
 Dalam konsep ICT, diyakini bahwa pergerakan harga di pasar tidaklah acak (random). Harga digerakkan oleh algoritma yang disebut Interbank [[Price Delivery]] Algorithm ([[IPDA]]). Tugas dari algoritma ini hanya dua:
 
@@ -49,7 +49,7 @@ Jadi, harga akan terus bergerak dari satu kolam liquidity ke kolam liquidity lai
 
 ## Mengapa Pemahaman Liquidity Penting?
 
-![Gambar materi](images/materi/bagian-04-liquidity/01-apa-itu-liquidity-1782179492153-5.jpg)
+![[01-apa-itu-liquidity-1782179492153-5.jpg]]
 
 Jika kamu tidak tahu di mana liquidity berada, besar kemungkinan **kamu** lah yang akan menjadi liquidity tersebut. Berapa kali kamu mengalami kejadian di mana kamu pasang Stop Loss, harga turun menjemput SL kamu, dan langsung terbang berbalik arah sesuai analisamu? Itu bukan kebetulan, dan broker tidak sedang "mengintip" layarmu. Itu terjadi karena harga memang sengaja dirancang turun untuk mengambil liquidity (menjemput SL) sebelum bisa bergerak ke tujuan aslinya.
 

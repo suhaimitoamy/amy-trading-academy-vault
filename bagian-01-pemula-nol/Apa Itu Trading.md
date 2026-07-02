@@ -4,7 +4,7 @@ Bagian 01 — Pemula Nol
 
 # [[Apa Itu Trading]]
 
-![Apa itu trading](images/materi/bagian-01-pemula-nol/01-apa-itu-trading-1781950463112-1.jpg)
+![[01-apa-itu-trading-1781950463112-1.jpg]]
 
 [[Apa Itu Trading]]
 
@@ -16,7 +16,7 @@ Sayangnya, banyak banget pemula yang terjun ke dunia trading dengan ekspektasi d
 
 ## Kenalan Dulu: Definisi Asli Trading
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/01-apa-itu-trading-1781950463112-2.jpg)
+![[01-apa-itu-trading-1781950463112-2.jpg]]
 
 Secara bahasa yang paling sederhana, trading adalah aktivitas jual beli sesuatu (bisa barang, mata uang, komoditas, atau aset lainnya) di dalam sebuah pasar, dengan satu tujuan utama: **mendapatkan keuntungan dari selisih perubahan harga.**
 
@@ -26,7 +26,7 @@ Tapi ingat, pasar tidak selalu bergerak sesuai keinginan kita. Kalau kamu Buy be
 
 ## Trading Bukan Menebak Koin
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/01-apa-itu-trading-1781950463112-3.jpg)
+![[01-apa-itu-trading-1781950463112-3.jpg]]
 
 Kalau kamu buka grafik (chart) harga, lalu tiba-tiba bergumam, "Wah, ini kayaknya bentar lagi naik nih," lalu kamu langsung klik tombol Buy tanpa punya dasar alasan yang jelas... Selamat, kamu bukan sedang trading. Kamu sedang menebak, atau lebih parahnya, berjudi.
 
@@ -38,7 +38,7 @@ Market itu cerdik. Dia sering kali membentuk pola candle besar yang terlihat san
 
 ## Trading vs Investasi: Jangan Disamakan!
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/01-apa-itu-trading-1781950463112-4.jpg)
+![[01-apa-itu-trading-1781950463112-4.jpg]]
 
 Banyak yang masih bingung bedanya trading dengan investasi. Padahal keduanya adalah dua binatang yang sangat berbeda.
 
@@ -50,7 +50,7 @@ Bahkan sering kali, keputusan terbaik seorang trader adalah **tidak melakukan ap
 
 ## Apa Saja yang Diperdagangkan?
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/01-apa-itu-trading-1781950463112-5.jpg)
+![[01-apa-itu-trading-1781950463112-5.jpg]]
 
 Di dunia finansial, pasar itu sangat luas. Kamu bisa trading berbagai macam instrumen:
 
@@ -63,7 +63,7 @@ Di [[Amy FX Academy]], kita akan banyak menggunakan **Gold (XAUUSD)** sebagai st
 
 ## Fokus Pertama: Jangan Sampai Mati di Pasar
 
-![Jangan mati di pasar](images/materi/bagian-01-pemula-nol/01-apa-itu-trading-1781950463112-6.jpg)
+![[01-apa-itu-trading-1781950463112-6.jpg]]
 
 Jangan mati di pasar
 
@@ -77,7 +77,7 @@ Market itu kejam dan tidak pandang bulu. Dia tidak peduli kamu anak kuliahan, ba
 
 ## Kesimpulan: Trading Itu Skill, Bukan Sulap
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/01-apa-itu-trading-1781950463112-7.jpg)
+![[01-apa-itu-trading-1781950463112-7.jpg]]
 
 Belajar trading itu persis seperti belajar mengemudi mobil manual. Di awal-awal, kamu pasti kewalahan. Tangan pegang setir, kaki kiri harus injak kopling, kaki kanan ganti-gantian gas dan rem, mata harus lihat spion dan jalanan di depan. Panik? Pasti. Mesin sering mati di tengah jalan? Wajar.
 

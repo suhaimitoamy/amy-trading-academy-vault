@@ -4,7 +4,7 @@ Bagian 01 — Pemula Nol
 
 # [[Stop Loss dan Take Profit]]
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/07-stop-loss-take-profit-1781964936953-1.jpg)
+![[07-stop-loss-take-profit-1781964936953-1.jpg]]
 
 Bayangkan kamu sedang mengendarai mobil balap yang kecepatannya luar biasa tinggi. Mesinnya canggih, bensinnya penuh. Tapi, saat kamu melihat ke bawah... **mobil itu tidak punya rem.** Apakah kamu berani menginjak pedal gasnya? Tentu saja tidak, karena kamu tahu tabrakan maut tinggal menunggu waktu.
 
@@ -12,7 +12,7 @@ Di dunia trading, mobil balap itu adalah market, dan **rem** itu adalah **Stop L
 
 ## 1. Stop Loss (SL): Sabuk Pengaman Akunmu
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/07-stop-loss-take-profit-1781964936953-2.jpg)
+![[07-stop-loss-take-profit-1781964936953-2.jpg]]
 
 **Stop Loss** adalah sebuah titik harga (level) yang kamu tentukan di awal, di mana sistem akan **menutup posisimu secara otomatis jika harga menyentuh titik tersebut**, dengan tujuan membatasi kerugianmu.
 
@@ -32,7 +32,7 @@ Ini adalah mindset penjudi. Market **tidak pernah peduli** dengan harapanmu. Sek
 
 ## 2. Take Profit (TP): Mengamankan Uang ke Kantong
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/07-stop-loss-take-profit-1781964936953-3.jpg)
+![[07-stop-loss-take-profit-1781964936953-3.jpg]]
 
 Kalau SL berfungsi untuk membatasi kerugian, maka **Take Profit (TP)** berfungsi untuk mengamankan keuntunganmu. TP adalah titik harga di mana sistem akan menutup posisimu secara otomatis saat harga mencapai target tersebut, dan uang profit langsung masuk ke Balance-mu.
 
@@ -42,7 +42,7 @@ Masalahnya, market itu bergerak naik turun seperti ombak. Sangat sering terjadi,
 
 ## "Set and Forget" (Pasang dan Lupakan)
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/07-stop-loss-take-profit-1781964936953-4.jpg)
+![[07-stop-loss-take-profit-1781964936953-4.jpg]]
 
 Satu hal yang paling merusak psikologi trader pemula adalah kebiasaan terus-menerus menatap layar HP setelah membuka posisi (Entry).
 
@@ -59,7 +59,7 @@ Biarkan hasil akhirnya hanya salah satu dari dua ini: **Menyentuh SL (kamu rugi 
 
 ## Kesimpulan
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/07-stop-loss-take-profit-1781964936953-5.jpg)
+![[07-stop-loss-take-profit-1781964936953-5.jpg]]
 
 Membuka posisi tanpa Stop Loss itu seperti melompat dari pesawat tanpa parasut. Mungkin satu atau dua kali kamu kebetulan jatuh di atas tumpukan jerami dan selamat, tapi cepat atau lambat, kamu pasti akan hancur lebur. Disiplin menggunakan SL dan TP adalah pembatas yang membedakan antara trader profesional dan orang yang buang-buang uang.
 

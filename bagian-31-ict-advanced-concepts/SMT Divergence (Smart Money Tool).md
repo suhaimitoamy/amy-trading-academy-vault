@@ -9,7 +9,7 @@ Pasar finansial bergerak secara sinkron pada aset-aset yang memiliki korelasi ti
 
 ## Bagaimana [[SMT Divergence]] Terjadi?
 
-![Chart SMT Divergence](../assets/images/smt_divergence.svg)
+![[smt_divergence.svg]]
 
 *[[SMT Divergence]]* terjadi ketika korelasi sinkron tersebut **patah** atau **gagal** terbentuk di area level likuiditas penting. 
 

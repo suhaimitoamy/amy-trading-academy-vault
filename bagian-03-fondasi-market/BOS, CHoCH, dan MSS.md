@@ -4,13 +4,13 @@ Bagian 03 — Fondasi Market
 
 # [[BOS, CHoCH, dan MSS]]
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/07-bos-choch-mss-1782175431740-1.jpg)
+![[07-bos-choch-mss-1782175431740-1.jpg]]
 
 Selamat datang di pintu gerbang utama Smart Money Concepts (SMC) dan Inner Circle Trader (ICT). Tiga singkatan ini ([[BOS, CHoCH, dan MSS]]) adalah bahasa sandi yang wajib kamu kuasai untuk membaca arah pergerakan harga. Tanpa ini, kamu seperti membaca peta yang terbalik.
 
 ## 1. BOS (Break of Structure)
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/07-bos-choch-mss-1782175431740-2.jpg)
+![[07-bos-choch-mss-1782175431740-2.jpg]]
 
 BOS adalah tanda bahwa **tren saat ini masih berlanjut**.
 
@@ -21,7 +21,7 @@ Bayangkan mobil yang sedang melaju kencang di jalan tol. Setiap kali mobil itu b
 
 ## 2. CHoCH (Change of Character)
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/07-bos-choch-mss-1782175431740-3.jpg)
+![[07-bos-choch-mss-1782175431740-3.jpg]]
 
 CHoCH (dibaca *coch*) adalah **peringatan dini bahwa tren mungkin akan berubah**.
 
@@ -31,7 +31,7 @@ Sifat CHoCH biasanya terjadi di *timeframe* kecil (misalnya M5 atau M1) sebagai 
 
 ## 3. MSS ([[Market Structure Shift]])
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/07-bos-choch-mss-1782175431740-4.jpg)
+![[07-bos-choch-mss-1782175431740-4.jpg]]
 
 MSS adalah istilah dari ICT yang maknanya mirip dengan CHoCH, namun **jauh lebih tegas dan valid**.
 
@@ -43,7 +43,7 @@ MSS bukan sekadar harga menembus titik Low atau High terakhir. Sebuah penembusan
 
 ## Kesalahan Fatal Pemula
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/07-bos-choch-mss-1782175431740-5.jpg)
+![[07-bos-choch-mss-1782175431740-5.jpg]]
 
 Banyak trader pemula langsung mencoret-coret chart mereka: "Oh ini ada tembusan ke bawah, pasti CHoCH! Saatnya ngesell!" Lalu tak lama kemudian harga malah terbang naik.
 

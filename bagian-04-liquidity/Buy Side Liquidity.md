@@ -4,7 +4,7 @@ Bagian 04 — Liquidity
 
 # [[Buy Side Liquidity]]
 
-![Gambar materi](images/materi/bagian-04-liquidity/02-buy-side-liquidity-1782179780279-1.jpg)
+![[02-buy-side-liquidity-1782179780279-1.jpg]]
 
 Setelah kita memahami bahwa liquidity pada dasarnya adalah "uang" atau kumpulan order yang menggerakkan market, sekarang saatnya kita membedahnya menjadi dua kategori utama. Kategori pertama yang akan kita bahas secara mendalam adalah **[[Buy Side Liquidity]] (BSL)**.
 
@@ -12,7 +12,7 @@ Memahami BSL adalah kunci untuk mengetahui di mana institusi besar akan melakuka
 
 ## Apa Itu [[Buy Side Liquidity]] (BSL)?
 
-![Gambar materi](images/materi/bagian-04-liquidity/02-buy-side-liquidity-1782179780279-2.jpg)
+![[02-buy-side-liquidity-1782179780279-2.jpg]]
 
 Secara definisi, **[[Buy Side Liquidity]]** adalah sebuah area di atas harga saat ini (biasanya di atas level-level *[[Resistance]]* atau *Old Highs*) di mana terdapat tumpukan order untuk **MEMBELI (BUY)**. Ingat, disebut "Buy Side" bukan karena ini adalah tempat yang bagus untuk kita melakukan Buy, melainkan karena di area tersebut *banyak order Buy milik trader lain yang sedang menunggu (pending)*.
 
@@ -25,7 +25,7 @@ Jadi, di atas sebuah Swing High atau [[Resistance]], selalu terdapat dua kubu tr
 
 ## Mengapa Smart Money Memburu BSL?
 
-![Gambar materi](images/materi/bagian-04-liquidity/02-buy-side-liquidity-1782179780279-3.jpg)
+![[02-buy-side-liquidity-1782179780279-3.jpg]]
 
 Sekarang, mari kita ubah cara pandang kita dan berpikir layaknya institusi besar (Smart Money). Institusi besar memiliki masalah utama: ukuran dana (size) mereka terlalu besar.
 
@@ -44,7 +44,7 @@ Ketika semua trader ritel ini beramai-ramai mengeksekusi order Buy secara otomat
 
 ## Di Mana Saja Letak BSL?
 
-![Gambar materi](images/materi/bagian-04-liquidity/02-buy-side-liquidity-1782179780279-4.jpg)
+![[02-buy-side-liquidity-1782179780279-4.jpg]]
 
 [[Buy Side Liquidity]] biasanya dapat ditemukan di titik-titik tertinggi yang jelas terlihat oleh mata (obvious highs), seperti:
 
@@ -56,7 +56,7 @@ Ketika semua trader ritel ini beramai-ramai mengeksekusi order Buy secara otomat
 
 ## Bagaimana Cara Kita Memanfaatkannya?
 
-![Gambar materi](images/materi/bagian-04-liquidity/02-buy-side-liquidity-1782179780279-5.jpg)
+![[02-buy-side-liquidity-1782179780279-5.jpg]]
 
 Sebagai trader yang memahami ICT/SMC, tugas kita adalah berhenti menjadi korban manipulasi. Jangan menjadi liquidity.
 

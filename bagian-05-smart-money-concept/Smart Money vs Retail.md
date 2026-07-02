@@ -4,6 +4,8 @@ Bagian 05 — Smart Money Concept
 
 # [[Smart Money vs Retail]]
 
+![[01-smart-money-vs-retail-1782944440488-1.jpg]]
+
 Pernah nggak kamu ngerasa, "Wah, [[Support|support]]-nya udah break, saatnya sell nih!" eh tapi tiba-tiba harga berbalik arah dengan kencang dan ngenain Stop Loss kamu? Atau, "Wah [[Resistance|resistance]] tembus, buy buy buy!" tapi kemudian market malah drop gila-gilaan? Kalau kamu sering ngalamin ini, selamat datang di dunia **[[Smart Money vs Retail]]**.
 
 Di materi Smart Money Concept (SMC), kita diajak untuk melihat market dengan kacamata yang berbeda. Bukan dari kacamata *Retail Trader* (seperti kita kebanyakan yang trading pakai uang kecil), tapi dari kacamata *Smart Money* atau institusi besar (bank, hedge fund, institusi finansial raksasa) yang punya dana triliunan.
@@ -11,6 +13,8 @@ Di materi Smart Money Concept (SMC), kita diajak untuk melihat market dengan kac
 Mengapa kita harus repot-repot memahami cara pandang Smart Money? Sederhana saja: karena merekalah yang menggerakkan market. Modal kita yang hanya ratusan atau ribuan dolar tidak akan mampu menggeser harga XAUUSD walau cuma 1 pip. Institusi besarlah yang punya bensin untuk itu.
 
 ## Siapa Itu Retail Trader?
+
+![[01-smart-money-vs-retail-1782944440488-2.jpg]]
 
 Retail trader adalah kita. Trader perorangan, yang buka akun di broker, deposit pakai uang pribadi, dan trading berdasarkan indikator, pola chart klasik (head and shoulders, double top, double bottom), atau garis [[Support dan Resistance]].
 
@@ -30,6 +34,8 @@ Jawabannya: **Dari Stop Loss para Retail Trader!**
 
 ## Bagaimana Smart Money Bekerja (Analoginya)
 
+![[01-smart-money-vs-retail-1782944440488-3.jpg]]
+
 Coba bayangkan kamu adalah seorang tengkulak beras besar (Smart Money) yang mau beli 100 ton beras murah. Di pasar, harga beras normal. Tapi kamu tahu, banyak pedagang kecil (Retail) yang akan panik dan menjual berasnya kalau harga tiba-tiba anjlok sedikit melewati batas-batas psikologis mereka.
 
 Jadi, kamu (tengkulak) sengaja menjual sedikit berasmu dengan harga murah untuk menjatuhkan harga sesaat. Para pedagang kecil panik melihat harga drop. "Wah jebol nih harga, jual jual!" teriak mereka. Mereka semua menjual berasnya karena takut rugi lebih besar (terkena Stop Loss).
@@ -40,6 +46,8 @@ Itulah persisnya yang terjadi di chart!
 
 ## Ciri Khas Setup Retail vs Setup Smart Money
 
+![[01-smart-money-vs-retail-1782944440488-4.jpg]]
+
 Dalam chart, pola retail biasanya sangat "rapi" dan menggoda.
 
 * **Retail melihat:** Sebuah [[Support|support]] kuat yang sudah disentuh 3 kali. Mereka pasang buy limit di [[Support|support]] itu, dan menaruh Stop Loss tepat di bawahnya.
@@ -48,6 +56,8 @@ Dalam chart, pola retail biasanya sangat "rapi" dan menggoda.
 **Ingat ini baik-baik:** Apa yang dianggap sebagai "Breakout" oleh Retail Trader, seringkali hanyalah "[[Liquidity Grab]]" (pengambilan likuiditas) oleh Smart Money.
 
 ## Apakah Analisa Teknikal Retail Itu Salah?
+
+![[01-smart-money-vs-retail-1782944515803-1.jpg]]
 
 Bukan berarti [[Support|support]], [[Resistance|resistance]], atau trendline itu salah total dan harus dibuang. Konsep-konsep itu tetap ada gunanya. Namun, di SMC, kita tidak menggunakan level-level itu sebagai tempat entry buta.
 

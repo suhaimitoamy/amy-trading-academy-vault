@@ -4,7 +4,7 @@ Bagian 01 — Pemula Nol
 
 # [[Realita Trading untuk Pemula]]
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/02-realita-trading-untuk-pemula-1781955711759-1.jpg)
+![[02-realita-trading-untuk-pemula-1781955711759-1.jpg]]
 
 Mari kita bicara jujur. Media sosial sering kali memberikan gambaran yang terlalu indah tentang trading. Kamu mungkin sering melihat orang pamer mobil mewah, liburan ke luar negeri, atau profit biru-biru ribuan dolar hanya bermodal rebahan sambil menatap layar HP. Kelihatannya sangat mudah dan instan, bukan?
 
@@ -12,7 +12,7 @@ Tapi, selamat datang di dunia nyata. Kalau kamu masuk ke market dengan harapan b
 
 ## Mitos vs Fakta di Dunia Trading
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/02-realita-trading-untuk-pemula-1781955711759-2.jpg)
+![[02-realita-trading-untuk-pemula-1781955711759-2.jpg]]
 
 Banyak pemula yang hancur mental dan modalnya di bulan pertama karena kemakan mitos. Mari kita luruskan satu per satu.
 
@@ -27,7 +27,7 @@ Banyak pemula yang hancur mental dan modalnya di bulan pertama karena kemakan mi
 
 ## Fase Berdarah-darah (The Learning Curve)
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/02-realita-trading-untuk-pemula-1781955711759-3.jpg)
+![[02-realita-trading-untuk-pemula-1781955711759-3.jpg]]
 
 Setiap profesi butuh waktu belajar. Kalau kamu mau jadi dokter, kamu butuh kuliah bertahun-tahun. Mau jadi mekanik andal, butuh praktik bongkar mesin berkali-kali. Kenapa banyak orang berpikir mereka bisa jadi trader sukses hanya dengan nonton YouTube 2 jam?
 
@@ -39,7 +39,7 @@ Itu semua wajar. Itu adalah biaya sekolahmu. Masalahnya, apakah "biaya sekolah" 
 
 ## Uang Tidak Dibuat dari Prediksi yang Sempurna
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/02-realita-trading-untuk-pemula-1781955711759-4.jpg)
+![[02-realita-trading-untuk-pemula-1781955711759-4.jpg]]
 
 Banyak yang mengira pekerjaan trader adalah meramal masa depan dengan tepat. Padahal, trading sama sekali bukan tentang prediksi masa depan. Trading adalah tentang **probabilitas** dan **manajemen risiko**.
 
@@ -55,7 +55,7 @@ Lihat? Kamu salah setengah dari total percobaanmu, tapi di akhir bulan kamu teta
 
 ## Kendalikan Dirimu, Bukan Marketnya
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/02-realita-trading-untuk-pemula-1781955711759-5.jpg)
+![[02-realita-trading-untuk-pemula-1781955711759-5.jpg]]
 
 Kamu tidak akan pernah bisa mengendalikan market. Market mau naik tajam gara-gara berita tiba-tiba, itu hak market. Market mau jalan lambat banget berhari-hari, itu juga terserah market. Banyak uang besar (institusi, bank sentral) yang menggerakkan pasar ini.
 
@@ -69,7 +69,7 @@ Psikologi trading jauh lebih penting daripada strategi teknikal. Banyak trader y
 
 ## Kesimpulan: Turunkan Ekspektasimu
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/02-realita-trading-untuk-pemula-1781955711759-6.jpg)
+![[02-realita-trading-untuk-pemula-1781955711759-6.jpg]]
 
 Kalau tujuanmu masuk ke dunia trading adalah untuk mencari uang bayar kos bulan depan, atau membayar hutang pinjaman online yang jatuh tempo besok... berhentilah sekarang. Tekanan mentalnya akan menghancurkan keputusan tradingmu.
 

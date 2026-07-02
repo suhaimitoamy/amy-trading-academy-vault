@@ -4,7 +4,7 @@ Bagian 02 — Membaca Chart
 
 # [[Bullish Candle dan Bearish Candle]]
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/03-bullish-bearish-candle-1782014224472-1.jpg)
+![[03-bullish-bearish-candle-1782014224472-1.jpg]]
 
 Di dunia trading, kamu akan sering mendengar istilah yang mungkin terdengar lucu di awal: **Bull** (Banteng) dan **Bear** (Beruang). Dua binatang ini adalah maskot tak resmi dari pasar keuangan dunia. Tapi kenapa harus banteng dan beruang? Kenapa bukan kucing dan anjing?
 
@@ -17,7 +17,7 @@ Dari filosofi inilah lahir istilah *Bullish Candle* dan *Bearish Candle*. Mari k
 
 ## Bullish Candle (Lilin Si Banteng)
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/03-bullish-bearish-candle-1782014224472-2.jpg)
+![[03-bullish-bearish-candle-1782014224472-2.jpg]]
 
 **Bullish Candle** adalah candle yang terbentuk ketika harga penutupan (Close) lebih tinggi daripada harga pembukaan (Open). Di sebagian besar platform trading seperti MetaTrader atau TradingView, candle jenis ini biasanya secara *default* diberi warna **Hijau** atau **Putih**.
 
@@ -27,7 +27,7 @@ Apa cerita di baliknya? Munculnya bullish candle menandakan bahwa pada periode w
 
 ## Bearish Candle (Lilin Si Beruang)
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/03-bullish-bearish-candle-1782014224472-3.jpg)
+![[03-bullish-bearish-candle-1782014224472-3.jpg]]
 
 Sebaliknya, **Bearish Candle** adalah candle yang terbentuk ketika harga penutupan (Close) lebih rendah daripada harga pembukaan (Open). Biasanya, candle jenis ini diberi warna **Merah** atau **Hitam**.
 
@@ -37,7 +37,7 @@ Apa cerita di baliknya? Munculnya bearish candle menandakan bahwa **Penjual (Sel
 
 ## Trading Itu Seperti Tarik Tambang
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/03-bullish-bearish-candle-1782014224472-4.jpg)
+![[03-bullish-bearish-candle-1782014224472-4.jpg]]
 
 Jangan melihat candle satu per satu secara kaku. Bayangkanlah chart sebagai sebuah arena perlombaan **Tarik Tambang** antara Tim Banteng (Buyer) melawan Tim Beruang (Seller). Setiap satu batang candlestick adalah hasil dari satu *ronde* perlombaan tersebut.
 
@@ -47,7 +47,7 @@ Jika kamu melihat rentetan 4 atau 5 candle hijau berturut-turut, itu berarti Tim
 
 ## Jangan Takut Sama Warna Merah!
 
-![Gambar materi](images/materi/bagian-02-membaca-chart/03-bullish-bearish-candle-1782014224472-5.jpg)
+![[03-bullish-bearish-candle-1782014224472-5.jpg]]
 
 **Perhatian:** Berbeda dengan investasi saham tradisional di mana kita cuma bisa untung kalau harga naik, di dunia trading forex, crypto, atau komoditas, kita bisa mendapatkan profit dari kedua arah!
 

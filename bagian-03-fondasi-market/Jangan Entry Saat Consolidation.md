@@ -4,7 +4,7 @@ Bagian 03 — Fondasi Market
 
 # [[Jangan Entry Saat Consolidation]]
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/05-jangan-entry-saat-consolidation-1782102580363-1.jpg)
+![[05-jangan-entry-saat-consolidation-1782102580363-1.jpg]]
 
 Salah satu penyakit paling mematikan bagi trader pemula adalah "tangan gatal". Baru buka chart, bawaannya pengen langsung klik Buy atau Sell. Padahal, saat itu harga sedang bergerak ke samping, mondar-mandir tidak jelas. Fase inilah yang disebut **Consolidation (Konsolidasi)**.
 
@@ -12,7 +12,7 @@ Aturan emas dalam Smart Money Concepts (SMC) sangat sederhana: **Jangan pernah e
 
 ## Kenapa Consolidation Sangat Berbahaya?
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/05-jangan-entry-saat-consolidation-1782102580363-2.jpg)
+![[05-jangan-entry-saat-consolidation-1782102580363-2.jpg]]
 
 Mari kembali ke bab sebelumnya tentang siklus AMD. Consolidation adalah wujud dari fase **Accumulation**. Di fase ini, Smart Money (Big Players) sedang membangun posisi secara diam-diam. Mereka sengaja menahan harga di dalam sebuah "kotak" agar tidak meledak terlalu cepat.
 
@@ -26,7 +26,7 @@ Sebagai warga sipil (trader retail), ngapain kamu nekat jalan kaki di tengah lap
 
 ## Mesin Penghancur Stop Loss (SL)
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/05-jangan-entry-saat-consolidation-1782102580363-3.jpg)
+![[05-jangan-entry-saat-consolidation-1782102580363-3.jpg]]
 
 Banyak trader retail mencoba menerapkan strategi "Ping-Pong" di area ini. Mereka Buy di [[Support|support]] terbawah kotak, dan Sell di [[Resistance|resistance]] teratas kotak. Awalnya mungkin profit satu dua kali.
 
@@ -34,7 +34,7 @@ Tapi ingat, institusi **butuh likuiditas**. Mereka tahu persis di mana kamu mena
 
 ## Cara Mengenali Consolidation
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/05-jangan-entry-saat-consolidation-1782102580363-4.jpg)
+![[05-jangan-entry-saat-consolidation-1782102580363-4.jpg]]
 
 Bagaimana cara tahu bahwa market sedang dalam fase konsolidasi dan kita harus menjauh? Perhatikan ciri-ciri ini di chart:
 
@@ -45,7 +45,7 @@ Bagaimana cara tahu bahwa market sedang dalam fase konsolidasi dan kita harus me
 
 ## Solusi: Apa yang Harus Dilakukan?
 
-![Gambar materi](images/materi/bagian-03-fondasi-market/05-jangan-entry-saat-consolidation-1782102580363-5.jpg)
+![[05-jangan-entry-saat-consolidation-1782102580363-5.jpg]]
 
 Daripada memaksakan diri masuk ke dalam kotak tawuran, lakukan strategi elegan ini:
 

@@ -4,7 +4,7 @@ Bagian 04 — Liquidity
 
 # [[Equal High dan Equal Low]]
 
-![Gambar materi](images/materi/bagian-04-liquidity/04-equal-high-equal-low-1782180757217-1.jpg)
+![[04-equal-high-equal-low-1782180757217-1.jpg]]
 
 Dalam teori teknikal analisis klasik (retail trading), kita sering diajarkan tentang pola pembalikan arah yang sangat populer bernama *Double Top* dan *Double Bottom*. Buku-buku trading lama menyebut pola ini sebagai pertahanan yang sangat kuat; sebuah tembok yang tidak bisa ditembus oleh harga.
 
@@ -12,7 +12,7 @@ Namun, saat kita memasuki dunia Smart Money Concepts (SMC) dan Inner Circle Trad
 
 ## Apa Itu Equal High (EQH)?
 
-![Gambar materi](images/materi/bagian-04-liquidity/04-equal-high-equal-low-1782180757217-2.jpg)
+![[04-equal-high-equal-low-1782180757217-2.jpg]]
 
 **Equal High (EQH)** terjadi ketika harga membentuk dua (atau lebih) puncak (Swing High) pada level harga yang sama atau hampir sama persis. Di mata trader ritel, ini adalah [[Resistance|resistance]] yang sangat solid karena harga gagal menembusnya dua kali. Akibatnya, mereka akan beramai-ramai melakukan entry **Sell** dan meletakkan Stop Loss mereka tepat di atas garis EQH tersebut.
 
@@ -22,7 +22,7 @@ Bagi algoritma pergerakan harga, tumpukan likuiditas ini berfungsi seperti **mag
 
 ## Apa Itu Equal Low (EQL)?
 
-![Gambar materi](images/materi/bagian-04-liquidity/04-equal-high-equal-low-1782180757217-3.jpg)
+![[04-equal-high-equal-low-1782180757217-3.jpg]]
 
 Sebaliknya, **Equal Low (EQL)** terbentuk ketika ada dua (atau lebih) lembah (Swing Low) yang berada di level harga yang sama. Di dunia ritel, ini dikenal sebagai *Double Bottom*—sebuah [[Support|support]] yang dianggap kebal. Trader ritel akan melakukan entry **Buy** dan meletakkan Stop Loss mereka dengan aman (menurut mereka) di bawah level EQL ini.
 
@@ -41,7 +41,7 @@ Semakin rapi bentuk Equal High atau Equal Low, semakin besar kemungkinan itu ada
 
 ## Cara Menghadapi EQH dan EQL
 
-![Gambar materi](images/materi/bagian-04-liquidity/04-equal-high-equal-low-1782180757217-4.jpg)
+![[04-equal-high-equal-low-1782180757217-4.jpg]]
 
 Jika kamu sudah mengetahui bahwa EQH dan EQL adalah magnet bagi harga dan target bagi Smart Money, cara tradingmu harus berubah:
 

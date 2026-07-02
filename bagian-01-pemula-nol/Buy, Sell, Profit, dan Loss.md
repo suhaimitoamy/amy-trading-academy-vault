@@ -4,7 +4,7 @@ Bagian 01 — Pemula Nol
 
 # [[Buy, Sell, Profit, dan Loss]]
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/04-buy-sell-profit-loss-1781956899847-1.jpg)
+![[04-buy-sell-profit-loss-1781956899847-1.jpg]]
 
 Di dunia nyata, cara pedagang mencari untung itu gampang dipahami: beli barang di harga murah, lalu jual di harga mahal. Pedagang baju beli grosir di Tanah Abang seharga Rp50.000, lalu dijual lagi di tokonya seharga Rp100.000. Selisih Rp50.000 itulah yang disebut keuntungan (Profit).
 
@@ -12,7 +12,7 @@ Di dalam trading, konsep dasarnya persis seperti itu. Tapi ada satu "keajaiban" 
 
 ## BUY (Long): Beli Murah, Jual Mahal
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/04-buy-sell-profit-loss-1781956899847-2.jpg)
+![[04-buy-sell-profit-loss-1781956899847-2.jpg]]
 
 Ini adalah logika yang paling masuk akal bagi semua orang. Dalam bahasa trading profesional, posisi **Buy** sering juga disebut dengan istilah **Long**. Kamu menekan tombol Buy ketika kamu menganalisa dan meyakini bahwa harga suatu aset akan NAIK di masa depan.
 
@@ -27,7 +27,7 @@ Lalu bagaimana kalau analisamu salah? Kalau kamu sudah terlanjur Buy di $2000, t
 
 ## SELL (Short): Jual Mahal, Beli Murah
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/04-buy-sell-profit-loss-1781956899847-3.jpg)
+![[04-buy-sell-profit-loss-1781956899847-3.jpg]]
 
 Nah, di sinilah banyak pemula merasa bingung. *"Loh, aku kan belum punya barangnya, masa tiba-tiba aku klik Sell (jual)? Jual barang punya siapa?"*
 
@@ -52,7 +52,7 @@ Sebaliknya, kalau kamu menekan tombol Sell di $2050, tapi harga malah terus mero
 
 ## Jangan Cuma Berpikir Profit, Pikirkan Loss
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/04-buy-sell-profit-loss-1781956899847-4.jpg)
+![[04-buy-sell-profit-loss-1781956899847-4.jpg]]
 
 Banyak trader pemula (mungkin kamu juga) yang pikirannya cuma diisi dengan: *"Wah, kalau harga naik ke sini, aku untung sekian juta nih!"* Mereka berkhayal sebelum uangnya benar-benar ada di tangan.
 
@@ -62,7 +62,7 @@ Profit itu gampang diurus kalau sudah terjadi. Market yang akan memberikan hadia
 
 ## Kesimpulan
 
-![Gambar materi](images/materi/bagian-01-pemula-nol/04-buy-sell-profit-loss-1781956899847-5.jpg)
+![[04-buy-sell-profit-loss-1781956899847-5.jpg]]
 
 Trading itu adalah permainan dua arah (Two-way market). Kamu bisa mencari peluang di tengah market yang sedang kuat naik (Bullish) dengan melakukan Buy, dan kamu juga bisa memanen keuntungan di tengah market yang sedang panik anjlok (Bearish) dengan melakukan Sell.
 
