@@ -1,91 +1,604 @@
-# 🎓 Kurikulum SMC & ICT: Mulai Dari Sini!
+# Roadmap Kurikulum Lengkap — ICT/SMC Trading (Amy FX Academy)
 
-Selamat datang di Vault Trading Anda! Karena jumlah materinya sangat banyak (30+ bab), wajar jika Anda merasa pusing harus mulai dari mana. 
+Urutan ini disusun otomatis dari struktur breadcrumb & link navigasi asli tiap file materi di project kamu (35 Bagian, ~500+ file). Pakai checklist ini buat nandain progress — centang tiap topik setelah kamu baca **dan** praktik di chart, bukan cuma dibaca doang.
 
-Gunakan halaman ini sebagai **GPS Belajar** Anda. Ikuti jalurnya dari Level 1 sampai Level 6 tanpa melompat-lompat, agar logikanya tersambung sempurna. 
-
----
-
-## 🟢 LEVEL 1: Fondasi Basic (Wajib Paham Dulu)
-*Jangan sentuh teknik yang aneh-aneh sebelum Anda paham 3 hal dasar ini.*
-
-1. **Struktur Pasar:** Pelajari [[Market Structure Dasar]] dan bagaimana mengenali [[Inducement vs. Break of Structure (BOS)]] serta [[BOS, CHoCH, dan MSS]].
-2. **[[Support]] & [[Resistance]]:** Pahami konsep [[Support]] dan [[Resistance]] (hanya untuk tahu jebakannya).
-3. **Konsep Supply & Demand:** Pelajari [[Supply dan Demand Dasar]].
-
-## 🟡 LEVEL 2: Smart Money Concept (SMC) Inti
-*Mulai memahami bagaimana institusi (Smart Money) menggerakkan harga.*
-
-1. **[[Order Block]]:** Pelajari apa itu [[Order Block (OB) Jejak Kaki Sang Gajah]] dan cara mencari [[OB Valid vs OB Palsu]].
-2. **Imbalance / FVG:** Pahami apa itu [[Fair Value Gap (FVG) Celah Imbalance]] dan bagaimana harga selalu kembali ke area ini.
-3. **Liquidity (Bahan Bakar Market):** Ini bagian TERPENTING di SMC. Pelajari [[Konsep Dasar Liquidity]], [[BSL dan SSL]], dan [[Liquidity Sweep]].
-4. **[[Inducement (IDM)]]:** Pelajari cara menghindari jebakan pasar lewat [[Inducement (IDM)]].
-
-## 🟠 LEVEL 3: ICT Concepts (Lebih Mekanikal)
-*Ini adalah versi SMC yang menggunakan waktu (Time) spesifik.*
-
-1. **Waktu Trading:** Pelajari [[Killzone (Asia, London, New York)]] dan [[Silver Bullet Session]].
-2. **Pergerakan Harian:** Pahami [[Power of Three (PO3)]] (Akumulasi, Manipulasi, Distribusi).
-3. **Entry Optimal:** Pelajari cara masuk dengan [[Optimal Trade Entry]].
-4. **Struktur Harian:** Pahami letak jebakan di [[Daily Open dan Weekly Open Bias]].
-
-## 🔴 LEVEL 4: Level Mahir (Advanced & High Probability)
-*Setelah paham semua di atas, baru gabungkan ke dalam setup A+ Anda.*
-
-1. **Siklus Makro:** Pelajari [[Market Maker X Model (MMXM)]] dan [[SMT Divergence]].
-2. **Area Premium & Discount:** Gunakan [[Premium dan Discount]] untuk tahu kapan harga kemahalan/kemurahan.
-3. **BPR & IFVG:** Pelajari [[Inversion Fair Value Gap (IFVG) Saat Support Menjadi Resistance]] dan [[Advanced Imbalances (BPR dan VI)]] ketika setup standar gagal.
-4. **[[IPDA]]:** Pahami algoritma bank lewat [[IPDA Data Ranges]].
-
-## ⚡ LEVEL 5: Fundamental & News
-*Berita bukanlah musuh, tapi bahan bakar untuk mempercepat harga mencapai target Anda.*
-
-1. **Mindset Berita:** Mulai dari [[Cara Membaca News]].
-2. **Suku Bunga:** Baca [[FOMC Statement]].
-3. **Hari Jumat Kritis:** Persiapkan diri menghadapi [[Non-Farm Payroll (NFP)]].
-4. **Inflasi:** Mengurai volatilitas [[Consumer Price Index (CPI)]].
-
-## 🧠 LEVEL 6: Praktik & Manajemen Psikologi (Final)
-*Teknik terbaik akan hancur tanpa manajemen.*
-
-1. **XAUUSD:** Kalau Anda fokus ke Gold, pelajari [[XAUUSD Daily Bias Template]] dan [[Checklist XAUUSD Sebelum Entry]].
-2. **Psikologi:** Baca rutin [[FOMO (Fear Of Missing Out)]] dan [[Buku Jurnal Utama]].
-3. **Risiko:** Wajib terapkan [[Istilah Risk Management]].
-
----
-> [!tip] Cara Menggunakan Kurikulum Ini
-> Klik *link* biru di atas satu per satu. **Tandai atau ceklis** jika Anda sudah merasa menguasai materi tersebut. Jangan melompat ke Level 3 jika Level 1 dan 2 belum fasih! Selamat belajar! 🚀
+> [!tip] 🆕 = Materi baru yang sebelumnya belum masuk kurikulum
 
 ---
 
-## 🧠 Deep Dive Tambahan
+## Bagian 01 — Pemula Nol
 
-Gunakan bagian ini setelah Level 4 mulai terasa stabil.
+- [ ] [[Apa Itu Trading]]
+- [ ] [[Realita Trading untuk Pemula]]
+- [ ] [[Market Forex, Gold, Indeks, dan Crypto]]
+- [ ] [[Buy, Sell, Profit, dan Loss]]
+- [ ] [[Lot, Pip, Point, dan Spread]]
+- [ ] [[Leverage, Margin, Equity, dan Balance]]
+- [ ] [[Stop Loss dan Take Profit]]
+- [ ] [[Risk Sebelum Entry]]
+- [ ] [[Cara Belajar Trading yang Benar]]
 
-- [[NWOG dan NDOG]]
-- [[LV vs FVG]]
-- [[Seasonal Tendency dan COT Report Gold]]
-- [[Rebalance Berhasil dan Gagal]]
-- [[FVG Presisi vs FVG Luas]]
-- [[Narrative Bias]]
-- [[Analysis Freeze]]
-- [[Backtest Bias]]
-- [[Overexplaining Market]]
-- [[Pindah Metode]]
+## Bagian 02 — Membaca Chart
 
-## 🥋 Sistem Sabuk (Gamifikasi)
+- [ ] [[Apa Itu Chart]]
+- [ ] [[Candlestick Open, High, Low, Close|Candlestick: Open, High, Low, Close]]
+- [ ] [[Bullish Candle dan Bearish Candle]]
+- [ ] [[Wick, Body, dan Momentum]]
+- [ ] [[Timeframe dan Fractal]]
+- [ ] [[Swing High dan Swing Low]]
+- [ ] [[Trend Uptrend, Downtrend, Sideways|Trend: Uptrend, Downtrend, Sideways]]
+- [ ] [[Support dan Resistance]]
+- [ ] [[Market Structure Dasar]]
 
-Sistem Level 1–6 tetap menjadi jalur utama. Sistem sabuk ini hanya layer tambahan agar progres belajar lebih terasa.
+## Bagian 03 — Fondasi Market
 
-| Sabuk | Fokus | Syarat Lulus |
-|---|---|---|
-| 🟢 Putih | Mekanik market dasar | Paham struktur pasar, support/resistance, supply-demand |
-| 🟡 Kuning | Bahasa liquidity | Bisa menandai BSL, SSL, internal dan external liquidity |
-| 🟠 Oranye | SMC inti | Paham OB, FVG, inducement, sweep, dan grab |
-| 🔵 Biru | Narasi dan waktu | Paham PO3, session, killzone, daily/weekly open |
-| 🟣 Ungu | Eksekusi lanjutan | Paham SMT, MMXM, IFVG, IPDA, dan PD Array |
-| 🔴 Merah | Risk, news, psikologi | Punya jurnal dan checklist sebelum market |
-| ⚫ Hitam | Trader mandiri | Minimal 20 jurnal + 5 live case study pribadi |
+- [ ] [[Expansion, Retracement, Reversal, Consolidation]]
+- [ ] [[Harga Bergerak karena Apa]]
+- [ ] [[Accumulation, Manipulation, Distribution (AMD)]]
+- [ ] [[Power of Three (PO3)]]
+- [ ] [[Jangan Entry Saat Consolidation]]
+- [ ] [[Market Cycle (Siklus Market)]]
+- [ ] [[BOS, CHoCH, dan MSS]]
+- [ ] [[Displacement dan Momentum]]
+- [ ] 🆕 [[Supply dan Demand Dasar]]
 
-> [!important] Catatan Kelulusan
-> Naik sabuk bukan karena sudah membaca, tetapi karena sudah membuktikan pemahaman lewat chart marking, jurnal, dan case study.
+## Bagian 04 — Liquidity
+
+- [ ] [[Apa Itu Liquidity]]
+- [ ] [[Buy Side Liquidity]]
+- [ ] [[Sell Side Liquidity]]
+- [ ] [[Equal High dan Equal Low]]
+- [ ] [[Liquidity Pool]]
+- [ ] [[Liquidity Sweep]]
+- [ ] [[Liquidity Grab]]
+- [ ] [[Liquidity Run]]
+- [ ] [[Sweep vs Run]]
+- [ ] [[External Liquidity]]
+- [ ] [[Internal Liquidity]]
+
+## Bagian 05 — Smart Money Concept
+
+- [ ] [[Smart Money vs Retail]]
+- [ ] [[Stop Hunt dan False Breakout]]
+- [ ] [[Inducement]]
+- [ ] [[Premium dan Discount]]
+- [ ] [[Dealing Range]]
+- [ ] [[PD Array]]
+- [ ] [[Fair Value Gap]]
+- [ ] [[Order Block]]
+- [ ] [[High Probability Order Block]]
+- [ ] [[Breaker Block]]
+- [ ] [[Mitigation Block]]
+- [ ] [[Rejection Block]]
+- [ ] [[Propulsion Block]]
+
+## Bagian 06 — ICT Core
+
+- [ ] [[Apa Itu ICT]]
+- [ ] [[Context is King]]
+- [ ] [[HTF dan LTF]]
+- [ ] [[Price Delivery]]
+- [ ] [[Change in State of Delivery (CISD)]]
+- [ ] [[CISD Bullish]]
+- [ ] [[CISD Bearish]]
+- [ ] [[MSS yang Valid]]
+- [ ] [[Sweep lalu MSS]]
+- [ ] [[FVG sebagai Entry Area]]
+- [ ] [[OB + FVG Combination (Kombinasi Maut)]]
+
+## Bagian 07 — Bias dan Top Down
+
+- [ ] [[Apa Itu Daily Bias]]
+- [ ] [[Bias Bukan Ramalan]]
+- [ ] [[Bias untuk Scalper, Day Trader, dan Swing Trader]]
+- [ ] [[IRL dan ERL untuk Bias]]
+- [ ] [[Previous Day High dan Low]]
+- [ ] [[Daily Candle OHLC dan OLHC]]
+- [ ] [[M15 Orderflow]]
+- [ ] [[Top Down Analysis]]
+- [ ] [[Menentukan Draw on Liquidity]]
+- [ ] [[Skenario Bullish, Bearish, dan Netral]]
+
+## Bagian 08 — Session dan Waktu
+
+- [ ] [[Mengapa Waktu Penting]]
+- [ ] [[Asia Session]]
+- [ ] [[London Session]]
+- [ ] [[New York Session]]
+- [ ] [[Killzone]]
+- [ ] [[Judas Swing]]
+- [ ] [[NY Midnight Open]]
+- [ ] [[NYMO Bukan Level Entry]]
+- [ ] [[Tuesday LowHigh of Week|Tuesday Low/High of Week]]
+- [ ] [[Wednesday LowHigh of Week|Wednesday Low/High of Week]]
+- [ ] [[Weekly Profile]]
+- [ ] [[TGIF]]
+- [ ] 🆕 [[CBDR]]
+- [ ] 🆕 [[ICT Macros]]
+- [ ] 🆕 [[Silver Bullet Session]]
+- [ ] 🆕 [[Opening Range Gap]]
+- [ ] 🆕 [[Cara Membaca News]]
+- [ ] 🆕 [[Consumer Price Index (CPI)]]
+- [ ] 🆕 [[Non-Farm Payroll (NFP)]]
+- [ ] 🆕 [[FOMC Statement]]
+
+## Bagian 09 — Entry Model
+
+- [ ] [[Jangan Cari Entry Dulu]]
+- [ ] [[Urutan Entry yang Benar]]
+- [ ] [[Liquidity Grab, MSS, FVG]]
+- [ ] [[ICT 2022 Entry Model]]
+- [ ] [[Optimal Trade Entry]]
+- [ ] [[Fibonacci OTE]]
+- [ ] [[Entry di FVG]]
+- [ ] [[Entry di Order Block]]
+- [ ] [[Entry Setelah CISD]]
+- [ ] [[Entry Setelah Retest]]
+- [ ] [[Stop Loss Berdasarkan Struktur]]
+- [ ] [[Take Profit ke Liquidity]]
+- [ ] [[Kapan Tidak Entry]]
+- [ ] 🆕 [[Market Structure Shift]]
+- [ ] 🆕 [[Turtle Soup]]
+
+## Bagian 10 — XAUUSD Playbook
+
+- [ ] [[Karakter XAUUSD]]
+- [ ] [[Kenapa Gold Bergerak Cepat]]
+- [ ] [[Waktu Terbaik Trading Gold]]
+- [ ] [[XAUUSD Daily Bias]]
+- [ ] [[XAUUSD Liquidity Map]]
+- [ ] [[XAUUSD London Model]]
+- [ ] [[XAUUSD New York Model]]
+- [ ] [[XAUUSD Sweep, MSS, FVG]]
+- [ ] [[XAUUSD Scalping M15, M5, M1]]
+- [ ] [[Cara Menentukan SLTP Gold|Cara Menentukan SL/TP Gold]]
+- [ ] [[Contoh Playbook Harian]]
+
+## Bagian 11 — Advanced ICT
+
+- [ ] [[Buy Model dan Sell Model]]
+- [ ] [[Smart Money Reversal (SMR)]]
+- [ ] [[Stair Step Pattern]]
+- [ ] [[Symmetrical Return (Pengiriman Harga Simetris)]]
+- [ ] [[Standard Deviation Projection]]
+- [ ] [[STDV Accumulation → Manipulation|STDV: Accumulation → Manipulation]]
+- [ ] [[STDV Manipulation → Distribution|STDV: Manipulation → Distribution]]
+- [ ] [[SMT Divergence]]
+- [ ] [[Unicorn Model]]
+- [ ] [[Breaker + FVG Combination]]
+- [ ] [[Kapan Advanced Model Dipakai]]
+- [ ] [[MMXM Market Maker Model]]
+- [ ] 🆕 [[ICT 2022 Mentorship Model]]
+- [ ] 🆕 [[ICT 2023 Mentorship Model]]
+
+## Bagian 12 — Risk Management
+
+- [ ] [[Trading Tanpa Risk Itu Bahaya]]
+- [ ] [[Risk per Trade]]
+- [ ] [[Risk Reward Ratio]]
+- [ ] [[Cara Hitung Lot]]
+- [ ] [[Daily Loss Limit]]
+- [ ] [[Maksimal Entry per Hari]]
+- [ ] [[Jangan Layering Sembarangan]]
+- [ ] [[Floating Minus dan Harapan]]
+- [ ] [[Cut Loss Bukan Kalah]]
+- [ ] [[Membuat Rules Risk Pribadi]]
+
+## Bagian 13 — Psikologi Trading
+
+- [ ] [[Kenapa Trader Gagal]]
+- [ ] [[FOMO (Fear Of Missing Out)]]
+- [ ] [[Revenge Trading (Balas Dendam ke Market)]]
+- [ ] [[Takut Cut Loss (Membiarkan Rugi Membengkak)]]
+- [ ] [[Penyakit Ego Ingin Selalu Benar|Penyakit Ego: Ingin Selalu Benar]]
+- [ ] [[Overtrade (Transaksi Berlebihan)]]
+- [ ] [[Sabar Menunggu Setup]]
+- [ ] [[Disiplin Eksekusi (Mengeksekusi Plan Tanpa Ragu)]]
+- [ ] [[Menerima Loss (Seni Kalah Secara Terhormat)]]
+- [ ] [[Membangun Mental Trader (Menjadi Profesional Sejati)]]
+
+## Bagian 14 — Backtesting dan Jurnal
+
+- [ ] [[Apa Itu Backtesting]]
+- [ ] [[Kenapa Backtesting Wajib]]
+- [ ] [[Cara Backtest Manual]]
+- [ ] [[Template Backtesting]]
+- [ ] [[Forward Testing]]
+- [ ] [[Demo Sebelum Live]]
+- [ ] [[Jurnal Trading]]
+- [ ] [[Review Mingguan]]
+- [ ] [[Mengukur Winrate, RR, dan Drawdown]]
+- [ ] [[Menentukan Apakah Strategi Layak]]
+- [ ] 🆕 [[Cara Memasukkan Screenshot di Jurnal]]
+
+## Bagian 15 — Menjadi Trader Mandiri
+
+- [ ] [[Dari Belajar ke Eksekusi]]
+- [ ] [[Membuat Trading Plan]]
+- [ ] [[Membuat Playbook Pribadi]]
+- [ ] [[Rutinitas Sebelum Trading]]
+- [ ] [[Rutinitas Setelah Trading]]
+- [ ] [[Kapan Harus Istirahat]]
+- [ ] [[Cara Mengembangkan Sistem]]
+- [ ] [[Jangan Bergantung Sinyal]]
+- [ ] [[Roadmap Live Trading]]
+
+## Bagian 16 — Advanced Market Structure Reading
+
+- [ ] [[Advanced Entry Logic Masterclass]]
+- [ ] [[Minor vs Major Structure]]
+- [ ] [[Struktur Minor vs Struktur Mayor (Navigasi Berlapis dalam Pergerakan Harga)]]
+- [ ] [[Entry Agresif vs Konservatif]]
+- [ ] [[Valid MSS vs False MSS]]
+- [ ] [[Valid vs Invalid MSS (Menyaring Sinyal Palsu di Tengah Kebisingan Pasar)]]
+- [ ] [[CHoCH vs MSS dalam Konteks]]
+- [ ] [[Checklist Validasi Sebelum Entry]]
+- [ ] [[Inducement vs. Break of Structure (BOS)]]
+- [ ] [[Internal vs External Structure]]
+- [ ] [[High Resistance vs. Low Resistance Liquidity Run (HRLR vs LRLR)]]
+- [ ] [[Swing yang Layak Dipakai]]
+- [ ] [[Displacement yang Memecah Structure]]
+- [ ] [[False Displacement dan Cara Membedakannya (Menghindari Jebakan Momentum)]]
+- [ ] [[IRL & ERL Advance]]
+- [ ] [[Complex Pullback]]
+- [ ] [[Continuation Leg dan Continuation Failure (Menilai Kesehatan Tren)]]
+- [ ] [[Structure dalam Range]]
+- [ ] [[No Trade karena Structure Rusak]]
+- [ ] [[Checklist Advanced Structure]]
+- [ ] [[Complex Structure dan Sub-Structure (Memahami Lapisan Pasar yang Berlapis)]]
+- [ ] 🆕 [[Entry Refinement M1 dan M5 Model]]
+
+## Bagian 17 — Advanced Liquidity Mapping
+
+- [ ] [[Buy-Side Liquidity dan Sell-Side Liquidity]]
+- [ ] [[CE FVG, Full Fill, dan Entry Cepat]]
+- [ ] [[Equal Highs dan Equal Lows]]
+- [ ] [[Internal vs External Liquidity Advanced]]
+- [ ] [[Draw on Liquidity]]
+- [ ] [[IRL dan ERL Lanjutan]]
+- [ ] [[Kapan FVG Lebih Kuat dari OB]]
+- [ ] [[FVG Kuat vs FVG Lemah]]
+- [ ] [[Internal dan External Liquidity (Memetakan Target Kecil vs Target Besar)]]
+- [ ] [[Liquidity Pool yang Layak]]
+- [ ] [[Liquidity Void dan Cara Mengisinya (Memahami Imbalance Harga yang Impulsif)]]
+- [ ] [[Weak High dan Weak Low]]
+- [ ] [[Liquidity Run yang Valid]]
+- [ ] [[Trendline Liquidity dan Retail Patterns (Membongkar Jebakan Pola Ritel)]]
+- [ ] [[Liquidity Run Palsu]]
+- [ ] [[Draw on Liquidity Prioritas]]
+- [ ] [[Liquidity yang Harus Diabaikan]]
+- [ ] [[Checklist Liquidity Map]]
+- [ ] [[Liquidity Map Sebelum Market Buka]]
+
+## Bagian 18 — Advanced Sweep & Delivery Model
+
+- [ ] [[OB Valid vs OB Palsu]]
+- [ ] [[Sweep vs Grab vs Run]]
+- [ ] [[Body OB vs Wick OB]]
+- [ ] [[Sweep yang Layak Diikuti]]
+- [ ] [[Apa itu Liquidity Run (Momen Harga Mulai Berlari)|Apa Itu Liquidity Run? (Momen Harga Mulai Berlari)]]
+- [ ] [[Displacement Setelah Sweep]]
+- [ ] [[Kapan OB Lebih Kuat dari FVG]]
+- [ ] [[Mengapa Breakout Sering Menipu (Membongkar Logika Manipulasi Level)|Mengapa Breakout Sering Menipu? (Membongkar Logika Manipulasi Level)]]
+- [ ] [[Delivery Sequence]]
+- [ ] [[CISD Lanjutan]]
+- [ ] [[Delivery Sequence (Memahami Alur Pergerakan Harga)]]
+- [ ] [[Displacement (Tanda Kehadiran Smart Money)]]
+- [ ] [[False Displacement]]
+- [ ] [[Continuation Leg]]
+- [ ] [[Liquidity Run yang Valid vs yang Palsu (Membedakan Momentum dan Manipulasi)]]
+- [ ] [[Continuation Failure]]
+- [ ] [[Change in State of Delivery (CISD) (Memahami Perubahan Algoritma Pasar)]]
+- [ ] [[Reversal Setelah Failed Run]]
+- [ ] [[Checklist Sweep & Delivery]]
+- [ ] [[Apa itu Liquidity Grab (Reaksi Awal Setelah Sapuan)|Apa Itu Liquidity Grab? (Reaksi Awal Setelah Sapuan)]]
+- [ ] [[Apa itu Liquidity Sweep (Seni Membaca Liquidity Sweep)|Apa Itu Liquidity Sweep? (Seni Membaca Liquidity Sweep)]]
+- [ ] 🆕 [[Mean Threshold]]
+
+## Bagian 19 — POI Selection Masterclass
+
+- [ ] [[Memilih POI yang Benar Seni Menyaring Peluang|Memilih POI yang Benar: Seni Menyaring Peluang]]
+- [ ] [[Liquidity Sebagai Target dan Trigger]]
+- [ ] [[POI Utama vs POI Sekunder]]
+- [ ] [[HTF POI dan LTF POI]]
+- [ ] [[Kapan POI Diabaikan Seni Memilih yang Terbaik|Kapan POI Diabaikan? Seni Memilih yang Terbaik]]
+- [ ] [[Internal dan External Liquidity]]
+- [ ] [[POI dalam Trend]]
+- [ ] [[POI dalam Range]]
+- [ ] [[POI dalam Trend vs POI dalam Range]]
+- [ ] [[POI Terlalu Tinggi atau Rendah]]
+- [ ] [[Kapan POI Tumpang Tindih Menjadi Kekuatan dan Kapan Menjadi Bias]]
+- [ ] [[POI yang Sudah Mitigated]]
+- [ ] [[POI Tumpang Tindih]]
+- [ ] [[Volume Imbalance dan Gap Analysis]]
+- [ ] [[POI yang Invalid]]
+- [ ] [[Kapan POI Diabaikan]]
+- [ ] [[Checklist Kekuatan POI]]
+- [ ] [[Checklist Menilai Kekuatan POI]]
+- [ ] [[POI Utama vs POI Sekunder Hierarki Peluang di Chart kamu|POI Utama vs POI Sekunder: Hierarki Peluang di Chart kamu]]
+- [ ] [[Rejection Block dan Vacuum Block]]
+- [ ] 🆕 [[Liquidity Raid vs Liquidity Purge]]
+
+## Bagian 20 — FVG, OB, CE, IFVG Decision Model
+
+- [ ] [[Fair Value Gap (FVG) Celah Imbalance|Fair Value Gap (FVG): Celah Imbalance]]
+- [ ] [[Kapan FVG Lebih Kuat]]
+- [ ] [[Entry Setelah IDM Tersapu]]
+- [ ] [[Kapan OB Lebih Kuat]]
+- [ ] [[Order Block (OB) Jejak Kaki Sang Gajah|Order Block (OB): Jejak Kaki Sang Gajah]]
+- [ ] [[CE Consequent Encroachment|CE: Consequent Encroachment]]
+- [ ] [[Consequent Encroachment (CE) Presisi di Jantung Imbalance|Consequent Encroachment (CE): Presisi di Jantung Imbalance]]
+- [ ] [[IDM yang Invalid]]
+- [ ] [[Inversion Fair Value Gap (IFVG) Saat Support Menjadi Resistance|Inversion Fair Value Gap (IFVG): Saat Support Menjadi Resistance]]
+- [ ] [[Full Fill vs CE]]
+- [ ] [[IDM Sebelum BOS]]
+- [ ] [[IFVG sebagai Model Lanjutan]]
+- [ ] [[Kapan FVG Lebih Kuat daripada OB Memilih Senjata yang Tepat|Kapan FVG Lebih Kuat daripada OB? Memilih Senjata yang Tepat]]
+- [ ] [[Kapan OB Lebih Kuat daripada FVG Memilih Fondasi yang Kokoh|Kapan OB Lebih Kuat daripada FVG? Memilih Fondasi yang Kokoh]]
+- [ ] [[Kapan CE Lebih Berguna daripada Full Fill FVG Membaca Kedalaman Mitigasi Pasar|Kapan CE Lebih Berguna daripada Full Fill FVG? Membaca Kedalaman Mitigasi Pasar]]
+- [ ] [[OB + FVG Overlap]]
+- [ ] [[Inversion Entry Model Memanfaatkan Kegagalan Menjadi Peluang|Inversion Entry Model: Memanfaatkan Kegagalan Menjadi Peluang]]
+- [ ] [[Volume Imbalance dan Gap]]
+- [ ] [[Kapan Semua POI Ditolak]]
+- [ ] [[Checklist Decision Model]]
+- [ ] 🆕 [[Inducement (IDM)]]
+
+## Bagian 21 — Session Timing Advanced
+
+- [ ] [[Asia Build vs Asia Direction]]
+- [ ] [[Kapan Asia Hanya Build dan Kapan Memberi Arah]]
+- [ ] [[Asia Trap untuk London]]
+- [ ] [[Kapan Asia Membuat Jebakan untuk London]]
+- [ ] [[Entry di IFVG]]
+- [ ] [[IFVG + Breaker]]
+- [ ] [[FVG Gagal Menjadi IFVG]]
+- [ ] [[Kapan London Memberi Reversal dan Kapan Memberi Continuation]]
+- [ ] [[London Reversal vs Continuation]]
+- [ ] [[Kapan New York Memberi Reversal dan Kapan Memberi Continuation]]
+- [ ] [[New York Confirm vs Cancel]]
+- [ ] [[Judas Swing London vs New York]]
+- [ ] [[Kapan New York Mengonfirmasi London dan Kapan Membatalkannya]]
+- [ ] [[Bedanya Judas Swing London vs New York]]
+- [ ] [[Session Transition]]
+- [ ] [[News Day dan Abnormal Volatility]]
+- [ ] [[News Days dan Abnormal Volatility]]
+- [ ] [[Opening Gap dan Session Transitions]]
+- [ ] [[Killzone yang Layak]]
+- [ ] [[London Kill Zone dan New York Kill Zone]]
+- [ ] [[Kapan Session Tidak Valid]]
+- [ ] [[Checklist Session Advanced]]
+- [ ] 🆕 [[Advanced Imbalances (BPR dan VI)]]
+
+## Bagian 22 — Daily Bias & Weekly Profile Advanced
+
+- [ ] [[Daily Bias dan Timeframe Alignment]]
+- [ ] [[Weekly Profile Lanjutan]]
+- [ ] [[ICT Weekly Profiles]]
+- [ ] [[ICT Weekly Profiles Memahami Siklus Mingguan|ICT Weekly Profiles: Memahami Siklus Mingguan]]
+- [ ] [[Mitigation dan Rejection Block]]
+- [ ] [[Monday Range]]
+- [ ] [[Tuesday HighLow of Week|Tuesday High/Low of Week]]
+- [ ] [[AMD dalam Struktur Harian dan Mingguan]]
+- [ ] [[Block Stacking]]
+- [ ] [[Wednesday HighLow of Week|Wednesday High/Low of Week]]
+- [ ] [[OHLC dan OLHC Membaca Urutan Pembentukan Candle Harian|OHLC dan OLHC: Membaca Urutan Pembentukan Candle Harian]]
+- [ ] [[OHLC dan OLHC]]
+- [ ] [[PDH dan PDL Level Kunci Liquidity Harian|PDH dan PDL: Level Kunci Liquidity Harian]]
+- [ ] [[PDH dan PDL sebagai Draw]]
+- [ ] [[TGIF Advanced]]
+- [ ] [[Power of 3 (PO3) Logika Tersembunyi di Balik Candle Harian|Power of 3 (PO3): Logika Tersembunyi di Balik Candle Harian]]
+- [ ] [[Daily Draw on Liquidity]]
+- [ ] [[Bias yang Batal]]
+- [ ] [[Checklist Daily & Weekly Bias]]
+- [ ] [[Breaker Block Valid]]
+
+## Bagian 23 — ICT Macro & Silver Bullet Model
+
+- [ ] [[Apa yang Dimaksud Macro]]
+- [ ] [[OTE vs FVG vs OB]]
+- [ ] [[Silver Bullet Session ICT Mencari Setup Presisi di Waktu Emas|Silver Bullet Session ICT: Mencari Setup Presisi di Waktu Emas]]
+- [ ] [[Macro ICT (Time Windows) Detail Timing di Balik Pergerakan Harga|Macro ICT (Time Windows): Detail Timing di Balik Pergerakan Harga]]
+- [ ] [[HTF dan LTF Premium Discount]]
+- [ ] [[Macro Time Window]]
+- [ ] [[Silver Bullet Context]]
+- [ ] [[Dealing Range yang Benar]]
+- [ ] [[Silver Bullet Bullish]]
+- [ ] [[Silver Bullet Bearish]]
+- [ ] [[True Day Open, Midnight Open, dan Kill Zones]]
+- [ ] [[Waktu vs Harga Mana yang Lebih Penting|Waktu vs Harga: Mana yang Lebih Penting]]
+- [ ] [[Macro tanpa Entry]]
+- [ ] [[Entry Terlambat di Macro]]
+- [ ] [[Macro dan Draw on Liquidity]]
+- [ ] [[Kapan Silver Bullet Gagal]]
+- [ ] [[Checklist Macro & Silver Bullet]]
+
+## Bagian 24 — Opening Gap Model
+
+- [ ] [[Apa Itu Opening Gap]]
+- [ ] [[CHoCH, MSS, dan CISD]]
+- [ ] [[NDOG]]
+- [ ] [[NDOG dan NWOG Membaca Gap Pembukaan sebagai Petunjuk Arah|NDOG dan NWOG: Membaca Gap Pembukaan sebagai Petunjuk Arah]]
+- [ ] [[NWOG]]
+- [ ] [[Kapan Tidak Trade Seni Menunggu Peluang Berkualitas|Kapan Tidak Trade: Seni Menunggu Peluang Berkualitas]]
+- [ ] [[BOS Valid vs BOS Palsu]]
+- [ ] [[Gap sebagai Draw]]
+- [ ] [[Gap sebagai POI]]
+- [ ] [[Gap Fill vs Gap Respect]]
+- [ ] [[Opening Gap dan Session]]
+- [ ] [[Gap yang Tidak Penting]]
+- [ ] [[Gap di XAUUSD]]
+- [ ] [[Checklist Opening Gap]]
+
+## Bagian 25 — Turtle Soup & Smart Money Reversal
+
+- [ ] [[SMR (Smart Money Reversal) Model (Seni Menangkap Puncak dan Lembah)]]
+- [ ] [[Turtle Soup Lanjutan]]
+- [ ] [[London Manipulation]]
+- [ ] [[Turtle Soup Model A]]
+- [ ] [[Turtle Soup Model A dan Model B (Memanfaatkan Jebakan Liquidity)]]
+- [ ] [[Turtle Soup Model B]]
+- [ ] [[Continuation Failure dan Tanda Awal Pembalikan (Seni Menjaga Keuntungan)]]
+- [ ] [[New York Distribution]]
+- [ ] [[SMR Smart Money Reversal|SMR: Smart Money Reversal]]
+- [ ] [[Asia Range dan Liquidity]]
+- [ ] [[Failed Breakout Reversal]]
+- [ ] [[Entry Setelah Failed Run]]
+- [ ] [[Invalidation Turtle Soup]]
+- [ ] [[Target Turtle Soup]]
+- [ ] [[Kapan Turtle Soup Dihindari]]
+- [ ] [[Checklist Turtle Soup & SMR]]
+- [ ] 🆕 [[Friday Profit Taking Profile]]
+- [ ] 🆕 [[TGIF Setup]]
+- [ ] 🆕 [[Thursday Continuation Model]]
+- [ ] 🆕 [[Tuesday High-Low Raid]]
+- [ ] 🆕 [[Wednesday Reversal Model]]
+
+## Bagian 26 — OTE & Standard Deviation Targeting
+
+- [ ] [[OTE sebagai Area, Bukan Sinyal]]
+- [ ] [[OTE Optimal Trade Entry Menemukan Titik Masuk Paling Efisien|OTE: Optimal Trade Entry — Menemukan Titik Masuk Paling Efisien]]
+- [ ] [[Fibonacci ICT]]
+- [ ] [[Gold Saat News Besar (High Impact News)]]
+- [ ] [[Proyeksi Target dengan Standard Deviation Fibonacci]]
+- [ ] [[Dealing Range, Premium, dan Discount]]
+- [ ] [[OTE dalam Bullish Model]]
+- [ ] [[OTE dalam Bearish Model]]
+- [ ] [[XAUUSD Liquidity Map Memetakan Bahan Bakar Market|XAUUSD Liquidity Map: Memetakan Bahan Bakar Market]]
+- [ ] [[Karakter Gold per Session]]
+- [ ] [[Target dan Partial Take Profit Mengelola Hasil Secara Objektif|Target dan Partial Take Profit: Mengelola Hasil Secara Objektif]]
+- [ ] [[STDV Projection]]
+- [ ] [[Target 1, 2, 3 STDV]]
+- [ ] [[Stop Loss dalam OTE]]
+- [ ] [[Kapan OTE Tidak Dipakai]]
+- [ ] [[OTE dan XAUUSD]]
+- [ ] [[Checklist OTE & STDV]]
+- [ ] 🆕 [[Checklist XAUUSD Sebelum Entry]]
+- [ ] 🆕 [[XAUUSD Daily Bias Template]]
+- [ ] 🆕 [[XAUUSD Session Playbook]]
+- [ ] 🆕 [[XAUUSD No Trade Playbook]]
+
+## Bagian 27 — Intermarket & SMT Confirmation
+
+- [ ] [[Apa Fungsi Intermarket]]
+- [ ] [[SMT Divergence Konfirmasi Institusi dan Jejak Rahasia|SMT Divergence: Konfirmasi Institusi dan Jejak Rahasia]]
+- [ ] [[Intermarket Analysis (DXY Correlation) Kompas Utama Aset Global|Intermarket Analysis (DXY Correlation): Kompas Utama Aset Global]]
+- [ ] [[SMT Divergence Lanjutan]]
+- [ ] [[Setup Hampir Valid]]
+- [ ] [[Framework XAUUSD Konteks Bias, Korelasi, dan Eksekusi|Framework XAUUSD: Konteks Bias, Korelasi, dan Eksekusi]]
+- [ ] [[Entry Terlambat dan RR Rusak]]
+- [ ] [[SMT Valid vs Invalid]]
+- [ ] [[DXY dan Gold]]
+- [ ] [[POI Bagus Tapi Tidak Entry]]
+- [ ] [[Correlated Pair Confirmation]]
+- [ ] [[SMT sebagai Filter]]
+- [ ] [[SMT Bukan Trigger]]
+- [ ] [[Timeframe untuk SMT]]
+- [ ] [[Kapan Intermarket Diabaikan]]
+- [ ] [[Checklist SMT & Intermarket]]
+
+## Bagian 28 — Advanced Entry Workflow
+
+- [ ] [[Context Sebelum Trigger]]
+- [ ] [[Dari Validasi ke Trigger]]
+- [ ] [[Invalidation dan Stop Loss Melindungi Logika Trading, Bukan Ego|Invalidation dan Stop Loss: Melindungi Logika Trading, Bukan Ego]]
+- [ ] [[Kapan Hold dan Close Manual]]
+- [ ] [[Validasi Setup]]
+- [ ] [[Do Not Chase Disiplin Menunggu Lokasi yang Sehat|Do Not Chase: Disiplin Menunggu Lokasi yang Sehat]]
+- [ ] [[Do Not Chase]]
+- [ ] [[Scaling In dan Scaling Out]]
+- [ ] [[Trigger Entry]]
+- [ ] [[Disiplin Eksekusi Menjalankan Rencana Tanpa Kompromi|Disiplin Eksekusi: Menjalankan Rencana Tanpa Kompromi]]
+- [ ] [[Limit vs Market Entry]]
+- [ ] [[Partial TP dan Break Even]]
+- [ ] [[Menyusun Trading Rules dan Alur Baca Dari Konsep ke Keputusan|Menyusun Trading Rules dan Alur Baca: Dari Konsep ke Keputusan]]
+- [ ] [[Invalidation yang Jelas]]
+- [ ] [[Liquidity Grab ke MSS ke Entry Flow Chart Praktis|Liquidity Grab ke MSS ke Entry: Flow Chart Praktis]]
+- [ ] [[Target yang Objektif]]
+- [ ] [[Checklist Sebelum Entry Filter Terakhir Sebelum Eksekusi|Checklist Sebelum Entry: Filter Terakhir Sebelum Eksekusi]]
+- [ ] [[Flowchart Entry]]
+- [ ] [[Review Setelah Entry]]
+- [ ] [[Checklist Entry Workflow]]
+
+## Bagian 29 — Trade Management Advanced
+
+- [ ] [[Setelah Entry Jangan Panik]]
+- [ ] [[Checklist Setelah Entry Mengelola Posisi dengan Kepala Dingin|Checklist Setelah Entry: Mengelola Posisi dengan Kepala Dingin]]
+- [ ] [[Partial Take Profit]]
+- [ ] [[Valid Win dan Invalid Win]]
+- [ ] [[Cara Mengelola Trade yang Sudah Masuk Profit]]
+- [ ] [[Hold Full Position]]
+- [ ] [[Review Mingguan dan Expectancy]]
+- [ ] [[Kapan Memindahkan Stop Loss dan Kapan Tidak Seni Proteksi Modal|Kapan Memindahkan Stop Loss dan Kapan Tidak: Seni Proteksi Modal]]
+- [ ] [[Backtest Per Model Entry]]
+- [ ] [[Move SL to BE]]
+- [ ] [[BE Trap]]
+- [ ] [[Kapan Scale Out dan Kapan Hold Full]]
+- [ ] [[Bedanya Exit Objektif vs Exit Emosional]]
+- [ ] [[Scale-Out]]
+- [ ] [[Pyramiding dan Scaling In Position Strategi Agresif yang Terukur|Pyramiding dan Scaling In Position: Strategi Agresif yang Terukur]]
+- [ ] [[Re-entry Setelah Profit]]
+- [ ] [[Cara Membaca Trade yang Gagal]]
+- [ ] [[Exit Objektif vs Emosional]]
+- [ ] [[Membaca Trade yang Gagal]]
+- [ ] [[Checklist Trade Management]]
+
+## Bagian 30 — A+ Setup Library & Full Checklist
+
+- [ ] [[A+ FVG Setup]]
+- [ ] [[Order Block yang High Probability]]
+- [ ] [[A+ Liquidity dan IDM Setup]]
+- [ ] [[A+ OB Setup]]
+- [ ] [[A+ Liquidity Sweep Setup]]
+- [ ] [[A+ No Trade Example]]
+- [ ] [[A+ IFVG Setup]]
+- [ ] [[A+ Turtle Soup Setup]]
+- [ ] [[A+ Silver Bullet Setup]]
+- [ ] [[Market Maker Models (MMXM) Peta Besar Pengiriman Harga|Market Maker Models (MMXM): Peta Besar Pengiriman Harga]]
+- [ ] [[A+ Session Model]]
+- [ ] [[No-Trade Example]]
+- [ ] [[Full ICT Checklist]]
+- [ ] [[Roadmap Practice Advanced]]
+
+---
+
+> [!important] 🆕 Bagian 31–35 adalah materi baru yang sebelumnya belum masuk kurikulum!
+
+## Bagian 31 — ICT Advanced Concepts 🆕
+
+- [ ] [[IPDA]]
+- [ ] [[IPDA Data Ranges]]
+- [ ] [[IPDA Data Ranges dan Daily Profiles]]
+- [ ] [[Market Maker X Model (MMXM)]]
+- [ ] [[SMT Divergence (Smart Money Tool)]]
+- [ ] [[Standard Deviation Projections]]
+- [ ] [[Balanced Price Range (BPR)]]
+- [ ] [[Breaker Blocks dan Mitigation Blocks]]
+- [ ] [[Killzones dan True Day Open]]
+- [ ] [[Macro Times dan Algorithmic Time]]
+- [ ] [[News Driver Model]]
+- [ ] [[Optimal Trade Entry (OTE)]]
+- [ ] [[AMDX Weekly Model]]
+- [ ] [[Monthly Cycle ICT]]
+- [ ] [[Power of Three Weekly]]
+- [ ] [[Quarterly Theory ICT]]
+- [ ] [[Weekly Cycle ICT]]
+
+## Bagian 32 — Trading Tools & Setup 🆕
+
+- [ ] [[Cara Setting TradingView untuk SMC]]
+- [ ] [[Rekomendasi Indikator ICT Killzones]]
+
+## Bagian 33 — Live Case Studies 🆕
+
+- [ ] [[Studi Kasus 1 - XAUUSD London Killzone]]
+- [ ] [[Bedah Kegagalan Setup A Plus]]
+
+## Bagian 34 — Prop Firm Mastery 🆕
+
+- [ ] [[Apa Itu Prop Firm dan Cara Kerjanya]]
+- [ ] [[Aturan Drawdown dan Cara Menghitungnya]]
+- [ ] [[Manajemen Risiko Khusus Prop Firm]]
+
+## Bagian 35 — Trading Plan Template 🆕
+
+- [ ] [[SOP Trading 1-Halaman (Printable)]]

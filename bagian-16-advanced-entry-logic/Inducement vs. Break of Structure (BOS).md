@@ -6,6 +6,8 @@ Bagian 16 — Advanced Market Structure Reading
 
 **Analogi Amy:** "Pasar tidak bergerak dalam garis lurus; ia bergerak dalam siklus manipulasi dan ekspansi. [[Inducement]] adalah umpan yang ditebar untuk menjebak mereka yang terburu-buru, sementara BOS adalah bukti nyata bahwa arus besar sedang bergerak."
 
+![[inducement-in-forex-1.webp]]
+
 ## Jangan Semua Area Dianggap Tempat Entry
 
 Dalam analisis struktur pasar, dua konsep yang sering membingungkan trader pemula adalah **[[Inducement]] (IDM)** dan **Break of Structure (BOS)**. Keduanya sama-sama terlihat seperti penembusan level harga tertentu, tetapi fungsi dan maknanya sangat berbeda.
