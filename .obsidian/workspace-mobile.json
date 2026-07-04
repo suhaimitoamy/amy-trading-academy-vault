@@ -25,12 +25,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "bagian-01-pemula-nol/Apa Itu Trading.md",
+                "file": "bagian-16-advanced-entry-logic/Advanced Entry Logic Masterclass.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Apa Itu Trading"
+              "title": "Advanced Entry Logic Masterclass"
             }
           },
           {
@@ -60,9 +60,23 @@
               "icon": "lucide-file",
               "title": "Membaca Trade yang Gagal"
             }
+          },
+          {
+            "id": "f0c3869e16c8aed5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "bagian-06-ict-core/Apa Itu ICT.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Apa Itu ICT"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -209,10 +223,14 @@
       "bases:Buat basis baru": false
     }
   },
-  "active": "586b66bd88b1b61e",
+  "active": "f0c3869e16c8aed5",
   "lastOpenFiles": [
-    "Amy FX Academy.md",
+    "bagian-02-membaca-chart/Support.md",
+    "bagian-16-advanced-entry-logic/Advanced Entry Logic Masterclass.md",
     "bagian-01-pemula-nol/Apa Itu Trading.md",
+    "bagian-13-psikologi-trading/FOMO (Fear Of Missing Out).md",
+    "bagian-36-psikologi-smc-lanjutan/Analysis Freeze.md",
+    "Amy FX Academy.md",
     "bagian-05-smart-money-concept/Fair Value Gap.md",
     "bagian-09-entry-model/Entry Setelah CISD.md",
     "bagian-04-liquidity/Liquidity Grab.md",
@@ -238,10 +256,6 @@
     "images/inducement-in-forex-1.webp",
     "bagian-05-smart-money-concept/Inducement.md",
     "bagian-05-smart-money-concept/Breaker Block.md",
-    "bagian-04-liquidity/BSL dan SSL.md",
-    "bagian-04-liquidity/Internal Liquidity.md",
-    "bagian-04-liquidity/External Liquidity.md",
-    "bagian-03-fondasi-market/Power of Three (PO3).md",
     "images/file_000000007e3471faa02a2007f9c172ce.png",
     "images/file_00000000ad7071fa87dc75533f4571ce.png",
     "images/file_00000000b58c71fa83763694c442093d.png",
