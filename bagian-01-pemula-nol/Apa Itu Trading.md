@@ -1,14 +1,11 @@
-[Beranda](../index.html) › [Bagian 01 — Pemula Nol](index.html)
-
-Bagian 01 — Pemula Nol
-
 # [[Apa Itu Trading]]
 
 ![[01-apa-itu-trading-1781950463112-1.jpg]]
 
 [[Apa Itu Trading]]
 
-Sebelum kita loncat ke pembahasan yang berat-berat seperti candlestick, [[Support|support]] [[Resistance|resistance]], liquidity, [[Fair Value Gap]] (FVG), atau konsep ICT lainnya, ada satu hal fundamental yang harus kita bereskan sejak awal. Anggap ini adalah fondasi rumah yang mau kamu bangun. Kalau fondasinya rapuh, rumah sebagus apa pun pasti akan rubuh tertiup angin pelan.
+> [!info] Ikhtisar
+> Sebelum kita loncat ke pembahasan yang berat-berat seperti candlestick, [[Support|support]] [[Resistance|resistance]], liquidity, [[Fair Value Gap]] (FVG), atau konsep ICT lainnya, ada satu hal fundamental yang harus kita bereskan sejak awal. Anggap ini adalah fondasi rumah yang mau kamu bangun. Kalau fondasinya rapuh, rumah sebagus apa pun pasti akan rubuh tertiup angin pelan.
 
 Pertanyaan utamanya adalah: **Trading itu sebenarnya apa sih?**
 
@@ -34,7 +31,8 @@ Trading yang profesional dan sehat itu \*harus punya alasan\*. Kenapa kamu Buy d
 
 Market itu cerdik. Dia sering kali membentuk pola candle besar yang terlihat sangat meyakinkan seolah-olah mau terbang ke bulan, tepat sebelum dia berbalik arah dan menjebak para pemula yang masuk karena terbawa emosi [[FOMO (Fear Of Missing Out)]].
 
-**Mindset Check:** Seorang trader tidak menebak ke mana arah market selanjutnya secara pasti. Trader menyusun skenario berdasarkan probabilitas tertinggi, dan menyiapkan perlindungan jika skenarionya gagal.
+> [!note]
+> Seorang trader tidak menebak ke mana arah market selanjutnya secara pasti. Trader menyusun skenario berdasarkan probabilitas tertinggi, dan menyiapkan perlindungan jika skenarionya gagal.
 
 ## Trading vs Investasi: Jangan Disamakan!
 
@@ -73,7 +71,8 @@ Tugas pertama dan utama seorang trader BUKANLAH mencari profit sebanyak-banyakny
 
 Market itu kejam dan tidak pandang bulu. Dia tidak peduli kamu anak kuliahan, bapak-bapak pensiunan, atau pengusaha. Kalau kamu masuk ke market tanpa dibekali manajemen risiko (Risk Management) yang baik, market akan menggerus uangmu tanpa ampun.
 
-**Penting:** Anggap modalmu adalah peluru. Kalau pelurumu habis sebelum kamu jago menembak, permainannya selesai. Jaga pelurumu rapat-rapat. Risikokan sekecil mungkin di awal sampai kamu benar-benar mengerti ritmenya.
+> [!warning]
+> Anggap modalmu adalah peluru. Kalau pelurumu habis sebelum kamu jago menembak, permainannya selesai. Jaga pelurumu rapat-rapat. Risikokan sekecil mungkin di awal sampai kamu benar-benar mengerti ritmenya.
 
 ## Kesimpulan: Trading Itu Skill, Bukan Sulap
 
@@ -84,8 +83,3 @@ Belajar trading itu persis seperti belajar mengemudi mobil manual. Di awal-awal,
 Tapi seiring berjalannya waktu dan jam terbang yang bertambah, kamu nggak perlu lagi mikir kapan harus injak kopling. Semua terjadi secara refleks dan otomatis. Kamu mulai bisa menikmati perjalanannya.
 
 Sama halnya dengan trading. Di awal, melihat grafik akan terasa seperti melihat sandi rumit. Terlalu banyak istilah, terlalu banyak garis. Tapi percayalah, kalau kamu belajar secara terstruktur dan disiplin, pelan-pelan semuanya akan terlihat jelas. Kamu akan mulai paham kapan market sedang tren naik, kapan market sedang kebingungan (sideways), dan kapan saat yang paling tepat untuk masuk dengan percaya diri.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-01-pemula-nol/02-realita-trading-untuk-pemula.html)

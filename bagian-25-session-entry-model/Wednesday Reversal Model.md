@@ -1,7 +1,8 @@
 # Wednesday Reversal Model
 
 > [!info] Ikhtisar
-> **Wednesday Reversal Model** adalah profil di mana pergerakan awal minggu (Senin & Selasa) ternyata adalah manipulasi ([[Judas Swing]]) berskala makro, dan hari Rabu menjadi titik putar (reversal) menuju arah mingguan yang sebenarnya.
+> > [!info] Ikhtisar
+> > **Wednesday Reversal Model** adalah profil di mana pergerakan awal minggu (Senin & Selasa) ternyata adalah manipulasi ([[Judas Swing]]) berskala makro, dan hari Rabu menjadi titik putar (reversal) menuju arah mingguan yang sebenarnya.
 
 ### 🧐 Apa itu Wednesday Reversal?
 Pasar tidak bergerak dalam satu garis lurus. Terkadang, *Market Makers* membutuhkan dua hari penuh (Senin & Selasa) untuk mengakumulasi posisi dengan menciptakan "tren palsu". Begitu likuiditas retail cukup terkumpul, hari Rabu akan menghantam level HTF [[PD Array]] dan berbalik arah sepenuhnya.

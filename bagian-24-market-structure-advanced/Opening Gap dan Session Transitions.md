@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 24 — Opening Gap Model](index.html)
-
-Bagian 24 — Opening Gap Model
-
 # [[Opening Gap dan Session Transitions]]
 
-**Analogi Amy:** "Pasar tidak bergerak dalam garis lurus. Ia bergerak dalam perpindahan tenaga. Saat satu sesi melemah dan sesi lain mulai aktif, market sering mengubah tempo, arah, dan cara ia mengambil liquidity. Di situlah banyak trader masuk terlalu cepat lalu terjebak."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Pasar tidak bergerak dalam garis lurus. Ia bergerak dalam perpindahan tenaga. Saat satu sesi melemah dan sesi lain mulai aktif, market sering mengubah tempo, arah, dan cara ia mengambil liquidity. Di situlah banyak trader masuk terlalu cepat lalu terjebak."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -346,8 +343,3 @@ Dan di situlah kualitas timing mulai naik, karena trader tidak hanya membaca lev
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Menganggap jam tertentu otomatis menghasilkan setup. Waktu hanya berguna jika selaras dengan struktur dan liquidity.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[Daftar Materi](../daftar-materi.html)
-[[[NDOG]] dan [[NWOG]]: Membaca Gap Pembukaan sebagai Petunjuk Arah →](02-[[NDOG]]-dan-[[NWOG]]-membaca-gap-pembukaan-sebagai-petunjuk-arah.html)

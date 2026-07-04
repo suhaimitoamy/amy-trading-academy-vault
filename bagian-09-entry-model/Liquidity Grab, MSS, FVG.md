@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 09 — Entry Model](index.html)
-
-Bagian 09 — Entry Model
-
 # [[Liquidity Grab, MSS, FVG]]
 
-Kini kita mulai masuk ke jantung strategi yang paling banyak diperbincangkan di era modern ini: *Smart Money Concepts (SMC)* dan *Inner Circle Trader (ICT)*. Dari sekian banyak istilah teknikal yang bertebaran di internet, sebenarnya hanya ada tiga komponen inti yang membentuk model *entry* probabilitas tinggi. Tiga serangkai ini adalah: **[[Liquidity Grab]], [[Market Structure Shift]] (MSS), dan [[Fair Value Gap]] (FVG)**. Mari kita bedah pelan-pelan tanpa menggunakan bahasa dewa yang rumit.
+> [!info] Ikhtisar
+> Kini kita mulai masuk ke jantung strategi yang paling banyak diperbincangkan di era modern ini: *Smart Money Concepts (SMC)* dan *Inner Circle Trader (ICT)*. Dari sekian banyak istilah teknikal yang bertebaran di internet, sebenarnya hanya ada tiga komponen inti yang membentuk model *entry* probabilitas tinggi. Tiga serangkai ini adalah: **[[Liquidity Grab]], [[Market Structure Shift]] (MSS), dan [[Fair Value Gap]] (FVG)**. Mari kita bedah pelan-pelan tanpa menggunakan bahasa dewa yang rumit.
 
 Agar konsep ini mudah dicerna, bayangkanlah pergerakan market ini seperti sebuah mobil balap yang sedang bersiap melaju kencang di jalanan. Agar mobil tersebut bisa melesat jauh dan aman sampai ke tujuan, ia membutuhkan tiga hal yang saling berkaitan erat. Pertama, mobil itu butuh **Bahan Bakar ([[Liquidity Grab]])**. Kedua, mobil itu harus **Berpindah Gigi dan Putar Balik dengan Mantap (MSS)**. Ketiga, mobil itu butuh sebuah **Jalan Tol yang Kosong dan Mulus (FVG)** agar bisa melesat cepat tanpa macet atau halangan dari mobil lain.
 
@@ -44,9 +41,3 @@ Menariknya, harga itu bekerja mirip seperti sebuah karet gelang yang ditarik sec
 Satu kesalahan paling tragis yang dilakukan 90% trader pemula saat mempelajari SMC adalah ini: begitu mereka melihat pola FVG di sembarang tempat, mata mereka langsung berbinar-binar dan mereka seketika meletakkan *order* Buy/Sell di sana. Padahal, mereka sama sekali belum mengecek apakah **[[Liquidity Grab]]** sudah terjadi atau belum.
 
 Sebuah FVG yang tercipta *tanpa didahului* oleh sapuan likuiditas di belakangnya, bukanlah sebuah pintu masuk. Itu adalah jebakan (*[[Inducement]]*). Harga seringkali akan menembus FVG sembarangan itu begitu saja. Jangan pernah *entry* di FVG yang tidak punya latar belakang yang kuat. Hanya ambil FVG yang tercipta **SETELAH** *market* memakan likuiditas dan mematahkan struktur (MSS). Itulah setup *Holy Grail* dengan *win-rate* dan probabilitas tingkat tinggi.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Urutan Entry yang Benar](../bagian-09-entry-model/02-urutan-entry-yang-benar.html)
-[Daftar Materi](../daftar-materi.html)
-[ICT 2022 Entry Model →](../bagian-09-entry-model/04-ict-2022-entry-model.html)

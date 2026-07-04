@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 24 — Opening Gap Model](index.html)
-
-Bagian 24 — Opening Gap Model
-
 # [[NDOG]] dan [[NWOG]]: Membaca Gap Pembukaan sebagai Petunjuk Arah
 
-**Analogi Amy:** "Pembukaan hari atau minggu baru bukan sekadar pergantian waktu. Kadang justru di sanalah market meninggalkan petunjuk penting lewat gap. [[NDOG]] dan [[NWOG]] bisa berfungsi sebagai magnet harga, area reaksi, atau petunjuk bahwa market sedang melakukan *repricing* sebelum delivery berikutnya."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Pembukaan hari atau minggu baru bukan sekadar pergantian waktu. Kadang justru di sanalah market meninggalkan petunjuk penting lewat gap. [[NDOG]] dan [[NWOG]] bisa berfungsi sebagai magnet harga, area reaksi, atau petunjuk bahwa market sedang melakukan *repricing* sebelum delivery berikutnya."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -406,9 +403,3 @@ Di titik itulah panduan market menjadi jauh lebih utuh.
 ## Catatan
 
 *Tugas praktik: amati chart setiap pagi dan awal minggu. Tandai [[NDOG]] dan [[NWOG]] yang terbentuk, lalu catat bagaimana market bereaksi terhadap area itu. Perhatikan apakah gap diisi, dihormati, atau diabaikan, lalu hubungkan reaksi tersebut dengan bias, liquidity, dan session timing yang sedang aktif.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Opening Gap dan Session]] Transitions](01-opening-gap-dan-session-transitions.html)
-[Daftar Materi](../daftar-materi.html)
-[Volume Imbalance dan Gap Analysis →](03-volume-imbalance-dan-gap-analysis.html)

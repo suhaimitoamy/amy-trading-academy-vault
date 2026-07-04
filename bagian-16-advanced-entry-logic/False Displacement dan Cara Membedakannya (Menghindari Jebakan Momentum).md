@@ -1,10 +1,10 @@
-[Beranda](../index.html) › [Bagian 16 — Advanced Market Structure Reading](index.html)
-
-Bagian 16 — Advanced Market Structure Reading
-
 # [[False Displacement]] dan Cara Membedakannya (Menghindari Jebakan Momentum)
 
-**Analogi Amy:** "Tidak semua ledakan harga adalah awal dari sebuah perjalanan. Kadang, itu hanya gerakan cepat untuk menarik perhatian sebelum market bergerak ke arah sebaliknya."
+> [!info] Ikhtisar
+> Tidak semua pergerakan impulsif adalah displacement yang valid. False Displacement terlihat kuat tetapi tidak memiliki kelanjutan, dan sering menjadi jebakan bagi trader yang masuk tanpa konfirmasi. Bab ini mengajarkan cara membedakan dorongan yang merupakan bagian dari Delivery dengan dorongan yang hanya jebakan.
+
+> [!quote] Analogi
+> "Tidak semua ledakan harga adalah awal dari sebuah perjalanan. Kadang, itu hanya gerakan cepat untuk menarik perhatian sebelum market bergerak ke arah sebaliknya."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -218,41 +218,25 @@ Masalahnya:
 
 Menghindari [[False Displacement|false displacement]] berarti juga menghindari FOMO.
 
-## 13. Glosarium Bab 10
+> [!note] Glosarium
+> * **[[False Displacement]]**: dorongan harga impulsif tanpa kelanjutan
+> * **[[Inducement]]**: jebakan untuk memancing entry trader
+> * **Exhaustion**: kelelahan tren di akhir pergerakan
+> * **Instant Reclaim**: harga kembali ke area sebelum break
+> * **FVG**: imbalance akibat gerakan cepat
+> * **Displacement**: dorongan harga kuat
+> * **Delivery**: pergerakan menuju target liquidity
 
-* **[[False Displacement]]**: dorongan harga impulsif tanpa kelanjutan
-* **[[Inducement]]**: jebakan untuk memancing entry trader
-* **Exhaustion**: kelelahan tren di akhir pergerakan
-* **Instant Reclaim**: harga kembali ke area sebelum break
-* **FVG**: imbalance akibat gerakan cepat
-* **Displacement**: dorongan harga kuat
-* **Delivery**: pergerakan menuju target liquidity
+> [!abstract] Ringkasan
+> * Tidak semua candle besar adalah displacement yang valid
+> * [[False Displacement|False displacement]] terlihat kuat tetapi tidak memiliki continuation
+> * Lokasi dan konteks lebih penting daripada ukuran candle
+> * FVG membantu membaca kualitas pergerakan
+> * Instant reclaim adalah tanda kuat bahwa displacement gagal
+> * Kesabaran menunggu konfirmasi menghindarkan dari jebakan
 
-## 14. Ringkasan Bab
+> [!warning] Kesalahan Pemula
+> Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
 
-* Tidak semua candle besar adalah displacement yang valid
-* [[False Displacement|False displacement]] terlihat kuat tetapi tidak memiliki continuation
-* Lokasi dan konteks lebih penting daripada ukuran candle
-* FVG membantu membaca kualitas pergerakan
-* Instant reclaim adalah tanda kuat bahwa displacement gagal
-* Kesabaran menunggu konfirmasi menghindarkan dari jebakan
-
-## Penutup
-
-Memahami **[[False Displacement]]** membuat kamu tidak lagi bereaksi terhadap setiap pergerakan cepat. Kamu mulai membaca apakah pergerakan tersebut benar-benar memiliki fungsi dalam market atau hanya jebakan sementara.
-
-Di bab berikutnya, kita akan membahas **SMR (Smart Money Reversal) Model**, yang menggabungkan banyak konsep sebelumnya menjadi satu model pembalikan yang lebih terstruktur.
-
-## Catatan
-
-Perhatikan chart kamu. Cari satu candle besar yang langsung diikuti reversal. Bandingkan dengan candle besar yang benar-benar berlanjut. Dari situ kamu akan melihat bahwa tidak semua momentum memiliki kualitas yang sama.
-
-## Kesalahan Pemula yang Perlu Dihindari
-
-Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← High Resistance vs. Low Resistance Liquidity Run (HRLR vs LRLR)](05-high-resistance-vs-low-resistance-liquidity-run-hrlr-vs-lrlr.html)
-[Daftar Materi](../daftar-materi.html)
-[IRL & ERL Advance →](07-irl-dan-erl-advance.html)
+> [!tip] Pesan Mentor
+> Perhatikan chart kamu. Cari satu candle besar yang langsung diikuti reversal. Bandingkan dengan candle besar yang benar-benar berlanjut. Dari situ kamu akan melihat bahwa tidak semua momentum memiliki kualitas yang sama. Memahami False Displacement membuat kamu tidak lagi bereaksi terhadap setiap pergerakan cepat — kamu mulai membaca apakah pergerakan tersebut benar-benar memiliki fungsi dalam market atau hanya jebakan sementara.

@@ -1,6 +1,7 @@
 # Latihan - BSL dan SSL
 
-## A. Identifikasi
+> [!info] Ikhtisar
+> ## A. Identifikasi
 
 Buka XAUUSD M15/H1. Cari 5 contoh BSL dan 5 contoh SSL.
 

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 10 — XAUUSD Playbook](index.html)
-
-Bagian 10 — XAUUSD Playbook
-
 # Cara Menentukan SL/TP Gold
 
-Banyak *trader* pemula yang mengeluh: *"Aduh, kena SL Hunter!"* karena posisi mereka tertutup rugi hanya akibat tersentuh ujung tipis jarum *candle* Gold, sebelum akhirnya harga berbalik melesat menuju arah prediksi awal mereka. Di sisi lain, tidak sedikit pula yang profit birunya lenyap kembali menjadi minus (floating loss) karena terlalu rakus memasang target *Take Profit (TP)* terlalu jauh dari realita.
+> [!info] Ikhtisar
+> Banyak *trader* pemula yang mengeluh: *"Aduh, kena SL Hunter!"* karena posisi mereka tertutup rugi hanya akibat tersentuh ujung tipis jarum *candle* Gold, sebelum akhirnya harga berbalik melesat menuju arah prediksi awal mereka. Di sisi lain, tidak sedikit pula yang profit birunya lenyap kembali menjadi minus (floating loss) karena terlalu rakus memasang target *Take Profit (TP)* terlalu jauh dari realita.
 
 Di arena pasar Gold yang sangat *volatile* dan penuh dengan gerakan *whipsaw* (ayunan tajam atas bawah), tata cara meletakkan batas risiko perlindungan (SL) dan target keuntungan (TP) tidak bisa lagi dilakukan dengan tebak-tebakan atau berdasarkan "*feeling*". Kamu wajib menggunakan struktur *chart* dan logika likuiditas institusi.
 
@@ -53,7 +50,3 @@ Kenapa? Karena Gold sangat hobi melakukan *pullback* atau "ayunan napas mundur" 
 Jika *Trailing Stop*-mu terlalu ketat dan nempel, kamu akan dipastikan terus-menerus tertendang keluar (tersentuh SL Plus) oleh jarum kecil *pullback* normal ini. Akibatnya, kamu hanya bisa gigit jari melihat *candle* Gold meledak jauh menuju target utamamu, sementara posisi *trade*-mu sudah mati tertutup terlalu dini.
 
 **Kesimpulan Inti:** Gunakan perlindungan SL berbasis struktur jarum + sisakan ruang bernapas (buffer) untuk mengantisipasi pelebaran *spread* broker. Tentukan garis TP berdasarkan peta (Map) likuiditas eksternal. Dan yang terpenting: biasakan segera memotong lot (Partial Close) dan mengunci modal ke Titik Impas (BEP) saat harga sudah bergerak jauh menguntungkanmu. Itulah rahasia umur panjang para trader Gold.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← XAUUSD Scalping M15, M5, M1](../bagian-10-xauusd-playbook/09-xauusd-scalping-m15-m5-m1.html)[Daftar Materi](../daftar-materi.html)[Contoh Playbook Harian →](../bagian-10-xauusd-playbook/11-contoh-playbook-harian.html)

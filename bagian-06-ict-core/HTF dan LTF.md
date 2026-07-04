@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 06 — ICT Core](index.html)
-
-Bagian 06 — ICT Core
-
 # [[HTF dan LTF]]
 
-Dalam analisis teknikal, melihat chart dari satu sudut pandang saja sama seperti melihat dunia lewat lubang kunci. Kamu butuh kacamata pembesar dan teropong jarak jauh secara bergantian. Inilah pentingnya memahami **HTF (Higher Timeframe)** dan **LTF (Lower Timeframe)**.
+> [!info] Ikhtisar
+> Dalam analisis teknikal, melihat chart dari satu sudut pandang saja sama seperti melihat dunia lewat lubang kunci. Kamu butuh kacamata pembesar dan teropong jarak jauh secara bergantian. Inilah pentingnya memahami **HTF (Higher Timeframe)** dan **LTF (Lower Timeframe)**.
 
 ## Apa itu [[HTF dan LTF]]?
 
@@ -12,7 +9,8 @@ Dalam analisis teknikal, melihat chart dari satu sudut pandang saja sama seperti
 
 **LTF (Lower Timeframe)** adalah kerangka waktu kecil, seperti 15 Menit (M15), 5 Menit (M5), atau bahkan 1 Menit (M1). Di LTF, kita bisa melihat detail mikroskopis dari pergerakan harga, atau ibaratnya melihat "Pohon" dan daun-daunnya.
 
-**Feynman Analogy:** Bayangkan kamu sedang berada di Google Maps. HTF adalah saat kamu zoom-out melihat seluruh peta kota (menentukan arah dari Jakarta ke Bandung). LTF adalah saat kamu zoom-in melihat jalan-jalan kecil, belokan, dan kemacetan secara detail untuk menentukan kapan harus berbelok masuk ke gang.
+> [!quote] Analogi
+> Bayangkan kamu sedang berada di Google Maps. HTF adalah saat kamu zoom-out melihat seluruh peta kota (menentukan arah dari Jakarta ke Bandung). LTF adalah saat kamu zoom-in melihat jalan-jalan kecil, belokan, dan kemacetan secara detail untuk menentukan kapan harus berbelok masuk ke gang.
 
 ## Pembagian Tugas: HTF untuk Arah, LTF untuk Eksekusi
 
@@ -38,8 +36,5 @@ Pasar itu bersifat **Fractal**. Artinya, pola yang terjadi di Daily juga akan te
 
 Mulai sekarang, biasakan diri: Buka chart D1 atau H4 dulu, baca ceritanya, baru turun ke H1 atau M15. Jangan terbalik!
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Context is King](../bagian-06-ict-core/02-context-is-king.html)
-[Daftar Materi](../daftar-materi.html)
 [Price Delivery →](../bagian-06-ict-core/04-price-delivery.html)

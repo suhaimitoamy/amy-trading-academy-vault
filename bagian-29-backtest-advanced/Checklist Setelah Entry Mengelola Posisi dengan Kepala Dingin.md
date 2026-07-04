@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 29 — Trade Management Advanced](index.html)
-
-Bagian 29 — Trade Management Advanced
-
 # Checklist Setelah Entry: Mengelola Posisi dengan Kepala Dingin
 
-**Analogi Amy:** "Pekerjaan seorang trader belum selesai saat tombol 'Buy' atau 'Sell' ditekan; justru di situlah ujian sesungguhnya dimulai. Manajemen posisi adalah tentang menjaga agar rencana awal kamu tetap utuh di tengah badai emosi yang muncul saat melihat angka profit dan loss bergerak. Disiplin setelah entry adalah pembeda antara keberuntungan sesaat dan kesuksesan jangka panjang."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Pekerjaan seorang trader belum selesai saat tombol 'Buy' atau 'Sell' ditekan; justru di situlah ujian sesungguhnya dimulai. Manajemen posisi adalah tentang menjaga agar rencana awal kamu tetap utuh di tengah badai emosi yang muncul saat melihat angka profit dan loss bergerak. Disiplin setelah entry adalah pembeda antara keberuntungan sesaat dan kesuksesan jangka panjang."
 
 ## Entry Itu Urutan, Bukan Reaksi Panik
 
@@ -94,9 +91,3 @@ Dengan menguasai manajemen posisi, kamu tidak lagi menjadi korban dari volatilit
 ## Catatan
 
 *Tugas Praktik: Pada trade kamu berikutnya, jangan tutup layar setelah entry. Alih-alih melihat angka profit/loss, gunakan checklist 7 poin di atas setiap 15 atau 30 menit. Catat apa yang kamu rasakan dan bagaimana checklist tersebut membantu kamu untuk tidak melakukan tindakan impulsif. Bandingkan hasilnya dengan trade di mana kamu tidak menggunakan checklist.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Target dan [[Partial Take Profit]]: Mengelola Hasil Secara Objektif](01-target-dan-partial-take-profit-mengelola-hasil-secara-objektif.html)
-[Daftar Materi](../daftar-materi.html)
-[Cara Mengelola Trade yang Sudah Masuk Profit →](03-cara-mengelola-trade-yang-sudah-masuk-profit.html)

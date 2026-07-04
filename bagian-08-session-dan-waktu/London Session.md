@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 08 — Session dan Waktu](index.html)
-
-Bagian 08 — Session dan Waktu
-
 # [[London Session]]
 
 ## Saat Market Terjaga: Sesi London
 
-Jika Sesi Asia ibarat air yang tenang di bendungan, maka **Sesi London** adalah momen ketika pintu air bendungan itu dibuka lebar-lebar. Sesi London adalah jantung dari perdagangan forex dan komoditas global. Berpusat di Eropa, sesi ini dimulai sekitar siang hingga sore hari waktu Indonesia (sekitar pukul 14:00 atau 15:00 WIB, tergantung musim daylight saving).
+> [!info] Ikhtisar
+> Jika Sesi Asia ibarat air yang tenang di bendungan, maka **Sesi London** adalah momen ketika pintu air bendungan itu dibuka lebar-lebar. Sesi London adalah jantung dari perdagangan forex dan komoditas global. Berpusat di Eropa, sesi ini dimulai sekitar siang hingga sore hari waktu Indonesia (sekitar pukul 14:00 atau 15:00 WIB, tergantung musim daylight saving).
 
 Sesi ini sangat krusial karena di sinilah likuiditas paling besar mulai mengalir. Bank-bank besar di Eropa, hedge funds, dan institusi finansial raksasa mulai melakukan transaksi dalam volume masif. Hasilnya? **Volatilitas tinggi.** Harga mulai bergerak cepat, tren mulai terbentuk, dan peluang trading dengan rasio risiko yang bagus mulai bermunculan.
 
@@ -42,5 +39,3 @@ Jika Anda memutuskan untuk berdagang di Sesi London, Anda harus memiliki rencana
 * **Target yang Rasional:** Sesi London bisa memberikan pergerakan 50 hingga 100 pips dengan cukup cepat. Jangan serakah; ketahui di mana likuiditas berikutnya berada sebagai target profit Anda.
 
 Dengan memahami ritme ini, Anda tidak akan lagi terjebak oleh pergerakan palsu di awal sesi. Sebaliknya, Anda akan belajar untuk "menunggangi" pergerakan besar bersama para pemain institusional.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.

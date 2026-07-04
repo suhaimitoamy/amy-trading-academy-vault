@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 17 — Advanced Liquidity Mapping](index.html)
-
-Bagian 17 — Advanced Liquidity Mapping
-
 # [[Equal Highs dan Equal Lows]]
 
-**Analogi gampangnya:** Bayangkan kamu sedang menyaring pasir untuk mencari emas. Kalau semua pasir dianggap emas, kamu akan capek sendiri. Materi advanced mengajarkan kamu menyaring: mana yang layak ditunggu, mana yang cukup dilihat, dan mana yang harus dilewati.
+> [!info] Ikhtisar
+> **Analogi gampangnya:** Bayangkan kamu sedang menyaring pasir untuk mencari emas. Kalau semua pasir dianggap emas, kamu akan capek sendiri. Materi advanced mengajarkan kamu menyaring: mana yang layak ditunggu, mana yang cukup dilihat, dan mana yang harus dilewati.
 
 ## 1. Equal Highs
 
@@ -60,9 +57,3 @@ Membaca semua break sebagai perubahan arah. Struktur kecil bisa berubah tanpa me
 ## Kesimpulan Bab
 
 Struktur membantu membaca arah, sedangkan liquidity membantu membaca target. Keduanya harus dipakai bersama.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Buy-Side Liquidity dan Sell-Side Liquidity](01-buy-side-liquidity-dan-sell-side-liquidity.html)
-[Daftar Materi](../daftar-materi.html)
-[Draw on Liquidity →](03-draw-on-liquidity.html)

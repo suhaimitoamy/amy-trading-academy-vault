@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 04 — Liquidity](index.html)
-
-Bagian 04 — Liquidity
-
 # [[Sell Side Liquidity]]
 
 ![[03-sell-side-liquidity-1782180042562-1.jpg]]
 
-Jika pada bab sebelumnya kita sudah membahas tentang [[Buy Side Liquidity]] (BSL) yang berada di atas level High, sekarang kita akan membahas kebalikannya, yaitu **[[Sell Side Liquidity]] (SSL)** yang letaknya berada di bawah level Low. Memahami kedua sisi likuiditas ini ibarat memahami dua sisi mata uang; kamu harus tahu kapan institusi butuh pembeli, dan kapan mereka butuh penjual.
+> [!info] Ikhtisar
+> Jika pada bab sebelumnya kita sudah membahas tentang [[Buy Side Liquidity]] (BSL) yang berada di atas level High, sekarang kita akan membahas kebalikannya, yaitu **[[Sell Side Liquidity]] (SSL)** yang letaknya berada di bawah level Low. Memahami kedua sisi likuiditas ini ibarat memahami dua sisi mata uang; kamu harus tahu kapan institusi butuh pembeli, dan kapan mereka butuh penjual.
 
 Secara sederhana, jika institusi butuh orang untuk membeli barang mereka, mereka memburu BSL. Sebaliknya, jika mereka ingin memborong barang di harga murah, mereka akan memburu area SSL.
 
@@ -38,7 +35,8 @@ Maka, apa yang dilakukan oleh algoritma pasar ([[IPDA]])? Algoritma akan menekan
 
 Saat trader ritel sedang panik menjual (karena kena SL) dan agresif menjual (karena ikut breakout), Smart Money hadir sebagai pembeli tunggal. Smart Money **MEMBELI (Buy)** semua order Sell tersebut secara massal. Akibatnya, setelah proses akumulasi di harga bawah ini selesai, harga akan berbalik arah dengan sangat cepat dan terbang ke atas, meninggalkan trader ritel yang kebingungan.
 
-**Poin Kunci:** [[Sell Side Liquidity]] (SSL) adalah area akumulasi bagi Smart Money. Saat harga turun dan menembus (sweep) SSL, itulah zona potensial bagi institusi untuk mengeksekusi order Buy raksasa mereka.
+> [!important]
+> [[Sell Side Liquidity]] (SSL) adalah area akumulasi bagi Smart Money. Saat harga turun dan menembus (sweep) SSL, itulah zona potensial bagi institusi untuk mengeksekusi order Buy raksasa mereka.
 
 ## Di Mana Saja Letak SSL?
 
@@ -60,8 +58,4 @@ Pengetahuan tentang SSL mengubah caramu melihat [[Support]]. Dulu, penembusan [[
 
 Langkah yang benar adalah: biarkan harga turun mengambil SSL. Jangan ikut panik, jangan ikut sell di ujung bawah. Pantau saja reaksinya di time frame kecil. Jika setelah harga turun ke bawah Old Low (menyapu SSL), harga langsung bereaksi kuat ke atas, mematahkan struktur ke atas ([[Market Structure Shift]]) dan menciptakan [[Fair Value Gap]] (FVG), maka itu adalah sidik jari bahwa Smart Money baru saja memborong order Buy. Di titik itulah kita bisa mencari peluang entry Buy (long), mengikuti pergerakan sebenarnya dari market.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-04-liquidity/02-buy-side-liquidity.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-04-liquidity/04-equal-high-equal-low.html)

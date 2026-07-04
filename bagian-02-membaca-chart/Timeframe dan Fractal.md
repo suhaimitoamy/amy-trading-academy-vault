@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 02 — Membaca Chart](index.html)
-
-Bagian 02 — Membaca Chart
-
 # [[Timeframe dan Fractal]]
 
 ![[05-timeframe-dan-fractal-1782017480120-1.jpg]]
 
-Salah satu momen paling membingungkan bagi seorang pemula saat pertama kali membuka aplikasi trading adalah melihat tombol bertuliskan M1, M5, M15, H1, H4, D1. "Ini tombol apaan? Kenapa pas dipencet bentuk chart-nya berubah-ubah? Yang bener yang mana?"
+> [!info] Ikhtisar
+> Salah satu momen paling membingungkan bagi seorang pemula saat pertama kali membuka aplikasi trading adalah melihat tombol bertuliskan M1, M5, M15, H1, H4, D1. "Ini tombol apaan? Kenapa pas dipencet bentuk chart-nya berubah-ubah? Yang bener yang mana?"
 
 Tombol-tombol itu adalah pilihan **Timeframe** (Kerangka Waktu). Ini adalah konsep yang wajib, fardu ain, untuk kamu pahami sebelum memencet tombol Buy atau Sell.
 
@@ -56,8 +53,4 @@ Jangan pernah menganalisa market hanya dengan satu timeframe saja. Gunakan metod
 
 Dengan memahami [[Timeframe dan Fractal]], kamu tidak akan lagi bingung melihat arah chart yang berbeda-beda. Kamu akan tahu persis di mana posisimu berada di dalam "peta besar" pergerakan harga. Di bab selanjutnya, kita akan belajar mengidentifikasi gelombang-gelombang harga ini melalui konsep [[Swing High dan Swing Low]].
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-02-membaca-chart/04-wick-body-dan-momentum.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-02-membaca-chart/06-swing-high-swing-low.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 28 — Trade Management Advanced](index.html)
-
-Bagian 28 — Trade Management Advanced
-
 # [[Scaling In dan Scaling Out]]
 
-Selamat datang di puncak pembelajaran **Trade Management Advanced**! Pada materi sebelumnya, kita telah membahas seni mengambil *Partial TP* dan memutuskan kapan harus *Hold* atau *Close Manual*. Sekarang, kita akan belajar bagaimana cara trader institusional dan *hedge fund* memanipulasi ukuran lot mereka untuk memaksimalkan keuntungan dan meminimalisir risiko. Teknik ini disebut **Scaling In** dan **Scaling Out**.
+> [!info] Ikhtisar
+> Selamat datang di puncak pembelajaran **Trade Management Advanced**! Pada materi sebelumnya, kita telah membahas seni mengambil *Partial TP* dan memutuskan kapan harus *Hold* atau *Close Manual*. Sekarang, kita akan belajar bagaimana cara trader institusional dan *hedge fund* memanipulasi ukuran lot mereka untuk memaksimalkan keuntungan dan meminimalisir risiko. Teknik ini disebut **Scaling In** dan **Scaling Out**.
 
 Sebagai peringatan awal: Teknik ini sangat *advanced*. Jangan mencoba melakukan *Scaling In* jika kamu belum konsisten menghasilkan profit dengan satu lot *fixed* (ukuran tetap) dan belum menguasai pembacaan struktur pasar (Market Structure) dengan tajam. Kesalahan dalam *Scaling In* bisa menghancurkan akunmu lebih cepat dari apapun.
 
@@ -70,8 +67,6 @@ Trader tingkat dewa menggabungkan kedua teknik ini secara bersamaan. Mari kita l
 **Langkah 3:** Harga mencapai *Target Likuiditas Pertama*. Kamu melakukan *Scaling Out* dengan menutup 0.5 Lot dari posisi awal. Kini kamu telah mengantongi profit, dan masih menyisakan 1.0 Lot (0.5 dari posisi pertama, 0.5 dari posisi kedua) yang dibiarkan berlari ke *Final TP*.  
 **Langkah 4:** Pindahkan semua SL dari sisa posisi ke bawah swing low terakhir (Trailing Stop).
 
-**Catatan Amy:** Jangan terburu-buru menerapkan teknik ini. *Scaling In* membutuhkan kemampuan psikologi baja karena kamu akan sering melihat harga "pullback" mendekati titik *break even*-mu sebelum melanjutkan kenaikan. Jika mentalmu belum siap melihat fluktuasi profit yang besar (swinging PNL), fokuslah pada *Scaling Out* terlebih dahulu.
-
 ## Kesimpulan Bagian Trade Management Advanced
 
 Selamat! Kamu telah menyelesaikan salah satu bagian tersulit dan paling krusial dalam trading profesional. Kita telah belajar bahwa masuk ke pasar (Entry) hanyalah 10% dari pekerjaan. 90% sisanya adalah bagaimana kamu mengelola trade tersebut: Mengamankan modal dengan *Partial TP* dan *Break Even*, bersikap objektif kapan harus *Hold* atau *Close Manual*, dan meledakkan potensi keuntungan menggunakan strategi *Scaling In & Out*.
@@ -80,6 +75,5 @@ Jadikan konsep-konsep ini sebagai bagian dari *Trading Plan* tertulismu. Disipli
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← Kapan Hold dan Close Manual](02-kapan-hold-dan-close-manual.html)
-[Daftar Materi](../daftar-materi.html)
-[Backtest Per Model Entry →](../bagian-29-backtest-advanced/01-backtest-per-model-entry.html)
+> [!tip] Pesan Mentor
+> Jangan terburu-buru menerapkan teknik ini. *Scaling In* membutuhkan kemampuan psikologi baja karena kamu akan sering melihat harga "pullback" mendekati titik *break even*-mu sebelum melanjutkan kenaikan. Jika mentalmu belum siap melihat fluktuasi profit yang besar (swinging PNL), fokuslah pada *Scaling Out* terlebih dahulu.

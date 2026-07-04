@@ -1,14 +1,9 @@
-[Beranda](../index.html) › [Bagian 26 — XAUUSD Advanced Playbook](index.html)
-
-Bagian 26 — XAUUSD Advanced Playbook
-
 # [[Gold Saat News Besar (High Impact News)]]
 
-Selamat datang di materi **Gold Saat News Besar**. Pembahasan ini adalah aspek krusial dalam **XAUUSD Advanced Playbook**. Rilis data fundamental ekonomi Amerika Serikat yang memiliki dampak tinggi (seperti NFP, CPI, atau FOMC) adalah momen yang ditunggu-tunggu sekaligus ditakuti oleh banyak \*trader\*. Volatilitas yang tercipta pada detik-detik rilis berita tersebut dapat mencetak pergerakan ratusan pips (puluhan dolar pada harga emas) hanya dalam hitungan menit.
+> [!info] Ikhtisar
+> Selamat datang di materi **Gold Saat News Besar**. Pembahasan ini adalah aspek krusial dalam **XAUUSD Advanced Playbook**. Rilis data fundamental ekonomi Amerika Serikat yang memiliki dampak tinggi (seperti NFP, CPI, atau FOMC) adalah momen yang ditunggu-tunggu sekaligus ditakuti oleh banyak \*trader\*. Volatilitas yang tercipta pada detik-detik rilis berita tersebut dapat mencetak pergerakan ratusan pips (puluhan dolar pada harga emas) hanya dalam hitungan menit.
 
 Banyak *retail trader* di luar sana menggunakan strategi "straddle" (memasang *Buy Stop* dan *Sell Stop* secara bersamaan) atau sekadar menebak arah berdasarkan angka rilis berita (hijau berarti \*Sell Gold\*, merah berarti \*Buy Gold\*). Dalam pendekatan *Smart Money Concepts* (SMC) dan ICT, **kita tidak melakukan \*trading\* dari berita itu sendiri, melainkan \*trading\* dari reaksi harga terhadap likuiditas yang diciptakan atau diburu oleh berita tersebut**.
-
-**Catatan Amy:** Algoritma harga ([[IPDA]]) sudah tahu ke mana harga akan bergerak jauh sebelum angka rilis berita dipublikasikan. Berita (\*News\*) hanyalah **katalis** atau suntikan volatilitas (*volatility injection*) yang digunakan oleh *Smart Money* untuk mencapai target likuiditas mereka lebih cepat. Jangan terkecoh oleh angka yang rilis di kalender ekonomi; perhatikan \*price action\*-nya!
 
 ## News sebagai Alat Manipulasi (Liquidity Engineering)
 
@@ -62,6 +57,5 @@ Ingatlah bahwa *Smart Money* menggunakan kehebohan rilis berita untuk memindahka
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← Karakter Gold per Session](01-karakter-gold-per-session.html)
-[Daftar Materi](../daftar-materi.html)
-[XAUUSD Liquidity Map →](03-xauusd-liquidity-map.html)
+> [!tip] Pesan Mentor
+> Algoritma harga ([[IPDA]]) sudah tahu ke mana harga akan bergerak jauh sebelum angka rilis berita dipublikasikan. Berita (\*News\*) hanyalah **katalis** atau suntikan volatilitas (*volatility injection*) yang digunakan oleh *Smart Money* untuk mencapai target likuiditas mereka lebih cepat. Jangan terkecoh oleh angka yang rilis di kalender ekonomi; perhatikan \*price action\*-nya!

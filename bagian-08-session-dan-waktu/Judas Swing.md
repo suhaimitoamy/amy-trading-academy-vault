@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 08 — Session dan Waktu](index.html)
-
-Bagian 08 — Session dan Waktu
-
 # [[Judas Swing]]
 
 ## [[Judas Swing]]: Jebakan Mematikan Smart Money
 
-Pernahkah Anda menganalisa bahwa harga akan naik, lalu tiba-tiba saat sesi London buka, harga anjlok tajam menembus *[[Support]]*? Anda panik, mengira analisa Anda salah, lalu buru-buru cut loss (jual rugi) dan ganti posisi menjadi Sell. Namun, tepat setelah Anda melakukan Sell, harga malah berbalik melesat naik ke arah analisa awal Anda, meninggalkan Anda dalam kerugian.
+> [!info] Ikhtisar
+> Pernahkah Anda menganalisa bahwa harga akan naik, lalu tiba-tiba saat sesi London buka, harga anjlok tajam menembus *[[Support]]*? Anda panik, mengira analisa Anda salah, lalu buru-buru cut loss (jual rugi) dan ganti posisi menjadi Sell. Namun, tepat setelah Anda melakukan Sell, harga malah berbalik melesat naik ke arah analisa awal Anda, meninggalkan Anda dalam kerugian.
 
 Selamat, Anda baru saja menjadi korban dari **[[Judas Swing]]**.
 
@@ -45,5 +42,3 @@ Bagi pemula, strategi terbaik adalah tidak melawan [[Judas Swing]] secara langsu
 5. **Entry:** Masuklah saat harga kembali (pullback) menguji area FVG atau [[Order Block]] yang baru saja terbentuk oleh pergerakan pembalikan tersebut.
 
 **Peringatan Penting:** Jika pergerakan awal sesi searah dengan bias Anda tanpa ada manipulasi sama sekali, waspadalah. Tren yang sehat biasanya membutuhkan "bahan bakar" likuiditas. Jika harga naik tanpa mengambil likuiditas di bawah, ada kemungkinan itu sendirilah jebakannya.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.

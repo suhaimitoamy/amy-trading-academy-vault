@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 10 — XAUUSD Playbook](index.html)
-
-Bagian 10 — XAUUSD Playbook
-
 # [[Waktu Terbaik Trading Gold]]
 
-Dalam dunia trading, waktu adalah segalanya. Kamu bisa memiliki strategi yang paling akurat di dunia, tapi jika kamu mengeksekusinya di waktu yang salah, pasar tidak akan bergerak ke mana-mana, atau lebih buruk lagi, malah berbalik menghajarmu perlahan-lahan.
+> [!info] Ikhtisar
+> Dalam dunia trading, waktu adalah segalanya. Kamu bisa memiliki strategi yang paling akurat di dunia, tapi jika kamu mengeksekusinya di waktu yang salah, pasar tidak akan bergerak ke mana-mana, atau lebih buruk lagi, malah berbalik menghajarmu perlahan-lahan.
 
 Karakteristik XAUUSD (Gold) sangat dipengaruhi oleh jam buka bursa dunia (Trading Sessions). Mari kita bedah sesi per sesi, agar kamu tahu kapan harus agresif mencari peluang, dan kapan harus duduk manis menjaga modalmu.
 
@@ -49,7 +46,3 @@ Untuk menghindari frustrasi dan menjaga akurasi analisismu, fokuslah mencari pel
 2. **New York [[Killzone]] (19.30 - 22.30 WIB):** Waktu terbaik dan paling disarankan untuk trading Gold. Likuiditas melimpah, *spread* lebih ketat, dan target harga (TP) jauh lebih cepat tercapai karena volatilitas tinggi.
 
 Ingat, tugas seorang *day trader* bukanlah mengawasi *chart* 24 jam penuh setiap hari. Tugasmu adalah menjadi seorang *sniper*: datang hanya di jam operasional ([[Killzone]]) yang tepat, tunggu target (setup) muncul di area yang benar, tarik pelatuk, ambil profit, lalu tutup laptopmu dan nikmati sisa harimu.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Kenapa Gold Bergerak Cepat](../bagian-10-xauusd-playbook/02-kenapa-gold-bergerak-cepat.html)[Daftar Materi](../daftar-materi.html)[XAUUSD Daily Bias →](../bagian-10-xauusd-playbook/04-xauusd-daily-bias.html)

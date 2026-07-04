@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 01 — Pemula Nol](index.html)
-
-Bagian 01 — Pemula Nol
-
 # [[Leverage, Margin, Equity, dan Balance]]
 
 ![[06-leverage-margin-equity-balance-1781963571247-1.jpg]]
 
-Pernahkah kamu bertanya-tanya, bagaimana mungkin modal cuma Rp1.500.000 ($100) tapi bisa dipakai untuk bertransaksi emas yang nilai aslinya bernilai puluhan juta rupiah? Jawabannya ada pada empat "Mantra Sakti" yang ada di aplikasi tradingmu: **[[Leverage, Margin, Equity, dan Balance]].**
+> [!info] Ikhtisar
+> Pernahkah kamu bertanya-tanya, bagaimana mungkin modal cuma Rp1.500.000 ($100) tapi bisa dipakai untuk bertransaksi emas yang nilai aslinya bernilai puluhan juta rupiah? Jawabannya ada pada empat "Mantra Sakti" yang ada di aplikasi tradingmu: **[[Leverage, Margin, Equity, dan Balance]].**
 
 Istilah-istilah ini selalu muncul di layar aplikasi MetaTrader (MT4/MT5) bagian tab "Trade". Pemula biasanya malas memperhatikan angka-angka ini selama belum berubah jadi merah atau biru. Padahal, keempat hal ini adalah nyawa dari akun tradingmu. Mari kita bongkar satu per satu dengan bahasa manusia, bukan bahasa dewa.
 
@@ -70,8 +67,4 @@ Banyak trader pemula berbohong pada dirinya sendiri. Mereka punya Balance $1000,
 
 Saat kamu sedang trading, biasakan matamu melihat ke arah **Equity** dan **Free Margin**, bukan Balance. Equity adalah cermin kejujuran dari kondisi akunmu hari ini. Jangan pernah menggunakan Leverage terlalu besar yang membuat Margin-mu terkunci maksimal, karena itu artinya kamu sedang mengemudi di jalan tol dengan rem blong.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-01-pemula-nol/05-lot-pip-point-spread.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-01-pemula-nol/07-stop-loss-take-profit.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 13 — Psikologi Trading](index.html)
-
-Bagian 13 — Psikologi Trading
-
 # [[FOMO (Fear Of Missing Out)]]
 
-FOMO (*Fear Of Missing Out*) atau rasa takut ketinggalan kereta adalah salah satu "penyakit psikologis" paling umum dan paling mematikan bagi seorang trader, baik pemula maupun pro. FOMO terjadi ketika kamu melihat harga bergerak sangat kencang ke satu arah (bullish atau bearish), lalu tiba-tiba dadamu berdegup kencang dan kamu merasa panik: *"Wah, aku harus masuk sekarang, kalau nggak, aku nggak bakal dapet profit miliaran!"*
+> [!info] Ikhtisar
+> FOMO (*Fear Of Missing Out*) atau rasa takut ketinggalan kereta adalah salah satu "penyakit psikologis" paling umum dan paling mematikan bagi seorang trader, baik pemula maupun pro. FOMO terjadi ketika kamu melihat harga bergerak sangat kencang ke satu arah (bullish atau bearish), lalu tiba-tiba dadamu berdegup kencang dan kamu merasa panik: *"Wah, aku harus masuk sekarang, kalau nggak, aku nggak bakal dapet profit miliaran!"*
 
 Akibat dari kepanikan sesaat itu, kamu refleks memencet tombol Buy di pucuk (harga tertinggi) karena takut harga makin melambung, atau Sell di lembah (harga terendah) karena takut harga makin jatuh. Apa yang terjadi setelah kamu entry? Biasanya, harga langsung berbalik arah. Kamu terjebak pucuk, dan penyesalan mendalam pun datang menyapa.
 
@@ -51,9 +48,3 @@ Setiap kali jari telunjukmu mulai gatal ingin memencet *Buy/Sell* semata-mata ka
 Tindakan sederhana dan fisik (menulis dengan tangan) ini terbukti secara ilmiah mampu mengaktifkan kembali fungsi *cortex* (otak rasional) dan mematikan *amygdala* (otak primitif yang mengendalikan kepanikan), sehingga akunmu terselamatkan dari bencana kebodohan sesaat.
 
 **Golden Rule:** Kehilangan peluang (*missed opportunity*) jauh lebih baik, lebih terhormat, dan lebih murah daripada kehilangan uang (*losing money*). Uang yang tidak jadi kamu transaksikan hari ini adalah modal yang utuh untuk menghajar peluang yang jauh lebih probabilitas tinggi esok hari.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Kenapa Trader Gagal](../bagian-13-psikologi-trading/01-kenapa-trader-gagal.html)
-[Daftar Materi](../daftar-materi.html)
-[Revenge Trading →](../bagian-13-psikologi-trading/03-revenge-trading.html)

@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 02 — Membaca Chart](index.html)
-
-Bagian 02 — Membaca Chart
-
 # [[Bullish Candle dan Bearish Candle]]
 
 ![[03-bullish-bearish-candle-1782014224472-1.jpg]]
 
-Di dunia trading, kamu akan sering mendengar istilah yang mungkin terdengar lucu di awal: **Bull** (Banteng) dan **Bear** (Beruang). Dua binatang ini adalah maskot tak resmi dari pasar keuangan dunia. Tapi kenapa harus banteng dan beruang? Kenapa bukan kucing dan anjing?
+> [!info] Ikhtisar
+> Di dunia trading, kamu akan sering mendengar istilah yang mungkin terdengar lucu di awal: **Bull** (Banteng) dan **Bear** (Beruang). Dua binatang ini adalah maskot tak resmi dari pasar keuangan dunia. Tapi kenapa harus banteng dan beruang? Kenapa bukan kucing dan anjing?
 
 Jawabannya ada pada cara kedua hewan ini menyerang musuhnya:
 
@@ -23,7 +20,8 @@ Dari filosofi inilah lahir istilah *Bullish Candle* dan *Bearish Candle*. Mari k
 
 Apa cerita di baliknya? Munculnya bullish candle menandakan bahwa pada periode waktu tersebut, **Pembeli (Buyer) sedang mendominasi pasar**. Permintaan (Demand) lebih besar daripada penawaran (Supply).
 
-**Analogi:** Bayangkan sebuah sepatu sneakers edisi terbatas. Saat toko pertama kali buka (Open), harganya Rp 2 juta. Karena banyak banget yang ngantri dan rebutan beli, stok mulai menipis. Orang-orang rela bayar lebih mahal asal dapat barangnya. Akhirnya saat toko tutup (Close), harga pasaran sepatu itu sudah naik jadi Rp 3 juta. Jarak dari 2 juta ke 3 juta ini membentuk *body* hijau yang tebal. Ini adalah kondisi Bullish.
+> [!quote] Analogi
+> Bayangkan sebuah sepatu sneakers edisi terbatas. Saat toko pertama kali buka (Open), harganya Rp 2 juta. Karena banyak banget yang ngantri dan rebutan beli, stok mulai menipis. Orang-orang rela bayar lebih mahal asal dapat barangnya. Akhirnya saat toko tutup (Close), harga pasaran sepatu itu sudah naik jadi Rp 3 juta. Jarak dari 2 juta ke 3 juta ini membentuk *body* hijau yang tebal. Ini adalah kondisi Bullish.
 
 ## Bearish Candle (Lilin Si Beruang)
 
@@ -33,7 +31,8 @@ Sebaliknya, **Bearish Candle** adalah candle yang terbentuk ketika harga penutup
 
 Apa cerita di baliknya? Munculnya bearish candle menandakan bahwa **Penjual (Seller) sedang menguasai keadaan**. Penawaran (Supply) barang sedang banjir, tapi yang mau beli sedikit.
 
-**Analogi:** Bayangkan sebuah handphone seri lama. Saat toko buka (Open), harganya Rp 5 juta. Siang harinya, tiba-tiba pabrik mengumumkan rilis HP seri terbaru yang jauh lebih canggih. Orang-orang jadi batal beli HP seri lama. Pemilik toko panik, takut barangnya nggak laku dan numpuk di gudang. Akhirnya mereka banting harga supaya HP itu cepat terjual. Saat toko tutup (Close), harganya jatuh jadi Rp 3.5 juta. Jarak turun dari 5 juta ke 3.5 juta ini membentuk *body* merah. Ini adalah kondisi Bearish.
+> [!quote] Analogi
+> Bayangkan sebuah handphone seri lama. Saat toko buka (Open), harganya Rp 5 juta. Siang harinya, tiba-tiba pabrik mengumumkan rilis HP seri terbaru yang jauh lebih canggih. Orang-orang jadi batal beli HP seri lama. Pemilik toko panik, takut barangnya nggak laku dan numpuk di gudang. Akhirnya mereka banting harga supaya HP itu cepat terjual. Saat toko tutup (Close), harganya jatuh jadi Rp 3.5 juta. Jarak turun dari 5 juta ke 3.5 juta ini membentuk *body* merah. Ini adalah kondisi Bearish.
 
 ## Trading Itu Seperti Tarik Tambang
 
@@ -55,8 +54,4 @@ Sebagai trader, kita nggak boleh baper (bawa perasaan) terhadap warna candle. Ka
 
 Tugas kita bukan memaksa pasar agar selalu hijau. Tugas kita adalah membaca siapa yang sedang lebih kuat saat ini, lalu *nebeng* (ikut) di belakang mereka. Di materi selanjutnya, kita akan membahas lebih dalam tentang kekuatan (momentum) ini melalui ukuran Body dan Wick.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-02-membaca-chart/02-candlestick-open-high-low-close.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-02-membaca-chart/04-wick-body-dan-momentum.html)

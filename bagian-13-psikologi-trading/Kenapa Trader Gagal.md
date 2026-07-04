@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 13 — Psikologi Trading](index.html)
-
-Bagian 13 — Psikologi Trading
-
 # [[Kenapa Trader Gagal]]
 
-Banyak orang yang datang ke dunia trading dengan semangat membara dan harapan bisa cepat kaya, membeli mobil sport impian, atau liburan setiap bulan hanya dari hasil rebahan sambil memencet tombol 'Buy' atau 'Sell' di layar HP mereka. Sayangnya, realita market tidak seindah iklan dan cerita manis di media sosial. Data yang ada secara universal menunjukkan bahwa lebih dari 90% trader ritel berakhir dengan kegagalan dan menghabiskan (atau bahkan me-margin call-kan) modal mereka pada tahun pertama perjalanannya.
+> [!info] Ikhtisar
+> Banyak orang yang datang ke dunia trading dengan semangat membara dan harapan bisa cepat kaya, membeli mobil sport impian, atau liburan setiap bulan hanya dari hasil rebahan sambil memencet tombol 'Buy' atau 'Sell' di layar HP mereka. Sayangnya, realita market tidak seindah iklan dan cerita manis di media sosial. Data yang ada secara universal menunjukkan bahwa lebih dari 90% trader ritel berakhir dengan kegagalan dan menghabiskan (atau bahkan me-margin call-kan) modal mereka pada tahun pertama perjalanannya.
 
 Kenapa fenomena memilukan ini bisa terjadi berulang kali setiap tahun? Jawabannya bukan karena para pemula ini tidak pintar, tidak punya gelar tinggi, kurang modal, atau tidak mengerti teknikal analisis. Alasannya jauh lebih mendasar dan personal: ini tentang masalah **psikologi, kontrol emosi, dan ekspektasi yang salah kaprah** sejak awal.
 
@@ -50,9 +47,3 @@ Siklus *The Doom Loop* ini akan terus berputar menyiksa batinmu, sampai kamu sad
 Kalau kamu serius tidak ingin masuk dalam golongan 90% trader yang hancur berkeping-keping di tahun perdananya, mulailah berdamai dengan kenyataan. Terima bahwa rugi atau *loss* adalah hal yang lumrah dan merupakan bagian tak terpisahkan dari bisnis *trading*. Tidak ada satupun trader pro di Wall Street yang tidak pernah mengalami loss.
 
 Sama seperti membuka toko atau restoran—pasti ada hari dimana barang rusak, basi, atau tidak laku. Anggaplah kerugian 1% - 2% dari saldo yang kena Stop Loss itu sebagai "biaya operasional bulanan" atau *overhead cost* dari bisnis probabilitas ini. Fokuslah mengasah kedisiplinan pada proses, dan profit adalah hadiah alami dari konsistensi kerjamu.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Membuat Rules Risk Pribadi](../bagian-12-risk-management/10-membuat-rules-risk-pribadi.html)
-[Daftar Materi](../daftar-materi.html)
-[FOMO →](../bagian-13-psikologi-trading/02-fomo.html)

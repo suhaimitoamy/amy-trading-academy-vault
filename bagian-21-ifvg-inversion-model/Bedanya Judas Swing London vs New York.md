@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 21 — Session Timing Advanced](index.html)
-
-Bagian 21 — Session Timing Advanced
-
 # [[Bedanya Judas Swing]] London vs New York]]
 
-**Analogi Amy:** "[[Judas Swing]] adalah gerakan awal yang menipu ekspektasi market sebelum arah yang lebih jujur terlihat. Namun, Judas di London dan Judas di New York tidak punya fungsi yang sama. London sering membangun arah harian, sedangkan New York lebih sering menguji, menegaskan, atau membatalkan arah yang sudah dibentuk sebelumnya."
+> [!info] Ikhtisar
+> **Analogi Amy:** "[[Judas Swing]] adalah gerakan awal yang menipu ekspektasi market sebelum arah yang lebih jujur terlihat. Namun, Judas di London dan Judas di New York tidak punya fungsi yang sama. London sering membangun arah harian, sedangkan New York lebih sering menguji, menegaskan, atau membatalkan arah yang sudah dibentuk sebelumnya."
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
@@ -338,9 +335,3 @@ Dan justru dari kemampuan membedakan dua jenis tipuan inilah kualitas keputusan 
 ## Catatan
 
 *Tugas praktik: amati satu hari trading penuh lalu bandingkan gerakan awal London dengan gerakan awal New York. Tandai mana sweep terhadap Asia Range, mana spike terhadap leg London, lalu catat apakah New York melanjutkan cerita London atau justru membatalkannya. Fokuskan pengamatan pada fungsi gerakannya, bukan hanya bentuk candlenya.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Kapan New York Mengonfirmasi London dan Kapan Membatalkannya]]?](05-kapan-new-york-mengonfirmasi-london-dan-kapan-membatalkannya.html)
-[Daftar Materi](../daftar-materi.html)
-[Opening Gap dan Session Transitions →](07-opening-gap-dan-session-transitions.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 05 — Smart Money Concept](index.html)
-
-Bagian 05 — Smart Money Concept
-
 # [[High Probability Order Block]]
 
-Di bab sebelumnya, kita sudah belajar bahwa tidak semua [[Order Block]] (OB) itu valid. Menandai setiap candle yang berlawanan arah sebelum tren bergerak hanya akan membuat chart kamu penuh coretan tak berguna.
+> [!info] Ikhtisar
+> Di bab sebelumnya, kita sudah belajar bahwa tidak semua [[Order Block]] (OB) itu valid. Menandai setiap candle yang berlawanan arah sebelum tren bergerak hanya akan membuat chart kamu penuh coretan tak berguna.
 
 Lalu, bagaimana cara membedakan [[Order Block]] yang biasa saja (low probability) dengan **[[High Probability Order Block]]** (OB dengan kemungkinan menang tinggi) yang benar-benar akan dihormati oleh institusi?
 
@@ -54,7 +51,3 @@ Jika keempat hal ini terjadi bersamaan, kamu baru saja menemukan **High Probabil
 ## Kesimpulan
 
 Trading bukan tentang mencari *banyak* setup, tapi mencari setup yang *benar*. Dengan menggunakan 4 checklist di atas, jumlah trade kamu mungkin akan berkurang drastis, tapi tingkat kemenangan (Win Rate) kamu akan melonjak tajam karena kamu sekarang berpikir dan bertindak persis seperti Smart Money.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Order Block](../bagian-05-smart-money-concept/08-order-block.html)[Daftar Materi](../daftar-materi.html)[Breaker Block →](../bagian-05-smart-money-concept/10-breaker-block.html)

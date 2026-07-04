@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 03 — Fondasi Market](index.html)
-
-Bagian 03 — Fondasi Market
-
 # [[Expansion, Retracement, Reversal, Consolidation]]
 
 ![[02-expansion-retracement-reversal-consolidation-1782042656063-1.jpg]]
 
-Market itu ibarat makhluk hidup, dia punya cara bernafas dan ritme geraknya sendiri. Salah satu kesalahan terbesar trader pemula adalah mengira harga akan bergerak naik atau turun seperti garis lurus yang digambar pakai penggaris. Kenyataannya, harga bergerak secara dinamis melewati empat fase utama.
+> [!info] Ikhtisar
+> Market itu ibarat makhluk hidup, dia punya cara bernafas dan ritme geraknya sendiri. Salah satu kesalahan terbesar trader pemula adalah mengira harga akan bergerak naik atau turun seperti garis lurus yang digambar pakai penggaris. Kenyataannya, harga bergerak secara dinamis melewati empat fase utama.
 
 Dalam ilmu *Smart Money Concepts (SMC)*, kita membagi pergerakan market menjadi empat jenis tindakan atau profil market. Empat hal ini terus berputar secara bergantian seperti sebuah siklus. Mari kita bedah satu per satu pakai bahasa yang gampang.
 
@@ -64,8 +61,4 @@ Rahasia menjadi trader yang tidak asal tebak adalah mengetahui dengan pasti, **"
 
 Siklus ini akan terjadi berulang-ulang tanpa henti di semua *timeframe*, mulai dari grafik bulanan (Monthly) sampai grafik menit (M1). Pahami keempatnya, maka kamu sudah menguasai detak jantung pergerakan harga.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-03-fondasi-market/01-harga-bergerak-karena-apa.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-03-fondasi-market/03-accumulation-manipulation-distribution.html)

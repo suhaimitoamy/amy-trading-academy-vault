@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 17 — Advanced Liquidity Mapping](index.html)
-
-Bagian 17 — Advanced Liquidity Mapping
-
 # [[IRL & ERL Advance]]
 
-**Analogi Amy:** "Pasar tidak hanya bergerak dari atas ke bawah atau dari bawah ke atas. Ia bergerak dari liquidity internal ke liquidity eksternal, lalu kembali lagi ke internal untuk menyeimbangkan diri. Siapa pun yang memahami tarian ini tidak lagi melihat chart sebagai kumpulan candle, tetapi sebagai proses distribusi harga yang sangat terstruktur."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Pasar tidak hanya bergerak dari atas ke bawah atau dari bawah ke atas. Ia bergerak dari liquidity internal ke liquidity eksternal, lalu kembali lagi ke internal untuk menyeimbangkan diri. Siapa pun yang memahami tarian ini tidak lagi melihat chart sebagai kumpulan candle, tetapi sebagai proses distribusi harga yang sangat terstruktur."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -436,8 +433,3 @@ Bab ini adalah versi pendalaman dari konsep [[Internal dan External Liquidity]].
 ## Catatan
 
 *Materi ini cocok diposisikan sebagai bab advance agar tidak mengulang Bab 7. Fokus utamanya bukan definisi ulang, melainkan penggunaan IRL dan ERL untuk membaca [[Dealing Range]], objective market, daily bias, serta hubungan antara delivery dan rebalancing secara lebih matang.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← High [[Resistance]] vs. Low [[Resistance]] [[Liquidity Run]] (HRLR vs LRLR)](07-high-[[Resistance|resistance]]-vs-low-[[Resistance|resistance]]-liquidity-run-hrlr-vs-lrlr.html)
-[Daftar Materi](../daftar-materi.html)

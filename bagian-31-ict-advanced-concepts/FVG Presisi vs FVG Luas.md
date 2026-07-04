@@ -1,6 +1,7 @@
 # FVG Presisi vs FVG Luas
 
-Catatan ringkas tentang dua cara menandai area FVG.
+> [!info] Ikhtisar
+> Catatan ringkas tentang dua cara menandai area FVG.
 
 ## Catatan
 

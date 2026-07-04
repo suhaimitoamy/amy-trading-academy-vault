@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced]([[index.html]])
-
-Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced
-
 # Power of 3 (PO3): Logika Tersembunyi di Balik Candle Harian
 
-**Analogi Amy:** "Sebuah candle harian bukanlah sekadar balok warna-warni yang mengukur jarak harga dari pagi hingga malam. Ia adalah sebuah narasi tiga babak: penciptaan fondasi, tipu muslihat, dan pengiriman tujuan akhir. Jika kamu memahami ritme tiga babak ini, kamu tidak akan pernah lagi panik melihat harga bergerak melawan kamu di awal sesi."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Sebuah candle harian bukanlah sekadar balok warna-warni yang mengukur jarak harga dari pagi hingga malam. Ia adalah sebuah narasi tiga babak: penciptaan fondasi, tipu muslihat, dan pengiriman tujuan akhir. Jika kamu memahami ritme tiga babak ini, kamu tidak akan pernah lagi panik melihat harga bergerak melawan kamu di awal sesi."
 
 ## Masalah yang Sering Menjebak Trader
 
@@ -79,9 +76,3 @@ Power of 3 adalah lensa yang akan mengubah cara kamu memandang pergerakan harian
 ## Kesalahan Umum yang Perlu Dihindari
 
 Menumpuk terlalu banyak konsep advanced sampai chart menjadi penuh bias. Semakin tinggi level materi, semakin penting disiplin menyaring informasi.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← PDH dan PDL: Level Kunci Liquidity Harian](05-pdh-dan-pdl-level-kunci-liquidity-harian.html)
-[Daftar Materi](../daftar-materi.html)
-[ICT Weekly Profiles: Memahami Siklus Mingguan →](07-ict-weekly-profiles-memahami-siklus-mingguan.html)

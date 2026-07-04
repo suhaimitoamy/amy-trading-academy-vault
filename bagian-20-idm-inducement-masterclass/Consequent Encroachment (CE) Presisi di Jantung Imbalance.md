@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 20 — FVG, OB, CE & IFVG Decision Model](index.html)
-
-Bagian 20 — FVG, OB, CE & IFVG Decision Model
-
 # Consequent Encroachment (CE): Presisi di Jantung Imbalance
 
-**Analogi Amy:** "Market tidak selalu harus mengisi penuh setiap kekosongan. Kadang, ia hanya perlu menyentuh titik keseimbangan untuk menegaskan kembali arahnya. Consequent Encroachment adalah bisikan presisi dari market."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Market tidak selalu harus mengisi penuh setiap kekosongan. Kadang, ia hanya perlu menyentuh titik keseimbangan untuk menegaskan kembali arahnya. Consequent Encroachment adalah bisikan presisi dari market."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -405,9 +402,3 @@ Latihan: pilih 5 FVG atau OB di chart kamu, lalu:
 * catat apakah reaksi di CE mendukung continuation atau justru menunjukkan pelemahan area
 
 Dari situ, kamu akan mulai melihat bahwa CE sering menjadi titik yang sangat penting di dalam sebuah imbalance.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Order Block (OB): Jejak Kaki Sang Gajah](02-order-block-ob-jejak-kaki-sang-gajah.html)
-[Daftar Materi](../daftar-materi.html)
-[Inversion Fair Value Gap (IFVG): Saat Support Menjadi Resistance →](04-inversion-fair-value-gap-ifvg-saat-support-menjadi-resistance.html)

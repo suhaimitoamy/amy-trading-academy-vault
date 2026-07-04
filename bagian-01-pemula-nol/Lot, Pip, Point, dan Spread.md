@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 01 — Pemula Nol](index.html)
-
-Bagian 01 — Pemula Nol
-
 # [[Lot, Pip, Point, dan Spread]]
 
 ![[05-lot-pip-point-spread-1781963206347-1.jpg]]
 
-Di bab sebelumnya kamu sudah paham bagaimana cara mendapat untung dari pasar naik (Buy) maupun turun (Sell). Nah, pertanyaan selanjutnya adalah: *Bagaimana cara menghitung keuntungannya ke dalam bentuk Dolar?*
+> [!info] Ikhtisar
+> Di bab sebelumnya kamu sudah paham bagaimana cara mendapat untung dari pasar naik (Buy) maupun turun (Sell). Nah, pertanyaan selanjutnya adalah: *Bagaimana cara menghitung keuntungannya ke dalam bentuk Dolar?*
 
 Untuk bisa menghitung itu, kamu wajib kenalan dengan empat istilah yang paling sering diucapkan oleh trader setiap harinya: **[[Lot, Pip, Point, dan Spread]].** Tenang saja, ini bukan matematika rumit. Kalau kamu bisa menghitung uang kembalian beli gorengan, kamu pasti bisa memahami ini.
 
@@ -80,8 +77,4 @@ Saat kamu melihat harga di aplikasi MetaTrader (MT4/MT5), sebenarnya ada dua gar
 
 Sebagai trader, kamu tidak boleh asal menebak-nebak ukuran transaksi. Sebelum masuk market, pastikan kamu selalu tahu **berapa Lot** yang akan dipakai, **berapa Pips** jarak target keuntungannya, dan **berapa Spread** di broker yang kamu gunakan (hindari trading saat ada berita besar karena Spread bisa melebar drastis).
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-01-pemula-nol/04-buy-sell-profit-loss.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-01-pemula-nol/06-leverage-margin-equity-balance.html)

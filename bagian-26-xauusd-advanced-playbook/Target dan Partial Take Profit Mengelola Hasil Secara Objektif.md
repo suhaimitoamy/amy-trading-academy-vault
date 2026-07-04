@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 26 — OTE & Standard Deviation Targeting](index.html)
-
-Bagian 26 — [[OTE]] & Standard Deviation Targeting
-
 # Target dan [[Partial Take Profit]]: Mengelola Hasil Secara Objektif
 
-**Analogi Amy:** "Entry yang sehat adalah awal dari sebuah peluang, tetapi exit yang sehat adalah akhir dari sebuah keberhasilan. Banyak trader gagal bukan karena tidak bisa masuk ke pasar, melainkan karena tidak tahu kapan harus keluar. Target harus lahir dari narasi market, bukan dari rasa takut atau serakah."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Entry yang sehat adalah awal dari sebuah peluang, tetapi exit yang sehat adalah akhir dari sebuah keberhasilan. Banyak trader gagal bukan karena tidak bisa masuk ke pasar, melainkan karena tidak tahu kapan harus keluar. Target harus lahir dari narasi market, bukan dari rasa takut atau serakah."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -343,8 +340,3 @@ Di bab berikutnya, kita akan membahas **[[Do Not Chase]]**, agar kamu tidak masu
 ## Catatan
 
 *Tugas praktik: lihat 5 trade terakhir kamu. Apakah kamu sudah punya target yang jelas sebelum entry? Apakah target itu didasarkan pada internal atau [[External Liquidity|external liquidity]]? Lalu coba simulasikan satu skenario sederhana: tentukan TP1 di [[Internal Liquidity|internal liquidity]] dan TP2 di [[External Liquidity|external liquidity]]. Catat apakah pendekatan itu membuat kamu lebih tenang saat posisi sedang berjalan.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Consequent Encroachment (CE): Presisi di Jantung Imbalance](04-consequent-encroachment-ce-presisi-di-jantung-imbalance.html)
-[Daftar Materi](../daftar-materi.html)

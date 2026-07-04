@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 04 — Liquidity](index.html)
-
-Bagian 04 — Liquidity
-
 # [[Liquidity Grab]]
 
 ![[07-liquidity-grab-1782201502699-1.jpg]]
 
-Dalam komunitas trader Smart Money Concepts (SMC), kamu akan sering mendengar istilah **[[Liquidity Grab]]**. Bagi pemula, istilah ini kadang membingungkan karena terdengar mirip dengan *[[Liquidity Sweep]]* yang sudah kita bahas sebelumnya. Pada dasarnya, kedua istilah ini memang menggambarkan fenomena yang sama, namun kata "Grab" (merampas/mencengkeram) memberikan nuansa penekanan pada **kecepatan dan agresivitas** pergerakan harga tersebut.
+> [!info] Ikhtisar
+> Dalam komunitas trader Smart Money Concepts (SMC), kamu akan sering mendengar istilah **[[Liquidity Grab]]**. Bagi pemula, istilah ini kadang membingungkan karena terdengar mirip dengan *[[Liquidity Sweep]]* yang sudah kita bahas sebelumnya. Pada dasarnya, kedua istilah ini memang menggambarkan fenomena yang sama, namun kata "Grab" (merampas/mencengkeram) memberikan nuansa penekanan pada **kecepatan dan agresivitas** pergerakan harga tersebut.
 
 Memahami konsep [[Liquidity Grab]] akan sangat membantu psikologi tradingmu, terutama agar kamu tidak mudah terkena [[FOMO (Fear Of Missing Out)]] saat melihat pergerakan harga yang tiba-tiba melesat kencang.
 
@@ -50,8 +47,4 @@ Saat kamu melihat candle bergerak liar dan panjang menembus sebuah level penting
 
 Pahami bahwa [[Liquidity Grab]] dirancang secara psikologis untuk memicu emosi ketakutan (fear) dan keserakahan (greed). Dengan menyadari ini, kamu akan bisa menonton pergerakan liar tersebut dengan tenang tanpa harus kehilangan uangmu.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-04-liquidity/06-liquidity-sweep.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-04-liquidity/08-liquidity-run.html)

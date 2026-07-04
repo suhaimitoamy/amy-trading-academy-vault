@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced]([[index.html]])
-
-Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced
-
 # [[AMD dalam Struktur Harian dan Mingguan]]
 
-**Analogi Amy:** "Pasar tidak bergerak secara acak. Ia sering bergerak dalam urutan fungsi yang berulang: **Accumulation, Manipulation, Distribution**. Jika kamu tidak bisa melihat akumulasi, kamu akan lebih mudah salah membaca manipulasi. Dan jika kamu salah membaca manipulasi, kamu akan terlambat masuk ke distribusi."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Pasar tidak bergerak secara acak. Ia sering bergerak dalam urutan fungsi yang berulang: **Accumulation, Manipulation, Distribution**. Jika kamu tidak bisa melihat akumulasi, kamu akan lebih mudah salah membaca manipulasi. Dan jika kamu salah membaca manipulasi, kamu akan terlambat masuk ke distribusi."
 
 ## Masalah yang Sering Menjebak Trader
 
@@ -443,9 +440,3 @@ Dan justru dari pertanyaan-pertanyaan itulah panduan market menjadi jauh lebih m
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Menganggap jam tertentu otomatis menghasilkan setup. Waktu hanya berguna jika selaras dengan struktur dan liquidity.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← ICT Weekly Profiles](02-ict-weekly-profiles.html)
-[Daftar Materi](../daftar-materi.html)
-[OHLC dan OLHC: Membaca Urutan Pembentukan Candle Harian →](04-ohlc-dan-olhc-membaca-urutan-pembentukan-candle-harian.html)

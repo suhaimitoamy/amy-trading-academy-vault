@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 25 — Turtle Soup & Smart Money Reversal](index.html)
-
-Bagian 25 — [[Turtle Soup]] & Smart Money Reversal
-
 # [[Continuation Failure dan Tanda Awal Pembalikan (Seni Menjaga Keuntungan)]]
 
-**Analogi Amy:** "Bahaya terbesar bagi seorang trader bukan saat ia salah arah, tetapi saat ia tetap memegang bias yang sudah tidak relevan. *[[Continuation Failure]]* adalah tanda bahwa arah lama mulai kehilangan tenaga."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Bahaya terbesar bagi seorang trader bukan saat ia salah arah, tetapi saat ia tetap memegang bias yang sudah tidak relevan. *[[Continuation Failure]]* adalah tanda bahwa arah lama mulai kehilangan tenaga."
 
 ## Gerakan Besar Belum Tentu Gerakan Benar
 
@@ -233,9 +230,3 @@ Lihat kembali trade kamu sebelumnya. Apakah kamu keluar karena Stop Loss, atau k
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Turtle Soup Model A]] dan Model B (Memanfaatkan Jebakan Liquidity)](02-turtle-soup-model-a-dan-model-b-memanfaatkan-jebakan-liquidity.html)
-[Daftar Materi](../daftar-materi.html)
-[False Displacement dan Cara Membedakannya (Menghindari Jebakan Momentum) →](04-false-displacement-dan-cara-membedakannya-menghindari-jebakan-momentum.html)

@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 08 — Session dan Waktu](index.html)
-
-Bagian 08 — Session dan Waktu
-
 # [[NY Midnight Open]]
 
 ## Harga Pembuka Sejati: [[NY Midnight Open]] (NYMO)
 
-Dalam platform trading seperti MetaTrader, pergantian hari (candle harian baru) biasanya terjadi pada pukul 17:00 waktu New York (atau pukul 04:00/05:00 WIB). Banyak trader retail menggunakan harga pembukaan candle ini sebagai patokan hari tersebut.
+> [!info] Ikhtisar
+> Dalam platform trading seperti MetaTrader, pergantian hari (candle harian baru) biasanya terjadi pada pukul 17:00 waktu New York (atau pukul 04:00/05:00 WIB). Banyak trader retail menggunakan harga pembukaan candle ini sebagai patokan hari tersebut.
 
 Namun, dalam pandangan Smart Money Concept, algoritma institusional beroperasi menggunakan jam yang berbeda. Titik nol mereka dimulai tepat pada tengah malam waktu New York, atau **00:00 AM New York Time** (sekitar pukul 11:00 atau 12:00 Siang WIB). Harga pada detik tersebut dikenal sebagai **New York Midnight Open (NYMO)**.
 
@@ -39,6 +36,5 @@ Sebaliknya, jika harga turun tajam di bawah garis NYMO (menjadi diskon), menyapu
 2. Tarik garis horizontal (Horizontal Ray) tepat pada harga penutupan candle pukul 23:59 dan pembukaan candle 00:00. Beri label "NYMO".
 3. Garis ini tidak akan bergerak sepanjang hari. Jadikan garis ini sebagai batas kompas Anda.
 
-**Peringatan:** Mengabaikan letak harga relatif terhadap NYMO adalah penyebab utama trader sering terkena *Stop Loss* meskipun arah bias harian mereka sebenarnya sudah benar. Mereka benar arahnya, tapi salah harga belinya.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
+> [!warning]
+> Mengabaikan letak harga relatif terhadap NYMO adalah penyebab utama trader sering terkena *Stop Loss* meskipun arah bias harian mereka sebenarnya sudah benar. Mereka benar arahnya, tapi salah harga belinya.

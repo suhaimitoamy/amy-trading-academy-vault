@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 30 — A+ Setup Library & Full Checklist](index.html)
-
-Bagian 30 — A+ Setup Library & Full Checklist
-
 # [[Order Block yang High Probability]]
 
-**Analogi Amy:** "Bukan setiap jejak kaki yang harus kamu ikuti, melainkan jejak kaki yang paling jelas dan paling strategis. [[Order Block yang High Probability]] adalah tanda di mana institusi telah meninggalkan komitmen terbesar mereka."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Bukan setiap jejak kaki yang harus kamu ikuti, melainkan jejak kaki yang paling jelas dan paling strategis. [[Order Block yang High Probability]] adalah tanda di mana institusi telah meninggalkan komitmen terbesar mereka."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -25,7 +22,7 @@ Dalam pendekatan ICT/SMC, area terbaik bukan area yang paling banyak, tetapi are
 * lokasi dalam **Premium/Discount**
 * dan target **[[Draw on Liquidity]]**
 
-Jadi inti bab ini adalah satu:  
+Jadi inti bab ini adalah satu:
 **bukan semua [[Order Block]] layak ditunggu.**
 
 ## 1. Apa Maksudnya [[High Probability Order Block]]?
@@ -340,8 +337,3 @@ Lalu bandingkan dengan 5 OB lain yang lebih lemah. Dari sana kamu akan mulai mel
 Entry hanya karena melihat OB atau FVG, tanpa mengecek bias, premium-discount, session, dan target liquidity.
 
 ![[9e0b215a37d4.jpg]]
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](02-kapan-fvg-lebih-kuat-daripada-ob-memilih-senjata-yang-tepat.html)

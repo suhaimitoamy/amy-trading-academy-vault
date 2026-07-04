@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 14 — Backtesting dan Jurnal](index.html)
-
-Bagian 14 — Backtesting dan Jurnal
-
 # [[Mengukur Winrate, RR, dan Drawdown]]
 
-Setelah kamu memiliki 100 data *trade* dari hasil backtesting atau [[Forward Testing]], apa yang harus dilakukan dengan data tersebut? Angka-angka mentah itu tidak akan berarti apa-apa sampai kamu menerjemahkannya menjadi tiga indikator kesehatan sistem trading: **Winrate, Risk-to-Reward (RR), dan Drawdown**. Ketiga elemen ini adalah "rapor" dari strategimu.
+> [!info] Ikhtisar
+> Setelah kamu memiliki 100 data *trade* dari hasil backtesting atau [[Forward Testing]], apa yang harus dilakukan dengan data tersebut? Angka-angka mentah itu tidak akan berarti apa-apa sampai kamu menerjemahkannya menjadi tiga indikator kesehatan sistem trading: **Winrate, Risk-to-Reward (RR), dan Drawdown**. Ketiga elemen ini adalah "rapor" dari strategimu.
 
 Sebagian besar pemula biasanya hanya peduli pada "Winrate" (seberapa sering mereka menang), lalu membuang strategi tersebut jika sering loss. Ini adalah pemikiran yang salah kaprah. Mari kita bongkar satu per satu cara mengukurnya dan mengapa ketiganya saling berhubungan erat.
 
@@ -35,7 +32,8 @@ Di sinilah keajaiban matematika trading terjadi (*Edge*). Mari kita kombinasikan
   Kalah: 60 trade x $10 = -$600  
   **Hasil: Untung $600!** (Menangnya sedikit, tapi sekali menang panen besar).
 
-**Penting:** Mengetahui hubungan Winrate dan RR membebaskanmu dari tekanan emosional "harus selalu benar". Kamu bisa salah lebih sering daripada benar, namun tetap berakhir dengan profit besar.
+> [!warning]
+> Mengetahui hubungan Winrate dan RR membebaskanmu dari tekanan emosional "harus selalu benar". Kamu bisa salah lebih sering daripada benar, namun tetap berakhir dengan profit besar.
 
 ## 3. Drawdown (Penurunan Modal Maksimal)
 
@@ -58,7 +56,3 @@ Tetapi jika kamu merisikokan 1% per trade, fase terburuk itu hanya akan memberim
 ## Kesimpulan
 
 Jangan pernah menilai sebuah strategi hanya dari seberapa sering dia menebak harga dengan benar (Winrate). Nilailah dari seberapa banyak uang yang dihasilkan saat benar dibandingkan saat salah (RR), dan seberapa dalam sistem itu bisa menjatuhkan modalmu di masa-masa sulit (Drawdown). Jika ketiga pilar ini sudah kamu kuasai secara matematis, kamu secara resmi telah lulus dari fase "berjudi" dan masuk ke fase "berbisnis".
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Review Mingguan](../bagian-14-backtesting-dan-jurnal/08-review-mingguan.html)[Daftar Materi](../daftar-materi.html)[Menentukan Apakah Strategi Layak →](../bagian-14-backtesting-dan-jurnal/10-menentukan-apakah-strategi-layak.html)

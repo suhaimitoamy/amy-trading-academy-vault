@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 27 — Intermarket & SMT Confirmation](index.html)
-
-Bagian 27 — Intermarket & SMT Confirmation
-
 # Intermarket Analysis (DXY Correlation): Kompas Utama Aset Global
 
-**Analogi Amy:** "Menganalisis EURUSD, GBPUSD, atau Emas tanpa melihat apa yang sedang dilakukan oleh Dolar AS adalah seperti mencoba mengemudikan perahu layar tanpa pernah melihat arah angin. Dolar adalah mata uang cadangan dunia; ia bukanlah sekadar instrumen yang ditradingkan, ia adalah meja tempat permainan trading itu sendiri dimainkan."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Menganalisis EURUSD, GBPUSD, atau Emas tanpa melihat apa yang sedang dilakukan oleh Dolar AS adalah seperti mencoba mengemudikan perahu layar tanpa pernah melihat arah angin. Dolar adalah mata uang cadangan dunia; ia bukanlah sekadar instrumen yang ditradingkan, ia adalah meja tempat permainan trading itu sendiri dimainkan."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -83,9 +80,3 @@ Setelah kamu menempatkan DXY sebagai pengawas analisis kamu, kamu akan sangat ja
 ## Kesalahan Umum yang Perlu Dihindari
 
 Menumpuk terlalu banyak konsep advanced sampai chart menjadi penuh bias. Semakin tinggi level materi, semakin penting disiplin menyaring informasi.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[SMT Divergence]]: Konfirmasi Institusi dan Jejak Rahasia](01-smt-divergence-konfirmasi-institusi-dan-jejak-rahasia.html)
-[Daftar Materi](../daftar-materi.html)
-[Framework XAUUSD: Konteks Bias, Korelasi, dan Eksekusi →](03-framework-xauusd-konteks-bias-korelasi-dan-eksekusi.html)

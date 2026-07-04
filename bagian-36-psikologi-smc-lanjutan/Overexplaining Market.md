@@ -1,6 +1,7 @@
 # Overexplaining Market
 
-Catatan ini membahas kebiasaan memberi alasan berlebihan pada setiap gerakan chart.
+> [!info] Ikhtisar
+> Catatan ini membahas kebiasaan memberi alasan berlebihan pada setiap gerakan chart.
 
 ## Poin Utama
 

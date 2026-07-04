@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 18 — Advanced Sweep & Delivery Model](index.html)
-
-Bagian 18 — Advanced Sweep & Delivery Model
-
 # [[Apa Itu Liquidity]] Run? (Momen Harga Mulai Berlari)
 
-**Analogi Amy:** "Jika [[Liquidity Grab]] adalah sapuan awal yang masih ragu-ragu, maka [[Liquidity Run]] adalah kondisi di mana pasar sudah benar-benar mulai 'berlari' menuju target berikutnya. Inilah momen di mana narasi pasar berubah dari manipulasi menjadi distribusi yang bertenaga."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Jika [[Liquidity Grab]] adalah sapuan awal yang masih ragu-ragu, maka [[Liquidity Run]] adalah kondisi di mana pasar sudah benar-benar mulai 'berlari' menuju target berikutnya. Inilah momen di mana narasi pasar berubah dari manipulasi menjadi distribusi yang bertenaga."
 
 ## Gerakan Besar Belum Tentu Gerakan Benar
 
@@ -419,9 +416,3 @@ Saat kamu mulai bisa membedakan antara **grab** dan **run**, chart akan terasa j
 ## Catatan
 
 *Bab ini adalah kunci untuk memahami kapan sebuah setup mulai matang untuk dipegang dengan lebih percaya diri. Latih mata kamu untuk membedakan antara reaksi awal yang masih rapuh dan pergerakan yang benar-benar sudah punya displacement, objective, dan delivery yang jelas.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Apa Itu Liquidity]] Grab? (Reaksi Awal Setelah Sapuan)](02-apa-itu-liquidity-grab-reaksi-awal-setelah-sapuan.html)
-[Daftar Materi](../daftar-materi.html)
-[Mengapa Breakout Sering Menipu? (Membongkar Logika Manipulasi Level) →](04-mengapa-breakout-sering-menipu-membongkar-logika-manipulasi-level.html)

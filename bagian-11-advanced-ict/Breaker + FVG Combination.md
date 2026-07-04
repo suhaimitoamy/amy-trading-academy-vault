@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 11 — Advanced ICT](index.html)
-
-Bagian 11 — Advanced ICT
-
 # Breaker + FVG Combination
 
-Di bab sebelumnya kita sudah membahas betapa kuatnya *[[Unicorn Model]]*. Sekarang, kita akan membedah secara teknis mekanika di balik bertemunya **[[Breaker Block]]** dan **[[Fair Value Gap]] (FVG)**. Mengapa keduanya sering muncul bersamaan, dan bagaimana cara menarik garis eksekusinya yang presisi di chart?
+> [!info] Ikhtisar
+> Di bab sebelumnya kita sudah membahas betapa kuatnya *[[Unicorn Model]]*. Sekarang, kita akan membedah secara teknis mekanika di balik bertemunya **[[Breaker Block]]** dan **[[Fair Value Gap]] (FVG)**. Mengapa keduanya sering muncul bersamaan, dan bagaimana cara menarik garis eksekusinya yang presisi di chart?
 
 Tidak selamanya Breaker dan FVG akan bertumpuk secara sempurna. Terkadang letaknya sedikit meleset. Sebagai trader, kamu harus tahu level mana yang menjadi prioritas untuk menaruh *Limit Order*.
 
@@ -44,7 +41,3 @@ Keuntungan utama menggunakan kombinasi Breaker + FVG adalah penempatan *Stop Los
 * Tidak perlu menaruh Stop Loss terlalu jauh hingga ke dasar ayunan (*Swing Low*) terdalam jika kamu murni menggunakan setup kombinasi ini, karena jika Breaker + FVG gagal menahan harga, tren kemungkinan besar sudah berubah.
 
 **Syarat Utama:** Ingat! [[Breaker Block]] hanya valid jika ia terbentuk setelah mengambil likuiditas (*Stop Run*). Jika tidak ada likuiditas yang disapu sebelum pergerakan pembalikan, blok tersebut hanyalah candle biasa, BUKAN Breaker.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Unicorn Model](../bagian-11-advanced-ict/10-unicorn-model.html)[Daftar Materi](../daftar-materi.html)[Kapan Advanced Model Dipakai →](../bagian-11-advanced-ict/12-kapan-advanced-model-dipakai.html)

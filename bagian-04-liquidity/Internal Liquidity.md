@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 04 — Liquidity](index.html)
-
-Bagian 04 — Liquidity
-
 # [[Internal Liquidity]]
 
 ![[11-internal-liquidity-1782904747477-1.jpg]]
 
-Jika kita mengibaratkan pergerakan harga sebagai sebuah perjalanan melintasi kota, maka [[External Liquidity]] ([[Swing High dan Swing Low]]) adalah gerbang batas kota (ujung jalan). Lalu, apa yang ada di antara kedua gerbang batas tersebut? Di sanalah letak **[[Internal Liquidity]]**. Ini adalah "pom bensin" dan "rest area" yang harus disinggahi oleh harga untuk mengisi bahan bakar sebelum melanjutkan perjalanan ke ujung kota berikutnya.
+> [!info] Ikhtisar
+> Jika kita mengibaratkan pergerakan harga sebagai sebuah perjalanan melintasi kota, maka [[External Liquidity]] ([[Swing High dan Swing Low]]) adalah gerbang batas kota (ujung jalan). Lalu, apa yang ada di antara kedua gerbang batas tersebut? Di sanalah letak **[[Internal Liquidity]]**. Ini adalah "pom bensin" dan "rest area" yang harus disinggahi oleh harga untuk mengisi bahan bakar sebelum melanjutkan perjalanan ke ujung kota berikutnya.
 
 Memahami [[Internal Liquidity]] adalah kunci utama untuk mengetahui **di mana tepatnya kita harus melakukan entry**. Tanpa konsep ini, kamu akan selalu kebingungan mencari titik masuk (entry point) setelah arah pasar terkonfirmasi.
 
@@ -51,7 +48,3 @@ Bagaimana cara praktis mengaplikasikannya di chart? Ikuti langkah-langkah ini:
 4. **Pasang Limit Order (atau tunggu konfirmasi LTF):** Letakkan order Sell-mu di dalam kotak FVG ([[Internal Liquidity]]) tersebut, dan letakkan Take Profit-mu di Swing Low ([[External Liquidity]]).
 
 **Kesimpulan Modul Liquidity:** Selamat! Kamu telah menyelesaikan salah satu modul paling penting di [[Amy FX Academy]]. Mulai sekarang, jangan melihat chart sebagai garis yang naik turun. Lihatlah chart sebagai sebuah **Peta Likuiditas**. Tanyakan pada dirimu sendiri: "Di mana letak uangnya? (External), dan di mana lubang yang harus diisi? (Internal)." Mengetahui ini berarti kamu sudah berpikir seperti institusi, bukan lagi seperti trader ritel yang kebingungan.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← External Liquidity](../bagian-04-liquidity/10-external-liquidity.html)[Daftar Materi](../daftar-materi.html)[Smart Money vs Retail →](../bagian-05-smart-money-concept/01-smart-money-vs-retail.html)

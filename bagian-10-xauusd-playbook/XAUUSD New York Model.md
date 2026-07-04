@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 10 — XAUUSD Playbook](index.html)
-
-Bagian 10 — XAUUSD Playbook
-
 # [[XAUUSD New York Model]]
 
-Sesi New York adalah "medan perang" utama sekaligus puncak pertunjukan untuk pergerakan harga XAUUSD. Saat bursa Amerika buka, bursa London masih beroperasi (fase ini disebut *London-New York Overlap*). Pertemuan dua raksasa finansial ini membuat jam-jam tersebut memiliki volume transaksi terbesar, volatilitas tertinggi, dan pergerakan tren paling kencang sepanjang hari.
+> [!info] Ikhtisar
+> Sesi New York adalah "medan perang" utama sekaligus puncak pertunjukan untuk pergerakan harga XAUUSD. Saat bursa Amerika buka, bursa London masih beroperasi (fase ini disebut *London-New York Overlap*). Pertemuan dua raksasa finansial ini membuat jam-jam tersebut memiliki volume transaksi terbesar, volatilitas tertinggi, dan pergerakan tren paling kencang sepanjang hari.
 
 Bagi trader part-time di Indonesia, Sesi New York (mulai sekitar pukul 19.00 atau 20.00 WIB) adalah waktu yang sangat ideal karena bertepatan dengan waktu istirahat santai setelah bekerja. Mari kita bedah **New York Model** agar kamu tahu cara menjaring profit di malam hari tanpa begadang tanpa arah.
 
@@ -43,7 +40,3 @@ Data kalender ekonomi tingkat dewa seperti NFP, CPI (Inflasi), atau PPI akan men
 Jika kamu tipe orang yang sibuk dan hanya ingin duduk 1 jam di depan *chart* mencari satu pelatuk (setup) terbaik, terapkan konsep **ICT Silver Bullet**. Waktu terbaiknya adalah **10:00 - 11:00 AM New York Local Time (sekitar 21.00 - 22.00 WIB atau 22.00 - 23.00 WIB tergantung bulan).**
 
 Pada rentang 60 menit ini, rilis berita ekonomi tajam sudah selesai, kepanikan awal pasar sudah reda, dan arah pergerakan asli institusi mulai terbuka jelas. Di rentang waktu inilah, algoritma sangat sering membentuk satu *[[Fair Value Gap]] (FVG)* yang sangat presisi di Timeframe M5 atau M15. Jika kamu masuk *entry* memantul dari FVG *Silver Bullet* ini, *floating* minusmu biasanya akan sangat kecil, dan harga meluncur mulus bak mentega menuju target *Take Profit*-mu.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← XAUUSD London Model](../bagian-10-xauusd-playbook/06-xauusd-london-model.html)[Daftar Materi](../daftar-materi.html)[XAUUSD Sweep, MSS, FVG →](../bagian-10-xauusd-playbook/08-xauusd-sweep-mss-fvg.html)

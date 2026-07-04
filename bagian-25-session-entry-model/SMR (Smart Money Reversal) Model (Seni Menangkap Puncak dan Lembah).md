@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 25 — Turtle Soup & Smart Money Reversal](index.html)
-
-Bagian 25 — [[Turtle Soup]] & Smart Money Reversal
-
 # [[SMR (Smart Money Reversal) Model (Seni Menangkap Puncak dan Lembah)]]
 
-**Analogi Amy:** "Institusi tidak membalikkan harga secara acak. Mereka membalikkan harga setelah liquidity selesai dikumpulkan. SMR Model membantu membaca momen perubahan arah tersebut."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Institusi tidak membalikkan harga secara acak. Mereka membalikkan harga setelah liquidity selesai dikumpulkan. SMR Model membantu membaca momen perubahan arah tersebut."
 
 ## Reversal yang Bagus Tidak Muncul Sembarangan
 
@@ -271,8 +268,3 @@ Dari situ kamu akan melihat bahwa reversal bukan kebetulan, tetapi proses yang b
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[Daftar Materi](../daftar-materi.html)
-[Turtle Soup Model A dan Model B (Memanfaatkan Jebakan Liquidity) →](02-turtle-soup-model-a-dan-model-b-memanfaatkan-jebakan-liquidity.html)

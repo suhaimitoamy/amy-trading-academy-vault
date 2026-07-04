@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 29 — Trade Management Advanced](index.html)
-
-Bagian 29 — Trade Management Advanced
-
 # [[Cara Membaca Trade yang Gagal]]
 
-**Analogi Amy:** "Kerugian adalah biaya pendidikan dalam bisnis trading. Trader yang gagal akan meratapi uang yang hilang, sementara trader profesional akan mencari tahu mengapa uang itu hilang. Sebuah trade yang gagal namun dipelajari dengan jujur jauh lebih berharga daripada sebuah trade yang profit namun didapat karena keberuntungan semata."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Kerugian adalah biaya pendidikan dalam bisnis trading. Trader yang gagal akan meratapi uang yang hilang, sementara trader profesional akan mencari tahu mengapa uang itu hilang. Sebuah trade yang gagal namun dipelajari dengan jujur jauh lebih berharga daripada sebuah trade yang profit namun didapat karena keberuntungan semata."
 
 ## Masalah yang Sering Menjebak Trader
 
@@ -88,8 +85,3 @@ Selamat! kamu telah menyelesaikan bagian tentang **Entry, Risiko, dan Eksekusi**
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Mencari trigger lebih dulu lalu mencari alasan setelah posisi terbuka. Urutan yang sehat adalah validasi dulu, trigger kemudian.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Pyramiding dan Scaling In Position: Strategi Agresif yang Terukur](07-pyramiding-dan-scaling-in-position-strategi-agresif-yang-terukur.html)
-[Daftar Materi](../daftar-materi.html)

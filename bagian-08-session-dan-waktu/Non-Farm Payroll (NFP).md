@@ -14,9 +14,10 @@ Karena NFP terjadi di hari Jumat, algoritma menggunakan volatilitas ini untuk:
 
 ## 3. Identifikasi Pola NFP
 
-NFP seringkali memiliki dua karakteristik pergerakan:
-1. **The Stop Hunt ([[Judas Swing]])**: Harga bergerak sangat cepat ke satu arah tepat pukul 08:30 AM EST untuk menyentuh *Higher Time Frame [[PD Array]]* (seperti H4 OB atau Daily FVG) yang belum terisi.
-2. **The Reversal / Continuation**: Setelah menyentuh level tersebut, harga akan berbalik arah secara agresif menuju target likuiditas seberang.
+> [!info] Ikhtisar
+> NFP seringkali memiliki dua karakteristik pergerakan:
+> 1. **The Stop Hunt ([[Judas Swing]])**: Harga bergerak sangat cepat ke satu arah tepat pukul 08:30 AM EST untuk menyentuh *Higher Time Frame [[PD Array]]* (seperti H4 OB atau Daily FVG) yang belum terisi.
+> 2. **The Reversal / Continuation**: Setelah menyentuh level tersebut, harga akan berbalik arah secara agresif menuju target likuiditas seberang.
 
 > [!tip] Konteks Mingguan ([[Weekly Profile]])
 > Perhatikan *[[Weekly Profile]]*. Jika dari Senin - Kamis harga sudah terus-menerus naik dan mencapai target (Premium Array), maka NFP di hari Jumat kemungkinan besar akan digunakan untuk melakukan pembalikan (Reversal) atau membentuk *High of the Week*.

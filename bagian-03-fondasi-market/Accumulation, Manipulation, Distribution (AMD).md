@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 03 — Fondasi Market](index.html)
-
-Bagian 03 — Fondasi Market
-
 # [[Accumulation, Manipulation, Distribution (AMD)]]
 
 ![[03-accumulation-manipulation-distribution-1782043689017-1.jpg]]
 
-Pernah nggak kamu ngalamin ini: Kamu pasang posisi Buy karena yakin harga mau naik. Kamu taruh Stop Loss di bawah. Tiba-tiba harga turun tajam sedikit menyentuh Stop Loss kamu, lalu sekejap kemudian terbang tinggi persis ke arah yang kamu tebak?
+> [!info] Ikhtisar
+> Pernah nggak kamu ngalamin ini: Kamu pasang posisi Buy karena yakin harga mau naik. Kamu taruh Stop Loss di bawah. Tiba-tiba harga turun tajam sedikit menyentuh Stop Loss kamu, lalu sekejap kemudian terbang tinggi persis ke arah yang kamu tebak?
 
 Kamu mungkin mengumpat, "Wah, brokernya curang nih, nyari SL gue doang!" Padahal bukan begitu. Apa yang baru saja kamu alami adalah siklus alami market yang disebut **AMD: Accumulation, Manipulation, Distribution**. Ini adalah trik tertua di buku panduan Smart Money.
 
@@ -62,8 +59,4 @@ Setelah kamu tahu rahasia dapur ini, strategi trading kamu harus berubah total.
 
 Memahami AMD akan menyembuhkan penyakit [[FOMO (Fear Of Missing Out)]] kamu. Kamu tidak akan lagi mudah ditipu oleh gerakan-gerakan agresif palsu dari pasar.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-03-fondasi-market/02-expansion-retracement-reversal-consolidation.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-03-fondasi-market/04-power-of-three.html)

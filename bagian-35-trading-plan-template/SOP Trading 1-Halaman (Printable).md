@@ -1,6 +1,7 @@
 # SOP Trading 1-Halaman (Printable)
 
-> **Cetak halaman ini dan letakkan di sebelah layar monitor Anda. Jangan klik BUY/SELL sebelum semua kotak terpenuhi!**
+> [!info] Ikhtisar
+> > **Cetak halaman ini dan letakkan di sebelah layar monitor Anda. Jangan klik BUY/SELL sebelum semua kotak terpenuhi!**
 
 ### 1. 📅 KONTEKS WAKTU (TIME)
 - [ ] Apakah saat ini berada di dalam *Killzone*? (London / New York)

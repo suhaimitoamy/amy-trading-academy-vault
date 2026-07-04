@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 23 — Premium Discount Advanced](index.html)
-
-Bagian 23 — Premium Discount Advanced
-
 # [[Dealing Range yang Benar]]
 
-Selamat datang di materi **[[Dealing Range yang Benar]]**. Ini adalah kunci pembuka untuk benar-benar memahami bagaimana institusi besar, atau yang sering kita sebut sebagai \*Smart Money\*, menentukan harga pasar. Menentukan *Premium* dan *Discount* mungkin terdengar mudah secara teori—cukup tarik Fibonacci dari atas ke bawah. Namun, jika Anda menariknya di rentang harga (*range*) yang salah, maka seluruh zona *Premium* dan *Discount* Anda akan menjadi tidak valid, dan Anda akan berakhir menjadi likuiditas bagi trader institusi.
+> [!info] Ikhtisar
+> Selamat datang di materi **[[Dealing Range yang Benar]]**. Ini adalah kunci pembuka untuk benar-benar memahami bagaimana institusi besar, atau yang sering kita sebut sebagai \*Smart Money\*, menentukan harga pasar. Menentukan *Premium* dan *Discount* mungkin terdengar mudah secara teori—cukup tarik Fibonacci dari atas ke bawah. Namun, jika Anda menariknya di rentang harga (*range*) yang salah, maka seluruh zona *Premium* dan *Discount* Anda akan menjadi tidak valid, dan Anda akan berakhir menjadi likuiditas bagi trader institusi.
 
 ## Apa Itu [[Dealing Range]]?
 
@@ -27,7 +24,8 @@ Untuk mengidentifikasi rentang transaksi ([[Dealing Range]]) yang benar secara o
 3. **Tandai Titik Awal (Origin):** Jika ini tren naik, tandai titik terendah mutlak (*absolute low*) yang menjadi awal dari dorongan yang menyebabkan BOS. Ini adalah angka "0" atau "1" pada Fibonacci Anda.
 4. **Tandai Titik Akhir (Terminus):** Tunggu sampai harga mulai melakukan *pullback* (koreksi) yang terkonfirmasi. Titik tertinggi mutlak sebelum harga berbalik turun adalah batas atas *[[Dealing Range]]* Anda.
 
-**Penting:** Jangan terburu-buru menandai Swing High jika harga masih terus membuat *Higher High* berturut-turut tanpa adanya koreksi yang berarti. Sebuah *[[Dealing Range]]* belum terkunci sampai *pullback* benar-benar terkonfirmasi (biasanya ditandai dengan perubahan karakter di *Lower Timeframe*).
+> [!warning]
+> Jangan terburu-buru menandai Swing High jika harga masih terus membuat *Higher High* berturut-turut tanpa adanya koreksi yang berarti. Sebuah *[[Dealing Range]]* belum terkunci sampai *pullback* benar-benar terkonfirmasi (biasanya ditandai dengan perubahan karakter di *Lower Timeframe*).
 
 ## Mekanika Equilibrium (Titik Tengah 50%)
 
@@ -47,12 +45,9 @@ Trader yang tidak fokus pada *[[Dealing Range]]* makro akan melihat *[[Order Blo
 
 Inilah sebabnya, kedisiplinan dalam memetakan *[[Dealing Range]]* tidak bisa ditawar. Setiap kali Anda membuka *chart*, pertanyaan pertama Anda harus selalu: *"Di mana [[Swing High dan Swing Low]] utama yang sedang mengurung harga saat ini?"*
 
-**Catatan Amy:** Jangan tergoda untuk selalu berada di dalam market. Jika harga berada tepat di area Equilibrium dari sebuah *[[Dealing Range]]* besar, itu adalah area dengan probabilitas paling rendah untuk masuk posisi (50/50). Biarkan harga bergerak ke ekstrem (Premium atau Discount) sebelum Anda mengeksekusi perdagangan Anda. *Patience pays!*
-
 Dengan menguasai cara menentukan *[[Dealing Range]]* yang benar, Anda telah meletakkan fondasi terkuat dalam metodologi SMC dan ICT. Ini bukan sekadar tentang menarik garis Fibonacci, ini tentang melihat medan pertempuran melalui lensa mereka yang menggerakkan pasar. Di materi selanjutnya, kita akan melihat bagaimana *[[Dealing Range]]* di berbagai *Timeframe* saling berinteraksi satu sama lain.
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← Block Stacking](../bagian-22-breaker-mitigation-rejection-advanced/03-block-stacking.html)
-[Daftar Materi](../daftar-materi.html)
-[HTF dan LTF Premium Discount →](02-htf-dan-ltf-premium-discount.html)
+> [!tip] Pesan Mentor
+> Jangan tergoda untuk selalu berada di dalam market. Jika harga berada tepat di area Equilibrium dari sebuah *[[Dealing Range]]* besar, itu adalah area dengan probabilitas paling rendah untuk masuk posisi (50/50). Biarkan harga bergerak ke ekstrem (Premium atau Discount) sebelum Anda mengeksekusi perdagangan Anda. *Patience pays!*

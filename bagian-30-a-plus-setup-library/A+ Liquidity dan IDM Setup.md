@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 30 — A+ Setup Library](index.html)
-
-Bagian 30 — A+ Setup Library
-
 # [[A+ Liquidity dan IDM Setup]]
 
-Selamat datang di materi **[[A+ Liquidity dan IDM Setup]]**. Pembahasan ini adalah bagian krusial dari eksekusi tingkat lanjut dalam **A+ Setup Library**. Jika sebelumnya kita sudah membahas [[Fair Value Gap]] (FVG), maka kali ini kita akan masuk ke dalam pembahasan mengenai penggerak utama dari FVG tersebut: Likuiditas. Kita akan mengupas tuntas mekanika market di balik pergerakan harga yang dirancang khusus untuk menjebak *retail trader* melalui konsep Likuiditas dan *[[Inducement]]* (IDM).
+> [!info] Ikhtisar
+> Selamat datang di materi **[[A+ Liquidity dan IDM Setup]]**. Pembahasan ini adalah bagian krusial dari eksekusi tingkat lanjut dalam **A+ Setup Library**. Jika sebelumnya kita sudah membahas [[Fair Value Gap]] (FVG), maka kali ini kita akan masuk ke dalam pembahasan mengenai penggerak utama dari FVG tersebut: Likuiditas. Kita akan mengupas tuntas mekanika market di balik pergerakan harga yang dirancang khusus untuk menjebak *retail trader* melalui konsep Likuiditas dan *[[Inducement]]* (IDM).
 
 ## Likuiditas adalah Bahan Bakar Market
 
@@ -12,7 +9,8 @@ Dalam dunia trading institusional, pasar tidak bergerak karena indikator bersila
 
 Agar *Smart Money* bisa membeli dalam jumlah raksasa di harga murah, mereka membutuhkan banyak orang yang bersedia menjual di harga murah tersebut. Siapa yang bersedia menjual di harga paling bawah? Ya, mereka adalah *retail trader* yang posisi Stop Loss-nya (pesanan Sell Stop) tersentuh, atau *breakout trader* yang mencoba mengejar harga turun. Kumpulan pesanan Stop Loss dan Stop Order inilah yang disebut sebagai **Likuiditas (Liquidity)**.
 
-**Penting:** Pepatah terpopuler di SMC adalah: *"Jika Anda tidak bisa melihat di mana likuiditas berada di grafik, maka besar kemungkinan **Anda-lah likuiditasnya**."* Artinya, Stop Loss Anda sedang dijadikan bahan bakar oleh institusi.
+> [!warning] Penting
+> Pepatah terpopuler di SMC adalah: *"Jika Anda tidak bisa melihat di mana likuiditas berada di grafik, maka besar kemungkinan **Anda-lah likuiditasnya**."* Artinya, Stop Loss Anda sedang dijadikan bahan bakar oleh institusi.
 
 ## Mengenal Kolam Likuiditas (Liquidity Pools)
 
@@ -62,8 +60,6 @@ Untuk menghindari tebak-tebakan dan keraguan mental saat trading, ikuti urutan o
 5. **Entry Type 2 (Conservative / Confirmation Entry):** Tunggu sampai *sweep* terjadi, lalu turun ke timeframe yang jauh lebih kecil (misalnya 1M atau 3M) dan tunggu pembentukan pola **[[A+ FVG Setup]]** (disertai [[Market Structure Shift]]) sebagai konfirmasi arah. Eksekusi ini jauh lebih aman, menghindari *drawdown* besar, dan secara konsisten memberikan *Win Rate* yang lebih tinggi.
 6. **Stop Loss & Take Profit:** Tempatkan Stop Loss Anda dengan memberikan sedikit kelonggaran ruang (*breathing room*) di balik POI atau di luar sumbu penyapuan (sweep wick). Untuk Take Profit, targetkan kolam likuiditas besar (Liquidity Pools) berikutnya yang berada searah dengan tren utama (HTF Bias).
 
-**Catatan Amy:** Banyak trader pemula terjebak pada ChoCh (Change of Character) palsu karena mereka tidak melihat adanya [[Inducement]]. Ingat hukum emas ini: ChoCh yang valid **wajib** terjadi SETELAH harga menyapu likuiditas atau IDM utama. ChoCh yang terjadi melayang di tengah-tengah rentang harga tanpa menyapu apa pun adalah jebakan murni ([[Inducement]] itu sendiri).
-
 ## Kesimpulan
 
 Menguasai konsep Liquidity dan [[Inducement]] (IDM) ibarat Anda tiba-tiba mendapatkan kacamata *x-ray* yang memungkinkan Anda melihat di balik layar pergerakan harga. Anda tidak lagi melihat *Double Top* sebagai dinding pertahanan yang kuat, melainkan sebagai target empuk yang akan segera dijebol oleh algoritma. Anda tidak lagi frustrasi ketika Stop Loss Anda tersentuh lalu harga berbalik arah sesuai prediksi awal Anda, karena Anda kini sadar bahwa Anda baru saja menjadi korban [[Inducement]].
@@ -72,6 +68,5 @@ Mengeksekusi Setup A+ menuntut Anda untuk merombak total cara pandang Anda: berh
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← A+ FVG Setup](01-a-plus-fvg-setup.html)
-[Daftar Materi](../daftar-materi.html)
-[A+ No Trade Example →](03-a-plus-no-trade-example.html)
+> [!tip] Pesan Mentor
+> Banyak trader pemula terjebak pada ChoCh (Change of Character) palsu karena mereka tidak melihat adanya [[Inducement]]. Ingat hukum emas ini: ChoCh yang valid **wajib** terjadi SETELAH harga menyapu likuiditas atau IDM utama. ChoCh yang terjadi melayang di tengah-tengah rentang harga tanpa menyapu apa pun adalah jebakan murni ([[Inducement]] itu sendiri).

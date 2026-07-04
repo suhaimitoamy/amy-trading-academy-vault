@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 23 — Premium Discount Advanced](index.html)
-
-Bagian 23 — Premium Discount Advanced
-
 # [[OTE vs FVG vs OB]]
 
-Selamat datang di materi **[[OTE vs FVG vs OB]]**. Di dua pelajaran sebelumnya, kita telah belajar bagaimana menentukan *[[Dealing Range]]* yang valid dan bagaimana menyelaraskan dimensi *Higher Timeframe* (HTF) dengan *Lower Timeframe* (LTF). Pertanyaan terbesarnya sekarang adalah: Ketika harga akhirnya memasuki zona *Discount* (untuk Buy) atau *Premium* (untuk Sell), di titik spesifik manakah kita harus meletakkan pelatuk eksekusi (*Entry*)?
+> [!info] Ikhtisar
+> Selamat datang di materi **[[OTE vs FVG vs OB]]**. Di dua pelajaran sebelumnya, kita telah belajar bagaimana menentukan *[[Dealing Range]]* yang valid dan bagaimana menyelaraskan dimensi *Higher Timeframe* (HTF) dengan *Lower Timeframe* (LTF). Pertanyaan terbesarnya sekarang adalah: Ketika harga akhirnya memasuki zona *Discount* (untuk Buy) atau *Premium* (untuk Sell), di titik spesifik manakah kita harus meletakkan pelatuk eksekusi (*Entry*)?
 
 Dalam metodologi Smart Money Concepts (SMC) dan Inner Circle Trader (ICT), ada tiga "senjata" utama yang sering digunakan sebagai \*Point of Interest\* (POI): **[[Optimal Trade Entry]] ([[OTE]])**, **[[Fair Value Gap]] (FVG)**, dan **[[Order Block]] (OB)**. Ketiganya memiliki fungsi masing-masing, namun kekuatan terbesarnya justru muncul ketika ketiganya bergabung menjadi satu kesatuan (*Confluence*).
 
@@ -45,14 +42,12 @@ Sering kali, di dalam satu *[[Dealing Range]]*, Anda akan menemukan beberapa POI
 
 Algoritma cenderung menargetkan likuiditas dan inefisiensi yang paling dalam (paling ekstrem). Jika ada [[Order Block]] yang bersih dan sangat tersembunyi di level 79%, *Smart Money* sering kali akan mengabaikan FVG di level 50% (atau hanya bereaksi kecil di sana) lalu menjatuhkan harga lebih dalam untuk memicu *Stop Loss* para *early buyers* di level 50%, sebelum akhirnya benar-benar terbang dari level 79%.
 
-**Penting:** Selalu prioritaskan POI yang berada di zona ekstrem [[OTE]] (70.5% - 79%). Jika Anda tidak yakin apakah harga akan berbalik di 50% atau 79%, **jangan pasang \*Limit Order\* (Pending Order)**. Tunggulah harga masuk ke POI tersebut, lalu turunlah ke *Lower Timeframe* (seperti M5 atau M1) dan cari *Change of Character* (CHoCH) sebagai konfirmasi.
-
-**Catatan Amy:** \*Location is everything\*. Sebuah [[Order Block]] yang cantik sekalipun tidak ada gunanya jika letaknya berada di zona Premium (saat Anda ingin Buy). Anda tidak berdagang berdasarkan bentuk \*candle\*, Anda berdagang berdasarkan \*\*Harga (Premium/Discount)\*\*, \*\*Ketidakseimbangan (FVG)\*\*, dan \*\*Likuiditas\*\*.
+> [!warning]
+> Selalu prioritaskan POI yang berada di zona ekstrem [[OTE]] (70.5% - 79%). Jika Anda tidak yakin apakah harga akan berbalik di 50% atau 79%, **jangan pasang \*Limit Order\* (Pending Order)**. Tunggulah harga masuk ke POI tersebut, lalu turunlah ke *Lower Timeframe* (seperti M5 atau M1) dan cari *Change of Character* (CHoCH) sebagai konfirmasi.
 
 Dengan menggabungkan [[OTE]], FVG, dan [[Order Block]] secara mekanis, Anda telah menyempurnakan strategi eksekusi Anda. Ingat, \*trading\* bukanlah tentang memprediksi masa depan, melainkan mengidentifikasi di mana algoritma institusi meninggalkan jejak, dan bereaksi di area dengan probabilitas menang tertinggi. Di bagian selanjutnya, pastikan Anda melakukan *backtest* secara menyeluruh pada konsep *Confluence* ini sebelum menerapkannya dengan dana riil.
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← [[HTF dan LTF]] Premium Discount](02-htf-dan-ltf-premium-discount.html)
-[Daftar Materi](../daftar-materi.html)
-[BOS Valid vs BOS Palsu →](../bagian-24-market-structure-advanced/01-bos-valid-vs-bos-palsu.html)
+> [!tip] Pesan Mentor
+> \*Location is everything\*. Sebuah [[Order Block]] yang cantik sekalipun tidak ada gunanya jika letaknya berada di zona Premium (saat Anda ingin Buy). Anda tidak berdagang berdasarkan bentuk \*candle\*, Anda berdagang berdasarkan \*\*Harga (Premium/Discount)\*\*, \*\*Ketidakseimbangan (FVG)\*\*, dan \*\*Likuiditas\*\*.

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 07 — Bias dan Top Down](index.html)
-
-Bagian 07 — Bias dan Top Down
-
 # [[M15 Orderflow]]
 
-Setelah kita membahas konsep makro seperti *Daily Bias* dan ayunan harga besar, sekarang kita masuk ke ruang mesinnya. Tempat di mana kita benar-benar melihat jejak uang dipindahkan. Itulah yang disebut **Orderflow**, dan *Timeframe* 15 Menit (M15) adalah *sweet spot* (tempat terbaik) untuk membacanya, khususnya bagi *Day Trader*.
+> [!info] Ikhtisar
+> Setelah kita membahas konsep makro seperti *Daily Bias* dan ayunan harga besar, sekarang kita masuk ke ruang mesinnya. Tempat di mana kita benar-benar melihat jejak uang dipindahkan. Itulah yang disebut **Orderflow**, dan *Timeframe* 15 Menit (M15) adalah *sweet spot* (tempat terbaik) untuk membacanya, khususnya bagi *Day Trader*.
 
 ## Apa Itu Orderflow?
 
@@ -42,7 +39,3 @@ Kunci dari profit konsisten adalah **keselarasan (Alignment)** antara *Timeframe
 ## Kesimpulan
 
 Membaca *[[M15 Orderflow]]* adalah keterampilan membaca "napas" market secara *real-time*. Jangan pernah memaksakan *Daily Bias*-mu jika M15 dengan jelas sedang bergerak melawannya dengan kuat. Sabarlah menunggu M15 mengonfirmasi bahwa Smart Money sudah siap menggerakkan harga searah dengan bias-mu.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Daily Candle OHLC dan OLHC](../bagian-07-bias-dan-top-down/06-daily-candle-ohlc-olhc.html)[Daftar Materi](../daftar-materi.html)[Top Down Analysis →](../bagian-07-bias-dan-top-down/08-top-down-analysis.html)

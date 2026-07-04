@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 10 — XAUUSD Playbook](index.html)
-
-Bagian 10 — XAUUSD Playbook
-
 # [[Contoh Playbook Harian]]
 
-Sepanjang **Bagian 10: XAUUSD Playbook** ini, kita telah membedah banyak "potongan puzzle" secara terpisah: Karakter volatilitas Gold, Waktu Terbaik (Killzones), Penentuan Daily Bias, Pemetaan Liquidity Map, hingga teknik eksekusi M15-M5-M1. Sekarang, tiba saatnya menyatukan semua potongan puzzle tersebut menjadi satu kerangka rutinitas utuh.
+> [!info] Ikhtisar
+> Sepanjang **Bagian 10: XAUUSD Playbook** ini, kita telah membedah banyak "potongan puzzle" secara terpisah: Karakter volatilitas Gold, Waktu Terbaik (Killzones), Penentuan Daily Bias, Pemetaan Liquidity Map, hingga teknik eksekusi M15-M5-M1. Sekarang, tiba saatnya menyatukan semua potongan puzzle tersebut menjadi satu kerangka rutinitas utuh.
 
 Trader yang sukses adalah trader yang sangat membosankan. Mereka jarang merasakan adrenalin karena mereka hanya mengeksekusi *Standard Operating Procedure (SOP)* yang sama secara mekanis setiap hari. Berikut adalah contoh **Playbook Harian (Daily Routine)** dari seorang *Day Trader* berbasis *Smart Money Concepts*.
 
@@ -49,7 +46,3 @@ Seorang *trader* amatir akan langsung menutup laptop setelah profit besar untuk 
 Gold (XAUUSD) bukanlah monster buas yang tidak bisa dijinakkan. Ia hanyalah sebuah instrumen berkecepatan tinggi. Ia adalah mesin pencetak peluang konsisten, asalkan kamu mampu memandang *chart* dengan logika kacamata likuiditas (Liquidity & Order Flow), BUKAN dengan nafsu cepat kaya (Greed) atau rasa takut ketinggalan kereta (FOMO).
 
 Bawalah Playbook Harian ini di dalam kepalamu setiap hari. Disiplinlah menjaga jam kerjamu (hanya trading di [[Killzone]]). Sabarlah menunggu konfirmasi jarum dan FVG. Dan yang paling penting: **selalu patuhi batas perlindungan risiko (Stop Loss) tanpa banyak alasan.** Jika kamu sanggup melakukan rentetan rutinitas "membosankan" ini tanpa putus, maka profitabilitas yang stabil di market Gold hanyalah masalah waktu.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Cara Menentukan SL/TP Gold](../bagian-10-xauusd-playbook/10-cara-menentukan-sl-tp-gold.html)[Daftar Materi](../daftar-materi.html)[MMXM Market Maker Model →](../bagian-11-advanced-ict/01-mmxm-market-maker-model.html)

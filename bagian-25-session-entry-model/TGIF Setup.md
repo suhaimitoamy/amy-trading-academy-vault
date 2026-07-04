@@ -1,7 +1,8 @@
 # [[TGIF]] (Thank God It's Friday) Setup
 
 > [!info] Ikhtisar
-> **[[TGIF]] Setup** adalah profil klasik ICT di hari Jumat di mana kita mengantisipasi *retracement* (koreksi) atau *reversal* dari rentang mingguan (Weekly Range). Ini adalah hari di mana *Smart Money* mencairkan keuntungannya (Profit Taking).
+> > [!info] Ikhtisar
+> > **[[TGIF]] Setup** adalah profil klasik ICT di hari Jumat di mana kita mengantisipasi *retracement* (koreksi) atau *reversal* dari rentang mingguan (Weekly Range). Ini adalah hari di mana *Smart Money* mencairkan keuntungannya (Profit Taking).
 
 ### 🧐 Apa itu [[TGIF]]?
 Setiap candle mingguan (Weekly Candle) pasti memiliki *wick* (ekor) atas dan bawah. Jika pasar sudah berekspansi satu arah dengan sangat agresif dari Senin hingga Kamis, hari Jumat kemungkinan besar akan membentuk ekor penutup dengan cara berbalik arah sekitar 20%-30% dari total *Weekly Range*.

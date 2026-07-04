@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 10 — XAUUSD Playbook](index.html)
-
-Bagian 10 — XAUUSD Playbook
-
 # [[Kenapa Gold Bergerak Cepat]]
 
-Kalau kamu pernah menatap chart XAUUSD saat rilis berita seperti NFP (Non-Farm Payroll) atau FOMC, kamu pasti tahu rasanya. Satu detik harga terlihat tenang, detik berikutnya sebatang *candle* raksasa sudah menembus layar. Pertanyaannya: **Kenapa Gold bisa bergerak secepat dan sebrutal itu?**
+> [!info] Ikhtisar
+> Kalau kamu pernah menatap chart XAUUSD saat rilis berita seperti NFP (Non-Farm Payroll) atau FOMC, kamu pasti tahu rasanya. Satu detik harga terlihat tenang, detik berikutnya sebatang *candle* raksasa sudah menembus layar. Pertanyaannya: **Kenapa Gold bisa bergerak secepat dan sebrutal itu?**
 
 Memahami alasan di balik pergerakan cepat ini bukan sekadar teori. Ini adalah kunci agar kamu tidak kaget, panik, dan akhirnya salah mengambil keputusan saat harga sedang "terbang" atau "terjun bebas".
 
@@ -45,7 +42,3 @@ Mengetahui bahwa pergerakan Gold bisa "kesetanan" dan di luar nalar kapan saja, 
 * **Tunggu Konfirmasi, Jangan FOMO:** Saat melihat sebatang candle besar hijau menyala lari ke atas, jangan *Fear Of Missing Out* dan asal klik Buy. Tunggu badainya mereda. Biarkan algoritma besar selesai bertarung, tunggu harga membentuk struktur baru atau *pullback* ke area FVG, lalu masuklah dengan lebih tenang.
 
 Kesimpulannya: Gold yang bergerak cepat bukanlah musuh, melainkan mesin pencetak peluang. Syaratnya cuma satu: kamu tahu kapan harus menyergap, dan tahu kapan harus diam menonton dari pinggir lapangan.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Karakter XAUUSD](../bagian-10-xauusd-playbook/01-karakter-xauusd.html)[Daftar Materi](../daftar-materi.html)[Waktu Terbaik Trading Gold →](../bagian-10-xauusd-playbook/03-waktu-terbaik-trading-gold.html)

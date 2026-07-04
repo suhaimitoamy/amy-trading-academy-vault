@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 19 — POI Selection Masterclass](index.html)
-
-Bagian 19 — POI Selection Masterclass
-
 # [[Checklist Menilai Kekuatan POI]]
 
-**Analogi Amy:** "Dalam dunia trading yang penuh dengan informasi, kemampuan untuk menyaring adalah kekuatan sejati. Checklist bukanlah sekadar daftar, melainkan perisai kamu dari kebisingan dan kompas kamu menuju peluang yang paling berharga."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Dalam dunia trading yang penuh dengan informasi, kemampuan untuk menyaring adalah kekuatan sejati. Checklist bukanlah sekadar daftar, melainkan perisai kamu dari kebisingan dan kompas kamu menuju peluang yang paling berharga."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -397,9 +394,3 @@ Latihan: pilih 5 POI yang berbeda di chart kamu, lalu nilai masing-masing dengan
 * waktu
 
 Setelah itu, urutkan dari yang paling kuat sampai yang paling lemah. Latihan ini akan membantu kamu membiasakan diri menilai kualitas, bukan hanya melihat bentuk area.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[POI dalam Trend]] vs [[POI dalam Range]]](04-poi-dalam-trend-vs-poi-dalam-range.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan [[POI Tumpang Tindih]] Menjadi Kekuatan dan Kapan Menjadi Bias →](06-kapan-poi-tumpang-tindih-menjadi-kekuatan-dan-kapan-menjadi-bias.html)

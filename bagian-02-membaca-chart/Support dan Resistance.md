@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 02 — Membaca Chart](index.html)
-
-Bagian 02 — Membaca Chart
-
 # [[Support dan Resistance]]
 
 ![[08-support-resistance-1782022763800-1.jpg]]
 
-Pernahkah kamu memperhatikan sebuah chart, lalu menyadari bahwa harga sering kali memantul-mantul di angka yang itu-itu saja? Harga turun ke angka X, lalu memantul naik. Bulan depannya turun lagi ke angka X, eh memantul naik lagi seolah-olah ada tembok tak kasat mata di sana. Fenomena inilah yang disebut dengan **[[Support]]** dan **[[Resistance]] (SnR)**.
+> [!info] Ikhtisar
+> Pernahkah kamu memperhatikan sebuah chart, lalu menyadari bahwa harga sering kali memantul-mantul di angka yang itu-itu saja? Harga turun ke angka X, lalu memantul naik. Bulan depannya turun lagi ke angka X, eh memantul naik lagi seolah-olah ada tembok tak kasat mata di sana. Fenomena inilah yang disebut dengan **[[Support]]** dan **[[Resistance]] (SnR)**.
 
 [[Support dan Resistance]] adalah salah satu pondasi teknikal paling tua, paling dasar, namun sekaligus paling ampuh di seluruh pasar finansial dunia. Mari kita bayangkan konsep ini dengan analogi sederhana.
 
@@ -50,8 +47,4 @@ Ibaratnya, batas lapangan sepak bola itu bukan setipis benang, tapi berupa garis
 
 Setelah mengerti bagaimana harga memantul di [[Support dan Resistance]], dan bagaimana batas ini bisa dijebol untuk membentuk batas baru, kamu sudah memiliki semua puzzle yang dibutuhkan untuk membaca Struktur Pasar secara utuh. Mari kita gabungkan semuanya di bab terakhir dari seri Membaca Chart ini: [[Market Structure Dasar]]!
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-02-membaca-chart/07-trend-uptrend-downtrend-sideways.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-02-membaca-chart/09-market-structure-dasar.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 05 — Smart Money Concept](index.html)
-
-Bagian 05 — Smart Money Concept
-
 # [[Mitigation Block]]
 
-Jika kamu sudah paham konsep *[[Breaker Block]]* di bab sebelumnya, maka memahami **[[Mitigation Block]]** akan sangat mudah. Keduanya sangat mirip, hampir seperti saudara kembar. Bedanya hanya ada pada satu detail kecil, namun detail ini sangat menentukan cara kita membaca struktur pasar (Market Structure).
+> [!info] Ikhtisar
+> Jika kamu sudah paham konsep *[[Breaker Block]]* di bab sebelumnya, maka memahami **[[Mitigation Block]]** akan sangat mudah. Keduanya sangat mirip, hampir seperti saudara kembar. Bedanya hanya ada pada satu detail kecil, namun detail ini sangat menentukan cara kita membaca struktur pasar (Market Structure).
 
 Sama seperti [[Breaker Block]], [[Mitigation Block]] adalah sebuah [[Order Block]] (OB) yang tertembus dan kini berbalik fungsi (mirip [[Support]] Become [[Resistance]]).
 
@@ -47,7 +44,3 @@ Meskipun sedikit lebih lemah dari [[Breaker Block]], [[Mitigation Block]] tetap 
 3. **Konfirmasi Tambahan (FVG):** Seperti biasa, setup terbaik adalah ketika [[Mitigation Block]] tersebut terletak berhimpitan dengan *[[Fair Value Gap]] (FVG)*. Jika tidak ada FVG, probabilitas setup ini akan menurun.
 
 Gunakan [[Mitigation Block]] sebagai konfirmasi bahwa tren lama benar-benar sudah berakhir (gagal membuat puncak/lembah baru) dan tren baru sudah bersiap untuk mengambil alih.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Breaker Block](../bagian-05-smart-money-concept/10-breaker-block.html)[Daftar Materi](../daftar-materi.html)[Rejection Block →](../bagian-05-smart-money-concept/12-rejection-block.html)

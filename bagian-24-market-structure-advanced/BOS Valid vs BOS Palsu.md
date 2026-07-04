@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 24 — Market Structure Advanced](index.html)
-
-Bagian 24 — Market Structure Advanced
-
 # [[BOS Valid vs BOS Palsu]]
 
-Halo, selamat datang kembali di [[Amy FX Academy]]! Pada materi **Market Structure Advanced** kali ini, kita akan membahas secara mendalam topik krusial yang sering kali menjadi pembeda antara trader yang konsisten mencetak profit dengan mereka yang sering terjebak dalam perangkap market: **[[BOS Valid vs BOS Palsu]] (Fake BOS)**.
+> [!info] Ikhtisar
+> Halo, selamat datang kembali di [[Amy FX Academy]]! Pada materi **Market Structure Advanced** kali ini, kita akan membahas secara mendalam topik krusial yang sering kali menjadi pembeda antara trader yang konsisten mencetak profit dengan mereka yang sering terjebak dalam perangkap market: **[[BOS Valid vs BOS Palsu]] (Fake BOS)**.
 
 Sebelumnya, kamu tentu sudah tidak asing lagi dengan istilah Break of Structure (BOS). Dalam konsep dasar, BOS adalah sebuah pertanda bahwa tren sedang berlanjut. Jika market dalam keadaan Uptrend, harga akan memecahkan level High sebelumnya, dan itulah yang kita sebut BOS. Sebaliknya, saat Downtrend, harga menembus level Low sebelumnya. Terdengar sangat mudah di atas kertas, bukan?
 
@@ -20,8 +17,6 @@ Saat harga mendekati sebuah \*[[Resistance]]\* (High sebelumnya), retail trader 
 
 Jadi, di atas High tersebut, terdapat kolam \*Buy Orders\* yang sangat besar. Smart Money yang ingin melakukan \*Sell\* besar-besaran akan dengan sengaja mendorong harga menembus High tersebut sesaat. Hal ini memicu semua order \*Buy\* dari para retail trader, dan pesanan raksasa Smart Money pun terpenuhi. Setelah mereka mendapat apa yang mereka inginkan, harga langsung dibanting ke bawah. Bagi kita, itu terlihat seperti "BOS yang gagal" atau BOS Palsu, namun bagi Smart Money, itu adalah sebuah **[[Liquidity Grab]]** atau \*Sweep\* likuiditas yang sangat sukses.
 
-**Catatan Amy:** Jangan buru-buru menyimpulkan setiap penembusan harga sebagai BOS. Dalam pandangan SMC dan ICT, penembusan bisa jadi hanyalah \*raid\* (penyapuan) terhadap kumpulan likuiditas (\*[[Liquidity Pool]]\*) untuk memfasilitasi transaksi raksasa institusi.
-
 ## Kriteria BOS Valid
 
 Lalu, bagaimana kita bisa membedakan penembusan yang merupakan BOS sejati dan penembusan yang hanya sekadar \*[[Liquidity Grab]]\*? Kuncinya ada pada **Body Candle** dan **Konteks Struktur Utama**.
@@ -32,7 +27,8 @@ Dalam SMC, sebuah Break of Structure (BOS) dianggap valid apabila penembusan dil
 2. **Momentum (Displacement):** BOS yang sehat dan valid tidak sekadar ditandai oleh satu body candle kecil yang beringsut melewati level struktur. Kita ingin melihat adanya *Displacement*—sebuah pergerakan impulsif dengan candle berbadan besar dan penuh yang menandakan niat yang kuat dari market maker untuk melanjutkan tren.
 3. **Selaras dengan Timeframe Lebih Besar (HTF Bias):** Konteks adalah raja. BOS di timeframe M15 mungkin terlihat sangat kuat, tetapi jika ia menabrak area \*Supply\* kuat atau \*[[Order Block]]\* di H4, peluangnya menjadi BOS palsu sangat tinggi. Selalu pastikan BOS di timeframe kecil sejalan dengan narasi tren di timeframe yang lebih besar.
 
-**Penting:** Hanya karena terjadi Body Close bukan berarti 100% itu adalah BOS valid yang tak terkalahkan. Market terkadang menciptakan dua atau tiga candle body close untuk memancing lebih banyak trader, sebelum akhirnya berbalik (sering disebut \*Fake BOS Extended\*). Itulah mengapa konteks \*Higher Timeframe\* (HTF) tidak boleh diabaikan.
+> [!warning]
+> Hanya karena terjadi Body Close bukan berarti 100% itu adalah BOS valid yang tak terkalahkan. Market terkadang menciptakan dua atau tiga candle body close untuk memancing lebih banyak trader, sebelum akhirnya berbalik (sering disebut \*Fake BOS Extended\*). Itulah mengapa konteks \*Higher Timeframe\* (HTF) tidak boleh diabaikan.
 
 ## Mengenali BOS Palsu (Fake BOS / [[Liquidity Sweep]])
 
@@ -71,6 +67,5 @@ Terus berlatih membedakannya di \*chart\* historis (backtesting) sampai matamu t
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← OTE vs FVG vs OB](../bagian-23-premium-discount-advanced/03-ote-vs-fvg-vs-ob.html)
-[Daftar Materi](../daftar-materi.html)
-[CHoCH, MSS, dan CISD →](02-choch-mss-dan-cisd.html)
+> [!tip] Pesan Mentor
+> Jangan buru-buru menyimpulkan setiap penembusan harga sebagai BOS. Dalam pandangan SMC dan ICT, penembusan bisa jadi hanyalah \*raid\* (penyapuan) terhadap kumpulan likuiditas (\*[[Liquidity Pool]]\*) untuk memfasilitasi transaksi raksasa institusi.

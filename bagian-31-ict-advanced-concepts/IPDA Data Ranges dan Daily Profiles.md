@@ -1,6 +1,7 @@
 # [[IPDA]] Data Ranges dan Daily Profiles
 
-Untuk menangkap tren besar dan terhindar dari *choppy market* (pasar membingungkan) pada *timeframe* kecil, seorang *trader* tingkat lanjut wajib melihat kalender algoritma dari lensa sudut lebar. ICT mengenalkan dua elemen prediktif dalam *top-down analysis*: **[[IPDA]] Data Ranges** (Rentang Data Algoritma) dan **Daily Profiles** (Model Profil Harian).
+> [!info] Ikhtisar
+> Untuk menangkap tren besar dan terhindar dari *choppy market* (pasar membingungkan) pada *timeframe* kecil, seorang *trader* tingkat lanjut wajib melihat kalender algoritma dari lensa sudut lebar. ICT mengenalkan dua elemen prediktif dalam *top-down analysis*: **[[IPDA]] Data Ranges** (Rentang Data Algoritma) dan **Daily Profiles** (Model Profil Harian).
 
 ## 1. [[IPDA]] Data Ranges (Lookback Periods)
 
@@ -22,8 +23,8 @@ Hari pergerakan harga tidak terbentuk secara acak. ICT memetakan beberapa pola p
 
 ### Seek and Destroy Profile
 - Ini adalah kondisi "Hari Penghancur". Profil ini sering muncul sebelum berita besar rilis (seperti NFP) atau di tengah konsolidasi HTF.
-- Karakteristik: Harga akan naik membobol *[[Buy Side Liquidity]]*, lalu seketika berbalik turun menghancurkan *[[Sell Side Liquidity]]*, lalu naik lagi. 
-- *Rule:* Jika Anda mendeteksi profil ini (harga hanya naik-turun kencang tanpa arah menembus batas), **JANGAN TRADE**. Profil ini diprogram algoritma untuk melikuidasi *trader* ritel dari kedua sisi, tak peduli Anda Buy atau Sell. 
+- Karakteristik: Harga akan naik membobol *[[Buy Side Liquidity]]*, lalu seketika berbalik turun menghancurkan *[[Sell Side Liquidity]]*, lalu naik lagi.
+- *Rule:* Jika Anda mendeteksi profil ini (harga hanya naik-turun kencang tanpa arah menembus batas), **JANGAN TRADE**. Profil ini diprogram algoritma untuk melikuidasi *trader* ritel dari kedua sisi, tak peduli Anda Buy atau Sell.
 
 ### Konsolidasi Expansion (Accumulation-Manipulation-Distribution)
 Model tertua dari konsep dasar ICT, yakni kerangka [[Power of Three]]. Profil ini sangat stabil untuk diperdagangkan karena memiliki ciri urutan: Range Asia sempit, manipulasi palsu di London, pengeboman arah asli di sesi New York.

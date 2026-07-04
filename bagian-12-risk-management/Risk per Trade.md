@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 12 — Risk Management](index.html)
-
-Bagian 12 — Risk Management
-
 # [[Risk per Trade]]
 
-Di bab sebelumnya kita sudah sepakat bahwa trading tanpa pengaman itu sama dengan bunuh diri finansial. Nah, "pengaman" atau sabuk pengaman pertama yang harus kamu pakai setiap kali masuk ke market disebut dengan **[[Risk per Trade]]**.
+> [!info] Ikhtisar
+> Di bab sebelumnya kita sudah sepakat bahwa trading tanpa pengaman itu sama dengan bunuh diri finansial. Nah, "pengaman" atau sabuk pengaman pertama yang harus kamu pakai setiap kali masuk ke market disebut dengan **[[Risk per Trade]]**.
 
 Secara sederhana, [[Risk per Trade]] adalah persentase (atau jumlah nominal uang pasti) dari total modalmu yang rela kamu relakan untuk hilang dalam satu kali transaksi jika analisamu ternyata salah alias terkena Stop Loss (SL).
 
@@ -52,7 +49,3 @@ Setiap kali kamu melihat sebuah setup yang bagus, tanyakan hal ini pada dirimu s
 *"Di harga berapa aku akan meletakkan Stop Loss? Dan kalau harga menyentuh Stop Loss itu, apakah aku hanya akan kehilangan maksimal 1% dari saldoku?"*
 
 Kalau jawabannya Ya, silakan entry. Kalau ternyata lot yang akan kamu pakai akan membuatmu rugi 5%, maka kurangi lotnya sampai risikonya kembali ke 1%. Bagaimana cara menghitung lot agar pas 1%? Tenang, kita akan bahas cara praktisnya di bab "[[Cara Hitung Lot]]".
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Trading Tanpa Risk Itu Bahaya](../bagian-12-risk-management/01-trading-tanpa-risk-itu-bahaya.html)[Daftar Materi](../daftar-materi.html)[Risk Reward Ratio →](../bagian-12-risk-management/03-risk-reward-ratio.html)

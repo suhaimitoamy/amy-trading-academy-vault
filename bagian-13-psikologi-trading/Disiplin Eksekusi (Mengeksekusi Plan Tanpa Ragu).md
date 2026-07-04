@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 13 — Psikologi Trading](index.html)
-
-Bagian 13 — Psikologi Trading
-
 # [[Disiplin Eksekusi (Mengeksekusi Plan Tanpa Ragu)]]
 
-Memiliki *Trading Plan* (rencana trading) yang sangat detail dan sempurna di atas kertas sama sekali tidak ada gunanya jika kamu tidak memiliki kedisiplinan tingkat tinggi untuk mengeksekusinya di dunia nyata. **Disiplin Eksekusi** adalah satu-satunya jembatan yang menghubungkan antara "teori analisa" dengan "hasil profit" di akun bankmu.
+> [!info] Ikhtisar
+> Memiliki *Trading Plan* (rencana trading) yang sangat detail dan sempurna di atas kertas sama sekali tidak ada gunanya jika kamu tidak memiliki kedisiplinan tingkat tinggi untuk mengeksekusinya di dunia nyata. **Disiplin Eksekusi** adalah satu-satunya jembatan yang menghubungkan antara "teori analisa" dengan "hasil profit" di akun bankmu.
 
 Fenomena yang paling sering terjadi pada pemula adalah: mereka sangat jago dan jenius saat menganalisa *chart* di akhir pekan ketika *market* sedang tutup. Tapi begitu hari Senin tiba, market buka, dan *candle* mulai bergerak-gerak agresif naik-turun, semua analisanya menguap begitu saja. Rencana dibuang ke tempat sampah, dan mereka kembali *trading* menggunakan emosi, kepanikan, dan tebak-tebakan.
 
@@ -48,10 +45,5 @@ Di dalam jurnal *trading*-mu, berikan "Nilai Rapor" (Grade A, B, atau F) untuk c
 * **Grade A (Sempurna):** Kamu menunggu *setup* dengan sabar, masuk sesuai *plan*, memasang SL, dan pasang TP. *(Meskipun hasil akhirnya kamu terkena Stop Loss dan rugi uang, ini TETAP dinilai Grade A karena proses eksekusinya benar dan disiplin).*
 * **Grade F (Gagal Total):** Kamu kena FOMO, memaksakan *entry* di luar *plan*, tidak pakai SL, dan *overtrade*. *(Meskipun kebetulan arahnya benar dan kamu profit besar 100%, ini TETAP dinilai Grade F karena prosesnya adalah "proses sampah").*
 
-**Peringatan Keras:** Profit finansial yang didapatkan dari hasil melanggar kedisiplinan (seperti lupa pasang SL tapi kebetulan harga berbalik dan profit) adalah RACUN PALING MEMATIKAN. Otakmu akan merekam bahwa "melanggar aturan itu menguntungkan". Kebiasaan buruk ini akan tertanam, dan sudah pasti suatu hari nanti akan mengambil kembali seluruh uangmu di pasar.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Sabar Menunggu Setup](../bagian-13-psikologi-trading/07-sabar-menunggu-setup.html)
-[Daftar Materi](../daftar-materi.html)
-[Menerima Loss →](../bagian-13-psikologi-trading/09-menerima-loss.html)
+> [!warning]
+> Profit finansial yang didapatkan dari hasil melanggar kedisiplinan (seperti lupa pasang SL tapi kebetulan harga berbalik dan profit) adalah RACUN PALING MEMATIKAN. Otakmu akan merekam bahwa "melanggar aturan itu menguntungkan". Kebiasaan buruk ini akan tertanam, dan sudah pasti suatu hari nanti akan mengambil kembali seluruh uangmu di pasar.

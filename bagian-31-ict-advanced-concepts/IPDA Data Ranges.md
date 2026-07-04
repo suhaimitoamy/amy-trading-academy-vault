@@ -11,7 +11,7 @@ ICT membaginya dalam rentang hari lookback utama:
 - **60 Hari (60-Day Lookback):** Referensi harga institusional jangka panjang yang sangat kuat (Makro).
 
 ## Mengapa Lookback Period Ini Penting?
-Pasar bergerak dari masa kini menuju target di masa depan dengan berpatokan pada masa lalu. Jika harga berada di kondisi Premium pada Data Range 20 hari, tetapi algoritma melihat adanya [[Liquidity Pool]] yang belum tersentuh di dasar Data Range 60 hari, pergerakan jangka panjang mungkin akan menargetkan dasar 60 hari tersebut. 
+Pasar bergerak dari masa kini menuju target di masa depan dengan berpatokan pada masa lalu. Jika harga berada di kondisi Premium pada Data Range 20 hari, tetapi algoritma melihat adanya [[Liquidity Pool]] yang belum tersentuh di dasar Data Range 60 hari, pergerakan jangka panjang mungkin akan menargetkan dasar 60 hari tersebut.
 
 ## Kapan & Bagaimana Mengidentifikasinya?
 1. Tandai hari trading saat ini.

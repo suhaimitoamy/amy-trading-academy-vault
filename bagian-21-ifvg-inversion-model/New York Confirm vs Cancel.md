@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 21 — Session Timing Advanced](index.html)
-
-Bagian 21 — Session Timing Advanced
-
 # [[New York Confirm vs Cancel]]
 
-Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati fondasi 1–15, jadi halaman ini fokus ke **membaca apakah New York mendukung London atau membatalkannya**. Tujuannya sederhana: kamu tidak cuma tahu nama konsepnya, tapi bisa memutuskan apakah konsep itu layak dipakai untuk entry atau harus diabaikan.
+> [!info] Ikhtisar
+> Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati fondasi 1–15, jadi halaman ini fokus ke **membaca apakah New York mendukung London atau membatalkannya**. Tujuannya sederhana: kamu tidak cuma tahu nama konsepnya, tapi bisa memutuskan apakah konsep itu layak dipakai untuk entry atau harus diabaikan.
 
 **[[New York Confirm vs Cancel]]** dipakai untuk menyaring chart. Kalau semua hal dianggap setup, akhirnya kamu akan overtrade. Tapi kalau kamu punya aturan baca yang jelas, market jadi lebih mudah dipilah: mana yang A+, mana yang biasa saja, dan mana yang sebaiknya dilewati.
 
@@ -32,8 +29,6 @@ Di level advanced, kita tidak lagi belajar istilah dari nol. Kamu sudah melewati
 * POI sudah berkali-kali disentuh dan tidak fresh lagi.
 * Kamu hanya mencari alasan agar tetap bisa entry.
 
-**Catatan Amy:** Di bagian advanced, tugasmu bukan mencari lebih banyak entry. Tugasmu adalah menyaring entry. Setup yang bagus biasanya terasa jelas, sabar, dan punya invalidation yang rapi. Kalau kamu harus memaksa banyak alasan agar setup terlihat valid, kemungkinan besar itu bukan A+ setup.
-
 ## Contoh Cara Berpikir
 
 Misalnya harga sedang menuju [[External Liquidity]] di atas, lalu masuk ke area premium. Setelah BSL diambil, muncul displacement turun yang memecah structure kecil. Di situ kamu baru mulai mencari POI untuk sell, misalnya FVG, OB, atau IFVG yang masih dekat dengan sumber displacement. Kalau tidak ada POI bersih, kamu tidak perlu memaksa entry.
@@ -50,8 +45,5 @@ Sebaliknya, kalau harga hanya bergerak naik turun di tengah range, tidak mengamb
 * Apakah [[Stop Loss dan Take Profit]] objektif?
 * Apakah ada alasan kuat untuk tidak trade?
 
-Materi ini disusun ulang dari Materi Trading Amy untuk bagian advanced 16–30, dengan gaya bahasa [[Amy FX Academy]] dan istilah teknis trading tetap dipertahankan.
-
-[← London Reversal vs Continuation](03-london-reversal-vs-continuation.html)
-[Daftar Materi](../daftar-materi.html)
-[Judas Swing London vs New York →](05-judas-swing-london-vs-new-york.html)
+> [!tip] Pesan Mentor
+> Di bagian advanced, tugasmu bukan mencari lebih banyak entry. Tugasmu adalah menyaring entry. Setup yang bagus biasanya terasa jelas, sabar, dan punya invalidation yang rapi. Kalau kamu harus memaksa banyak alasan agar setup terlihat valid, kemungkinan besar itu bukan A+ setup.

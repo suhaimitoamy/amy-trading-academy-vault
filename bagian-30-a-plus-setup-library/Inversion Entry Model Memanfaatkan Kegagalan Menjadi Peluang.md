@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 30 — A+ Setup Library & Full Checklist](index.html)
-
-Bagian 30 — A+ Setup Library & Full Checklist
-
 # Inversion Entry Model: Memanfaatkan Kegagalan Menjadi Peluang
 
-**Analogi Amy:** "Pasar tidak selalu menghormati rencana kita, tetapi ia selalu memberikan petunjuk saat sebuah rencana gagal. Inversion Entry Model mengajarkan kita bahwa area yang gagal dipertahankan seringkali menjadi area entry yang paling kuat untuk arah sebaliknya. Dalam trading, fleksibilitas untuk mengakui kegagalan sebuah level adalah kunci untuk menangkap peluang baru."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Pasar tidak selalu menghormati rencana kita, tetapi ia selalu memberikan petunjuk saat sebuah rencana gagal. Inversion Entry Model mengajarkan kita bahwa area yang gagal dipertahankan seringkali menjadi area entry yang paling kuat untuk arah sebaliknya. Dalam trading, fleksibilitas untuk mengakui kegagalan sebuah level adalah kunci untuk menangkap peluang baru."
 
 ## Entry Itu Urutan, Bukan Reaksi Panik
 
@@ -92,9 +89,3 @@ Menguasai Inversion Entry Model akan membuat kamu menjadi trader yang sangat ada
 ## Catatan
 
 *Tugas Praktik: Cari 3 contoh Inversion FVG di chart XAU/Gold (Timeframe M15 atau H1). Tandai FVG awal yang gagal, lalu tandai di mana harga melakukan re-test ke area tersebut sebelum melanjutkan arah barunya. Perhatikan seberapa efektif area tersebut menahan harga setelah berubah fungsi. Catat hasil pengamatan kamu.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Kapan OB Lebih Kuat]] daripada FVG? Memilih Fondasi yang Kokoh](03-kapan-ob-lebih-kuat-daripada-fvg-memilih-fondasi-yang-kokoh.html)
-[Daftar Materi](../daftar-materi.html)
-[Turtle Soup Model A dan Model B (Memanfaatkan Jebakan Liquidity) →](05-turtle-soup-model-a-dan-model-b-memanfaatkan-jebakan-liquidity.html)

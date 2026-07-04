@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 19 — Liquidity Masterclass](index.html)
-
-Bagian 19 — Liquidity Masterclass
-
 # [[Sweep vs Run]]
 
-Selamat datang di materi **[[Sweep vs Run]]**. Dalam **Liquidity Masterclass** ini, kita akan mempertajam kemampuan analisis Anda ke level yang lebih presisi. Salah satu tantangan terbesar yang sering dihadapi oleh para *trader* ritel pemula maupun menengah adalah membedakan antara penembusan harga palsu (*fakeout*) dan penembusan harga sungguhan (*breakout*). Di dalam terminologi *Smart Money Concepts* (SMC) dan ICT, konsep ini dikenal dengan pemahaman tingkat tinggi antara **[[Liquidity Sweep]] (Sapu)** dan **[[Liquidity Run]] (Lari/Ekspansi)**.
+> [!info] Ikhtisar
+> Selamat datang di materi **[[Sweep vs Run]]**. Dalam **Liquidity Masterclass** ini, kita akan mempertajam kemampuan analisis Anda ke level yang lebih presisi. Salah satu tantangan terbesar yang sering dihadapi oleh para *trader* ritel pemula maupun menengah adalah membedakan antara penembusan harga palsu (*fakeout*) dan penembusan harga sungguhan (*breakout*). Di dalam terminologi *Smart Money Concepts* (SMC) dan ICT, konsep ini dikenal dengan pemahaman tingkat tinggi antara **[[Liquidity Sweep]] (Sapu)** dan **[[Liquidity Run]] (Lari/Ekspansi)**.
 
 Coba bayangkan skenario ini: Anda sedang melihat pergerakan harga yang perlahan menembus level *[[Resistance]]* yang sangat kuat. Jantung Anda berdebar, Anda berpikir, "Ini dia, saatnya harga terbang \*to the moon\*!" Anda pun menekan tombol *Buy* (atau \*Buy Stop\* Anda terpicu). Namun, hanya lima menit kemudian, harga berbalik arah secara brutal, jatuh tajam, dan menyentuh level Stop Loss Anda dengan cepat. Apa yang sebenarnya terjadi? Anda baru saja terjebak dalam sebuah *Sweep*. Memahami perbedaan mendasar antara *Sweep* dan *Run* secara *real-time* akan menyelamatkan akun Anda dari kerugian yang tidak perlu dan secara otomatis menempatkan Anda di sisi yang benar bersama Smart Money.
 
@@ -15,8 +12,6 @@ Coba bayangkan skenario ini: Anda sedang melihat pergerakan harga yang perlahan 
 Niat utama (*intent*) dari pergerakan ini **bukanlah** untuk melanjutkan tren ke arah penembusan tersebut, melainkan murni sebagai sebuah jebakan manipulatif. Institusi besar membutuhkan likuiditas Anda di luar batas *[[Support|support]]/[[Resistance|resistance]]* tersebut untuk bisa mengeksekusi pesanan besar mereka ke arah yang berlawanan tanpa menggeser harga terlalu parah.
 
 Secara visual pada grafik, terutama pada *timeframe* menengah hingga besar (seperti H1, H4, atau Daily), sebuah *Sweep* sering kali terlihat sebagai sebuah **sumbu panjang (wick)**. Harga mungkin menembus batas atas dengan ujung ekor *candlestick*, tetapi harga penutupannya (*close*) berada kembali dengan aman di bawah level tersebut. Ini adalah indikasi jejak kaki yang kuat bahwa tidak ada minat dari institusi untuk mempertahankan harga di atas level itu; mereka hanya mampir sebentar untuk "mengambil uang" dan segera pergi ke arah sebaliknya.
-
-**Catatan Amy:** Analogi yang paling tepat untuk menggambarkan *Sweep* adalah ibarat Anda mencelupkan jari kaki Anda ke dalam kolam renang sekadar untuk mengambil koin yang jatuh di pinggir, lalu Anda segera menarik kaki Anda kembali. Niat Anda bukanlah untuk berenang; Anda hanya ingin mengambil koin tersebut. Koin itu adalah likuiditas.
 
 ## [[Apa Itu Liquidity]] Run?
 
@@ -49,7 +44,8 @@ Di mana tepatnya penembusan ini terjadi? Konteks \*range\* harga menentukan sega
 
 Sebaliknya, jika harga sedang berada dalam tren makro naik yang sangat kuat, harga telah terkoreksi ke area Diskon, dan kemudian menembus sebuah *High* lokal, penembusan ke atas ini lebih cenderung menjadi sebuah **Run**, karena merupakan bagian dari fase ekspansi tren makro yang sah.
 
-**Penting:** Jangan pernah membeli tepat pada saat harga menembus batas atas (*[[Resistance]]*) secara membabi buta (bermain *Breakout*), atau menjual tepat saat harga menembus batas bawah (*[[Support]]*). Biarkan *candlestick* ditutup terlebih dahulu untuk mengungkapkan niat aslinya. Ingat pepatah abadi ini: *Amateurs open the market, professionals close it*. Penutupan *candle* menceritakan kisah yang sebenarnya.
+> [!warning]
+> Jangan pernah membeli tepat pada saat harga menembus batas atas (*[[Resistance]]*) secara membabi buta (bermain *Breakout*), atau menjual tepat saat harga menembus batas bawah (*[[Support]]*). Biarkan *candlestick* ditutup terlebih dahulu untuk mengungkapkan niat aslinya. Ingat pepatah abadi ini: *Amateurs open the market, professionals close it*. Penutupan *candle* menceritakan kisah yang sebenarnya.
 
 ## Kesimpulan Eksekusi
 
@@ -57,8 +53,5 @@ Trading dengan gaya presisi SMC dan ICT berarti Anda tidak bereaksi secara emosi
 
 Dengan menguasai cara membedakan antara *Sweep* dan *Run*, Anda tidak akan lagi terjebak dalam perangkap *breakout* palsu yang telah menguras habis akun jutaan *retail trader* di seluruh dunia. Anda akan mampu masuk di ujung pergerakan dengan \*risk:reward\* yang luar biasa.
 
-Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
-
-[← Liquidity Sebagai Target dan Trigger](01-liquidity-sebagai-target-dan-trigger.html)
-[Daftar Materi](../daftar-materi.html)
-[Internal dan [[External Liquidity]] →](03-internal-dan-external-liquidity.html)
+> [!tip] Pesan Mentor
+> Analogi yang paling tepat untuk menggambarkan *Sweep* adalah ibarat Anda mencelupkan jari kaki Anda ke dalam kolam renang sekadar untuk mengambil koin yang jatuh di pinggir, lalu Anda segera menarik kaki Anda kembali. Niat Anda bukanlah untuk berenang; Anda hanya ingin mengambil koin tersebut. Koin itu adalah likuiditas.

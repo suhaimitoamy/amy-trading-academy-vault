@@ -1,14 +1,9 @@
-[Beranda](../index.html) › [Bagian 17 — FVG Masterclass](index.html)
-
-Bagian 17 — FVG Masterclass
-
 # [[FVG Kuat vs FVG Lemah]]
 
-Selamat datang di **Masterclass FVG**, trader! Jika kamu sudah sampai di materi ini, saya asumsikan kamu sudah paham betul apa itu [[Fair Value Gap]] (FVG). Kamu sudah tahu bahwa FVG adalah celah yang terjadi ketika harga bergerak dengan sangat impulsif, meninggalkan ketidakseimbangan antara \*buyers\* dan \*sellers\* di pasar. Namun, ada satu masalah besar yang sering menjebak trader pemula yang baru belajar Smart Money Concepts (SMC) atau Inner Circle Trader (ICT): **"Mengapa FVG saya sering kali ditembus begitu saja, seolah-olah pasar tidak peduli?"**
+> [!info] Ikhtisar
+> Selamat datang di **Masterclass FVG**, trader! Jika kamu sudah sampai di materi ini, saya asumsikan kamu sudah paham betul apa itu [[Fair Value Gap]] (FVG). Kamu sudah tahu bahwa FVG adalah celah yang terjadi ketika harga bergerak dengan sangat impulsif, meninggalkan ketidakseimbangan antara \*buyers\* dan \*sellers\* di pasar. Namun, ada satu masalah besar yang sering menjebak trader pemula yang baru belajar Smart Money Concepts (SMC) atau Inner Circle Trader (ICT): **"Mengapa FVG saya sering kali ditembus begitu saja, seolah-olah pasar tidak peduli?"**
 
 Jawabannya sederhana namun fundamental: **Tidak semua FVG diciptakan sama**. Di pasar, ada yang namanya FVG Kuat (High Probability) dan FVG Lemah (Low Probability). Menganggap semua FVG sebagai area \*entry\* yang valid adalah resep paling cepat untuk menguras isi \*balance\* akun tradingmu.
-
-**Catatan Amy:** Banyak \*retail trader\* SMC yang terjebak pada "sindrom memburu FVG". Mereka membuka chart, mencari celah tiga \*candle\* di mana saja, lalu membabi buta meletakkan \*Limit Order\*. Ini bukan trading, ini judi berkedok analisa. Di kelas ini, kita akan mengubah cara pandangmu menjadi lebih selektif bak penembak jitu.
 
 ## Analogi Jejak Ban Mobil Balap
 
@@ -34,7 +29,8 @@ FVG Kuat adalah mesin pendorong yang memecah struktur pasar. Saat harga berbalik
 
 Institusi tidak membeli harga di atas (mahal) dan tidak menjual di bawah (murah). FVG untuk peluang \*Buy\* (Bullish FVG) HARUS berada di zona \*Discount\* (di bawah level 50% dari tarikan Fibonacci rentang pergerakan saat ini). Sebaliknya, FVG untuk peluang \*Sell\* (Bearish FVG) HARUS berada di zona \*Premium\* (di atas 50%). FVG Bullish yang terbentuk tinggi di area Premium adalah FVG Lemah dan sangat mungkin akan dijebol untuk mencari harga yang lebih murah (menuju \*discount\*).
 
-**Penting:** FVG yang berada berdekatan dengan \*[[Order Block]]\* (OB) yang valid sering disebut sebagai \*Institutional Funding Candle\* (IFC) yang bersinergi. FVG jenis ini adalah yang paling "mematikan" dan memiliki tingkat akurasi yang luar biasa tinggi!
+> [!warning]
+> FVG yang berada berdekatan dengan \*[[Order Block]]\* (OB) yang valid sering disebut sebagai \*Institutional Funding Candle\* (IFC) yang bersinergi. FVG jenis ini adalah yang paling "mematikan" dan memiliki tingkat akurasi yang luar biasa tinggi!
 
 ## Ciri-Ciri FVG Lemah (Low Probability FVG)
 
@@ -60,8 +56,5 @@ Ini adalah pertanyaan luar biasa yang akan kita bahas tuntas pada materi selanju
 
 Sebagai langkah konkret yang bisa kamu lakukan hari ini: Buka chartmu, tandai 10 FVG terakhir yang gagal menahan harga dan 10 FVG yang sukses. Kamu akan terkejut melihat bahwa yang sukses hampir selalu didahului oleh *[[Liquidity Sweep]]* dan menyebabkan *[[Market Structure Shift]]*. Mulailah menyaring "jejak ban" yang kamu temukan di pasar. Pastikan kamu hanya menumpang mobil balap yang memiliki tujuan jelas, bukan mobil yang terjebak kemacetan pasar.
 
-Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
-
-[← Checklist Validasi Sebelum Entry](../bagian-16-advanced-entry-logic/03-checklist-validasi-sebelum-entry.html)
-[Daftar Materi](../daftar-materi.html)
-[CE FVG, Full Fill, dan Entry Cepat →](02-ce-fvg-full-fill-dan-entry-cepat.html)
+> [!tip] Pesan Mentor
+> Banyak \*retail trader\* SMC yang terjebak pada "sindrom memburu FVG". Mereka membuka chart, mencari celah tiga \*candle\* di mana saja, lalu membabi buta meletakkan \*Limit Order\*. Ini bukan trading, ini judi berkedok analisa. Di kelas ini, kita akan mengubah cara pandangmu menjadi lebih selektif bak penembak jitu.

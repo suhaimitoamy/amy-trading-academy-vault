@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 05 — Smart Money Concept](index.html)
-
-Bagian 05 — Smart Money Concept
-
 # [[Dealing Range]]
 
-Di bab sebelumnya tentang *[[Premium dan Discount]]*, kita belajar menarik alat Fibonacci dari satu titik ke titik lainnya untuk mencari area diskon. Nah, rentang harga antara dua titik tersebut (dari ujung ke ujung) itulah yang di dalam SMC disebut sebagai **[[Dealing Range]]**.
+> [!info] Ikhtisar
+> Di bab sebelumnya tentang *[[Premium dan Discount]]*, kita belajar menarik alat Fibonacci dari satu titik ke titik lainnya untuk mencari area diskon. Nah, rentang harga antara dua titik tersebut (dari ujung ke ujung) itulah yang di dalam SMC disebut sebagai **[[Dealing Range]]**.
 
 Memahami [[Dealing Range]] adalah kunci utama sebelum kamu mencari setup entry. Kalau kamu salah menentukan [[Dealing Range]], tarikan Fibonacci kamu akan salah, penentuan Premium/Discount kamu salah, dan ujung-ujungnya entry kamu juga akan salah.
 
@@ -60,7 +57,3 @@ Setelah kamu punya [[Dealing Range]], kamu bisa membagi market menjadi dua area 
 6. Eksekusi entry, dan jadikan batas External (ERL) sebagai target Take Profit (TP) kamu.
 
 Dengan memahami ruang kerja ([[Dealing Range]]) ini, kamu tidak akan lagi bingung "harga ini lagi ngapain ya di tengah-tengah?". Kamu tahu pasti bahwa harga sedang bergerak mencari likuiditas internal untuk kemudian melanjutkan tugasnya menjemput likuiditas eksternal.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Premium dan Discount](../bagian-05-smart-money-concept/04-premium-discount.html)[Daftar Materi](../daftar-materi.html)[PD Array →](../bagian-05-smart-money-concept/06-pd-array.html)

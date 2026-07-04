@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 27 — Intermarket & SMT Confirmation](index.html)
-
-Bagian 27 — Intermarket & SMT Confirmation
-
 # [[SMT Divergence]]: Konfirmasi Institusi dan Jejak Rahasia
 
-**Analogi Amy:** "Ketika indikator teknikal gagal memberitahu kamu apakah sebuah penembusan harga (breakout) adalah asli atau sekadar jebakan manipulasi (sweep), kamu harus melihat keluar dari kotak chart tersebut. [[SMT Divergence]] adalah 'kebocoran informasi' institusional yang paling bisa diandalkan, karena uang pintar (Smart Money) selalu meninggalkan jejak dalam aset yang berkorelasi."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Ketika indikator teknikal gagal memberitahu kamu apakah sebuah penembusan harga (breakout) adalah asli atau sekadar jebakan manipulasi (sweep), kamu harus melihat keluar dari kotak chart tersebut. [[SMT Divergence]] adalah 'kebocoran informasi' institusional yang paling bisa diandalkan, karena uang pintar (Smart Money) selalu meninggalkan jejak dalam aset yang berkorelasi."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -82,8 +79,3 @@ Dengan menguasai [[SMT Divergence]], kamu mendapatkan "kacamata tembus pandang" 
 ## Kesalahan Umum yang Perlu Dihindari
 
 Menumpuk terlalu banyak konsep advanced sampai chart menjadi penuh bias. Semakin tinggi level materi, semakin penting disiplin menyaring informasi.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[Daftar Materi](../daftar-materi.html)
-[Intermarket Analysis (DXY Correlation): Kompas Utama Aset Global →](02-intermarket-analysis-dxy-correlation-kompas-utama-aset-global.html)

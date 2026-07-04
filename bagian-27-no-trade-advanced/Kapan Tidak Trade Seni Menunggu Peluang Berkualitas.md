@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 27 — Intermarket & SMT Confirmation](index.html)
-
-Bagian 27 — Intermarket & SMT Confirmation
-
 # Kapan Tidak Trade: Seni Menunggu Peluang Berkualitas
 
-**Analogi Amy:** "Trading bukan tentang seberapa sering kamu berada di pasar, melainkan seberapa berkualitas keputusan kamu saat berada di sana. Kadang-kadang, posisi terbaik yang bisa kamu ambil adalah tidak memiliki posisi sama sekali. Mengetahui kapan harus menjauh dari grafik adalah bentuk pertahanan modal yang paling tinggi."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Trading bukan tentang seberapa sering kamu berada di pasar, melainkan seberapa berkualitas keputusan kamu saat berada di sana. Kadang-kadang, posisi terbaik yang bisa kamu ambil adalah tidak memiliki posisi sama sekali. Mengetahui kapan harus menjauh dari grafik adalah bentuk pertahanan modal yang paling tinggi."
 
 ## Setelah Entry, Tugasmu Bukan Lagi Menebak
 
@@ -92,8 +89,3 @@ Belajar untuk berkata "tidak" pada pasar akan memberikan kamu rasa kendali yang 
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Mencari trigger lebih dulu lalu mencari alasan setelah posisi terbuka. Urutan yang sehat adalah validasi dulu, trigger kemudian.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Framework XAUUSD: Konteks Bias, Korelasi, dan Eksekusi](03-framework-xauusd-konteks-bias-korelasi-dan-eksekusi.html)
-[Daftar Materi](../daftar-materi.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 06 — ICT Core](index.html)
-
-Bagian 06 — ICT Core
-
 # [[Sweep lalu MSS]]
 
-Salah satu pola *setup* paling probabilitas tinggi (High Probability) dalam konsep ICT adalah pola **[[Sweep lalu MSS]]** (Menyapu Likuiditas, kemudian terjadi [[Market Structure Shift]]). Ini adalah pola yang sering dicari oleh para trader profesional.
+> [!info] Ikhtisar
+> Salah satu pola *setup* paling probabilitas tinggi (High Probability) dalam konsep ICT adalah pola **[[Sweep lalu MSS]]** (Menyapu Likuiditas, kemudian terjadi [[Market Structure Shift]]). Ini adalah pola yang sering dicari oleh para trader profesional.
 
 ## Mengapa Setup ini Sangat Kuat?
 
@@ -14,7 +11,8 @@ Market membutuhkan bahan bakar untuk bergerak. Bahan bakar itu bernama Likuidita
 2. **Tahap 2 - Perubahan Arah (The MSS):** Setelah berhasil mengumpulkan pesanan (bahan bakar), harga tiba-tiba berbalik arah dengan sangat keras (Displacement) dan memecah Swing Structure yang berlawanan (terjadi MSS).
 3. **Tahap 3 - Kesempatan Kita (The Retrace):** Trader ritel yang tadi terkena jebakan sedang panik. Saat harga kembali sedikit ke area FVG (Retrace), itulah tempat kita untuk masuk (Entry) dengan arah yang benar.
 
-**Feynman Analogy:** Bayangkan seorang pemanah. Untuk menembakkan anak panah ke depan (MSS), dia harus menarik tali busurnya jauh ke belakang terlebih dahulu (Sweep). Semakin kuat dia menarik tali ke belakang (menyapu banyak likuiditas), semakin kuat anak panah itu melesat ke depan (Displacement).
+> [!quote] Analogi
+> Bayangkan seorang pemanah. Untuk menembakkan anak panah ke depan (MSS), dia harus menarik tali busurnya jauh ke belakang terlebih dahulu (Sweep). Semakin kuat dia menarik tali ke belakang (menyapu banyak likuiditas), semakin kuat anak panah itu melesat ke depan (Displacement).
 
 ## Cara Mengidentifikasi di Chart
 
@@ -31,8 +29,5 @@ Biasanya, itu adalah MSS probabilitas rendah. Karena algoritma belum mengumpulka
 
 **Rule Emas:** *No Sweep, No Trade.* Biasakan diri untuk mencari ekor (wick) yang menyapu level penting sebelum kamu mencari pola MSS atau FVG.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← MSS yang Valid](../bagian-06-ict-core/08-mss-yang-valid.html)
-[Daftar Materi](../daftar-materi.html)
 [FVG sebagai Entry Area →](../bagian-06-ict-core/10-fvg-sebagai-entry-area.html)

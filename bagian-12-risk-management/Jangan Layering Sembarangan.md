@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 12 — Risk Management](index.html)
-
-Bagian 12 — Risk Management
-
 # [[Jangan Layering Sembarangan]]
 
-Pernah melihat *screenshot* profit di grup-grup Telegram di mana layarnya penuh dengan rentetan posisi Buy (warna biru) dari atas sampai bawah? Terlihat keren, bukan? Sayangnya, banyak pemula yang mencoba meniru gaya tersebut tanpa mengerti konsep risikonya, yang pada akhirnya berujung pada kebangkrutan seketika.
+> [!info] Ikhtisar
+> Pernah melihat *screenshot* profit di grup-grup Telegram di mana layarnya penuh dengan rentetan posisi Buy (warna biru) dari atas sampai bawah? Terlihat keren, bukan? Sayangnya, banyak pemula yang mencoba meniru gaya tersebut tanpa mengerti konsep risikonya, yang pada akhirnya berujung pada kebangkrutan seketika.
 
 Praktik menumpuk posisi berkali-kali di arah yang sama ini disebut dengan **Layering** (atau Averaging). Di bab ini, kita akan membahas kenapa Layering sembarangan—terutama saat posisi sedang merugi (Averaging Down/Martingale)—adalah jalan tol menuju *Margin Call* (MC).
 
@@ -48,7 +45,3 @@ Kalau batas rugimu adalah 1% per trade, maka Limit Order pertama risikonya 0.5%,
 Layering saat *floating minus* adalah cara paling efisien dan cepat untuk menghanguskan hasil profitmu selama berbulan-bulan hanya dalam satu malam. Terima kerugian kecilmu. Salah analisa itu biasa. Tapi menggandakan uang pada analisa yang salah adalah kebodohan finansial.
 
 Ngomong-ngomong soal posisi merah, mengapa rasanya berat sekali menekan tombol "Close" saat posisi sedang rugi? Kita akan bahas aspek psikologisnya di bab **[[Floating Minus dan Harapan]]**.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Maksimal Entry per Hari](../bagian-12-risk-management/06-maksimal-entry-per-hari.html)[Daftar Materi](../daftar-materi.html)[Floating Minus dan Harapan →](../bagian-12-risk-management/08-floating-minus-dan-harapan.html)

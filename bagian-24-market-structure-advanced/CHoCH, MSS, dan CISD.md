@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 24 — Market Structure Advanced](index.html)
-
-Bagian 24 — Market Structure Advanced
-
 # [[CHoCH, MSS, dan CISD]]
 
-Halo kembali di [[Amy FX Academy]]! Setelah di materi sebelumnya kita membedah perbedaan antara BOS valid dan BOS palsu ([[Liquidity Sweep]]), kini saatnya kita melangkah lebih dalam ke topik transisi arah market. Pada materi **[[CHoCH, MSS, dan CISD]]** ini, kita akan membahas tiga konsep krusial dalam *Market Structure Advanced* yang berfungsi sebagai sinyal paling awal bahwa tren sedang bersiap untuk berbalik arah.
+> [!info] Ikhtisar
+> Halo kembali di [[Amy FX Academy]]! Setelah di materi sebelumnya kita membedah perbedaan antara BOS valid dan BOS palsu ([[Liquidity Sweep]]), kini saatnya kita melangkah lebih dalam ke topik transisi arah market. Pada materi **[[CHoCH, MSS, dan CISD]]** ini, kita akan membahas tiga konsep krusial dalam *Market Structure Advanced* yang berfungsi sebagai sinyal paling awal bahwa tren sedang bersiap untuk berbalik arah.
 
 Banyak trader pemula sering kali terlambat menyadari bahwa tren sudah berakhir. Mereka terus mencari peluang \*Buy\* padahal market sudah secara diam-diam berbalik ke bawah (Downtrend). Akibatnya? Stop Loss mereka menjadi langganan tersapu pasar. Dengan memahami konsep CHoCH (Change of Character), MSS ([[Market Structure Shift]]), dan CISD (Change in State of Delivery), kamu akan memiliki kacamata \*X-Ray\* untuk melihat pergeseran aliran dana (order flow) institusional bahkan sebelum tren besar itu terlihat oleh mayoritas publik.
 
@@ -20,7 +17,8 @@ Bayangkan sebuah mobil yang sedang melaju kencang di jalan tol (Uptrend). Mobil 
 * Berfungsi sebagai tanda **awal** (early warning) perubahan tren, namun belum menjadi konfirmasi absolut bahwa tren benar-benar telah berubah total.
 * Sangat efektif digunakan di \*Lower Timeframe\* (LTF) seperti M1, M5, atau M15 sebagai konfirmasi (trigger) masuk (entry) setelah harga menyentuh area POI (Point of Interest) di \*Higher Timeframe\* (HTF) seperti H4 atau Daily.
 
-**Penting:** CHoCH yang terjadi di tengah-tengah chart (tanpa menyentuh POI HTF yang jelas) sangat berisiko tinggi menjadi \*Fake CHoCH\* atau sekadar pergerakan \*pullback\* (koreksi) dari tren utama. Selalu pastikan CHoCH terjadi **setelah** harga bereaksi terhadap zona supply/demand atau [[Order Block]] yang kuat di HTF.
+> [!warning]
+> CHoCH yang terjadi di tengah-tengah chart (tanpa menyentuh POI HTF yang jelas) sangat berisiko tinggi menjadi \*Fake CHoCH\* atau sekadar pergerakan \*pullback\* (koreksi) dari tren utama. Selalu pastikan CHoCH terjadi **setelah** harga bereaksi terhadap zona supply/demand atau [[Order Block]] yang kuat di HTF.
 
 ## 2. MSS ([[Market Structure Shift]])
 
@@ -50,8 +48,6 @@ CISD terjadi ketika **status pengiriman ini berbalik**. Tandanya apa? Tandanya a
 
 Misalnya, dalam Uptrend yang kuat, harga turun menyentuh \*Bullish [[Order Block]]\* yang valid, namun alih-alih memantul naik, harga justru menembus tajam ke bawah menelan (engulfing) [[Order Block]] tersebut. Momen saat \*Bullish [[Order Block]]\* gagal (failed) dan ditembus dengan body close itulah yang disebut **Change in State of Delivery**. Market maker telah beralih dari mode membeli (\*buy program\*) menjadi mode menjual (\*sell program\*).
 
-**Catatan Amy:** Memadukan ketiganya adalah kunci eksekusi yang tajam. Jika kamu melihat [[Liquidity Sweep]] di HTF, kemudian di LTF terjadi CHoCH yang diiringi oleh Momentum MSS (meninggalkan FVG), dan pada saat yang sama sebuah [[Order Block]] berlawanan telah dihancurkan (CISD), maka kamu memiliki Setup A+ dengan probabilitas yang sangat tinggi!
-
 ## Menggabungkan [[CHoCH, MSS, dan CISD]] dalam Trading Plan
 
 Sebagai trader \*Advanced SMC/ICT\*, kita tidak menggunakan ketiga konsep ini secara terpisah, melainkan merangkainya menjadi sebuah cerita yang logis. Mari kita lihat urutan ceritanya:
@@ -77,6 +73,5 @@ Membaca struktur pasar tidak melulu tentang menggambar garis dari ujung ke ujung
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← BOS Valid vs BOS Palsu](01-bos-valid-vs-bos-palsu.html)
-[Daftar Materi](../daftar-materi.html)
-[Internal vs External Structure →](03-internal-vs-external-structure.html)
+> [!tip] Pesan Mentor
+> Memadukan ketiganya adalah kunci eksekusi yang tajam. Jika kamu melihat [[Liquidity Sweep]] di HTF, kemudian di LTF terjadi CHoCH yang diiringi oleh Momentum MSS (meninggalkan FVG), dan pada saat yang sama sebuah [[Order Block]] berlawanan telah dihancurkan (CISD), maka kamu memiliki Setup A+ dengan probabilitas yang sangat tinggi!

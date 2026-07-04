@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 21 — Session Timing Advanced](index.html)
-
-Bagian 21 — Session Timing Advanced
-
 # London Kill Zone dan New York Kill Zone
 
-**Analogi Amy:** Setelah memahami bahwa tidak semua jam market punya kualitas yang sama, sekarang kita masuk ke dua jendela waktu paling penting dalam intraday trading ala ICT: **London Kill Zone** dan **New York Kill Zone**. Dua waktu ini sangat sering menjadi tempat lahirnya sweep, displacement, continuation, dan entry berkualitas.
+> [!info] Ikhtisar
+> **Analogi Amy:** Setelah memahami bahwa tidak semua jam market punya kualitas yang sama, sekarang kita masuk ke dua jendela waktu paling penting dalam intraday trading ala ICT: **London Kill Zone** dan **New York Kill Zone**. Dua waktu ini sangat sering menjadi tempat lahirnya sweep, displacement, continuation, dan entry berkualitas.
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
@@ -381,8 +378,3 @@ Dan justru dari kombinasi **lokasi**, **liquidity**, dan **waktu** itulah setup 
 ## Catatan
 
 Materi ini bersifat edukatif dan bukan rekomendasi finansial. Gunakan sebagai cara baca untuk menyaring waktu entry yang lebih berkualitas, lalu gabungkan kill zone dengan bias harian, POI, sweep, MSS, dan [[Draw on Liquidity|draw on liquidity]] agar keputusan eksekusi menjadi lebih matang.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← News Days dan Abnormal Volatility](08-news-days-dan-abnormal-volatility.html)
-[Daftar Materi](../daftar-materi.html)

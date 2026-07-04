@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 13 — Psikologi Trading](index.html)
-
-Bagian 13 — Psikologi Trading
-
 # [[Sabar Menunggu Setup]]
 
-Banyak pemula yang salah paham tentang apa sebenarnya deskripsi pekerjaan seorang trader profesional. Mereka sering berpikir bahwa *trader* adalah orang sibuk yang pekerjaannya menatap 6 layar monitor, memencet tombol Buy dan Sell setiap menit layaknya bermain *video game* aksi. Padahal kenyataannya, lebih dari 90% waktu seorang trader profesional dihabiskan murni untuk **MENUNGGU**. Menunggu adalah inti sari dari pekerjaan ini. Kalau kamu tidak bisa duduk diam dan bersabar, market akan memaksamu membayar sangat mahal atas ketidaksabaranmu tersebut.
+> [!info] Ikhtisar
+> Banyak pemula yang salah paham tentang apa sebenarnya deskripsi pekerjaan seorang trader profesional. Mereka sering berpikir bahwa *trader* adalah orang sibuk yang pekerjaannya menatap 6 layar monitor, memencet tombol Buy dan Sell setiap menit layaknya bermain *video game* aksi. Padahal kenyataannya, lebih dari 90% waktu seorang trader profesional dihabiskan murni untuk **MENUNGGU**. Menunggu adalah inti sari dari pekerjaan ini. Kalau kamu tidak bisa duduk diam dan bersabar, market akan memaksamu membayar sangat mahal atas ketidaksabaranmu tersebut.
 
 **Analogi Pemancing Profesional:** Bayangkan seorang pemancing ahli yang sedang mengikuti turnamen besar. Apakah dia akan melemparkan kailnya ke sembarang tempat berair, lalu menariknya setiap 10 detik, dan marah-marah kalau tidak ada ikan yang nyangkut? Tentu tidak.
   
@@ -36,9 +33,3 @@ Print atau gambar kriteria setup andalanmu (misalnya: *[[Liquidity Sweep]] + BOS
 Ujian kesabaran kedua datang justru *setelah* kamu entry. Ketika posisi sudah *running* dan kamu sudah memasang pelindung (*Stop Loss*) dan target (*Take Profit*), pergilah dari meja komputermu! Kerjakan hal lain. Menatap *candle* yang berkedip merah dan biru selama 3 jam tidak akan mengeluarkan sihir yang bisa mengubah arah pergerakan harga. Memandangi *floating* hanya akan memancingmu untuk mengintervensi posisi tersebut karena ketakutan.
 
 **Nasihat Warren Buffett:** *"Pasar saham adalah alat mekanis untuk memindahkan uang dari orang yang tidak sabar, ke kantong orang yang sabar."* Di pasar Forex, Kripto, atau Emas (XAUUSD), perpindahan uang itu terjadi ribuan kali lebih cepat dan lebih kejam. Pastikan kamu memposisikan dirimu di pihak yang menerima uang (sabar), bukan di pihak yang mendonasikan uang (terburu-buru).
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Overtrade](../bagian-13-psikologi-trading/06-overtrade.html)
-[Daftar Materi](../daftar-materi.html)
-[Disiplin Eksekusi →](../bagian-13-psikologi-trading/08-disiplin-eksekusi.html)

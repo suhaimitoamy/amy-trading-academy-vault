@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 29 — Backtest Advanced](index.html)
-
-Bagian 29 — Backtest Advanced
-
 # [[Valid Win dan Invalid Win]]
 
-Selamat datang di materi **[[Valid Win dan Invalid Win]]**. Dalam perjalanan Anda menguasai \*Smart Money Concepts\* (SMC) dan \*Inner Circle Trader\* (ICT), evaluasi eksekusi adalah hal yang sama pentingnya dengan analisa itu sendiri. Kebanyakan \*retail trader\* hanya membagi hasil trading ke dalam dua kategori sederhana: **Win** (Menang/Profit) dan **Loss** (Kalah/Rugi). Mereka menganggap semua profit adalah hal yang baik dan semua loss adalah hal yang buruk. Ini adalah pemikiran dangkal yang akan menghancurkan karir trading jangka panjang Anda.
+> [!info] Ikhtisar
+> Selamat datang di materi **[[Valid Win dan Invalid Win]]**. Dalam perjalanan Anda menguasai \*Smart Money Concepts\* (SMC) dan \*Inner Circle Trader\* (ICT), evaluasi eksekusi adalah hal yang sama pentingnya dengan analisa itu sendiri. Kebanyakan \*retail trader\* hanya membagi hasil trading ke dalam dua kategori sederhana: **Win** (Menang/Profit) dan **Loss** (Kalah/Rugi). Mereka menganggap semua profit adalah hal yang baik dan semua loss adalah hal yang buruk. Ini adalah pemikiran dangkal yang akan menghancurkan karir trading jangka panjang Anda.
 
 Di *[[Amy FX Academy]]*, sebagai bagian dari **Backtest Advanced** dan eksekusi level profesional, kita mengkategorikan hasil trading menjadi empat kuadran utama: *Valid Win, Invalid Win, Valid Loss*, dan *Invalid Loss*. Mari kita bedah mengapa pemahaman konsep ini akan secara drastis mengubah psikologi dan objektivitas Anda dalam mengevaluasi [[Jurnal Trading]] harian.
 
@@ -30,7 +27,8 @@ Ini adalah bahaya laten terbesar bagi \*trader\* pemula. **Invalid Win** (sering
 * Menghilangkan \*Stop Loss\* karena tidak rela rugi, harga sempat floating minus sangat dalam, lalu berbalik dan Anda profit.
 * Menggunakan lot raksasa (over-leveraging) di luar batas risiko yang ditetapkan.
 
-**Penting:** *Invalid Win* adalah racun bagi psikologi Anda. Saat Anda melanggar aturan dan mendapatkan profit, otak Anda melepaskan hormon dopamin. Secara tidak sadar, otak Anda mulai merekam bahwa **"melanggar aturan = uang."** Ini akan menciptakan kebiasaan buruk (bad habit) yang sangat sulit dihilangkan. Cepat atau lambat, kebiasaan melanggar aturan ini akan bertemu dengan kondisi pasar yang berlawanan dan menghancurkan seluruh akun Anda (\*Margin Call\*).
+> [!warning]
+> *Invalid Win* adalah racun bagi psikologi Anda. Saat Anda melanggar aturan dan mendapatkan profit, otak Anda melepaskan hormon dopamin. Secara tidak sadar, otak Anda mulai merekam bahwa **"melanggar aturan = uang."** Ini akan menciptakan kebiasaan buruk (bad habit) yang sangat sulit dihilangkan. Cepat atau lambat, kebiasaan melanggar aturan ini akan bertemu dengan kondisi pasar yang berlawanan dan menghancurkan seluruh akun Anda (\*Margin Call\*).
 
 ## Valid Loss (Kerugian yang Baik)
 
@@ -39,8 +37,6 @@ Konsep yang paling sulit diterima oleh ego manusia adalah **Valid Loss** (atau *
 Mengapa ini bisa terjadi? Karena trading adalah bisnis probabilitas. Sehebat apa pun konsep SMC/ICT, \*win rate\* Anda tidak akan pernah 100%. Algoritma pasar kadang melakukan rekayasa harga (manipulasi) ekstra untuk memburu likuiditas lebih dalam, atau ada rilis berita makroekonomi tak terduga yang merusak struktur teknikal.
 
 Jika Anda mengalami Valid Loss, **jangan merasa bersalah atau mengubah strategi Anda**. Anda tidak melakukan kesalahan apa pun. Anda hanya menjadi korban dari probabilitas statistik. Dalam jangka panjang, deretan Valid Loss ini akan terbayar lunas oleh deretan Valid Win jika Anda memiliki sistem yang memiliki \*positive edge\*.
-
-**Catatan Amy:** Perlakukan Valid Loss sebagai "Biaya Operasional Bisnis". Sama seperti restoran yang kadang membuang sayuran yang tidak terjual hari itu. Itu bukan kegagalan, itu murni ongkos statistik dalam menjalankan bisnis trading.
 
 ## Invalid Loss (Kerugian Murni Kebodohan)
 
@@ -58,6 +54,5 @@ Mulailah memberikan tag atau label pada setiap trade di jurnal Anda: [VW], [IW],
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← Backtest Per Model Entry](01-backtest-per-model-entry.html)
-[Daftar Materi](../daftar-materi.html)
-[Review Mingguan dan Expectancy →](03-review-mingguan-dan-expectancy.html)
+> [!tip] Pesan Mentor
+> Perlakukan Valid Loss sebagai "Biaya Operasional Bisnis". Sama seperti restoran yang kadang membuang sayuran yang tidak terjual hari itu. Itu bukan kegagalan, itu murni ongkos statistik dalam menjalankan bisnis trading.

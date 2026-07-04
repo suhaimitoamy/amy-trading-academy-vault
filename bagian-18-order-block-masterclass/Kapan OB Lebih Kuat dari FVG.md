@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 18 — [[Order Block]] Masterclass]([[index.html]])
-
-Bagian 18 — [[Order Block]] Masterclass
-
 # [[Kapan OB Lebih Kuat dari FVG]]
 
-Selamat datang di sesi pamungkas **[[Order Block]] Masterclass**. Kali ini kita akan membedah sebuah dilema klasik yang selalu membuat trader SMC (Smart Money Concepts) dan ICT kebingungan: **"Ketika harga membuat pergerakan impulsif ke bawah, saya melihat ada [[Order Block]] (OB) yang bagus, tapi persis di atas OB itu ada [[Fair Value Gap]] (FVG) yang lebar. Di mana saya harus meletakkan entry? Apakah harga akan memantul di FVG, atau akan turun lebih dalam untuk menjemput OB?"**
+> [!info] Ikhtisar
+> Selamat datang di sesi pamungkas **[[Order Block]] Masterclass**. Kali ini kita akan membedah sebuah dilema klasik yang selalu membuat trader SMC (Smart Money Concepts) dan ICT kebingungan: **"Ketika harga membuat pergerakan impulsif ke bawah, saya melihat ada [[Order Block]] (OB) yang bagus, tapi persis di atas OB itu ada [[Fair Value Gap]] (FVG) yang lebar. Di mana saya harus meletakkan entry? Apakah harga akan memantul di FVG, atau akan turun lebih dalam untuk menjemput OB?"**
 
 Salah dalam mengambil keputusan di sini berarti dua hal: Anda tertinggal kereta (harga memantul di FVG tapi Anda antre di OB), atau Anda terkena *floating loss/stop out* (Anda entry agresif di FVG, padahal harga sedang menuju OB). Di materi ini, kita akan mempelajari kapan sebuah OB menjadi zona pertahanan yang lebih kuat, dan kapan FVG menjadi magnet utama eksekusi.
 
@@ -15,8 +12,6 @@ Mari kita kembali ke definisi fundamental dari kedua konsep ini sebelum membandi
 **[[Order Block]] (OB)** adalah fondasi struktural. Ini adalah jejak tapak kaki institusi, tempat sejumlah besar uang/modal ditransaksikan secara fisik. OB adalah blok beton penahan harga.
 
 Sebaliknya, **[[Fair Value Gap]] (FVG)** adalah area ketidakseimbangan harga (imbalance), yang terjadi *akibat* ledakan dari OB tersebut. FVG adalah area ruang hampa di mana harga bergerak terlalu cepat hanya dalam satu arah (hanya ada buy tanpa sell, atau sell tanpa buy). Oleh alam market, FVG adalah ruang kosong yang minta untuk "diisi ulang" demi menciptakan keseimbangan (Fair Value).
-
-**Catatan Amy:** [[Order Block]] adalah titik "Sebab" (tempat institusi memulai akumulasi). Sedangkan FVG adalah "Akibat" (jejak percepatan harga yang ditinggalkan). Keduanya penting, tapi cara harga merespons keduanya sangat bergantung pada kondisi momentum pasar.
 
 ## Kapan [[Fair Value Gap]] (FVG) Lebih Kuat untuk Entry?
 
@@ -30,7 +25,8 @@ Jika tren sedang berada dalam fase "Runaway" (berlari kencang, misalnya setelah 
 
 Ketika Anda melihat dua atau tiga FVG terbentuk secara beruntun tanpa diselingi pullback yang berarti, ini menandakan agresi pasar yang brutal. Pada skenario ini, FVG yang berada paling dekat dengan harga saat ini (atau FVG pertama yang ditemui saat harga berbalik) seringkali akan menjadi tahanan terkuat. OB yang berada jauh di pangkal pergerakan hampir mustahil dijemput dalam waktu dekat.
 
-**Penting:** Jika Anda menggunakan FVG sebagai zona entry, pastikan posisi FVG tersebut berada sejajar dengan zona Discount (untuk buy) atau Premium (untuk sell). FVG yang berada di area keseimbangan (Equilibrium 50%) sangat rentan ditembus.
+> [!warning]
+> Jika Anda menggunakan FVG sebagai zona entry, pastikan posisi FVG tersebut berada sejajar dengan zona Discount (untuk buy) atau Premium (untuk sell). FVG yang berada di area keseimbangan (Equilibrium 50%) sangat rentan ditembus.
 
 ## Kapan [[Order Block]] (OB) Jauh Lebih Kuat dari FVG?
 
@@ -68,8 +64,5 @@ Jadi, mana yang harus Anda pilih di live market? Terapkan strategi adaptif ini:
 
 Selamat! Anda telah menyelesaikan **[[Order Block]] Masterclass**. Memahami membedakan OB valid/palsu, penggunaan body/wick, hingga relasi kuat OB dan FVG akan membuat Anda selangkah lebih dekat dengan cara berpikir Smart Money. Teruslah berlatih *backtest* dan tajamkan intuisi teknikal Anda!
 
-Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
-
-[← Body OB vs Wick OB](02-body-ob-vs-wick-ob.html)
-[Daftar Materi](../daftar-materi.html)
-[Liquidity Sebagai Target dan Trigger →](../bagian-19-liquidity-masterclass/01-liquidity-sebagai-target-dan-trigger.html)
+> [!tip] Pesan Mentor
+> [[Order Block]] adalah titik "Sebab" (tempat institusi memulai akumulasi). Sedangkan FVG adalah "Akibat" (jejak percepatan harga yang ditinggalkan). Keduanya penting, tapi cara harga merespons keduanya sangat bergantung pada kondisi momentum pasar.

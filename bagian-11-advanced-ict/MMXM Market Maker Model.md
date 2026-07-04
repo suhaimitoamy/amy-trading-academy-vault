@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 11 — Advanced ICT](index.html)
-
-Bagian 11 — Advanced ICT
-
 # [[MMXM Market Maker Model]]
 
-Selamat datang di **Advanced ICT**. Di bagian ini, kita akan mulai merangkai potongan-potongan puzzle yang sudah kamu pelajari sebelumnya (Liquidity, FVG, [[Order Block]], Market Structure) menjadi sebuah *blueprint* pergerakan harga yang utuh. Blueprint paling terkenal dan kuat dari ICT adalah **MMXM (Market Maker Model)**.
+> [!info] Ikhtisar
+> Selamat datang di **Advanced ICT**. Di bagian ini, kita akan mulai merangkai potongan-potongan puzzle yang sudah kamu pelajari sebelumnya (Liquidity, FVG, [[Order Block]], Market Structure) menjadi sebuah *blueprint* pergerakan harga yang utuh. Blueprint paling terkenal dan kuat dari ICT adalah **MMXM (Market Maker Model)**.
 
 MMXM adalah singkatan untuk MMBM (Market Maker Buy Model) dan MMSM (Market Maker Sell Model). Konsep ini menjelaskan bagaimana harga bergerak dalam sebuah siklus penuh: mulai dari konsolidasi, manipulasi ke satu arah, pembalikan arah (reversal), dan akhirnya kembali ke area konsolidasi awal.
 
@@ -56,7 +53,3 @@ Keuntungan terbesar jika kamu memahami Market Maker Model adalah **prediktabilit
 Kamu tahu persis ke mana target akhirnya: *Original Consolidation*. Semua *pullback* yang terjadi di sisi kanan kurva hanyalah kesempatan untuk masuk posisi searah dengan tujuan akhir tersebut (sebagai [[Order Block]] atau FVG re-entry).
 
 Di bab-bab selanjutnya, kita akan membedah lebih dalam mengenai **Buy Model** dan **Sell Model** beserta contoh spesifiknya, dan bagaimana menemukan entry yang presisi di dalam model tersebut. Siapkan catatanmu, karena ini akan mengubah cara pandangmu melihat chart secara keseluruhan.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Contoh Playbook Harian](../bagian-10-xauusd-playbook/11-contoh-playbook-harian.html)[Daftar Materi](../daftar-materi.html)[Buy Model dan Sell Model →](../bagian-11-advanced-ict/02-buy-model-sell-model.html)

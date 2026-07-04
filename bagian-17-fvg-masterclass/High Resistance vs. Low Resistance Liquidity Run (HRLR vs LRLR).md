@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 17 — Advanced Liquidity Mapping](index.html)
-
-Bagian 17 — Advanced Liquidity Mapping
-
 # [[High Resistance vs. Low Resistance Liquidity Run]] (HRLR vs LRLR)]]
 
-**Analogi Amy:** "Tidak semua pergerakan harga diciptakan sama. Ada yang bergerak seperti pisau panas menembus mentega, ada yang seperti mendaki gunung yang terjal. Memahami hambatan di jalur harga adalah kunci untuk memprediksi kecepatan dan kualitas sebuah setup."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Tidak semua pergerakan harga diciptakan sama. Ada yang bergerak seperti pisau panas menembus mentega, ada yang seperti mendaki gunung yang terjal. Memahami hambatan di jalur harga adalah kunci untuk memprediksi kecepatan dan kualitas sebuah setup."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -479,9 +476,3 @@ Dengan memahami perbedaan antara **HRLR** dan **LRLR**, kamu tidak lagi hanya se
 ## Catatan
 
 *Bab ini sangat penting sebagai penutup pembahasan struktur dan liquidity di folder ini. Semakin kamu terbiasa menilai kualitas jalur market, semakin kamu mampu memilih setup yang tidak hanya logis, tetapi juga efisien, bersih, dan lebih nyaman secara psikologis untuk dieksekusi.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Trendline Liquidity dan Retail Patterns (Membongkar Jebakan Pola Ritel)](06-trendline-liquidity-dan-retail-patterns-membongkar-jebakan-pola-ritel.html)
-[Daftar Materi](../daftar-materi.html)
-[IRL & ERL Advance →](08-irl-dan-erl-advance.html)

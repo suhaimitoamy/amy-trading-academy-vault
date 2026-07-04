@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 04 — Liquidity](index.html)
-
-Bagian 04 — Liquidity
-
 # [[Buy Side Liquidity]]
 
 ![[02-buy-side-liquidity-1782179780279-1.jpg]]
 
-Setelah kita memahami bahwa liquidity pada dasarnya adalah "uang" atau kumpulan order yang menggerakkan market, sekarang saatnya kita membedahnya menjadi dua kategori utama. Kategori pertama yang akan kita bahas secara mendalam adalah **[[Buy Side Liquidity]] (BSL)**.
+> [!info] Ikhtisar
+> Setelah kita memahami bahwa liquidity pada dasarnya adalah "uang" atau kumpulan order yang menggerakkan market, sekarang saatnya kita membedahnya menjadi dua kategori utama. Kategori pertama yang akan kita bahas secara mendalam adalah **[[Buy Side Liquidity]] (BSL)**.
 
 Memahami BSL adalah kunci untuk mengetahui di mana institusi besar akan melakukan aksi jual (Sell) massal. Bagi trader pemula, area BSL seringkali terlihat sebagai area konfirmasi untuk melanjutkan tren naik, padahal bagi Smart Money, area tersebut adalah jebakan.
 
@@ -40,7 +37,8 @@ Oleh karena itu, algoritma akan dengan sengaja memanipulasi harga untuk naik (pu
 
 Ketika semua trader ritel ini beramai-ramai mengeksekusi order Buy secara otomatis, Smart Money akan dengan santai memberikan barangnya kepada mereka. Smart Money melakukan **Sell** secara masif ke arah order Buy ritel tersebut. Setelah order raksasa institusi terpenuhi, harga akan tiba-tiba berbalik arah (reversal) dan turun drastis, meninggalkan para trader ritel dalam keadaan rugi.
 
-**Poin Kunci:** [[Buy Side Liquidity]] (BSL) adalah area di mana Smart Money mendistribusikan (menjual) posisi mereka. Saat harga naik menyapu BSL, itu adalah waktu yang tepat bagi institusi untuk Sell, bukan Buy.
+> [!important]
+> [[Buy Side Liquidity]] (BSL) adalah area di mana Smart Money mendistribusikan (menjual) posisi mereka. Saat harga naik menyapu BSL, itu adalah waktu yang tepat bagi institusi untuk Sell, bukan Buy.
 
 ## Di Mana Saja Letak BSL?
 
@@ -64,8 +62,4 @@ Ketika harga mendekati level High lama (BSL), jangan terburu-buru entry Buy deng
 
 Jika setelah harga melewati BSL, harga tiba-tiba berbalik turun dengan momentum yang kuat (terjadi [[Market Structure Shift]] dan meninggalkan [[Fair Value Gap]]), itu adalah sinyal bahwa Smart Money telah selesai melakukan aksi Sell mereka. Di situlah kita ikut menumpang arus dengan mencari peluang entry **Sell**.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-04-liquidity/01-apa-itu-liquidity.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-04-liquidity/03-sell-side-liquidity.html)

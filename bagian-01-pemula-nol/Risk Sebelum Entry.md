@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 01 — Pemula Nol](index.html)
-
-Bagian 01 — Pemula Nol
-
 # [[Risk Sebelum Entry]]
 
 ![[08-risk-sebelum-entry-1781967161429-1.jpg]]
 
-Ada satu kebiasaan buruk yang menular di kalangan trader pemula: mereka melihat chart, merasa harga "pasti" naik, lalu buru-buru menekan tombol Buy karena takut ketinggalan kereta (FOMO). Setelah tombol diklik, baru mereka bingung, *"Aduh, Stop Loss-nya ditaruh di mana ya? Kalau turun sampai sini, aku rugi berapa dolar nih?"*
+> [!info] Ikhtisar
+> Ada satu kebiasaan buruk yang menular di kalangan trader pemula: mereka melihat chart, merasa harga "pasti" naik, lalu buru-buru menekan tombol Buy karena takut ketinggalan kereta (FOMO). Setelah tombol diklik, baru mereka bingung, *"Aduh, Stop Loss-nya ditaruh di mana ya? Kalau turun sampai sini, aku rugi berapa dolar nih?"*
 
 Kalau kamu masih melakukan hal seperti itu, selamat, kamu bukan sedang trading. Kamu sedang melempar dadu di kasino. Di [[Amy FX Academy]], kita punya satu prinsip emas yang tidak boleh dilanggar: **Hitung Risiko SEBELUM kamu Entry!**
 
@@ -50,7 +47,8 @@ Lot = $10 / (50 x $10) = $10 / 500 = **0.02 Lot**.
 
 Boom! Sekarang kamu tahu dengan pasti bahwa kamu harus membuka posisi sebesar **0.02 Lot**. Kalau harga benar-benar menyentuh SL, uang yang hilang **tepat $10**. Tidak lebih, tidak kurang. Pikiranmu akan jauh lebih tenang.
 
-**Penting:** Ukuran Lot itu TIDAK TETAP! Lot harus selalu disesuaikan dengan jarak Stop Loss. Kalau jarak Stop Loss-mu lebar (misal 100 Pips), maka Lot-nya harus diperkecil. Kalau jarak Stop Loss-mu sempit (misal 20 Pips), Lot-nya bisa diperbesar. Yang tetap adalah **Nilai Risiko Dolarmu (misal selalu $10 per transaksi)**.
+> [!warning]
+> Ukuran Lot itu TIDAK TETAP! Lot harus selalu disesuaikan dengan jarak Stop Loss. Kalau jarak Stop Loss-mu lebar (misal 100 Pips), maka Lot-nya harus diperkecil. Kalau jarak Stop Loss-mu sempit (misal 20 Pips), Lot-nya bisa diperbesar. Yang tetap adalah **Nilai Risiko Dolarmu (misal selalu $10 per transaksi)**.
 
 ## Jangan Trading Pakai Hati
 
@@ -68,8 +66,4 @@ Market tidak pernah tutup peluang. Akan selalu ada setup baru besok, lusa, atau 
 
 Trader yang sukses bukanlah trader yang analisanya selalu benar. Trader yang sukses adalah trader yang sangat ahli dalam mengukur, mengontrol, dan membatasi kerugiannya. Jadikan "Menghitung Risk" sebagai kebiasaan reflek, sama seperti kamu reflek memakai sabuk pengaman saat masuk ke dalam mobil.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-01-pemula-nol/07-stop-loss-take-profit.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-01-pemula-nol/09-cara-belajar-trading-yang-benar.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 26 — OTE & Standard Deviation Targeting](index.html)
-
-Bagian 26 — [[OTE]] & Standard Deviation Targeting
-
 # Consequent Encroachment (CE): Presisi di Jantung Imbalance
 
-**Analogi Amy:** "Market tidak selalu harus mengisi penuh setiap kekosongan. Kadang, ia hanya perlu menyentuh titik keseimbangan untuk menegaskan kembali arahnya. Consequent Encroachment adalah bisikan presisi dari market."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Market tidak selalu harus mengisi penuh setiap kekosongan. Kadang, ia hanya perlu menyentuh titik keseimbangan untuk menegaskan kembali arahnya. Consequent Encroachment adalah bisikan presisi dari market."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -405,9 +402,3 @@ Latihan: pilih 5 FVG atau OB di chart kamu, lalu:
 * catat apakah reaksi di CE mendukung continuation atau justru menunjukkan pelemahan area
 
 Dari situ, kamu akan mulai melihat bahwa CE sering menjadi titik yang sangat penting di dalam sebuah imbalance.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Dealing Range]], Premium, dan Discount](03-dealing-range-premium-dan-discount.html)
-[Daftar Materi](../daftar-materi.html)
-[Target dan [[Partial Take Profit]]: Mengelola Hasil Secara Objektif →](05-target-dan-partial-take-profit-mengelola-hasil-secara-objektif.html)

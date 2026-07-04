@@ -1,14 +1,9 @@
-[Beranda](../index.html) › [Bagian 26 — XAUUSD Advanced Playbook](index.html)
-
-Bagian 26 — XAUUSD Advanced Playbook
-
 # [[Karakter Gold per Session]]
 
-Selamat datang di materi **[[Karakter Gold per Session]]**. Pembahasan ini adalah fondasi paling esensial dalam **XAUUSD Advanced Playbook**. Dalam metodologi *Smart Money Concepts* (SMC) dan *Inner Circle Trader* (ICT), pergerakan harga emas (XAUUSD) tidak pernah terjadi secara acak. Emas adalah instrumen yang sangat likuid, didorong oleh sentimen makroekonomi, kebijakan bank sentral, dan ketegangan geopolitik. Namun, di level mikro—yakni pada eksekusi intraday—algoritma antarbank ([[IPDA]] atau *Interbank [[Price Delivery]] Algorithm*) bekerja secara spesifik berdasarkan parameter "Time and Price".
+> [!info] Ikhtisar
+> Selamat datang di materi **[[Karakter Gold per Session]]**. Pembahasan ini adalah fondasi paling esensial dalam **XAUUSD Advanced Playbook**. Dalam metodologi *Smart Money Concepts* (SMC) dan *Inner Circle Trader* (ICT), pergerakan harga emas (XAUUSD) tidak pernah terjadi secara acak. Emas adalah instrumen yang sangat likuid, didorong oleh sentimen makroekonomi, kebijakan bank sentral, dan ketegangan geopolitik. Namun, di level mikro—yakni pada eksekusi intraday—algoritma antarbank ([[IPDA]] atau *Interbank [[Price Delivery]] Algorithm*) bekerja secara spesifik berdasarkan parameter "Time and Price".
 
 Artinya, menganalisis "Harga" (Price) saja tanpa mempertimbangkan "Waktu" (Time) akan sering kali membuat Anda terjebak dalam manipulasi pasar. Di modul ini, kita akan mengupas secara mendalam bagaimana pergerakan Gold berubah-ubah karakteristiknya pada setiap sesi perdagangan (Asia, London, dan New York).
-
-**Catatan Amy:** Banyak *retail trader* di luar sana hanya terpaku pada pola *[[Support|support]] & [[Resistance|resistance]]* konvensional atau indikator \*lagging\* seperti MA/RSI. Mereka melakukan entry tanpa mempedulikan *kapan* mereka masuk. Padahal, waktu adalah kunci kapan likuiditas diciptakan dan kapan likuiditas itu dimanipulasi.
 
 ## Konsep Dasar: Time and Price di XAUUSD
 
@@ -49,7 +44,8 @@ Namun, pergerakan ini hanyalah jebakan! Setelah likuiditas atas tersapu, harga t
 * Sering kali bertugas menyapu likuiditas (\*[[Liquidity Sweep]]\*) dari Asian High atau Asian Low.
 * **Saran:** Jika arah bias harian Anda adalah *Bearish*, tunggu sampai London melakukan dorongan ke atas untuk menyapu \*Asian High\* dan masuk ke \*Premium POI\* (seperti Bearish [[Order Block]] atau FVG) sebelum mencari setup Sell. Jangan pernah buy pucuk saat London sedang \*rally\* tajam melawan \*bias\* Anda!
 
-**Penting:** XAUUSD adalah instrumen yang sangat manipulatif pada [[London Session]]. Pergerakannya sering kali memanjang (\*extended\*). Apa yang terlihat seperti [[Order Block]] yang valid bagi instrumen Forex seperti EURUSD, bisa dengan mudah ditembus oleh \*wick\* panjang di Gold hanya untuk mengambil likuiditas yang lebih dalam. Gunakan konfirmasi *Lower Timeframe* (LTF) seperti [[Market Structure Shift]] (MSS) sebelum Anda entry.
+> [!warning]
+> XAUUSD adalah instrumen yang sangat manipulatif pada [[London Session]]. Pergerakannya sering kali memanjang (\*extended\*). Apa yang terlihat seperti [[Order Block]] yang valid bagi instrumen Forex seperti EURUSD, bisa dengan mudah ditembus oleh \*wick\* panjang di Gold hanya untuk mengambil likuiditas yang lebih dalam. Gunakan konfirmasi *Lower Timeframe* (LTF) seperti [[Market Structure Shift]] (MSS) sebelum Anda entry.
 
 ## Karakteristik [[New York Session]] (Sesi New York)
 
@@ -83,6 +79,5 @@ Dengan menguasai karakteristik Gold di setiap sesinya, Anda mengubah cara pandan
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← New York Distribution](../bagian-25-session-entry-model/03-new-york-distribution.html)
-[Daftar Materi](../daftar-materi.html)
-[Gold Saat News Besar →](02-gold-saat-news-besar.html)
+> [!tip] Pesan Mentor
+> Banyak *retail trader* di luar sana hanya terpaku pada pola *[[Support|support]] & [[Resistance|resistance]]* konvensional atau indikator \*lagging\* seperti MA/RSI. Mereka melakukan entry tanpa mempedulikan *kapan* mereka masuk. Padahal, waktu adalah kunci kapan likuiditas diciptakan dan kapan likuiditas itu dimanipulasi.

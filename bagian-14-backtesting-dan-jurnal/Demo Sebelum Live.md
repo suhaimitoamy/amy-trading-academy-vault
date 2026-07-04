@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 14 — Backtesting dan Jurnal](index.html)
-
-Bagian 14 — Backtesting dan Jurnal
-
 # [[Demo Sebelum Live]]
 
-Banyak trader pemula menganggap akun Demo (uang virtual) hanyalah mainan untuk anak-anak atau orang yang penakut. Mereka berpikir, *"Saya tidak akan serius kalau pakai uang bohong. Langsung deposit saja supaya mental saya terbentuk!"* Ini adalah salah satu kebohongan terbesar yang sering diyakini di dunia trading, dan biasanya berujung pada kebangkrutan akun (Margin Call) dalam hitungan minggu.
+> [!info] Ikhtisar
+> Banyak trader pemula menganggap akun Demo (uang virtual) hanyalah mainan untuk anak-anak atau orang yang penakut. Mereka berpikir, *"Saya tidak akan serius kalau pakai uang bohong. Langsung deposit saja supaya mental saya terbentuk!"* Ini adalah salah satu kebohongan terbesar yang sering diyakini di dunia trading, dan biasanya berujung pada kebangkrutan akun (Margin Call) dalam hitungan minggu.
 
 Kenyataannya, **[[Demo Sebelum Live]]** adalah tahapan krusial yang digunakan bahkan oleh trader institusional (bank atau *hedge fund*) sebelum mereka menerapkan algoritma atau strategi baru. Menggunakan akun demo bukanlah tanda kelemahan, melainkan tanda kedewasaan dan kecerdasan dalam mengelola risiko bisnis.
 
@@ -45,7 +42,3 @@ Jangan berdiam di akun demo selamanya, karena akun demo tidak melatih emosimu se
 ## Kesimpulan
 
 Akun demo adalah laboratorium tempat kamu meracik dan menyempurnakan strategimu. Jangan biarkan ego membuatmu melompati fase ini. Trader yang bijak akan menghabiskan waktu berbulan-bulan di akun demo untuk mengamankan uangnya, sedangkan trader amatir akan langsung deposit dan menghabiskan uangnya dalam beberapa hari. Pilih kamu mau jadi yang mana.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Forward Testing](../bagian-14-backtesting-dan-jurnal/05-forward-testing.html)[Daftar Materi](../daftar-materi.html)[Jurnal Trading →](../bagian-14-backtesting-dan-jurnal/07-jurnal-trading.html)

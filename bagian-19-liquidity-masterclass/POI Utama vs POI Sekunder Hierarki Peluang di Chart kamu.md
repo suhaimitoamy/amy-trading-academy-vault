@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 19 — POI Selection Masterclass](index.html)
-
-Bagian 19 — POI Selection Masterclass
-
 # [[POI Utama vs POI Sekunder]]: Hierarki Peluang di Chart kamu
 
-**Analogi Amy:** "Dalam setiap medan perang, tidak semua titik strategis memiliki bobot yang sama. Trader yang cerdas tidak hanya melihat semua titik, tetapi juga tahu mana yang harus dipertahankan mati-matian dan mana yang bisa dilepaskan."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Dalam setiap medan perang, tidak semua titik strategis memiliki bobot yang sama. Trader yang cerdas tidak hanya melihat semua titik, tetapi juga tahu mana yang harus dipertahankan mati-matian dan mana yang bisa dilepaskan."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -376,9 +373,3 @@ Untuk setiap area, jelaskan alasannya berdasarkan:
 * [[Draw on Liquidity]]
 
 Latihan ini akan membantu kamu membangun kebiasaan membaca prioritas, bukan hanya mengumpulkan area.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Kapan POI Diabaikan]]? Seni Memilih yang Terbaik](02-kapan-poi-diabaikan-seni-memilih-yang-terbaik.html)
-[Daftar Materi](../daftar-materi.html)
-[[[POI dalam Trend]] vs [[POI dalam Range]] →](04-poi-dalam-trend-vs-poi-dalam-range.html)

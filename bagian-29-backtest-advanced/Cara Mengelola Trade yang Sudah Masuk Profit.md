@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 29 — Trade Management Advanced](index.html)
-
-Bagian 29 — Trade Management Advanced
-
 # [[Cara Mengelola Trade yang Sudah Masuk Profit]]
 
-**Analogi Amy:** "Banyak trader berpikir bagian tersulit ada sebelum entry. Padahal sering kali bagian yang paling sulit justru terjadi **setelah trade mulai profit**. Kenapa? Karena saat posisi sudah hijau, emosi berubah bentuk: bukan lagi takut rugi, tetapi takut profit hilang. Mengelola profit adalah tentang menjaga keseimbangan antara memberi ruang bagi market untuk bernapas dan mengunci hasil yang sudah diperjuangkan."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Banyak trader berpikir bagian tersulit ada sebelum entry. Padahal sering kali bagian yang paling sulit justru terjadi **setelah trade mulai profit**. Kenapa? Karena saat posisi sudah hijau, emosi berubah bentuk: bukan lagi takut rugi, tetapi takut profit hilang. Mengelola profit adalah tentang menjaga keseimbangan antara memberi ruang bagi market untuk bernapas dan mengunci hasil yang sudah diperjuangkan."
 
 ## Setelah Entry, Tugasmu Bukan Lagi Menebak
 
@@ -85,9 +82,3 @@ Kemampuan untuk mengelola trade yang sedang profit dengan tenang adalah tanda ke
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Mencari trigger lebih dulu lalu mencari alasan setelah posisi terbuka. Urutan yang sehat adalah validasi dulu, trigger kemudian.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Checklist Setelah Entry: Mengelola Posisi dengan Kepala Dingin](02-checklist-setelah-entry-mengelola-posisi-dengan-kepala-dingin.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan Memindahkan Stop Loss dan Kapan Tidak: Seni Proteksi Modal →](04-kapan-memindahkan-stop-loss-dan-kapan-tidak-seni-proteksi-modal.html)

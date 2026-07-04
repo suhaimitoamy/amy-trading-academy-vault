@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 10 — XAUUSD Playbook](index.html)
-
-Bagian 10 — XAUUSD Playbook
-
 # [[Karakter XAUUSD]]
 
-Selamat datang di **XAUUSD Playbook**. Di bagian ini, kita akan khusus membahas cara menjinakkan salah satu instrumen trading paling populer, paling menggiurkan, tapi juga paling "kejam" jika kamu tidak tahu cara mainnya: **Gold (XAUUSD)**.
+> [!info] Ikhtisar
+> Selamat datang di **XAUUSD Playbook**. Di bagian ini, kita akan khusus membahas cara menjinakkan salah satu instrumen trading paling populer, paling menggiurkan, tapi juga paling "kejam" jika kamu tidak tahu cara mainnya: **Gold (XAUUSD)**.
 
 Banyak trader pemula yang langsung terjun trading Gold karena tergiur melihat screenshot profit yang besar dan cepat. Ya, Gold memang bisa bergerak ratusan pips dalam hitungan jam (atau bahkan menit!). Tapi pertanyaannya: *apakah kamu sudah paham karakter aslinya sebelum menaruh uangmu di sana?*
 
@@ -55,10 +52,7 @@ Jadi, jika kamu melihat harga Gold mendekati level psikologis seperti ini, kamu 
 
 Trading XAUUSD bukanlah untuk mereka yang tidak sabar atau mudah panik. Gold menawarkan peluang profit yang fantastis dalam waktu singkat, tetapi juga menyembunyikan risiko yang bisa meratakan akun (Margin Call) sama cepatnya jika kamu meremehkannya.
 
-**Pesan Mentor:** Sebelum kamu menekan tombol Buy atau Sell di Gold, pastikan kamu sudah menyesuaikan ukuran Lot. Lot yang biasa kamu pakai di EURUSD harus **disesuaikan (diturunkan porsinya)** saat trading Gold untuk menjaga agar nominal risiko tetap sama, karena rentang pergerakan pips-nya jauh lebih besar!
-
 Pahami karakternya, hormati risikonya, dan disiplin dengan manajemen modal. Di bab-bab selanjutnya, kita akan membahas lebih dalam tentang cara spesifik membaca pergerakan dan mencari peluang *entry* yang tajam di pasar Gold.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Kapan Tidak Entry](../bagian-09-entry-model/13-kapan-tidak-entry.html)[Daftar Materi](../daftar-materi.html)[Kenapa Gold Bergerak Cepat →](../bagian-10-xauusd-playbook/02-kenapa-gold-bergerak-cepat.html)
+> [!tip] Pesan Mentor
+> Sebelum kamu menekan tombol Buy atau Sell di Gold, pastikan kamu sudah menyesuaikan ukuran Lot. Lot yang biasa kamu pakai di EURUSD harus **disesuaikan (diturunkan porsinya)** saat trading Gold untuk menjaga agar nominal risiko tetap sama, karena rentang pergerakan pips-nya jauh lebih besar!

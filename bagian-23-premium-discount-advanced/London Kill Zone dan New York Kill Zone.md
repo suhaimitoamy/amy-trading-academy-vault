@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 23 — ICT Macro & Silver Bullet Model](index.html)
-
-Bagian 23 — ICT Macro & Silver Bullet Model
-
 # [[London Kill Zone dan New York Kill Zone]]
 
-**Analogi Amy:** Setelah memahami bahwa tidak semua jam market punya kualitas yang sama, sekarang kita masuk ke dua jendela waktu paling penting dalam intraday trading ala ICT: **London Kill Zone** dan **New York Kill Zone**. Dua waktu ini sangat sering menjadi tempat lahirnya sweep, displacement, continuation, dan entry berkualitas.
+> [!info] Ikhtisar
+> **Analogi Amy:** Setelah memahami bahwa tidak semua jam market punya kualitas yang sama, sekarang kita masuk ke dua jendela waktu paling penting dalam intraday trading ala ICT: **London Kill Zone** dan **New York Kill Zone**. Dua waktu ini sangat sering menjadi tempat lahirnya sweep, displacement, continuation, dan entry berkualitas.
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
@@ -381,9 +378,3 @@ Dan justru dari kombinasi **lokasi**, **liquidity**, dan **waktu** itulah setup 
 ## Catatan
 
 Materi ini bersifat edukatif dan bukan rekomendasi finansial. Gunakan sebagai cara baca untuk menyaring waktu entry yang lebih berkualitas, lalu gabungkan kill zone dengan bias harian, POI, sweep, MSS, dan [[Draw on Liquidity]] agar keputusan eksekusi menjadi lebih matang.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Macro ICT (Time Windows): Detail Timing di Balik Pergerakan Harga](02-macro-ict-time-windows-detail-timing-di-balik-pergerakan-harga.html)
-[Daftar Materi](../daftar-materi.html)
-[True Day Open, Midnight Open, dan Kill Zones →](04-true-day-open-midnight-open-dan-kill-zones.html)

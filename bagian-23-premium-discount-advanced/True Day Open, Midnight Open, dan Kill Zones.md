@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 23 — ICT Macro & Silver Bullet Model](index.html)
-
-Bagian 23 — ICT Macro & Silver Bullet Model
-
 # [[True Day Open, Midnight Open, dan Kill Zones]]
 
-**Analogi Amy:** "Waktu bukan hanya tentang kapan kamu trading, tetapi juga tentang di mana harga berada relatif terhadap titik pembukaan hari. Midnight Open membantu trader melihat apakah ia sedang membeli di area yang relatif murah atau justru mengejar harga yang sudah terlalu mahal."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Waktu bukan hanya tentang kapan kamu trading, tetapi juga tentang di mana harga berada relatif terhadap titik pembukaan hari. Midnight Open membantu trader melihat apakah ia sedang membeli di area yang relatif murah atau justru mengejar harga yang sudah terlalu mahal."
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
@@ -344,9 +341,3 @@ Di bab berikutnya, pembahasan bisa naik ke struktur waktu yang lebih besar, sehi
 ## Catatan
 
 *Tugas praktik: tandai level Midnight Open pada chart kamu selama beberapa hari terakhir. Lalu amati bagaimana harga bereaksi terhadap level itu saat London dan New York [[Killzone]] aktif. Catat apakah low harian atau high harian terbentuk di sisi premium atau discount relatif terhadap open, lalu hubungkan dengan bias dan [[Draw on Liquidity]] hari itu.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← London Kill Zone dan New York Kill Zone](03-london-kill-zone-dan-new-york-kill-zone.html)
-[Daftar Materi](../daftar-materi.html)
-[Waktu vs Harga: Mana yang Lebih Penting →](05-waktu-vs-harga-mana-yang-lebih-penting.html)

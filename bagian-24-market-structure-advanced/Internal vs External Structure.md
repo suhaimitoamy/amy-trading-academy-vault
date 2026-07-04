@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 24 — Market Structure Advanced](index.html)
-
-Bagian 24 — Market Structure Advanced
-
 # [[Internal vs External Structure]]
 
-Halo, selamat datang kembali di [[Amy FX Academy]]! Pada bab penutup dari seri **Market Structure Advanced** ini, kita akan membahas salah satu konsep paling esensial dalam menentukan arah tren secara menyeluruh, yaitu perbedaan antara **Internal Structure** dan **External Structure**. Memahami batasan antara keduanya adalah kunci utama agar kamu tidak kebingungan saat melihat pergerakan harga yang sering kali tampak saling bertentangan (misalnya di Timeframe besar naik, tetapi di Timeframe kecil turun).
+> [!info] Ikhtisar
+> Halo, selamat datang kembali di [[Amy FX Academy]]! Pada bab penutup dari seri **Market Structure Advanced** ini, kita akan membahas salah satu konsep paling esensial dalam menentukan arah tren secara menyeluruh, yaitu perbedaan antara **Internal Structure** dan **External Structure**. Memahami batasan antara keduanya adalah kunci utama agar kamu tidak kebingungan saat melihat pergerakan harga yang sering kali tampak saling bertentangan (misalnya di Timeframe besar naik, tetapi di Timeframe kecil turun).
 
 Banyak trader yang mengeluh, *"Saya sudah ikut tren naik (buy) setelah terjadi Break of Structure (BOS), tapi kenapa tiba-tiba market nyungsep dan tren berubah jadi turun drastis?"*. Masalah utama mereka biasanya satu: Mereka tidak tahu di struktur mana mereka sedang bermain. Mereka mengira pergerakan kecil adalah tren utama, padahal itu hanyalah gerakan minor di dalam sebuah struktur besar.
 
@@ -15,8 +12,6 @@ Mari kita analogikan **External Structure** sebagai batas pagar luar dari sebuah
 Ketika harga bergerak menembus batas External Structure, barulah kita bisa menyatakan bahwa **tren utama (macro trend) benar-benar telah berlanjut (BOS) atau berbalik arah**. Selama harga masih mondar-mandir di antara batas [[Swing High dan Swing Low]] terakhir, maka arah tren utama tersebut **belum berubah**.
 
 Bayangkan kamu melihat chart di timeframe H4. Harga membuat kenaikan impulsif besar dari $100 (Swing Low) hingga ke $150 (Swing High). Rentang harga antara $100 hingga $150 inilah yang disebut batas **External Structure**. Sepanjang apapun harga bergerak turun (misalnya turun ke $130, $120, bahkan $105), selama level $100 belum tertembus oleh \*body candle\* ke bawah, status market di H4 tetaplah Uptrend (Bullish). Semua pergerakan turun dari $150 itu hanyalah fase \*Pullback\* atau koreksi dari tren utama tersebut.
-
-**Catatan Amy:** Selalu tandai [[Swing High dan Swing Low]] terluarmu di Higher Timeframe (H4 atau Daily) dengan garis tebal. Itulah medan tempur sesungguhnya. Target utama dari pergerakan harga institusional biasanya adalah menyapu likuiditas di level-level External ini ([[External Liquidity]]).
 
 ## Apa itu Internal Structure? (Struktur Internal/Minor)
 
@@ -38,7 +33,8 @@ Memahami hubungan kedua struktur ini akan membuat analisamu tajam seperti pisau 
 4. **Internal Bullish Shift:** Setelah harga masuk ke area \*Discount\* dan menyentuh POI Eksternal yang kuat, struktur internal akan bereaksi. Harga akan melakukan **CHoCH bullish (MSS)**. Ini adalah momen keemasan! Ini menandakan bahwa masa \*pullback\* telah usai, dan market bersiap kembali ke arah tren aslinya.
 5. **Targeting [[External Liquidity]]:** Setelah struktur internal selaras kembali dengan struktur eksternal (keduanya menjadi Bullish), harga akan melesat naik dengan kencang, dengan target utama menembus Swing High yang terakhir kali dibuat (Sweep [[External Liquidity]]).
 
-**Penting:** Jangan pernah melupakan konteks besar! Trade dengan probabilitas terendah adalah ketika kamu memaksa entry \*Sell\* mengikuti Internal Downtrend pada saat harga sudah berada sangat dalam di area \*Discount\* dari External Uptrend. Itu sama saja kamu menabrak tembok pertahanan institusi raksasa dengan mobil \*remote control\*.
+> [!warning]
+> Jangan pernah melupakan konteks besar! Trade dengan probabilitas terendah adalah ketika kamu memaksa entry \*Sell\* mengikuti Internal Downtrend pada saat harga sudah berada sangat dalam di area \*Discount\* dari External Uptrend. Itu sama saja kamu menabrak tembok pertahanan institusi raksasa dengan mobil \*remote control\*.
 
 ## Cara Menggunakan Pengetahuan ini dalam Trading
 
@@ -61,6 +57,5 @@ Dengan menguasai BOS Valid, Fake Breakout, CHoCH, MSS, CISD, dan penggabungan Mu
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← CHoCH, MSS, dan CISD](02-choch-mss-dan-cisd.html)
-[Daftar Materi](../daftar-materi.html)
-[Asia Range dan Liquidity →](../bagian-25-session-entry-model/01-asia-range-dan-liquidity.html)
+> [!tip] Pesan Mentor
+> Selalu tandai [[Swing High dan Swing Low]] terluarmu di Higher Timeframe (H4 atau Daily) dengan garis tebal. Itulah medan tempur sesungguhnya. Target utama dari pergerakan harga institusional biasanya adalah menyapu likuiditas di level-level External ini ([[External Liquidity]]).

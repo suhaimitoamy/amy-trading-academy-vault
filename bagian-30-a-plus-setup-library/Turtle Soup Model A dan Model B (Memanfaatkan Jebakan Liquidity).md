@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 30 — A+ Setup Library & Full Checklist](index.html)
-
-Bagian 30 — A+ Setup Library & Full Checklist
-
 # [[Turtle Soup Model A dan Model B (Memanfaatkan Jebakan Liquidity)]]
 
-**Analogi Amy:** "[[Turtle Soup]] bukan tentang melawan pasar, tetapi tentang memahami siapa yang sedang dijebak. Ketika breakout trader masuk, liquidity terbentuk—dan di situlah peluang muncul."
+> [!info] Ikhtisar
+> **Analogi Amy:** "[[Turtle Soup]] bukan tentang melawan pasar, tetapi tentang memahami siapa yang sedang dijebak. Ketika breakout trader masuk, liquidity terbentuk—dan di situlah peluang muncul."
 
 ## Reversal yang Bagus Tidak Muncul Sembarangan
 
@@ -274,9 +271,3 @@ Dari situ kamu akan mulai melihat pola [[Turtle Soup]] secara langsung.
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Inversion Entry Model: Memanfaatkan Kegagalan Menjadi Peluang](04-inversion-entry-model-memanfaatkan-kegagalan-menjadi-peluang.html)
-[Daftar Materi](../daftar-materi.html)
-[Silver Bullet Session ICT: Mencari Setup Presisi di Waktu Emas →](06-silver-bullet-session-ict-mencari-setup-presisi-di-waktu-emas.html)

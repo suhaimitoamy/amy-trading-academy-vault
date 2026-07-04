@@ -24,9 +24,10 @@ Selalu cek kalender ekonomi sebelum *[[New York Session]]* dimulai. Waktu-waktu 
 ## 4. Bagaimana Cara Mengidentifikasi Setup Saat News?
 Jangan pernah menebak arah awal (spike) dari news. Kita bertindak sebagai penembak jitu yang menunggu debu mereda.
 
-1. **Tentukan HTF DOL**: Ke mana harga sebenarnya ingin pergi berdasarkan struktur H4/Daily?
-2. **Tunggu Manipulasi**: Biarkan news rilis. Amati apakah spike awal mengambil likuiditas berlawanan arah dari DOL kita.
-3. **Cari Konfirmasi (LTF)**: Pindah ke M5 atau M1. Cari *[[Market Structure Shift]]* (MSS) dengan *Displacement* (meninggalkan FVG).
+> [!info] Ikhtisar
+> 1. **Tentukan HTF DOL**: Ke mana harga sebenarnya ingin pergi berdasarkan struktur H4/Daily?
+> 2. **Tunggu Manipulasi**: Biarkan news rilis. Amati apakah spike awal mengambil likuiditas berlawanan arah dari DOL kita.
+> 3. **Cari Konfirmasi (LTF)**: Pindah ke M5 atau M1. Cari *[[Market Structure Shift]]* (MSS) dengan *Displacement* (meninggalkan FVG).
 
 ## 5. Kriteria Eksekusi
 

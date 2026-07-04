@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 29 — Trade Management Advanced](index.html)
-
-Bagian 29 — Trade Management Advanced
-
 # [[Kapan Scale Out dan Kapan Hold Full]]
 
-**Analogi Amy:** "Salah satu keputusan paling sulit setelah trade berjalan bagus adalah ini: **apakah saya ambil sebagian dulu, atau saya tahan semua posisi sampai target besar?** Inilah yang biasa masuk ke keputusan antara **scale out** dan **hold full**. Keputusan ini tidak boleh dibuat dari rasa takut atau serakah, tetapi dari logika market dan profil risiko kamu."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Salah satu keputusan paling sulit setelah trade berjalan bagus adalah ini: **apakah saya ambil sebagian dulu, atau saya tahan semua posisi sampai target besar?** Inilah yang biasa masuk ke keputusan antara **scale out** dan **hold full**. Keputusan ini tidak boleh dibuat dari rasa takut atau serakah, tetapi dari logika market dan profil risiko kamu."
 
 ## Setelah Entry, Tugasmu Bukan Lagi Menebak
 
@@ -87,9 +84,3 @@ Memahami kapan harus *scale out* dan kapan harus *hold full* akan memberikan kam
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Mencari trigger lebih dulu lalu mencari alasan setelah posisi terbuka. Urutan yang sehat adalah validasi dulu, trigger kemudian.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Kapan Memindahkan Stop Loss dan Kapan Tidak: Seni Proteksi Modal](04-kapan-memindahkan-stop-loss-dan-kapan-tidak-seni-proteksi-modal.html)
-[Daftar Materi](../daftar-materi.html)
-[Bedanya Exit Objektif vs Exit Emosional →](06-bedanya-exit-objektif-vs-exit-emosional.html)

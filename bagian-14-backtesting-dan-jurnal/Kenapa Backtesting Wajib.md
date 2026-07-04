@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 14 — Backtesting dan Jurnal](index.html)
-
-Bagian 14 — Backtesting dan Jurnal
-
 # [[Kenapa Backtesting Wajib]]
 
-Banyak trader yang merasa malas melakukan backtesting. Mereka berpikir, *"Buat apa lihat masa lalu? Yang penting kan cuan di masa depan!"* Padahal, mengabaikan backtesting ibarat seorang dokter bedah yang menolak belajar anatomi dari buku, tapi langsung ingin mengoperasi pasien.
+> [!info] Ikhtisar
+> Banyak trader yang merasa malas melakukan backtesting. Mereka berpikir, *"Buat apa lihat masa lalu? Yang penting kan cuan di masa depan!"* Padahal, mengabaikan backtesting ibarat seorang dokter bedah yang menolak belajar anatomi dari buku, tapi langsung ingin mengoperasi pasien.
 
 Dalam trading, tidak ada yang namanya kepastian. Yang ada hanyalah probabilitas. Lalu, bagaimana kamu bisa tahu probabilitas keberhasilan strategimu kalau kamu tidak pernah mengujinya secara matematis? Itulah alasan paling mendasar kenapa backtesting bukan sekadar opsi, melainkan **kewajiban mutlak** bagi siapapun yang ingin bertahan lama di market.
 
@@ -47,7 +44,3 @@ Tanpa backtesting, setiap entry yang kamu lakukan didasari oleh harapan (hope) d
 Ya, backtesting itu membosankan. Backtesting itu butuh waktu dan tenaga. Tidak ada sensasi adrenalin seperti saat live trading. Tetapi, keringat yang kamu keluarkan saat "latihan" (backtesting) akan mencegahmu berdarah-darah di medan "pertempuran" (live market).
 
 Jadikan backtesting sebagai ritual wajibmu. Jika kamu malas mem-backtest sebuah strategi sebanyak 100 kali, maka kamu sama sekali belum berhak menggunakan strategi tersebut dengan uang sungguhan.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Apa Itu Backtesting](../bagian-14-backtesting-dan-jurnal/01-apa-itu-backtesting.html)[Daftar Materi](../daftar-materi.html)[Cara Backtest Manual →](../bagian-14-backtesting-dan-jurnal/03-cara-backtest-manual.html)

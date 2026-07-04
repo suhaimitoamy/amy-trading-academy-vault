@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 21 — Session Timing Advanced](index.html)
-
-Bagian 21 — Session Timing Advanced
-
 # [[Kapan New York Memberi Reversal dan Kapan Memberi Continuation]]
 
-**Analogi Amy:** "New York adalah sesi penyelesaian. Jika London membuka cerita, maka New York sering menjadi tempat market menyelesaikan delivery, menguji ulang arah yang sudah terbentuk, atau membalik narasi jika objective utama sudah selesai."
+> [!info] Ikhtisar
+> **Analogi Amy:** "New York adalah sesi penyelesaian. Jika London membuka cerita, maka New York sering menjadi tempat market menyelesaikan delivery, menguji ulang arah yang sudah terbentuk, atau membalik narasi jika objective utama sudah selesai."
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
@@ -403,9 +400,3 @@ Di bab berikutnya, pembahasan bisa masuk ke **konfirmasi vs pembatalan**, yaitu 
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Menganggap jam tertentu otomatis menghasilkan setup. Waktu hanya berguna jika selaras dengan struktur dan liquidity.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Kapan London Memberi Reversal dan Kapan Memberi Continuation](03-kapan-london-memberi-reversal-dan-kapan-memberi-continuation.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan New York Mengonfirmasi London dan Kapan Membatalkannya? →](05-kapan-new-york-mengonfirmasi-london-dan-kapan-membatalkannya.html)

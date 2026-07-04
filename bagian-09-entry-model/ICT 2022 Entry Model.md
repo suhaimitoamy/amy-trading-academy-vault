@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 09 — Entry Model](index.html)
-
-Bagian 09 — Entry Model
-
 # [[ICT 2022 Entry Model]]
 
-Pernahkah kamu menonton film tentang seorang penembak jitu (sniper)? Seorang sniper tidak pernah berlari ke tengah medan perang dan menembak ke segala arah secara membabi buta. Ia akan bersembunyi di posisi yang strategis, mengatur napasnya, menunggu waktu yang tepat, dan baru menarik pelatuk ketika targetnya sudah benar-benar masuk ke dalam jangkauan bidiknya. Satu peluru, satu target. Efektif dan mematikan.
+> [!info] Ikhtisar
+> Pernahkah kamu menonton film tentang seorang penembak jitu (sniper)? Seorang sniper tidak pernah berlari ke tengah medan perang dan menembak ke segala arah secara membabi buta. Ia akan bersembunyi di posisi yang strategis, mengatur napasnya, menunggu waktu yang tepat, dan baru menarik pelatuk ketika targetnya sudah benar-benar masuk ke dalam jangkauan bidiknya. Satu peluru, satu target. Efektif dan mematikan.
 
 Di dunia trading, **[[ICT 2022 Entry Model]]** adalah "senapan sniper" milikmu. Model ini adalah salah satu strategi yang paling populer dan banyak digunakan oleh para trader SMC (Smart Money Concepts), diajarkan langsung oleh sang kreator, Michael Huddleston, di serial mentorship gratisnya pada tahun 2022.
 
@@ -53,7 +50,3 @@ Berikut adalah aturan main eksekusinya:
 **Kesalahan Umum Pemula:** Seringkali, trader terlalu [[FOMO (Fear Of Missing Out)]]. Begitu melihat [[Liquidity Sweep]], mereka langsung asal entry tanpa menunggu konfirmasi dari Displacement dan MSS. Akibatnya, alih-alih menjadi manipulasi sementara, pergerakan itu ternyata malah tren sesungguhnya dan menyapu habis Stop Loss mereka. Selalu tunggu sampai MSS dan FVG benar-benar terbentuk!
 
 **Pesan Penting:** Setup ini mungkin terdengar rumit di awal, namun jika kamu membiasakan matamu melihat chart setiap hari pada jam [[Killzone]], polanya akan terlihat sangat jelas. Ingat, jadilah seperti sniper. Sabar menunggu syarat terpenuhi, dan eksekusi tanpa ragu ketika waktunya tiba.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← [[Liquidity Grab]], MSS, FVG](../bagian-09-entry-model/03-liquidity-grab-mss-fvg.html)[Daftar Materi](../daftar-materi.html)[Optimal Trade Entry →](../bagian-09-entry-model/05-optimal-trade-entry.html)

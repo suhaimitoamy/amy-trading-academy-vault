@@ -1,7 +1,8 @@
 # Konsep Dasar Liquidity: Bahan Bakar Market
 
 > [!info] Ikhtisar
-> **Liquidity (Likuiditas)** adalah nyawa dan bahan bakar pergerakan harga. Algoritma perbankan ([[IPDA]]) tidak bergerak berdasarkan pola chart atau indikator, melainkan berburu likuiditas untuk memfasilitasi posisi pesanan institusional yang masif.
+> > [!info] Ikhtisar
+> > **Liquidity (Likuiditas)** adalah nyawa dan bahan bakar pergerakan harga. Algoritma perbankan ([[IPDA]]) tidak bergerak berdasarkan pola chart atau indikator, melainkan berburu likuiditas untuk memfasilitasi posisi pesanan institusional yang masif.
 
 ## [[Apa Itu Liquidity|Apa itu Liquidity]]?
 Likuiditas pada dasarnya adalah kumpulan uang (orders). Di dalam grafik, likuiditas berbentuk:
@@ -33,4 +34,3 @@ Likuiditas atau inefisiensi yang berada di dalam pergerakan naik/turun yang seda
 - **Entry:** Ketika harga selesai menyapu *[[External Liquidity]]* (Sweep) dan menolak (Reject) dengan kuat, atau saat kembali merespons *[[Internal Liquidity]]* (FVG).
 - **Invalidasi (SL):** Di luar wick manipulasi ([[Judas Swing]]).
 - **Target (DOL):** [[Liquidity Pool|Liquidity pool]] di sisi yang berlawanan (misal: jika sweep SSL, target BSL).
-

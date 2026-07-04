@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced]([[index.html]])
-
-Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced
-
 # [[ICT Weekly Profiles]]
 
-**Analogi Amy:** Setelah memahami session harian, sekarang kita naik ke ritme yang lebih besar: **mingguan**. Dalam pembelajaran ICT, ada gagasan bahwa tiap hari dalam seminggu sering punya karakter yang berbeda. Inilah yang biasa disebut sebagai **Weekly Profiles**.
+> [!info] Ikhtisar
+> **Analogi Amy:** Setelah memahami session harian, sekarang kita naik ke ritme yang lebih besar: **mingguan**. Dalam pembelajaran ICT, ada gagasan bahwa tiap hari dalam seminggu sering punya karakter yang berbeda. Inilah yang biasa disebut sebagai **Weekly Profiles**.
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
@@ -511,9 +508,3 @@ Dari situlah panduan market menjadi jauh lebih utuh. Trader tidak hanya membaca 
 ## Catatan
 
 Materi ini bersifat edukatif dan bukan rekomendasi finansial. Gunakan sebagai cara baca untuk membaca perilaku market dalam satu minggu secara lebih terstruktur, lalu hubungkan [[Weekly Profile]] dengan liquidity mingguan, bias harian, dan timing intraday sebelum mencari eksekusi.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Daily Bias dan Timeframe Alignment](01-daily-bias-dan-timeframe-alignment.html)
-[Daftar Materi](../daftar-materi.html)
-[AMD dalam Struktur Harian dan Mingguan →](03-amd-dalam-struktur-harian-dan-mingguan.html)

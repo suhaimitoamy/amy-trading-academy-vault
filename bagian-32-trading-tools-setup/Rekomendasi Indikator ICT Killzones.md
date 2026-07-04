@@ -1,6 +1,7 @@
 # Rekomendasi Indikator ICT Killzones
 
-Meskipun SMC berfokus pada *naked chart*, ada beberapa indikator utilitas di TradingView yang sangat membantu untuk memetakan **waktu (Time)**. Dalam ICT, *Time > Price*.
+> [!info] Ikhtisar
+> Meskipun SMC berfokus pada *naked chart*, ada beberapa indikator utilitas di TradingView yang sangat membantu untuk memetakan **waktu (Time)**. Dalam ICT, *Time > Price*.
 
 ## 1. Asian Range & Killzones (oleh cja)
 Indikator ini secara otomatis akan mewarnai latar belakang chart pada jam-jam spesifik.

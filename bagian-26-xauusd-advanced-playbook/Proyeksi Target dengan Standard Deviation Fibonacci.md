@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 26 — OTE & Standard Deviation Targeting](index.html)
-
-Bagian 26 — [[OTE]] & Standard Deviation Targeting
-
 # [[Proyeksi Target dengan Standard Deviation Fibonacci]]
 
-**Analogi Amy:** "Pasar tidak bergerak secara acak; ia bergerak dalam siklus ekspansi dan retracement yang terukur. Saat harga menembus level tertinggi atau terendah lama, kita tidak lagi memiliki referensi visual untuk target. Di sinilah Standard Deviation Fibonacci hadir sebagai kompas matematis untuk memproyeksikan sejauh mana harga akan melangkah."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Pasar tidak bergerak secara acak; ia bergerak dalam siklus ekspansi dan retracement yang terukur. Saat harga menembus level tertinggi atau terendah lama, kita tidak lagi memiliki referensi visual untuk target. Di sinilah Standard Deviation Fibonacci hadir sebagai kompas matematis untuk memproyeksikan sejauh mana harga akan melangkah."
 
 ## Area Bagus Tetap Butuh Ukuran yang Masuk Akal
 
@@ -92,9 +89,3 @@ Dengan menguasai Proyeksi Standard Deviation, kamu tidak lagi menjadi trader yan
 ## Catatan
 
 *Tugas Praktik: Cari sebuah pergerakan impulsif (expansion) di chart XAU/Gold. Ukur rentang retracement terakhirnya menggunakan Fibonacci. Lihat apakah level 2.0 atau 2.5 SD berhasil memprediksi titik di mana harga mulai berbalik atau melambat. Lakukan ini pada 5 contoh berbeda dan catat tingkat akurasinya.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[OTE]]: [[Optimal Trade Entry]]: Menemukan Titik Masuk Paling Efisien](01-[[OTE|ote]]-optimal-trade-entry-menemukan-titik-masuk-paling-efisien.html)
-[Daftar Materi](../daftar-materi.html)
-[Dealing Range, Premium, dan Discount →](03-dealing-range-premium-dan-discount.html)

@@ -1,6 +1,7 @@
 # Tutorial: Cara Memasukkan Gambar/Screenshot ke Obsidian
 
-Sebagai seorang trader, menyimpan screenshot dari chart (TradingView/MT4) adalah kewajiban mutlak. Untungnya, Obsidian dirancang sangat ramah untuk hal ini.
+> [!info] Ikhtisar
+> Sebagai seorang trader, menyimpan screenshot dari chart (TradingView/MT4) adalah kewajiban mutlak. Untungnya, Obsidian dirancang sangat ramah untuk hal ini.
 
 ## ⚠️ PENTING: Atur Agar Gambar Masuk ke Folder 'images' Dulu!
 Sebelum mulai *paste* gambar, Anda harus memastikan Obsidian secara otomatis melempar gambar baru ke folder `images` agar Vault Anda tidak berantakan.

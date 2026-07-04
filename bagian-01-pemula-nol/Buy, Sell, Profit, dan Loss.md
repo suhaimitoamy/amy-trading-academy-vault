@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 01 — Pemula Nol](index.html)
-
-Bagian 01 — Pemula Nol
-
 # [[Buy, Sell, Profit, dan Loss]]
 
 ![[04-buy-sell-profit-loss-1781956899847-1.jpg]]
 
-Di dunia nyata, cara pedagang mencari untung itu gampang dipahami: beli barang di harga murah, lalu jual di harga mahal. Pedagang baju beli grosir di Tanah Abang seharga Rp50.000, lalu dijual lagi di tokonya seharga Rp100.000. Selisih Rp50.000 itulah yang disebut keuntungan (Profit).
+> [!info] Ikhtisar
+> Di dunia nyata, cara pedagang mencari untung itu gampang dipahami: beli barang di harga murah, lalu jual di harga mahal. Pedagang baju beli grosir di Tanah Abang seharga Rp50.000, lalu dijual lagi di tokonya seharga Rp100.000. Selisih Rp50.000 itulah yang disebut keuntungan (Profit).
 
 Di dalam trading, konsep dasarnya persis seperti itu. Tapi ada satu "keajaiban" di pasar finansial yang sering membuat pemula bingung: **kamu tetap bisa mencari untung meskipun harga barang sedang turun anjlok.** Bagaimana caranya? Mari kita bedah pelan-pelan konsep Buy (Long) dan Sell (Short).
 
@@ -68,8 +65,4 @@ Trading itu adalah permainan dua arah (Two-way market). Kamu bisa mencari peluan
 
 Yang paling penting untuk diingat: Tidak peduli apakah kamu sedang menekan tombol Buy atau Sell, selalu sadari bahwa probabilitas kerugian (Loss) akan selalu ada. Tugasmu bukan menghindari kerugian secara mutlak, karena itu mustahil. Tugasmu adalah memastikan kerugianmu selalu lebih kecil dibandingkan keuntunganmu.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-01-pemula-nol/03-market-forex-gold-indeks-crypto.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-01-pemula-nol/05-lot-pip-point-spread.html)

@@ -1,6 +1,7 @@
 # Manajemen Risiko Khusus Prop Firm
 
-Trading di Prop Firm **bukan** tentang menggandakan akun Anda, melainkan tentang **mengamankan modal** dan lulus evaluasi secara konsisten. 
+> [!info] Ikhtisar
+> Trading di Prop Firm **bukan** tentang menggandakan akun Anda, melainkan tentang **mengamankan modal** dan lulus evaluasi secara konsisten.
 
 ## 1. Risk Per Trade Harus Sangat Kecil
 Di akun personal, merisikokan 2% per trade mungkin wajar. Di Prop Firm, itu bunuh diri (karena Daily Limit seringkali hanya 5%).

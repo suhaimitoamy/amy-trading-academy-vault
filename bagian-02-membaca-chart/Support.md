@@ -1,7 +1,8 @@
 # Support (Perspektif ICT)
 
 > [!info] Ikhtisar
-> Dalam dunia ritel (Technical Analysis tradisional), **Support** diajarkan sebagai sebuah "lantai" ajaib yang akan memantulkan harga naik ketika disentuh. Dalam perspektif ICT, Support bukanlah garis pantul, melainkan sebuah **Kolam Likuiditas ([[Liquidity Pool]])** atau **Premium/Discount Array ([[PD Array]])** yang ditargetkan oleh algoritma untuk tujuan tertentu.
+> > [!info] Ikhtisar
+> > Dalam dunia ritel (Technical Analysis tradisional), **Support** diajarkan sebagai sebuah "lantai" ajaib yang akan memantulkan harga naik ketika disentuh. Dalam perspektif ICT, Support bukanlah garis pantul, melainkan sebuah **Kolam Likuiditas ([[Liquidity Pool]])** atau **Premium/Discount Array ([[PD Array]])** yang ditargetkan oleh algoritma untuk tujuan tertentu.
 
 ## 1. Apa Itu Support Menurut ICT?
 Support bisa berupa dua hal:

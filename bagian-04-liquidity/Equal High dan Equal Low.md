@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 04 — Liquidity](index.html)
-
-Bagian 04 — Liquidity
-
 # [[Equal High dan Equal Low]]
 
 ![[04-equal-high-equal-low-1782180757217-1.jpg]]
 
-Dalam teori teknikal analisis klasik (retail trading), kita sering diajarkan tentang pola pembalikan arah yang sangat populer bernama *Double Top* dan *Double Bottom*. Buku-buku trading lama menyebut pola ini sebagai pertahanan yang sangat kuat; sebuah tembok yang tidak bisa ditembus oleh harga.
+> [!info] Ikhtisar
+> Dalam teori teknikal analisis klasik (retail trading), kita sering diajarkan tentang pola pembalikan arah yang sangat populer bernama *Double Top* dan *Double Bottom*. Buku-buku trading lama menyebut pola ini sebagai pertahanan yang sangat kuat; sebuah tembok yang tidak bisa ditembus oleh harga.
 
 Namun, saat kita memasuki dunia Smart Money Concepts (SMC) dan Inner Circle Trader (ICT), sudut pandang kita harus diubah 180 derajat. Di mata institusi besar, "tembok kuat" itu sama sekali bukan tembok pertahanan. Tembok itu adalah **target utama**. Tembok itu adalah kumpulan uang. Dalam SMC, kita tidak menyebutnya Double Top atau Double Bottom, melainkan **Equal High (EQH)** dan **Equal Low (EQL)**.
 
@@ -51,8 +48,4 @@ Jika kamu sudah mengetahui bahwa EQH dan EQL adalah magnet bagi harga dan target
 
 Pemahaman mengenai EQH dan EQL akan sangat membantumu menghindari jebakan klasik di pasar forex maupun kripto. Jadikan mereka penunjuk arah, bukan area perlindungan.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-04-liquidity/03-sell-side-liquidity.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-04-liquidity/05-liquidity-pool.html)

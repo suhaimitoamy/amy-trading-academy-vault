@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 10 — XAUUSD Playbook](index.html)
-
-Bagian 10 — XAUUSD Playbook
-
 # [[XAUUSD London Model]]
 
-Sesi London adalah waktu di mana bursa Eropa mulai beroperasi dan volume transaksi global mulai masuk ke pasar. Bagi penganut *Smart Money Concepts (SMC)*, sesi London bukan sekadar waktu pasar buka, melainkan waktu di mana **"jebakan pertama"** dipasang oleh algoritma bank dan institusi.
+> [!info] Ikhtisar
+> Sesi London adalah waktu di mana bursa Eropa mulai beroperasi dan volume transaksi global mulai masuk ke pasar. Bagi penganut *Smart Money Concepts (SMC)*, sesi London bukan sekadar waktu pasar buka, melainkan waktu di mana **"jebakan pertama"** dipasang oleh algoritma bank dan institusi.
 
 Jika rutinitasmu memungkinkan untuk trading di siang menjelang sore hari waktu Indonesia (sekitar pukul 14.00 - 17.00 WIB), maka **London Model** ini adalah *setup* andalan yang harus kamu kuasai untuk mendulang profit di XAUUSD.
 
@@ -53,8 +50,5 @@ Setelah MSS valid dan FVG terbentuk, inilah waktunya menarik pelatuk. Pasang *Se
 5. Pukul 15.00 WIB: Kamu pasang *Buy Limit* di FVG 2004, dengan SL di 2001 (di bawah ujung jarum manipulasi 2002).
 6. Harga menjemput ordermu di 2004, lalu melesat naik kencang menembus 2010, dan terus terbang menuju 2020 sepanjang sisa sesi London.
 
-**Pesan Mentor:** London Model mengajarkan kita tentang **Kesabaran Tingkat Tinggi**. Jangan terburu-buru masuk *Buy/Sell* saat harga baru *breakout*. Ingat hukum alam di instrumen Gold: sebagian besar *breakout* di awal sesi adalah jebakan manipulasi. Biarkan mereka yang tidak sabar terjebak, lalu jadilah *trader* elit yang masuk bersama uang pintar (Smart Money) tepat setelah likuiditas disapu bersih.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← XAUUSD Liquidity Map](../bagian-10-xauusd-playbook/05-xauusd-liquidity-map.html)[Daftar Materi](../daftar-materi.html)[XAUUSD New York Model →](../bagian-10-xauusd-playbook/07-xauusd-new-york-model.html)
+> [!tip] Pesan Mentor
+> London Model mengajarkan kita tentang **Kesabaran Tingkat Tinggi**. Jangan terburu-buru masuk *Buy/Sell* saat harga baru *breakout*. Ingat hukum alam di instrumen Gold: sebagian besar *breakout* di awal sesi adalah jebakan manipulasi. Biarkan mereka yang tidak sabar terjebak, lalu jadilah *trader* elit yang masuk bersama uang pintar (Smart Money) tepat setelah likuiditas disapu bersih.

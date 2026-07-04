@@ -1,6 +1,7 @@
 # Bedah Kegagalan Setup A Plus
 
-Tidak semua setup yang memenuhi checklist akan berakhir profit. Mari kita bedah sebuah trade gagal (Loss) agar kita bisa belajar dari kesalahan.
+> [!info] Ikhtisar
+> Tidak semua setup yang memenuhi checklist akan berakhir profit. Mari kita bedah sebuah trade gagal (Loss) agar kita bisa belajar dari kesalahan.
 
 ## Setup yang Diambil
 - **Pair**: EURUSD, New York Session.

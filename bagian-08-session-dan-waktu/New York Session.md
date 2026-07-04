@@ -1,16 +1,14 @@
-[Beranda](../index.html) › [Bagian 08 — Session dan Waktu](index.html)
-
-Bagian 08 — Session dan Waktu
-
 # [[New York Session]]
 
 ## Puncak Volatilitas: Sesi New York
 
-Sesi New York adalah penutup besar dalam siklus pergerakan harga harian. Sesi ini dimulai pada malam hari Waktu Indonesia Barat (sekitar pukul 19:00 atau 20:00 WIB). Ada satu periode emas di sesi ini yang disebut *The Overlap* (Tumpang Tindih), yaitu saat Sesi London masih buka dan Sesi New York baru saja dimulai. Ini adalah waktu dengan volume transaksi dan volatilitas tertinggi di seluruh dunia.
+> [!info] Ikhtisar
+> Sesi New York adalah penutup besar dalam siklus pergerakan harga harian. Sesi ini dimulai pada malam hari Waktu Indonesia Barat (sekitar pukul 19:00 atau 20:00 WIB). Ada satu periode emas di sesi ini yang disebut *The Overlap* (Tumpang Tindih), yaitu saat Sesi London masih buka dan Sesi New York baru saja dimulai. Ini adalah waktu dengan volume transaksi dan volatilitas tertinggi di seluruh dunia.
 
 Karena besarnya volume uang yang berputar, Sesi New York seringkali menjadi penentu apakah tren harian akan berlanjut atau justru berbalik arah secara dramatis.
 
-**Poin Kunci:** Anda tidak bisa membaca Sesi New York dengan mata tertutup. Apa yang terjadi di New York sangat bergantung pada *apa yang sudah dilakukan oleh Sesi London sebelumnya.*
+> [!important]
+> Anda tidak bisa membaca Sesi New York dengan mata tertutup. Apa yang terjadi di New York sangat bergantung pada *apa yang sudah dilakukan oleh Sesi London sebelumnya.*
 
 ### Dua Skenario Utama Sesi New York
 
@@ -39,5 +37,3 @@ Trading di sesi ini membutuhkan kedisiplinan ekstra. Berikut adalah panduan prak
 **Kesalahan Umum:** Trader retail sering mengira tren London akan berlangsung selamanya. Mereka masuk posisi buy di pucuk saat New York buka, tepat pada saat institusi sedang bersiap untuk reversal. Selalu perhatikan apakah target sudah tercapai atau belum.
 
 Sesi New York adalah tentang penyelesaian tugas. Pahami tugas apa yang belum diselesaikan oleh market hari itu, dan Anda akan tahu ke mana New York akan membawa harga.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.

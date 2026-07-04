@@ -1,18 +1,13 @@
-[Beranda](../index.html) › [Bagian 22 — Breaker, Mitigation, Rejection Advanced](index.html)
-
-Bagian 22 — Breaker, Mitigation, Rejection Advanced
-
 # [[Block Stacking]]
 
-Selamat datang di materi **[[Block Stacking]]**. Kita telah mempelajari berbagai jenis Block individu—mulai dari *[[Order Block]]*, *[[Breaker Block]]*, *[[Mitigation Block]]*, hingga *[[Rejection Block]]*. Namun, di dunia trading yang dinamis, terkadang kita tidak hanya menemukan satu sinyal di suatu area, melainkan beberapa sinyal yang menumpuk sekaligus. Fenomena inilah yang kita sebut sebagai **[[Block Stacking]]** (penumpukan blok) atau dalam istilah ICT sering disebut sebagai tumpang tindih *PD Arrays*.
+> [!info] Ikhtisar
+> Selamat datang di materi **[[Block Stacking]]**. Kita telah mempelajari berbagai jenis Block individu—mulai dari *[[Order Block]]*, *[[Breaker Block]]*, *[[Mitigation Block]]*, hingga *[[Rejection Block]]*. Namun, di dunia trading yang dinamis, terkadang kita tidak hanya menemukan satu sinyal di suatu area, melainkan beberapa sinyal yang menumpuk sekaligus. Fenomena inilah yang kita sebut sebagai **[[Block Stacking]]** (penumpukan blok) atau dalam istilah ICT sering disebut sebagai tumpang tindih *PD Arrays*.
 
 ## Apa itu [[Block Stacking]]?
 
 **[[Block Stacking]]** adalah kondisi di mana dua atau lebih area institusional (seperti [[Order Block]], Breaker, Mitigation, FVG, atau [[Rejection Block]]) terbentuk pada tingkat harga (*price level*) yang sama atau sangat berdekatan. Alih-alih merespons satu *Point of Interest* (POI) tunggal, harga bereaksi terhadap sebuah **zona confluence** (pertemuan berbagai indikasi) yang memiliki lapisan-lapisan pesanan (orders) yang tebal.
 
 Bayangkan sebuah tembok pertahanan. Satu [[Order Block]] mungkin seperti tembok bata biasa. Kuat, tapi bisa dijebol dengan momentum yang cukup. Namun, jika di belakang tembok bata tersebut ada lapisan beton ([[Breaker Block]]) dan baja ([[Fair Value Gap]]), maka probabilitas harga untuk menembus tembok itu menjadi sangat kecil. Harga akan cenderung memantul keras saat membentur zona pertahanan berlapis tersebut.
-
-**Catatan Amy:** [[Block Stacking]] adalah salah satu rahasia utama untuk menemukan setup *A+ Probability*. Jika kamu bingung memilih antara dua POI (Point of Interest) yang berdekatan, periksa apakah kedua POI tersebut sebenarnya saling melengkapi. Area di mana mereka tumpang tindih (overlap) adalah titik *entry* terbaik dengan risiko paling minim (*sniper entry*).
 
 ## Jenis-Jenis [[Block Stacking]] yang Paling Powerful
 
@@ -36,7 +31,8 @@ Di pasar finansial, harga digerakkan oleh likuiditas dan volume pesanan. Institu
 
 Ketika harga membentuk [[Block Stacking]], itu adalah jejak visual dari **algoritma pengiriman harga ([[Price Delivery]] Algorithm)** yang sedang membangun atau melindungi posisi besar. Institusi akan mempertahankan area "tumpukan" ini mati-matian, karena jika area ini tembus, mereka akan menderita kerugian massal. Itulah mengapa reaksi harga (bounce/rejection) di area tumpukan ini biasanya sangat tajam dan presisi.
 
-**Penting:** Jangan memaksakan diri untuk "melihat" [[Block Stacking]] jika sebenarnya tidak ada. Tumpukan blok yang valid harus **jelas terlihat** tanpa perlu memicingkan mata. Jika FVG dan [[Order Block]] letaknya berjauhan (lebih dari 10-15 pips di major pair), itu bukan *stacking*, melainkan dua POI yang terpisah, dan kamu perlu menentukan mana yang lebih kuat berdasarkan *Premium/Discount array*.
+> [!warning]
+> Jangan memaksakan diri untuk "melihat" [[Block Stacking]] jika sebenarnya tidak ada. Tumpukan blok yang valid harus **jelas terlihat** tanpa perlu memicingkan mata. Jika FVG dan [[Order Block]] letaknya berjauhan (lebih dari 10-15 pips di major pair), itu bukan *stacking*, melainkan dua POI yang terpisah, dan kamu perlu menentukan mana yang lebih kuat berdasarkan *Premium/Discount array*.
 
 ## Langkah Eksekusi dengan [[Block Stacking]]
 
@@ -50,7 +46,5 @@ Trading menggunakan [[Block Stacking]] membutuhkan kesabaran tingkat tinggi kare
 
 Memahami **[[Block Stacking]]** akan mengubah caramu melihat grafik. Chart yang tadinya terlihat berantakan kini menjadi sebuah peta harta karun yang menunjukkan di mana tepatnya peluru institusional terkumpul. Dengan menggabungkan pemahamanmu tentang [[Order Block]] standar, Breaker, Mitigation, Rejection, dan kini [[Block Stacking]], kamu telah menguasai anatomi level institusional (PD Arrays) secara utuh. Latihlah mata kamu melalui *backtesting* untuk menemukan tumpukan-tumpukan rahasia ini di masa lalu, dan bersiaplah mengeksekusinya di *live market* secara percaya diri.
 
-Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
-
-[← Mitigation dan Rejection Block](02-mitigation-dan-rejection-block.html)
-[Daftar Materi](../daftar-materi.html)
+> [!tip] Pesan Mentor
+> [[Block Stacking]] adalah salah satu rahasia utama untuk menemukan setup *A+ Probability*. Jika kamu bingung memilih antara dua POI (Point of Interest) yang berdekatan, periksa apakah kedua POI tersebut sebenarnya saling melengkapi. Area di mana mereka tumpang tindih (overlap) adalah titik *entry* terbaik dengan risiko paling minim (*sniper entry*).

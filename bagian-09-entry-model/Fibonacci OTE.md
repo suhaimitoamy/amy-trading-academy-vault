@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 09 — Entry Model](index.html)
-
-Bagian 09 — Entry Model
-
 # [[Fibonacci OTE]]
 
-Halo, Sobat Trader! Di bab sebelumnya, kita telah menyelami konsep dasar **[[Optimal Trade Entry]] ([[OTE]])**. Kita sudah sama-sama sepakat bahwa di pasar finansial, kita harus bertindak laiknya pedagang besar yang cerdik: membeli saat harga sedang diskon (murah) dan menjual saat harga sedang melambung tinggi (premium). Namun, timbul pertanyaan penting: *Bagaimana cara kita mengukur seberapa besar diskon tersebut secara pasti, tanpa harus menebak-nebak di atas chart?*
+> [!info] Ikhtisar
+> Halo, Sobat Trader! Di bab sebelumnya, kita telah menyelami konsep dasar **[[Optimal Trade Entry]] ([[OTE]])**. Kita sudah sama-sama sepakat bahwa di pasar finansial, kita harus bertindak laiknya pedagang besar yang cerdik: membeli saat harga sedang diskon (murah) dan menjual saat harga sedang melambung tinggi (premium). Namun, timbul pertanyaan penting: *Bagaimana cara kita mengukur seberapa besar diskon tersebut secara pasti, tanpa harus menebak-nebak di atas chart?*
 
 Sering kali, mata telanjang kita bisa tertipu oleh fluktuasi harga sesaat. Kadang harga baru turun sedikit, kita sudah langsung merasa itu "diskon besar-besaran". Padahal, mungkin harga baru terkoreksi 10% atau 20% dari pergerakan utamanya, dan masih punya potensi untuk turun lebih jauh. Di sinilah kita sangat membutuhkan sebuah alat ukur yang objektif, konsisten, dan matematis. Alat ukur yang menjadi senjata andalan para trader profesional ini bernama **Fibonacci Retracement**.
 
@@ -13,8 +10,6 @@ Sering kali, mata telanjang kita bisa tertipu oleh fluktuasi harga sesaat. Kadan
 Bayangkan kamu sedang pergi ke tukang jahit profesional untuk membuat setelan jas. Apakah tukang jahit tersebut akan langsung mengambil gunting dan memotong kain mahalmu berdasarkan perkiraan mata belaka? Tentu saja tidak! Dia pasti akan mengambil pita meteran, mengukur lingkar dada, panjang lengan, dan bahu dengan sangat teliti. Ia memastikan semuanya pas, proporsional, dan presisi sebelum melakukan pemotongan pertama.
 
 Di dalam dunia trading, **Fibonacci Retracement** berfungsi layaknya pita meteran tersebut. Kita tidak boleh asal menebak di mana titik diskon terbaik ([[OTE]]) berada. Kita mengukur ayunan harga (*swing*) dari ujung ke ujung menggunakan rasio Fibonacci untuk menemukan level matematis yang paling presisi. Di level-level inilah, institusi keuangan besar (Smart Money) biasanya mulai kembali tertarik untuk mengakumulasi posisi mereka di pasar.
-
-**Catatan Penting:** Konsep Fibonacci sebenarnya mengambil inspirasi dari angka-angka rasio emas (*golden ratio*) yang banyak ditemukan di alam semesta, seperti pada cangkang siput atau kelopak bunga. Namun, dalam konteks Smart Money Concepts (SMC) dan ICT, kita tidak menggunakannya sebagai hal mistis atau prediksi gaib. Kita murni menggunakannya sebagai alat pembatas wilayah (*zone boundary*) antara zona harga wajar, diskon, dan premium.
 
 ## Settingan Angka Fibonacci Khusus [[OTE]]
 
@@ -57,7 +52,8 @@ Sebaliknya, saat tren sedang bergerak turun tajam, dan terjadi terjunan ke bawah
 
 Bagian terakhir ini adalah inti sari yang sangat krusial. Jika kamu bisa meresapi konsep ini, kamu akan menyelamatkan akun tradingmu dari kerugian fatal akibat kesalahan eksekusi prematur.
 
-**PERINGATAN KERAS:** Angka 0.705 pada alat Fibonacci bukanlah sebuah tembok sihir! Harga tidak akan secara ajaib memantul secara otomatis hanya karena ia kebetulan menyentuh angka 0.705. Fibonacci murni hanyalah sebuah instrumen pengukur. **Jangan pernah sekalipun meletakkan pending order (Buy Limit / Sell Limit) secara membabi buta semata-mata karena harga memasuki level [[OTE]].**
+> [!warning]
+> Angka 0.705 pada alat Fibonacci bukanlah sebuah tembok sihir! Harga tidak akan secara ajaib memantul secara otomatis hanya karena ia kebetulan menyentuh angka 0.705. Fibonacci murni hanyalah sebuah instrumen pengukur. **Jangan pernah sekalipun meletakkan pending order (Buy Limit / Sell Limit) secara membabi buta semata-mata karena harga memasuki level [[OTE]].**
 
 Jika demikian, apa sebenarnya fungsi [[OTE]] jika bukan untuk langsung melakukan eksekusi entry?
 
@@ -71,6 +67,5 @@ Dengan menggabungkan hal tersebut, kamu menggunakan dua logika fundamental yang 
 
 Kombinasi mematikan inilah yang akan membuat probabilitas sukses (*win rate*) dari *trade* kamu melesat tajam. Di materi-materi selanjutnya, kita akan membedah lebih rinci tentang bagaimana cara mengawinkan [[OTE]] ini dengan FVG dan [[Order Block]] agar analisamu semakin akurat dan presisi. Sekarang, buka platform trading-mu, atur alat Fibonacci-mu sesuai panduan, dan mulailah melatih matamu untuk mengenali area 0.62 - 0.79 secara konsisten!
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Optimal Trade Entry](../bagian-09-entry-model/05-optimal-trade-entry.html)[Daftar Materi](../daftar-materi.html)[Entry di FVG →](../bagian-09-entry-model/07-entry-di-fvg.html)
+> [!tip] Pesan Mentor
+> Konsep Fibonacci sebenarnya mengambil inspirasi dari angka-angka rasio emas (*golden ratio*) yang banyak ditemukan di alam semesta, seperti pada cangkang siput atau kelopak bunga. Namun, dalam konteks Smart Money Concepts (SMC) dan ICT, kita tidak menggunakannya sebagai hal mistis atau prediksi gaib. Kita murni menggunakannya sebagai alat pembatas wilayah (*zone boundary*) antara zona harga wajar, diskon, dan premium.

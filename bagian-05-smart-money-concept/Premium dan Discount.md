@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 05 — Smart Money Concept](index.html)
-
-Bagian 05 — Smart Money Concept
-
 # [[Premium dan Discount]]
 
 ![[04-premium-discount-1782958205121-1.jpg]]
 
-Pernahkah kamu pergi ke toko untuk membeli sepatu yang sangat kamu inginkan, tapi saat melihat harganya yang selangit, kamu memutuskan, "Ah, kemahalan. Mending nunggu diskon aja deh"?
+> [!info] Ikhtisar
+> Pernahkah kamu pergi ke toko untuk membeli sepatu yang sangat kamu inginkan, tapi saat melihat harganya yang selangit, kamu memutuskan, "Ah, kemahalan. Mending nunggu diskon aja deh"?
 
 Nah, prinsip yang sama persis berlaku di pasar finansial, termasuk trading forex dan gold. Institusi finansial besar (Smart Money) sama seperti ibu-ibu yang sedang belanja di mall: **Mereka tidak mau beli barang kalau harganya sedang mahal (Premium), dan mereka tidak mau jual barang kalau harganya sedang murah (Discount).**
 
@@ -78,7 +75,3 @@ Di sinilah matriks Premium/Discount menyelamatkan hidupmu:
 Konsep [[Premium dan Discount]] memaksa kamu untuk bersabar. Kamu tidak akan lagi asal kejar harga saat candle sedang lari kencang. Kamu akan belajar menunggu (seperti sniper) sampai harga masuk ke "zona harga yang masuk akal".
 
 Ingat filosofi pedagang sukses di pasar mana pun: *Beli saat murah, jual saat mahal*. Di chart trading, Fibonacci 50% adalah garis pembatas antara kata "Murah" dan "Mahal" tersebut.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Inducement](../bagian-05-smart-money-concept/03-[[Inducement]].html)[Daftar Materi](../daftar-materi.html)[Dealing Range →](../bagian-05-smart-money-concept/05-dealing-range.html)

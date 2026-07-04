@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 04 — Liquidity](index.html)
-
-Bagian 04 — Liquidity
-
 # Sweep vs Run
 
-Kita telah mempelajari **[[Liquidity Sweep]]** (harga berbalik setelah mengambil likuiditas) dan **[[Liquidity Run]]** (harga terus melaju menembus likuiditas). Sekarang, mari kita letakkan keduanya berdampingan. Kemampuan untuk membedakan antara Sweep dan Run secara *real-time* adalah salah satu keterampilan paling berharga yang akan menyelamatkanmu dari banyak kerugian yang tidak perlu (Stop Loss beruntun).
+> [!info] Ikhtisar
+> Kita telah mempelajari **[[Liquidity Sweep]]** (harga berbalik setelah mengambil likuiditas) dan **[[Liquidity Run]]** (harga terus melaju menembus likuiditas). Sekarang, mari kita letakkan keduanya berdampingan. Kemampuan untuk membedakan antara Sweep dan Run secara *real-time* adalah salah satu keterampilan paling berharga yang akan menyelamatkanmu dari banyak kerugian yang tidak perlu (Stop Loss beruntun).
 
 Banyak trader gagal menguasai SMC/ICT karena mereka memperlakukan Sweep sebagai Run, atau memperlakukan Run sebagai Sweep. Jika kamu salah mengidentifikasi, kamu otomatis akan berada di sisi market yang salah (melawan tren atau membeli di pucuk).
 
@@ -44,7 +41,3 @@ Jawabannya sederhana: **Higher Time Frame (HTF) Selalu Menang.**
 Time frame yang lebih besar membawa bobot yang jauh lebih berat. Jika H1 mengatakan itu adalah Sweep (reversal), maka kamu harus mengabaikan "Run" yang ada di M15. Run di M15 hanyalah sebuah ilusi atau detail kecil dari proses pembuatan ekor (wick) di time frame H1. Inilah mengapa dalam metodologi ICT, kita selalu diminta untuk "top-down analysis", melihat gambaran besar terlebih dahulu sebelum turun ke detail terkecil untuk entry.
 
 **Ringkasan:** Sweep = Candle berbalik meninggalkan ekor (siap reversal). Run = Candle tembus dan close kuat (siap kelanjutan tren). Jangan bertindak sebelum candle close, dan selalu rujuk pada pandangan di Time Frame yang lebih besar (HTF).
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Liquidity Run](../bagian-04-liquidity/08-liquidity-run.html)[Daftar Materi](../daftar-materi.html)[External Liquidity →](../bagian-04-liquidity/10-external-liquidity.html)

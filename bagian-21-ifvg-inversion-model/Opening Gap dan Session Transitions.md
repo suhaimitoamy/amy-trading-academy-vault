@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 21 — Session Timing Advanced](index.html)
-
-Bagian 21 — Session Timing Advanced
-
 # [[Opening Gap dan Session]] Transitions
 
-**Analogi Amy:** "Pasar tidak bergerak dalam garis lurus. Ia bergerak dalam perpindahan tenaga. Saat satu sesi melemah dan sesi lain mulai aktif, market sering mengubah tempo, arah, dan cara ia mengambil liquidity. Di situlah banyak trader masuk terlalu cepat lalu terjebak."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Pasar tidak bergerak dalam garis lurus. Ia bergerak dalam perpindahan tenaga. Saat satu sesi melemah dan sesi lain mulai aktif, market sering mengubah tempo, arah, dan cara ia mengambil liquidity. Di situlah banyak trader masuk terlalu cepat lalu terjebak."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -346,9 +343,3 @@ Dan di situlah kualitas timing mulai naik, karena trader tidak hanya membaca lev
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Menganggap jam tertentu otomatis menghasilkan setup. Waktu hanya berguna jika selaras dengan struktur dan liquidity.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Bedanya Judas Swing London vs New York](06-bedanya-judas-swing-london-vs-new-york.html)
-[Daftar Materi](../daftar-materi.html)
-[News Days dan Abnormal Volatility →](08-news-days-dan-abnormal-volatility.html)

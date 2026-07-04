@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 11 — Advanced ICT](index.html)
-
-Bagian 11 — Advanced ICT
-
 # [[Standard Deviation Projection]]
 
-Pernah bingung menentukan di mana harga akan berhenti berlari setelah terjadi *breakout* atau *reversal*? Di sinilah konsep matematika algoritma masuk. Dalam ICT, kita menggunakan **Standard Deviation (STDV)** untuk memproyeksikan target pergerakan harga.
+> [!info] Ikhtisar
+> Pernah bingung menentukan di mana harga akan berhenti berlari setelah terjadi *breakout* atau *reversal*? Di sinilah konsep matematika algoritma masuk. Dalam ICT, kita menggunakan **Standard Deviation (STDV)** untuk memproyeksikan target pergerakan harga.
 
 Kita akan menggunakan alat ukur yang sudah sangat populer: **Fibonacci Retracement**. TAPI, kita tidak menggunakannya seperti trader ritel pada umumnya yang mencari pantulan di level 61.8% atau 78.6%. Kita memodifikasinya khusus untuk memproyeksikan ekstensi harga (proyeksi).
 
@@ -58,7 +55,3 @@ Contoh: Kamu memproyeksikan target naik dari sebuah MMBM. Garis level **-2.5 STD
 * **-4 STDV:** Ini adalah target akhir. Hanya tercapai jika hari itu adalah hari *Trending* yang sangat kuat (One-sided market) atau saat ada rilis berita berdampak besar (High Impact News).
 
 Di dua bab selanjutnya, kita akan melihat lebih detail bagaimana Standard Deviation digunakan khusus untuk membedah fase Akumulasi, Manipulasi, dan Distribusi (AMD).
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Symmetrical Return](../bagian-11-advanced-ict/05-symmetrical-return.html)[Daftar Materi](../daftar-materi.html)[STDV Accumulation → Manipulation →](../bagian-11-advanced-ict/07-stdv-accumulation-manipulation.html)

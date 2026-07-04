@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 20 — FVG, OB, CE & IFVG Decision Model](index.html)
-
-Bagian 20 — FVG, OB, CE & IFVG Decision Model
-
 # [[Kapan FVG Lebih Kuat]] daripada OB? Memilih Senjata yang Tepat
 
-**Analogi Amy:** "Dalam pertempuran, kamu tidak selalu menggunakan senjata yang sama. Terkadang, kecepatan dan presisi lebih penting daripada kekuatan mentah. FVG adalah pedang tajam, sementara OB adalah perisai kokoh—keduanya penting, tetapi penggunaannya tergantung pada situasi."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Dalam pertempuran, kamu tidak selalu menggunakan senjata yang sama. Terkadang, kecepatan dan presisi lebih penting daripada kekuatan mentah. FVG adalah pedang tajam, sementara OB adalah perisai kokoh—keduanya penting, tetapi penggunaannya tergantung pada situasi."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -368,9 +365,3 @@ Setelah itu, catat:
 * apakah lokasi FVG lebih sehat daripada OB
 
 Dari sana kamu akan mulai melihat kapan FVG benar-benar lebih layak diprioritaskan.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Inversion Fair Value Gap (IFVG): Saat Support Menjadi Resistance](04-inversion-fair-value-gap-ifvg-saat-support-menjadi-resistance.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan OB Lebih Kuat daripada FVG? Memilih Fondasi yang Kokoh →](06-kapan-ob-lebih-kuat-daripada-fvg-memilih-fondasi-yang-kokoh.html)

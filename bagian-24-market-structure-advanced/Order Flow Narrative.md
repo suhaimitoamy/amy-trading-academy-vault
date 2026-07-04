@@ -18,5 +18,6 @@ Tanpa narasi, setiap FVG tampak seperti peluang *entry*, setiap OB terlihat mena
 - **Invalidasi (SL)**: Narasi batal jika harga gagal bergerak ke target setelah memicu *setup*, atau ketika harga *close* melebihi batas struktural yang mengunci narasi tersebut.
 - **Target (DOL)**: Sesuai dengan obyektif narasi utama (Internal ke Eksternal, atau Eksternal ke Internal).
 
-> [!tip] Pesan Mentor
-> Selalu tanyakan pada dirimu saat buka *chart*: "Apa cerita hari ini?" Jika kamu tidak bisa menceritakan alasan logis pergerakan harga hari ini dalam 2 kalimat berdasarkan Liquidity dan Inefficiency, maka jangan *trading*.
+> [!info] Ikhtisar
+> > [!tip] Pesan Mentor
+> > Selalu tanyakan pada dirimu saat buka *chart*: "Apa cerita hari ini?" Jika kamu tidak bisa menceritakan alasan logis pergerakan harga hari ini dalam 2 kalimat berdasarkan Liquidity dan Inefficiency, maka jangan *trading*.

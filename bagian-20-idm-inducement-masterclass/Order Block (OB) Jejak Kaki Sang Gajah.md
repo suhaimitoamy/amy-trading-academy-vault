@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 20 — FVG, OB, CE & IFVG Decision Model](index.html)
-
-Bagian 20 — FVG, OB, CE & IFVG Decision Model
-
 # [[Order Block]] (OB): Jejak Kaki Sang Gajah
 
-**Analogi Amy:** "Institusi besar tidak bisa menyembunyikan jejak mereka. [[Order Block]] adalah bukti fisik di mana mereka menaruh uang dalam jumlah besar sebelum harga meledak."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Institusi besar tidak bisa menyembunyikan jejak mereka. [[Order Block]] adalah bukti fisik di mana mereka menaruh uang dalam jumlah besar sebelum harga meledak."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -318,9 +315,3 @@ Latihan: cari satu pergerakan impulsif di chart, lalu identifikasi:
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Entry hanya karena melihat OB atau FVG, tanpa mengecek bias, premium-discount, session, dan target liquidity.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Fair Value Gap]] (FVG): Celah Imbalance](01-fair-value-gap-fvg-celah-imbalance.html)
-[Daftar Materi](../daftar-materi.html)
-[Consequent Encroachment (CE): Presisi di Jantung Imbalance →](03-consequent-encroachment-ce-presisi-di-jantung-imbalance.html)

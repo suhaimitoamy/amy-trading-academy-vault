@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 05 — Smart Money Concept](index.html)
-
-Bagian 05 — Smart Money Concept
-
 # [[Smart Money vs Retail]]
 
 ![[01-smart-money-vs-retail-1782944440488-1.jpg]]
 
-Pernah nggak kamu ngerasa, "Wah, [[Support|support]]-nya udah break, saatnya sell nih!" eh tapi tiba-tiba harga berbalik arah dengan kencang dan ngenain Stop Loss kamu? Atau, "Wah [[Resistance|resistance]] tembus, buy buy buy!" tapi kemudian market malah drop gila-gilaan? Kalau kamu sering ngalamin ini, selamat datang di dunia **[[Smart Money vs Retail]]**.
+> [!info] Ikhtisar
+> Pernah nggak kamu ngerasa, "Wah, [[Support|support]]-nya udah break, saatnya sell nih!" eh tapi tiba-tiba harga berbalik arah dengan kencang dan ngenain Stop Loss kamu? Atau, "Wah [[Resistance|resistance]] tembus, buy buy buy!" tapi kemudian market malah drop gila-gilaan? Kalau kamu sering ngalamin ini, selamat datang di dunia **[[Smart Money vs Retail]]**.
 
 Di materi Smart Money Concept (SMC), kita diajak untuk melihat market dengan kacamata yang berbeda. Bukan dari kacamata *Retail Trader* (seperti kita kebanyakan yang trading pakai uang kecil), tapi dari kacamata *Smart Money* atau institusi besar (bank, hedge fund, institusi finansial raksasa) yang punya dana triliunan.
 
@@ -63,7 +60,8 @@ Bukan berarti [[Support|support]], [[Resistance|resistance]], atau trendline itu
 
 Kita menggunakan level-level "klasik" tersebut untuk menandai **di mana para retail trader menaruh uang/Stop Loss mereka**. Kita menunggu sampai harga menembus level tersebut (mengambil uang retail), dan barulah kita mencari peluang untuk ikut bersama Smart Money.
 
-**Mindset Shift:** Mulai sekarang, setiap kali kamu melihat area [[Support|support]]/[[Resistance|resistance]] yang sangat jelas dan rapi di chart, jangan langsung berpikir "Wah ini tempat yang bagus buat entry". Mulailah berpikir, "Di mana kira-kira retail trader pada nyimpen Stop Loss mereka? Oh, di bawah garis ini. Berarti kemungkinan harga akan disapu dulu ke bawah sebelum naik."
+> [!note]
+> Mulai sekarang, setiap kali kamu melihat area [[Support|support]]/[[Resistance|resistance]] yang sangat jelas dan rapi di chart, jangan langsung berpikir "Wah ini tempat yang bagus buat entry". Mulailah berpikir, "Di mana kira-kira retail trader pada nyimpen Stop Loss mereka? Oh, di bawah garis ini. Berarti kemungkinan harga akan disapu dulu ke bawah sebelum naik."
 
 ## Ringkasan Konsep
 
@@ -74,7 +72,3 @@ Untuk bisa survive di market, kamu harus berhenti berpikir seperti mayoritas (Re
 * Selalu tanyakan pada diri sendiri sebelum entry: "Apakah harga sudah mengambil likuiditas? Atau justru jangan-jangan SL aku yang bakal jadi likuiditas buat Smart Money?"
 
 Dengan memahami perbedaan mendasar antara cara kerja Smart Money dan Retail, kamu sudah melangkah satu tahap lebih maju. Di bab-bab berikutnya, kita akan bedah lebih dalam bagaimana cara kita melacak "jejak kaki" Smart Money di chart supaya kita bisa *nebeng* profit bareng mereka.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Internal Liquidity](../bagian-04-liquidity/11-internal-liquidity.html)[Daftar Materi](../daftar-materi.html)[Stop Hunt dan False Breakout →](../bagian-05-smart-money-concept/02-stop-hunt-dan-false-breakout.html)

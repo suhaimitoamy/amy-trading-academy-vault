@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 03 — Fondasi Market](index.html)
-
-Bagian 03 — Fondasi Market
-
 # [[Jangan Entry Saat Consolidation]]
 
 ![[05-jangan-entry-saat-consolidation-1782102580363-1.jpg]]
 
-Salah satu penyakit paling mematikan bagi trader pemula adalah "tangan gatal". Baru buka chart, bawaannya pengen langsung klik Buy atau Sell. Padahal, saat itu harga sedang bergerak ke samping, mondar-mandir tidak jelas. Fase inilah yang disebut **Consolidation (Konsolidasi)**.
+> [!info] Ikhtisar
+> Salah satu penyakit paling mematikan bagi trader pemula adalah "tangan gatal". Baru buka chart, bawaannya pengen langsung klik Buy atau Sell. Padahal, saat itu harga sedang bergerak ke samping, mondar-mandir tidak jelas. Fase inilah yang disebut **Consolidation (Konsolidasi)**.
 
 Aturan emas dalam Smart Money Concepts (SMC) sangat sederhana: **Jangan pernah entry di tengah area konsolidasi!**
 
@@ -56,8 +53,4 @@ Daripada memaksakan diri masuk ke dalam kotak tawuran, lakukan strategi elegan i
 
 Ingat pepatah dalam trading: *"We are not predicting, we are reacting."* Kita tidak bertugas menebak arah kotak konsolidasi. Kita hanya menunggu institusi membongkar kotak tersebut, barulah kita ikut numpang di belakang mobil mereka.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-03-fondasi-market/04-power-of-three.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-03-fondasi-market/06-market-cycle.html)

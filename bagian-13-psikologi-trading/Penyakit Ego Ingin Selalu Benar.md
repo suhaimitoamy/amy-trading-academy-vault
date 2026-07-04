@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 13 — Psikologi Trading](index.html)
-
-Bagian 13 — Psikologi Trading
-
 # Penyakit Ego: Ingin Selalu Benar
 
-Sejak kecil, di bangku sekolah dan di kehidupan sosial, kita selalu didoktrin dengan pola pikir: *"Benar itu bagus, salah itu buruk."* Kalau saat ujian jawaban kita benar, kita dipuji dan dapat nilai A. Kalau salah, kita dihukum, mendapat nilai merah, atau bahkan ditertawakan. Pola pikir kompetitif ini mengakar kuat hingga kita dewasa.
+> [!info] Ikhtisar
+> Sejak kecil, di bangku sekolah dan di kehidupan sosial, kita selalu didoktrin dengan pola pikir: *"Benar itu bagus, salah itu buruk."* Kalau saat ujian jawaban kita benar, kita dipuji dan dapat nilai A. Kalau salah, kita dihukum, mendapat nilai merah, atau bahkan ditertawakan. Pola pikir kompetitif ini mengakar kuat hingga kita dewasa.
 
 Masalah terbesarnya adalah: saat pola pikir "Harus Selalu Benar" ini dibawa ke dunia trading, ia akan menjadi racun mematikan. Inilah alasan utama mengapa banyak orang yang sangat cerdas di dunia nyata (seperti insinyur, dokter, atau pengacara) justru sering kali hancur lebur portofolionya saat bermain di *financial market*. Di market, memaksakan diri untuk "selalu benar" akan membuatmu bangkrut.
 
@@ -44,9 +41,3 @@ Berhentilah merasa bangga atau pamer hanya karena kamu bisa "menebak" arah perge
 Seperti yang diajarkan oleh psikolog trading legendaris Mark Douglas dalam bukunya *"Trading in the Zone"*: Terimalah kenyataan bahwa setiap hasil *trade* secara individu adalah kejadian acak (*random*). Kamu benar-benar tidak perlu tahu apa yang akan terjadi selanjutnya untuk bisa menghasilkan uang. Kamu hanya butuh sebuah keunggulan statistik (*Edge*) yang dimainkan berulang-ulang dalam jangka panjang.
 
 **Paradoks Trading Profesional:** Trader yang paling cepat sukses dan kaya adalah mereka yang paling cepat berdamai dengan kalimat *"Saya Salah"*. Mereka memotong kerugian dengan cepat tanpa sedikitpun rasa sakit atau beban ego, mereset otaknya, lalu melangkah maju ke peluang probabilitas berikutnya.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Takut Cut Loss](../bagian-13-psikologi-trading/04-takut-cut-loss.html)
-[Daftar Materi](../daftar-materi.html)
-[Overtrade →](../bagian-13-psikologi-trading/06-overtrade.html)

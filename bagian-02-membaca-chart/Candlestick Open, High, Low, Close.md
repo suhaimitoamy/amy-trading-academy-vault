@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 02 — Membaca Chart](index.html)
-
-Bagian 02 — Membaca Chart
-
 # Candlestick: Open, High, Low, Close
 
 ![[02-candlestick-open-high-low-close-1782012644890-1.jpg]]
 
-Kalau di bab sebelumnya kita ibaratkan chart sebagai jejak kaki, maka **Candlestick** adalah cetakan spesifik dari satu langkah jejak tersebut. Candlestick adalah bahasa utama yang dipakai oleh hampir semua trader profesional di seluruh dunia. Kenapa? Karena candlestick itu seperti mesin X-Ray; ia bisa memperlihatkan dengan jelas pertempuran yang terjadi antara pembeli (buyer) dan penjual (seller) dalam periode waktu tertentu.
+> [!info] Ikhtisar
+> Kalau di bab sebelumnya kita ibaratkan chart sebagai jejak kaki, maka **Candlestick** adalah cetakan spesifik dari satu langkah jejak tersebut. Candlestick adalah bahasa utama yang dipakai oleh hampir semua trader profesional di seluruh dunia. Kenapa? Karena candlestick itu seperti mesin X-Ray; ia bisa memperlihatkan dengan jelas pertempuran yang terjadi antara pembeli (buyer) dan penjual (seller) dalam periode waktu tertentu.
 
 Bentuknya memang mirip seperti lilin, lengkap dengan badan yang tebal dan sumbu di atas atau di bawahnya. Tapi jangan biarkan bentuk sederhananya menipumu, karena di dalam satu batang lilin ini terdapat empat informasi harga yang sangat krusial.
 
@@ -43,7 +40,8 @@ Wick adalah garis tipis yang menjulur ke atas atau ke bawah dari body. Ini adala
 * **Upper Wick (Sumbu Atas):** Ujung paling atas dari sumbu ini adalah harga **High**. Sumbu atas menunjukkan bahwa harga sempat naik tinggi, tapi mendapat perlawanan keras dari penjual sehingga harga ditekan turun lagi.
 * **Lower Wick (Sumbu Bawah):** Ujung paling bawah dari sumbu ini adalah harga **Low**. Sumbu bawah menunjukkan bahwa harga sempat turun tajam, tapi pembeli melawan dan mengangkat harga naik kembali (rejection).
 
-**Penting:** Wick adalah bukti sejarah. Meskipun harganya tidak bertahan di sana, wick menceritakan kepada kita bahwa ada minat beli (di bawah) atau tekanan jual (di atas) di area tersebut.
+> [!warning]
+> Wick adalah bukti sejarah. Meskipun harganya tidak bertahan di sana, wick menceritakan kepada kita bahwa ada minat beli (di bawah) atau tekanan jual (di atas) di area tersebut.
 
 ## Kenapa Harga "Close" Adalah Raja?
 
@@ -57,8 +55,4 @@ Dalam trading, harga High dan Low mungkin dipengaruhi oleh kepanikan sementara a
 
 Setelah kamu memahami OHLC, kamu sudah siap untuk membaca cerita yang lebih spesifik. Di bab selanjutnya, kita akan membahas lebih detail tentang dua kubu yang selalu bertarung di dalam chart: Bullish dan Bearish.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-02-membaca-chart/01-apa-itu-chart.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-02-membaca-chart/03-bullish-bearish-candle.html)

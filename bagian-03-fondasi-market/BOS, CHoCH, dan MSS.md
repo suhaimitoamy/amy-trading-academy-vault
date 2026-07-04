@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 03 — Fondasi Market](index.html)
-
-Bagian 03 — Fondasi Market
-
 # [[BOS, CHoCH, dan MSS]]
 
 ![[07-bos-choch-mss-1782175431740-1.jpg]]
 
-Selamat datang di pintu gerbang utama Smart Money Concepts (SMC) dan Inner Circle Trader (ICT). Tiga singkatan ini ([[BOS, CHoCH, dan MSS]]) adalah bahasa sandi yang wajib kamu kuasai untuk membaca arah pergerakan harga. Tanpa ini, kamu seperti membaca peta yang terbalik.
+> [!info] Ikhtisar
+> Selamat datang di pintu gerbang utama Smart Money Concepts (SMC) dan Inner Circle Trader (ICT). Tiga singkatan ini ([[BOS, CHoCH, dan MSS]]) adalah bahasa sandi yang wajib kamu kuasai untuk membaca arah pergerakan harga. Tanpa ini, kamu seperti membaca peta yang terbalik.
 
 ## 1. BOS (Break of Structure)
 
@@ -54,8 +51,4 @@ Ingat aturan emas ini:
 
 Jadi, sebelum kamu memberi label MSS di chart, tanyakan dulu pada dirimu: *"Apakah sebelum berbalik arah tadi, harga sudah menembus sebuah area untuk menyapu likuiditas?"* Kalau jawabannya belum, jangan dipercaya. Itu mungkin hanya pergerakan *Retracement* biasa, bukan perubahan struktur.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-03-fondasi-market/06-market-cycle.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-03-fondasi-market/08-displacement-dan-momentum.html)

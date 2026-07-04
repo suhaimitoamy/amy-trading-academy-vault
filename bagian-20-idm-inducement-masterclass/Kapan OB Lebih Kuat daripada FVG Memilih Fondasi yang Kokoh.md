@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 20 — FVG, OB, CE & IFVG Decision Model](index.html)
-
-Bagian 20 — FVG, OB, CE & IFVG Decision Model
-
 # [[Kapan OB Lebih Kuat]] daripada FVG? Memilih Fondasi yang Kokoh
 
-**Analogi Amy:** "Dalam setiap pergerakan pasar, ada titik asal yang menjadi fondasi. Terkadang, fondasi ini adalah area imbalance yang cepat. Namun, seringkali, fondasi yang lebih kokoh adalah jejak komitmen institusional yang mendalam—itulah [[Order Block]]."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Dalam setiap pergerakan pasar, ada titik asal yang menjadi fondasi. Terkadang, fondasi ini adalah area imbalance yang cepat. Namun, seringkali, fondasi yang lebih kokoh adalah jejak komitmen institusional yang mendalam—itulah [[Order Block]]."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -338,9 +335,3 @@ Setelah itu, catat:
 * apakah market memang butuh retracement lebih dalam
 
 Dari sana kamu akan mulai melihat kapan OB benar-benar lebih layak diprioritaskan.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Kapan FVG Lebih Kuat daripada OB? Memilih Senjata yang Tepat](05-kapan-fvg-lebih-kuat-daripada-ob-memilih-senjata-yang-tepat.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan CE Lebih Berguna daripada Full Fill FVG? Membaca Kedalaman Mitigasi Pasar →](07-kapan-ce-lebih-berguna-daripada-full-fill-fvg-membaca-kedalaman-mitigasi-pasar.html)

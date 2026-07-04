@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 15 — Menjadi Trader Mandiri](index.html)
-
-Bagian 15 — Menjadi Trader Mandiri
-
 # [[Kapan Harus Istirahat]]
 
-Salah satu mitos terbesar di dunia trading adalah: "Kalau kamu mau profit lebih banyak, kamu harus trading lebih sering." Ini mungkin berlaku bagi pekerja pabrik atau *driver* ojek online—makin banyak orderan, makin banyak uang. Tapi di trading, sering kali **kurang itu lebih (Less is More)**.
+> [!info] Ikhtisar
+> Salah satu mitos terbesar di dunia trading adalah: "Kalau kamu mau profit lebih banyak, kamu harus trading lebih sering." Ini mungkin berlaku bagi pekerja pabrik atau *driver* ojek online—makin banyak orderan, makin banyak uang. Tapi di trading, sering kali **kurang itu lebih (Less is More)**.
 
 Di pasar finansial, ada ungkapan terkenal: *"Cash is a position."* Artinya, memutuskan untuk memegang uang tunai dan tidak masuk pasar adalah sebuah posisi trading yang sah dan strategis. Istirahat bukanlah tanda kemalasan, melainkan pertahanan terbaik untuk melindungi modalmu.
 
@@ -34,12 +31,7 @@ Terkadang, market hanya bergerak *zig-zag* dalam jarak yang sempit tanpa arah ya
 
 Trader yang sukses adalah penembak jitu (*sniper*), bukan penembak senapan mesin (*machine gunner*). Seorang penembak jitu bisa berbaring diam selama berhari-hari hanya untuk menunggu satu momen tembakan yang sempurna. Selama dia diam, dia sedang bekerja (mengamati).
 
-**Awas:** Memandangi pergerakan candle naik-turun selama 12 jam sehari tidak akan membuat analisamu semakin tajam, justru akan membuat matamu lelah, otakmu tumpul, dan halusinasimu meningkat.
+> [!warning]
+> Memandangi pergerakan candle naik-turun selama 12 jam sehari tidak akan membuat analisamu semakin tajam, justru akan membuat matamu lelah, otakmu tumpul, dan halusinasimu meningkat.
 
 Ketahuilah kapan harus bertarung dan kapan harus menepi. Market akan selalu ada besok, minggu depan, dan tahun depan. Pastikan mental dan modalmu juga masih ada untuk menghadapinya.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Rutinitas Setelah Trading](../bagian-15-menjadi-trader-mandiri/05-rutinitas-setelah-trading.html)
-[Daftar Materi](../daftar-materi.html)
-[Cara Mengembangkan Sistem →](../bagian-15-menjadi-trader-mandiri/07-cara-mengembangkan-sistem.html)

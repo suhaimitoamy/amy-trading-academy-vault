@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 12 — Risk Management](index.html)
-
-Bagian 12 — Risk Management
-
 # [[Membuat Rules Risk Pribadi]]
 
-Kita sudah membahas sembilan bab tentang manajemen risiko, mulai dari bahayanya *overtrading*, *layering*, hingga ilusi harapan palsu. Namun, semua teori itu hanya akan menjadi angin lalu jika hanya dibaca. Saat kamu sudah berhadapan dengan *chart live* dan melihat *candle* bergerak cepat, adrenalin akan naik, emosi akan mengambil alih, dan semua teori ini bisa terlupakan dalam sedetik.
+> [!info] Ikhtisar
+> Kita sudah membahas sembilan bab tentang manajemen risiko, mulai dari bahayanya *overtrading*, *layering*, hingga ilusi harapan palsu. Namun, semua teori itu hanya akan menjadi angin lalu jika hanya dibaca. Saat kamu sudah berhadapan dengan *chart live* dan melihat *candle* bergerak cepat, adrenalin akan naik, emosi akan mengambil alih, dan semua teori ini bisa terlupakan dalam sedetik.
 
 Satu-satunya cara agar ilmu ini benar-benar melindungi akunmu adalah dengan merangkumnya menjadi sebuah **Personal Risk Rules (Aturan Risiko Pribadi)** secara tertulis.
 
@@ -43,7 +40,3 @@ Kedisiplinan lahir dari pembiasaan dan konsekuensi. Trader sukses bukanlah trade
 Selamat! Kamu telah menyelesaikan salah satu bagian paling krusial dari perjalananmu sebagai *trader*. Dengan menguasai Manajemen Risiko, kamu sebenarnya telah mengamankan 50% tiket suksesmu di dunia trading. Kamu kini tahu cara bertahan hidup.
 
 Namun, sehebat apapun teknikalmu dan seketat apapun manajemen risikomu, semuanya akan hancur lebur jika pikiranmu dipenuhi oleh rasa serakah, takut, cemas, atau balas dendam. Untuk itu, kita akan membongkar sisi paling gelap dari pikiran seorang trader di bagian berikutnya: **Bagian 13 — Psikologi Trading**.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Cut Loss Bukan Kalah](../bagian-12-risk-management/09-cut-loss-bukan-kalah.html)[Daftar Materi](../daftar-materi.html)[Kenapa Trader Gagal →](../bagian-13-psikologi-trading/01-kenapa-trader-gagal.html)

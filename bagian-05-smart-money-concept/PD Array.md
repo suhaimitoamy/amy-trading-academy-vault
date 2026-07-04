@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 05 — Smart Money Concept](index.html)
-
-Bagian 05 — Smart Money Concept
-
 # [[PD Array]]
 
-Singkatan **[[PD Array]]** adalah kepanjangan dari *Premium/Discount Array*. Jika di bab sebelumnya kita sudah belajar membagi [[Dealing Range]] menjadi zona Premium (Mahal) dan Discount (Murah), maka [[PD Array]] adalah "perkakas" atau level-level spesifik yang ada di dalam zona-zona tersebut.
+> [!info] Ikhtisar
+> Singkatan **[[PD Array]]** adalah kepanjangan dari *Premium/Discount Array*. Jika di bab sebelumnya kita sudah belajar membagi [[Dealing Range]] menjadi zona Premium (Mahal) dan Discount (Murah), maka [[PD Array]] adalah "perkakas" atau level-level spesifik yang ada di dalam zona-zona tersebut.
 
 Ibarat sebuah rumah, [[Premium dan Discount]] adalah lantai atas dan lantai bawahnya. Sedangkan [[PD Array]] adalah perabotan-perabotan yang ada di dalam lantai tersebut, seperti kursi, meja, atau kasur, tempat di mana harga bisa "duduk" atau "memantul".
 
@@ -54,7 +51,3 @@ Trader yang cerdas tidak akan memasang *limit order* buta di setiap [[PD Array]]
 [[PD Array]] adalah peta harta karun bagi trader SMC. Dengan mengidentifikasi [[Dealing Range]], membaginya dengan batas Premium/Discount, dan menemukan [[PD Array]] yang tepat di zona yang benar, kamu telah memfilter 80% jebakan market yang sering memakan korban trader ritel.
 
 Di bab-bab selanjutnya, kita akan membedah satu per satu setiap elemen dari [[PD Array]] ini agar kamu bisa mengenalinya di chart dengan mata telanjang.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Dealing Range](../bagian-05-smart-money-concept/05-dealing-range.html)[Daftar Materi](../daftar-materi.html)[Fair Value Gap →](../bagian-05-smart-money-concept/07-fair-value-gap.html)

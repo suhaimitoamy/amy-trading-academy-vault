@@ -1,6 +1,7 @@
 # Latihan - Konsep Dasar Liquidity
 
-## A. Identifikasi
+> [!info] Ikhtisar
+> ## A. Identifikasi
 
 Buka XAUUSD H1. Cari 3 contoh perpindahan harga dari external liquidity ke internal liquidity.
 

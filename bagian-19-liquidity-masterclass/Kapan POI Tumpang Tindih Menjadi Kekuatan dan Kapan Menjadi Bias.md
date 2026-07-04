@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 19 — POI Selection Masterclass](index.html)
-
-Bagian 19 — POI Selection Masterclass
-
 # [[Kapan POI Tumpang Tindih]] Menjadi Kekuatan dan Kapan Menjadi Bias]]
 
-**Analogi Amy:** "Ketika beberapa sungai bertemu, mereka membentuk arus yang lebih kuat. Namun, jika terlalu banyak aliran kecil yang tidak teratur berkumpul, mereka hanya menciptakan rawa yang membingungkan. Confluence POI bisa menjadi kekuatan atau bias, tergantung pada bagaimana kamu membacanya."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Ketika beberapa sungai bertemu, mereka membentuk arus yang lebih kuat. Namun, jika terlalu banyak aliran kecil yang tidak teratur berkumpul, mereka hanya menciptakan rawa yang membingungkan. Confluence POI bisa menjadi kekuatan atau bias, tergantung pada bagaimana kamu membacanya."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -405,9 +402,3 @@ Latihan ini akan membantu kamu membiasakan diri membaca confluence dengan lebih 
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Entry hanya karena melihat OB atau FVG, tanpa mengecek bias, premium-discount, session, dan target liquidity.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Checklist Menilai Kekuatan POI](05-checklist-menilai-kekuatan-poi.html)
-[Daftar Materi](../daftar-materi.html)
-[Volume Imbalance dan Gap Analysis →](07-volume-imbalance-dan-gap-analysis.html)

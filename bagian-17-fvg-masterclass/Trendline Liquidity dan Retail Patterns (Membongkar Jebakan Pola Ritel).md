@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 17 — Advanced Liquidity Mapping](index.html)
-
-Bagian 17 — Advanced Liquidity Mapping
-
 # [[Trendline Liquidity dan Retail Patterns (Membongkar Jebakan Pola Ritel)]]
 
-**Analogi Amy:** "Garis tren yang terlihat sempurna di mata trader ritel sering kali justru menjadi [[Liquidity Pool]] bagi institusi besar. Semakin rapi sebuah pola, semakin besar kemungkinan market sedang membangun jebakan di baliknya."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Garis tren yang terlihat sempurna di mata trader ritel sering kali justru menjadi [[Liquidity Pool]] bagi institusi besar. Semakin rapi sebuah pola, semakin besar kemungkinan market sedang membangun jebakan di baliknya."
 
 ## Masalah yang Sering Menjebak Trader
 
@@ -424,9 +421,3 @@ Dengan memahami **Trendline Liquidity** dan **retail patterns** sebagai bentuk *
 ## Catatan
 
 *Materi ini sangat penting untuk membentuk pola pikir yang lebih dewasa. Jangan buru-buru percaya pada pola yang terlalu rapi. Di market, hal yang paling obvious sering justru menjadi tempat di mana jebakan paling mahal sedang disiapkan.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Liquidity Void dan Cara Mengisinya (Memahami Imbalance Harga yang Impulsif)](05-liquidity-void-dan-cara-mengisinya-memahami-imbalance-harga-yang-impulsi.html)
-[Daftar Materi](../daftar-materi.html)
-[High [[Resistance]] vs. Low [[Resistance]] [[Liquidity Run]] (HRLR vs LRLR) →](07-high-[[Resistance|resistance]]-vs-low-[[Resistance|resistance]]-liquidity-run-hrlr-vs-lrlr.html)

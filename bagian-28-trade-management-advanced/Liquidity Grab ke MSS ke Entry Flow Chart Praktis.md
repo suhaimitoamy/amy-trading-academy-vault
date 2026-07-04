@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 28 — Advanced Entry Workflow](index.html)
-
-Bagian 28 — Advanced Entry Workflow
-
 # [[Liquidity Grab]] ke MSS ke Entry: Flow Chart Praktis
 
-**Analogi Amy:** "Trading bukan tentang menebak apa yang akan terjadi, melainkan tentang bereaksi terhadap apa yang sudah terjadi. Sebuah setup yang matang adalah rangkaian peristiwa yang saling mengunci. Jika satu mata rantai hilang, maka seluruh narasi tersebut gugur. Belajarlah untuk mengikuti alur, bukan mendahuluinya."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Trading bukan tentang menebak apa yang akan terjadi, melainkan tentang bereaksi terhadap apa yang sudah terjadi. Sebuah setup yang matang adalah rangkaian peristiwa yang saling mengunci. Jika satu mata rantai hilang, maka seluruh narasi tersebut gugur. Belajarlah untuk mengikuti alur, bukan mendahuluinya."
 
 ## Gerakan Besar Belum Tentu Gerakan Benar
 
@@ -97,9 +94,3 @@ Dengan memiliki *Flow Chart* praktis ini, kamu telah memiliki sistem navigasi di
 ## Catatan
 
 *Tugas Praktik: Gambar ulang Flow Chart di atas di buku catatan kamu dengan gaya kamu sendiri. Gunakan warna yang berbeda untuk setiap tahapan (misal: Merah untuk Grab, Biru untuk MSS, Hijau untuk Entry). Tempelkan di dekat layar monitor kamu. Gunakan diagram ini untuk memandu kamu dalam 10 trade berikutnya. Catat apakah diagram ini membantu kamu menghindari entry prematur.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Menyusun Trading Rules dan Alur Baca: Dari Konsep ke Keputusan](05-menyusun-trading-rules-dan-alur-baca-dari-konsep-ke-keputusan.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan Tidak Trade: Seni Menunggu Peluang Berkualitas →](07-kapan-tidak-trade-seni-menunggu-peluang-berkualitas.html)

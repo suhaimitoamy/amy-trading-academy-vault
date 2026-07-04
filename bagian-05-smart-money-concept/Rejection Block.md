@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 05 — Smart Money Concept](index.html)
-
-Bagian 05 — Smart Money Concept
-
 # [[Rejection Block]]
 
-Pernahkah kamu melihat sebuah chart di mana harga tiba-tiba membuat ekor (*wick* atau *shadow*) yang sangat panjang, menyerupai jarum, lalu harga langsung berbalik arah dengan cepat?
+> [!info] Ikhtisar
+> Pernahkah kamu melihat sebuah chart di mana harga tiba-tiba membuat ekor (*wick* atau *shadow*) yang sangat panjang, menyerupai jarum, lalu harga langsung berbalik arah dengan cepat?
 
 Banyak trader pemula yang mengabaikan ekor panjang ini dan hanya fokus pada badan (*body*) candle. Padahal, di dalam ekor panjang itulah tersembunyi salah satu elemen [[PD Array]] yang sangat spesifik dan kuat, yaitu **[[Rejection Block]]**.
 
@@ -50,7 +47,3 @@ Sebuah [[Rejection Block]] hanya valid jika:
 2. Diikuti oleh pergerakan berbalik yang kuat (Displacement). Jika setelah membuat ekor panjang harga hanya sideway (datar), itu bukan [[Rejection Block]] yang dikawal oleh Smart Money.
 
 Di bab selanjutnya, kita akan membahas blok terakhir dalam silsilah keluarga [[Order Block]], yaitu [[Propulsion Block]].
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Mitigation Block](../bagian-05-smart-money-concept/11-mitigation-block.html)[Daftar Materi](../daftar-materi.html)[Propulsion Block →](../bagian-05-smart-money-concept/13-propulsion-block.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 24 — Opening Gap Model](index.html)
-
-Bagian 24 — Opening Gap Model
-
 # [[Volume Imbalance dan Gap Analysis]]
 
-**Analogi Amy:** "Market tidak hanya meninggalkan jejak melalui struktur dan candle. Ia juga meninggalkan imbalance melalui cara harga bergerak terlalu cepat, terlalu kosong, atau terlalu berat di satu sisi. Di situlah trader mulai melihat kualitas pergerakan, bukan hanya arahnya."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Market tidak hanya meninggalkan jejak melalui struktur dan candle. Ia juga meninggalkan imbalance melalui cara harga bergerak terlalu cepat, terlalu kosong, atau terlalu berat di satu sisi. Di situlah trader mulai melihat kualitas pergerakan, bukan hanya arahnya."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -366,9 +363,3 @@ Untuk masing-masing contoh, catat:
 * apakah volume mendukung
 * apakah gap itu mendukung continuation atau justru memberi peringatan
 * bagaimana kaitannya dengan bias HTF dan [[Draw on Liquidity]]
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[NDOG]] dan [[NWOG]]: Membaca Gap Pembukaan sebagai Petunjuk Arah](02-[[NDOG]]-dan-[[NWOG]]-membaca-gap-pembukaan-sebagai-petunjuk-arah.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan Tidak Trade: Seni Menunggu Peluang Berkualitas →](04-kapan-tidak-trade-seni-menunggu-peluang-berkualitas.html)

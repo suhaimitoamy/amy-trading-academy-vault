@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 09 — Entry Model](index.html)
-
-Bagian 09 — Entry Model
-
 # [[Stop Loss Berdasarkan Struktur]]
 
-Banyak trader pemula menganggap Stop Loss (SL) sebagai musuh utama mereka. Di grup-grup WA sering kita dengar keluhan: *"Aduh, baru aja kena SL, eh harganya malah terbang ke arah TP. Broker curang nih, sengaja ngincer SL-ku!"* Akhirnya, saking jengkelnya sering kena "jilat" SL, mereka memutuskan untuk **tidak pakai SL sama sekali**. Dan bisa ditebak ujungnya: akun mereka berakhir dengan *Margin Call (MC)* atau ludes tak tersisa.
+> [!info] Ikhtisar
+> Banyak trader pemula menganggap Stop Loss (SL) sebagai musuh utama mereka. Di grup-grup WA sering kita dengar keluhan: *"Aduh, baru aja kena SL, eh harganya malah terbang ke arah TP. Broker curang nih, sengaja ngincer SL-ku!"* Akhirnya, saking jengkelnya sering kena "jilat" SL, mereka memutuskan untuk **tidak pakai SL sama sekali**. Dan bisa ditebak ujungnya: akun mereka berakhir dengan *Margin Call (MC)* atau ludes tak tersisa.
 
 Mari kita ubah *mindset* itu sekarang juga. Bayangkan kamu sedang mengendarai motor berkecepatan tinggi. Apakah kamu menganggap **rem** dan **helm** sebagai musuhmu? Tentu tidak! Rem dan helm adalah pelindung nyawamu saat terjadi hal yang tidak terduga. Di dunia *trading*, Stop Loss adalah rem dan helm kamu. Pertanyaannya bukan "Apakah kita harus pakai SL?", tapi **"Di mana kita harus meletakkan SL yang benar agar tidak mudah tersenggol tanpa alasan?"**
 
@@ -55,9 +52,3 @@ Di sinilah manajemen risiko diuji. **Kamu harus merisikokan persentase modal yan
 Misalnya kamu hanya rela rugi $10 di setiap transaksi. Jika jarak struktural SL-mu lebar (45 pips), kamu harus memperkecil ukuran lot (misal pakai 0.02 lot). Tapi jika jarak SL-mu sempit (15 pips), kamu bisa menggunakan lot yang agak besar (misal 0.06 lot). Dengan cara ini, baik SL berjarak jauh maupun dekat, jika terkena *Stop Loss*, kerugianmu tetap mentok di angka $10. Inilah kunci rahasia untuk bertahan puluhan tahun di pasar yang kejam.
 
 **Penyakit Paling Berbahaya:** Jangan pernah, sekali-kali, menggeser *Stop Loss* menjauh ketika harga mulai mendekatinya, dengan harapan harga akan berbalik arah. Saat kamu menggeser SL, kamu sudah dikuasai emosi, bukan lagi logika struktur. Terima kerugian kecilmu dengan lapang dada.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Entry Setelah Retest](../bagian-09-entry-model/10-entry-setelah-retest.html)
-[Daftar Materi](../daftar-materi.html)
-[Take Profit ke Liquidity →](../bagian-09-entry-model/12-take-profit-ke-liquidity.html)

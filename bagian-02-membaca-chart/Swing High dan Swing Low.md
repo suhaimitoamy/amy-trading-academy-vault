@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 02 — Membaca Chart](index.html)
-
-Bagian 02 — Membaca Chart
-
 # [[Swing High dan Swing Low]]
 
 ![[06-swing-high-swing-low-1782019246904-1.jpg]]
 
-Kalau kamu perhatikan baik-baik, harga di pasar itu tidak pernah bergerak dalam satu garis lurus yang mulus seperti roket. Harga lebih mirip seperti gelombang lautan, atau seperti orang yang sedang kelelahan mendaki tangga: naik beberapa langkah, berhenti, mundur sedikit untuk ambil napas, lalu naik lagi.
+> [!info] Ikhtisar
+> Kalau kamu perhatikan baik-baik, harga di pasar itu tidak pernah bergerak dalam satu garis lurus yang mulus seperti roket. Harga lebih mirip seperti gelombang lautan, atau seperti orang yang sedang kelelahan mendaki tangga: naik beberapa langkah, berhenti, mundur sedikit untuk ambil napas, lalu naik lagi.
 
 Titik-titik tempat harga "berhenti dan berbalik arah" inilah yang kita sebut sebagai **Swing High** (Puncak) dan **Swing Low** (Lembah). Memahami dua titik ini adalah syarat mutlak sebelum kamu bisa membaca arah trend yang benar.
 
@@ -60,8 +57,4 @@ Dengan mengenali mana Swing High yang sah dan mana Swing Low yang sah, kamu bisa
 
 Rangkaian puncak dan lembah inilah yang nantinya akan kita susun menjadi apa yang disebut dengan **Trend**. Dan itulah tepatnya yang akan kita pelajari di bab berikutnya. Siapkan dirimu, karena kita akan belajar merangkai titik-titik ini menjadi sebuah pola yang bisa menghasilkan cuan!
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-02-membaca-chart/05-timeframe-dan-fractal.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-02-membaca-chart/07-trend-uptrend-downtrend-sideways.html)

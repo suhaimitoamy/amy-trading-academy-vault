@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 01 — Pemula Nol](index.html)
-
-Bagian 01 — Pemula Nol
-
 # [[Cara Belajar Trading yang Benar]]
 
 ![[09-cara-belajar-trading-yang-benar-1781970022566-1.jpg]]
 
-Selamat! Kamu sudah sampai di bab terakhir dari Bagian 01. Sebelum kita benar-benar masuk ke "daging" materi seperti cara membaca candlestick dan pola harga (Price Action) di bagian selanjutnya, kita harus menyepakati satu hal: **Bagaimana cara belajar trading yang efektif agar waktu dan uangmu tidak terbuang sia-sia?**
+> [!info] Ikhtisar
+> Selamat! Kamu sudah sampai di bab terakhir dari Bagian 01. Sebelum kita benar-benar masuk ke "daging" materi seperti cara membaca candlestick dan pola harga (Price Action) di bagian selanjutnya, kita harus menyepakati satu hal: **Bagaimana cara belajar trading yang efektif agar waktu dan uangmu tidak terbuang sia-sia?**
 
 Di luar sana, banyak pemula yang belajar selama 3 tahun tapi tidak ada kemajuan, sementara ada yang belajar 6 bulan tapi sudah bisa profit konsisten. Bedanya bukan pada kecerdasan IQ mereka, tapi pada *metode belajar* mereka.
 
@@ -46,7 +43,8 @@ Setiap kali selesai trading, catatlah (di buku atau Excel):
 
 Kenapa ini sangat penting? Karena di akhir bulan, kamu bisa membaca ulang jurnalmu. Kamu akan sadar bahwa 80% kerugianmu bukan karena strateginya gagal, tapi karena kondisi emosimu yang sedang serakah atau takut (FOMO).
 
-**Mindset Check:** Jangan pernah mengukur kesuksesan belajar trading dari seberapa banyak profit yang kamu hasilkan di bulan pertama. Ukurlah dari **seberapa disiplin kamu mematuhi aturanmu sendiri**. Profit hanyalah efek samping dari kedisiplinan.
+> [!note]
+> Jangan pernah mengukur kesuksesan belajar trading dari seberapa banyak profit yang kamu hasilkan di bulan pertama. Ukurlah dari **seberapa disiplin kamu mematuhi aturanmu sendiri**. Profit hanyalah efek samping dari kedisiplinan.
 
 ## 4. Sabar dengan Proses (Embrace the Boring)
 
@@ -62,8 +60,4 @@ Sekarang kamu sudah memiliki fondasi dasar yang sangat kuat. Kamu tahu bedanya i
 
 Mulai bagian berikutnya (Bagian 02), kita akan masuk ke hal-hal teknikal. Kita akan membuka Chart, belajar membaca formasi Candlestick, mengetahui siapa yang mengendalikan market, dan belajar mengenali tren harga. Siapkan catatanmu, dan mari kita masuk ke medan perang yang sesungguhnya!
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-01-pemula-nol/08-risk-sebelum-entry.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-02-membaca-chart/01-apa-itu-chart.html)

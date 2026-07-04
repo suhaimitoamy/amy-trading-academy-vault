@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 12 — Risk Management](index.html)
-
-Bagian 12 — Risk Management
-
 # [[Trading Tanpa Risk Itu Bahaya]]
 
-"Kok bisa ya saldo $1000 habis dalam satu malam?" Pertanyaan ini sering banget muncul dari teman-teman yang baru terjun ke dunia trading. Jawabannya sederhana, tapi sayangnya sangat sering diabaikan: **mereka trading tanpa pengaman, alias tanpa Risk Management.**
+> [!info] Ikhtisar
+> "Kok bisa ya saldo $1000 habis dalam satu malam?" Pertanyaan ini sering banget muncul dari teman-teman yang baru terjun ke dunia trading. Jawabannya sederhana, tapi sayangnya sangat sering diabaikan: **mereka trading tanpa pengaman, alias tanpa Risk Management.**
 
 Di [[Amy FX Academy]], kita selalu tekankan bahwa sehebat apapun analisamu, kalau kamu tidak punya sistem manajemen risiko (Risk Management), akun kamu tinggal menunggu waktu untuk "meledak" (Margin Call/MC). Trading tanpa manajemen risiko itu ibarat mengemudi mobil balap berkecepatan 200 km/jam tanpa rem dan tanpa sabuk pengaman. Cepat atau lambat, kecelakaan fatal pasti terjadi.
 
@@ -27,7 +24,8 @@ Contoh skenario yang sering menelan korban:
 3. Harga ternyata tidak naik, melainkan malah terjun bebas karena ada rilis berita fundamental yang di luar kendalimu, turun tajam ke harga 1960.
 4. Karena ukuran lot yang terlalu besar dan tidak ada pembatasan kerugian, ekuitas akunmu tidak kuat menahan minus tersebut. Broker akhirnya menutup paksa semua posisimu, dan saldo kamu habis tanpa sisa (Margin Call).
 
-**Peringatan Keras:** Market tidak punya perasaan, market tidak punya hati. Market tidak peduli seberapa besar kamu butuh uang itu atau seberapa tulus doamu agar harga berbalik naik. Kalau salah arah, ya salah arah. Tidak ada yang bisa melawan arus market global.
+> [!warning]
+> Market tidak punya perasaan, market tidak punya hati. Market tidak peduli seberapa besar kamu butuh uang itu atau seberapa tulus doamu agar harga berbalik naik. Kalau salah arah, ya salah arah. Tidak ada yang bisa melawan arus market global.
 
 ## Matematika Sederhana Kebangkrutan (Drawdown Recovery)
 
@@ -60,7 +58,3 @@ Dengan risiko yang terukur (misal risiko per trade hanya 1% dari modal), akun ka
 ## Kesimpulan
 
 Trading tanpa Risk Management bukan lagi disebut investasi, bisnis, atau trading yang sehat, melainkan murni **Judi/Gambling**. Kalau kamu masuk ke market tanpa rencana pembatasan risiko yang tertulis jelas, lebih baik kamu simpan saja uangmu. Tapi, kalau kamu siap memperlakukan trading sebagai bisnis profesional yang serius, mengamankan modal sebagai prioritas nomor satu, mari kita lanjut ke bab berikutnya: mempelajari cara mengukur **[[Risk per Trade]]**.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Kapan Advanced Model Dipakai](../bagian-11-advanced-ict/12-kapan-advanced-model-dipakai.html)[Daftar Materi](../daftar-materi.html)[Risk per Trade →](../bagian-12-risk-management/02-risk-per-trade.html)

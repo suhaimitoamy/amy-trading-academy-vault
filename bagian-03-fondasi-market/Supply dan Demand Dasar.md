@@ -1,7 +1,8 @@
 # Supply dan Demand Dasar: Perspektif Smart Money
 
 > [!info] Ikhtisar
-> Di mata trader retail, Supply & Demand (SnD) adalah area pantulan yang diyakini akan membalikkan arah harga. Namun dalam ekosistem **Inner Circle Trader (ICT)** dan **Smart Money Concepts (SMC)**, area SnD tradisional sering kali hanyalah **kolam likuiditas (Liquidity Trap)** yang sengaja diciptakan untuk dimanipulasi.
+> > [!info] Ikhtisar
+> > Di mata trader retail, Supply & Demand (SnD) adalah area pantulan yang diyakini akan membalikkan arah harga. Namun dalam ekosistem **Inner Circle Trader (ICT)** dan **Smart Money Concepts (SMC)**, area SnD tradisional sering kali hanyalah **kolam likuiditas (Liquidity Trap)** yang sengaja diciptakan untuk dimanipulasi.
 
 ## Apa itu Supply dan Demand (SnD)?
 Secara teori klasik, SnD terbagi menjadi pola seperti *Rally-Base-Drop* (Supply) atau *Drop-Base-Rally* (Demand). Retail trader diajarkan untuk meletakkan *pending order* (Buy Limit/Sell Limit) tepat di zona konsolidasi (base) ini dan menaruh Stop Loss (SL) tepat di bawah/atas zona tersebut.
@@ -21,4 +22,3 @@ Smart Money / Algoritma ([[IPDA]] - *Interbank [[Price Delivery]] Algorithm*) ta
 - **Entry:** Masuk *setelah* harga menyapu (sweep) SL di bawah/atas SnD tersebut dan menunjukkan *[[Market Structure Shift]] (MSS)* disertai *[[Fair Value Gap]] (FVG)*.
 - **Invalidasi (SL):** Letakkan Stop Loss tepat di ujung swing/wick yang mengambil likuiditas (Sweep point), bukan di zona SnD.
 - **Target (DOL - [[Draw on Liquidity]]):** Targetkan area likuiditas berlawanan (Internal/[[External Liquidity]]) atau *Unmitigated [[Order Block]]* selanjutnya.
-

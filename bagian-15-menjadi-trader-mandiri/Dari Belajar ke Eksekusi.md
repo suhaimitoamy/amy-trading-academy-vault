@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 15 — Menjadi Trader Mandiri](index.html)
-
-Bagian 15 — Menjadi Trader Mandiri
-
 # [[Dari Belajar ke Eksekusi]]
 
-Banyak trader terjebak dalam siklus belajar tanpa akhir. Mereka paham teori *[[Order Block]]*, tahu apa itu *Liquidity*, dan jago menganalisa market secara *hindsight* (setelah kejadian). Tapi begitu dihadapkan pada *live market* di mana candle masih bergerak naik-turun, tangan mendadak kaku untuk menekan tombol *Buy* atau *Sell*.
+> [!info] Ikhtisar
+> Banyak trader terjebak dalam siklus belajar tanpa akhir. Mereka paham teori *[[Order Block]]*, tahu apa itu *Liquidity*, dan jago menganalisa market secara *hindsight* (setelah kejadian). Tapi begitu dihadapkan pada *live market* di mana candle masih bergerak naik-turun, tangan mendadak kaku untuk menekan tombol *Buy* atau *Sell*.
 
 Fase transisi **[[Dari Belajar ke Eksekusi]]** seringkali menjadi tembok besar bagi para pemula. Di sinilah mental diuji, karena teori yang indah di atas kertas bisa terasa berantakan saat dipraktikkan langsung. Mari kita bedah bagaimana cara menjembatani gap antara teori dan praktik agar kamu berani dan siap mengeksekusi *trading plan* kamu.
 
@@ -34,20 +31,16 @@ Ini adalah latihan menyetir di jalanan yang sepi. Gunakan akun Demo untuk membia
 
 Saat pindah ke akun riil, gunakan modal sekecil mungkin. Tujuan di fase ini **bukan mencari untung**, tapi melatih mental. Uang sungguhan (meski kecil) akan memicu emosi yang berbeda dari akun Demo. Fokus utamamu adalah: *Apakah aku bisa mengeksekusi setup tanpa ragu? Apakah aku bisa menerima loss sesuai dengan plan?*
 
-**Catatan Penting:** Kesalahan pemula adalah ingin cepat kaya. Baru belajar seminggu, langsung deposit jutaan rupiah, lalu *margin call*. Nikmati prosesnya.
-
 ## Fokus pada Proses, Bukan Hasil Akhir
 
 Saat mulai mengeksekusi, berhentilah terobsesi dengan uang ($). Otak kita terlalu sensitif dengan angka kerugian. Ganti fokusmu dari "Berapa dolar yang akan kudapat/hilang?" menjadi "Apakah aku sudah mengeksekusi *trading plan*-ku dengan sempurna?"
 
 Jika kamu mengalami Loss tapi eksekusimu sudah 100% sesuai dengan *plan*, itu adalah **Good Trade**. Sebaliknya, jika kamu profit dari hasil *FOMO* atau masuk tanpa *setup* yang jelas, itu adalah **Bad Trade** karena kamu menanamkan kebiasaan buruk.
 
-**Awas:** Jangan jadi "Trader Kertas". Punya catatan berlembar-lembar tapi tidak pernah berani menekan tombol *Buy*/*Sell* karena takut rugi. *Loss* adalah biaya operasional bisnis trading. Terima risikonya, lalu eksekusi.
+> [!warning]
+> Jangan jadi "Trader Kertas". Punya catatan berlembar-lembar tapi tidak pernah berani menekan tombol *Buy*/*Sell* karena takut rugi. *Loss* adalah biaya operasional bisnis trading. Terima risikonya, lalu eksekusi.
 
 Pada akhirnya, jembatan antara belajar dan profit konsisten adalah **pengalaman**. Dan pengalaman hanya bisa didapatkan jika kamu berani melangkah dari zona nyaman teori menuju realita eksekusi di pasar. Tarik napas, percaya pada analisamu, batasi risikomu, lalu tekan tombolnya.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Menentukan Apakah Strategi Layak](../bagian-14-backtesting-dan-jurnal/10-menentukan-apakah-strategi-layak.html)
-[Daftar Materi](../daftar-materi.html)
-[Membuat Trading Plan →](../bagian-15-menjadi-trader-mandiri/02-membuat-trading-plan.html)
+> [!tip] Pesan Mentor
+> Kesalahan pemula adalah ingin cepat kaya. Baru belajar seminggu, langsung deposit jutaan rupiah, lalu *margin call*. Nikmati prosesnya.

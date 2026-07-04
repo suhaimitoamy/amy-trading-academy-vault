@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 08 — Session dan Waktu](index.html)
-
-Bagian 08 — Session dan Waktu
-
 # [[TGIF]]
 
 ## [[TGIF]]: Waktunya Tutup Buku dan Amankan Profit
 
-**[[TGIF]]** adalah singkatan dari *Thank God It's Friday*. Dalam kalender kerja konvensional, Jumat adalah hari terakhir sebelum akhir pekan. Di pasar finansial, psikologi ini juga berlaku sangat kuat. Hari Jumat memiliki profil pergerakan yang sangat berbeda dibandingkan hari Selasa, Rabu, atau Kamis.
+> [!info] Ikhtisar
+> **[[TGIF]]** adalah singkatan dari *Thank God It's Friday*. Dalam kalender kerja konvensional, Jumat adalah hari terakhir sebelum akhir pekan. Di pasar finansial, psikologi ini juga berlaku sangat kuat. Hari Jumat memiliki profil pergerakan yang sangat berbeda dibandingkan hari Selasa, Rabu, atau Kamis.
 
 Tema utama dari pergerakan harga di hari Jumat adalah **Profit Taking (Ambil Untung)**. Memahami hal ini akan menyelamatkan Anda dari kesalahan fatal yang sering menghancurkan hasil kerja keras Anda selama seminggu.
 
@@ -34,5 +31,3 @@ Hari Jumat adalah hari untuk melindungi modal, bukan hari untuk menjadi pahlawan
 3. **Peluang Reversal (Bagi yang Berpengalaman):** Jika Anda seorang *day trader* yang ahli, Anda bisa mencari peluang *Counter-Trend* (melawan arus tren mingguan) di Sesi New York hari Jumat, dengan menargetkan koreksi 20-30% tersebut. Namun, gunakan lot yang kecil.
 
 **Nasihat Emas:** Jangan merusak minggu yang indah di hari Jumat. Jika Anda sudah profit dari Senin hingga Kamis, lebih baik matikan laptop Anda di hari Jumat, nikmati akhir pekan, dan kembalilah dengan pikiran segar di hari Senin. Market tidak akan ke mana-mana.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.

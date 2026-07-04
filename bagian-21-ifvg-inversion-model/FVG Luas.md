@@ -1,6 +1,7 @@
 # FVG Luas
 
-Catatan ini membahas cara membedakan area FVG yang sempit dan area FVG yang lebih luas.
+> [!info] Ikhtisar
+> Catatan ini membahas cara membedakan area FVG yang sempit dan area FVG yang lebih luas.
 
 ## Catatan
 

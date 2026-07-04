@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 21 — Session Timing Advanced](index.html)
-
-Bagian 21 — Session Timing Advanced
-
 # [[Kapan Asia Membuat Jebakan untuk London]]
 
-**Analogi Amy:** "Justru karena ketenangannya, sesi Asia sering menjadi tempat market membangun jebakan untuk sesi berikutnya. Apa yang terlihat seperti breakout kecil atau arah semu di Asia sering kali bukan tujuan akhir, melainkan umpan untuk liquidity yang nanti dipakai London."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Justru karena ketenangannya, sesi Asia sering menjadi tempat market membangun jebakan untuk sesi berikutnya. Apa yang terlihat seperti breakout kecil atau arah semu di Asia sering kali bukan tujuan akhir, melainkan umpan untuk liquidity yang nanti dipakai London."
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
@@ -314,9 +311,3 @@ Di bab berikutnya, pembahasan bisa masuk ke **[[Silver Bullet Session]]**, yaitu
 ## Catatan
 
 *Tugas praktik: amati chart hari ini lalu tandai high dan low Asia. Perhatikan apakah London menyapu salah satu sisi itu sebelum bergerak ke arah yang lebih jelas. Catat apakah gerak Asia sebelumnya benar-benar memberi arah, atau ternyata hanya membangun umpan untuk London.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Kapan Asia Hanya Build dan Kapan Memberi Arah](01-kapan-asia-hanya-build-dan-kapan-memberi-arah.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan London Memberi Reversal dan Kapan Memberi Continuation →](03-kapan-london-memberi-reversal-dan-kapan-memberi-continuation.html)

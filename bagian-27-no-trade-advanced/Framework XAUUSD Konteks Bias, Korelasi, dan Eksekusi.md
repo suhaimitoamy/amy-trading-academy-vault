@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 27 — Intermarket & SMT Confirmation](index.html)
-
-Bagian 27 — Intermarket & SMT Confirmation
-
 # Framework XAUUSD: Konteks Bias, Korelasi, dan Eksekusi
 
-**Analogi Amy:** "Emas bukanlah mata uang; ia adalah sentimen fisik. Bertrading emas (XAUUSD) hanya mengandalkan formasi *candlestick* tanpa mempedulikan korelasi Dolar, suku bunga, dan sentimen kepanikan global adalah seperti menjinakkan harimau dengan mata tertutup. Kamu harus menghormati volatilitasnya atau ia akan merobek akun kamu."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Emas bukanlah mata uang; ia adalah sentimen fisik. Bertrading emas (XAUUSD) hanya mengandalkan formasi *candlestick* tanpa mempedulikan korelasi Dolar, suku bunga, dan sentimen kepanikan global adalah seperti menjinakkan harimau dengan mata tertutup. Kamu harus menghormati volatilitasnya atau ia akan merobek akun kamu."
 
 ## Masalah yang Sering Menjebak Trader
 
@@ -73,9 +70,3 @@ Teori-teori canggih ini hanyalah bahan mentah. Agar menjadi keterampilan tempur,
 ## Kesalahan Umum yang Perlu Dihindari
 
 Menumpuk terlalu banyak konsep advanced sampai chart menjadi penuh bias. Semakin tinggi level materi, semakin penting disiplin menyaring informasi.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Intermarket Analysis (DXY Correlation): Kompas Utama Aset Global](02-intermarket-analysis-dxy-correlation-kompas-utama-aset-global.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan Tidak Trade: Seni Menunggu Peluang Berkualitas →](04-kapan-tidak-trade-seni-menunggu-peluang-berkualitas.html)

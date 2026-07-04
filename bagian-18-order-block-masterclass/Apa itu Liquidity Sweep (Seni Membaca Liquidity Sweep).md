@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 18 — Advanced Sweep & Delivery Model](index.html)
-
-Bagian 18 — Advanced Sweep & Delivery Model
-
 # [[Apa Itu Liquidity]] Sweep? (Seni Membaca [[Liquidity Sweep]])
 
-**Analogi Amy:** "Pasar tidak bergerak untuk mencari harga yang adil, ia bergerak untuk mencari liquidity. [[Liquidity Sweep]] adalah cara pasar 'membersihkan meja' sebelum menyajikan hidangan utama berupa pergerakan besar."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Pasar tidak bergerak untuk mencari harga yang adil, ia bergerak untuk mencari liquidity. [[Liquidity Sweep]] adalah cara pasar 'membersihkan meja' sebelum menyajikan hidangan utama berupa pergerakan besar."
 
 ## Gerakan Besar Belum Tentu Gerakan Benar
 
@@ -447,8 +444,3 @@ Begitu kamu mulai melihat **[[Liquidity Sweep]]** sebagai bagian alami dari meka
 ## Catatan
 
 *Bab ini adalah pintu masuk menuju seluruh folder 03. Pastikan kamu benar-benar bisa mengenali area-area liquidity yang paling sering disapu, karena bab-bab berikutnya akan membahas apa yang biasanya terjadi setelah sweep selesai: grab, run, displacement, dan delivery.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[Daftar Materi](../daftar-materi.html)
-[Apa itu [[Liquidity Grab]]? (Reaksi Awal Setelah Sapuan) →](02-apa-itu-liquidity-grab-reaksi-awal-setelah-sapuan.html)

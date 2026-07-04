@@ -1,16 +1,14 @@
-[Beranda](../index.html) › [Bagian 08 — Session dan Waktu](index.html)
-
-Bagian 08 — Session dan Waktu
-
 # [[Asia Session]]
 
 ## Mengenal Karakter Sesi Asia
 
-Sesi Asia (sering disebut juga sesi Tokyo/Sydney) adalah periode ketika bursa di kawasan Asia Pasifik beroperasi. Dalam zona waktu Waktu Indonesia Barat (WIB), sesi ini biasanya dimulai pada pagi hari sekitar pukul 06:00 WIB hingga menjelang siang hari.
+> [!info] Ikhtisar
+> Sesi Asia (sering disebut juga sesi Tokyo/Sydney) adalah periode ketika bursa di kawasan Asia Pasifik beroperasi. Dalam zona waktu Waktu Indonesia Barat (WIB), sesi ini biasanya dimulai pada pagi hari sekitar pukul 06:00 WIB hingga menjelang siang hari.
 
 Dibandingkan dengan sesi London atau New York, sesi Asia memiliki karakteristik yang sangat khas: **cenderung lambat dan bergerak dalam rentang (range) yang sempit.** Hal ini terjadi karena pemain-pemain besar dunia—seperti bank-bank raksasa di Eropa dan Amerika Serikat—sedang beristirahat. Akibatnya, volume transaksi dan likuiditas di pasar relatif lebih rendah.
 
-**Konsep Penting:** Sesi Asia seringkali membentuk apa yang kita sebut sebagai *Asian Range* (Rentang Harga Asia). Ini adalah batas tertinggi (High) dan terendah (Low) yang dibentuk selama sesi ini berlangsung.
+> [!important]
+> Sesi Asia seringkali membentuk apa yang kita sebut sebagai *Asian Range* (Rentang Harga Asia). Ini adalah batas tertinggi (High) dan terendah (Low) yang dibentuk selama sesi ini berlangsung.
 
 ### Fungsi Sesi Asia: Fase Akumulasi
 
@@ -35,8 +33,7 @@ Bagi Anda yang baru belajar, cara terbaik menghadapi Sesi Asia bukanlah dengan s
 2. **Hindari Breakout Palsu:** Seringkali harga mencoba menembus Asian Range sedikit saja lalu berbalik arah (Fakeout). Ini sangat berbahaya jika Anda trading dengan strategi *breakout* klasik di sesi ini.
 3. **Sabar Menunggu Volatilitas:** Simpan peluru (modal) dan energi Anda untuk sesi yang lebih volatile seperti London atau New York, di mana arah pergerakan harga biasanya lebih jelas dan kuat.
 
-**Peringatan:** Meskipun ada strategi yang dirancang khusus untuk trading di dalam Asian Range, bagi pemula, risiko terjebak dalam pergerakan tanpa arah sangat besar. Lebih baik jadikan Sesi Asia sebagai "kompas" likuiditas Anda.
+> [!warning]
+> Meskipun ada strategi yang dirancang khusus untuk trading di dalam Asian Range, bagi pemula, risiko terjebak dalam pergerakan tanpa arah sangat besar. Lebih baik jadikan Sesi Asia sebagai "kompas" likuiditas Anda.
 
 Kesimpulannya, jangan remehkan Sesi Asia hanya karena pergerakannya lambat. Sesi ini adalah fondasi yang menyiapkan panggung pertunjukan utama untuk sisa hari tersebut.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.

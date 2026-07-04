@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 18 — [[Order Block]] Masterclass]([[index.html]])
-
-Bagian 18 — [[Order Block]] Masterclass
-
 # [[OB Valid vs OB Palsu]]
 
-Halo, selamat datang di **[[Order Block]] Masterclass**! Pada materi ini, kita akan masuk ke dalam pembahasan yang sangat krusial bagi siapa saja yang menggunakan konsep Smart Money Concepts (SMC) atau Inner Circle Trader (ICT) dalam trading-nya. Topik kali ini adalah **[[OB Valid vs OB Palsu]] (Fake [[Order Block]])**.
+> [!info] Ikhtisar
+> Halo, selamat datang di **[[Order Block]] Masterclass**! Pada materi ini, kita akan masuk ke dalam pembahasan yang sangat krusial bagi siapa saja yang menggunakan konsep Smart Money Concepts (SMC) atau Inner Circle Trader (ICT) dalam trading-nya. Topik kali ini adalah **[[OB Valid vs OB Palsu]] (Fake [[Order Block]])**.
 
 Salah satu kesalahan paling umum yang dilakukan trader saat baru mempelajari konsep [[Order Block]] (OB) adalah menandai *setiap* candle berlawanan arah sebelum pergerakan impulsif sebagai OB. Mereka berpikir, "Ah, ini ada candle merah sebelum harga naik kencang, pasti ini [[Order Block]]!" Kenyataannya, market tidak bekerja sesederhana itu. Bank dan institusi besar (Smart Money) sengaja menciptakan pola-pola yang tampak seperti "area pantulan sempurna" padahal itu hanyalah jebakan likuiditas *(liquidity trap)* untuk memancing para trader pemula.
 
@@ -15,8 +12,6 @@ Sebelum kita bisa membedakan mana yang asli dan mana yang palsu, kita harus bena
 Bayangkan Anda ingin membeli 1.000 ton beras, tetapi stok di pasar saat ini hanya ada 100 ton. Jika Anda memaksa membeli 1.000 ton secara langsung, harga beras akan meroket sebelum Anda sempat membeli semuanya. Jadi apa yang Anda lakukan? Anda memanipulasi harga. Anda mungkin akan menjual sedikit beras Anda dulu untuk membuat harga turun, lalu ketika banyak orang panik dan ikut menjual murah, Anda langsung memborong 1.000 ton beras di harga dasar.
 
 Dalam chart trading, aksi "menjual untuk membeli" atau "membeli untuk menjual" inilah yang kita lihat sebagai [[Order Block]]. Candle terakhir yang berlawanan sebelum pergerakan impulsif adalah jejak kaki *(footprint)* institusi saat mereka sedang menumpuk pesanan.
-
-**Catatan Amy:** Jika Anda melihat sebuah OB di chart, selalu tanyakan pada diri sendiri, "Apakah masuk akal bagi bank besar untuk melakukan transaksi di area harga ini?" Trading bukan sekadar mencari bentuk candle, tapi mencari alasan *mengapa* harga bergerak dari titik tersebut.
 
 ## Karakteristik [[Order Block]] Valid (High Probability)
 
@@ -34,7 +29,8 @@ Setelah menumpuk pesanan di [[Order Block]], institusi akan menggerakkan harga d
 
 Ketika institusi membeli atau menjual dalam jumlah masif, pergerakan harganya begitu cepat dan agresif sehingga meninggalkan "ruang kosong" atau ketidakseimbangan di pasar, yang kita kenal sebagai [[Fair Value Gap]] (FVG). OB yang valid **harus selalu didampingi oleh FVG** persis setelahnya. FVG adalah bukti konfirmasi bahwa institusi memang masuk dengan volume besar di titik tersebut, sehingga harga "meloncat". OB tanpa FVG menunjukkan bahwa transaksi di sana tidak cukup besar untuk membuat ketidakseimbangan harga.
 
-**Penting:** Jika Anda melihat [[Order Block]] yang sangat cantik tetapi tidak ada FVG yang tersisa (harga langsung rapat kembali), **tinggalkan!** OB tanpa imbalance tidak memiliki daya tarik magnetik bagi harga untuk kembali.
+> [!warning]
+> Jika Anda melihat [[Order Block]] yang sangat cantik tetapi tidak ada FVG yang tersisa (harga langsung rapat kembali), **tinggalkan!** OB tanpa imbalance tidak memiliki daya tarik magnetik bagi harga untuk kembali.
 
 ### 4. Belum Pernah Disentuh (Unmitigated)
 
@@ -70,8 +66,5 @@ Menguasai cara membedakan OB valid dan palsu tidak bisa instan. Diperlukan *back
 
 Pada materi selanjutnya, kita akan membahas detail yang jauh lebih teknis, yaitu membedakan kapan harus menggunakan Body dari candle OB dan kapan harus fokus pada Wick (Sumbu). Ini sangat penting untuk meminimalkan Stop Loss Anda. Mari lanjutkan perjalanan kita!
 
-Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
-
-[← [[Kapan FVG Lebih Kuat]] dari OB](../bagian-17-fvg-masterclass/03-kapan-fvg-lebih-kuat-dari-ob.html)
-[Daftar Materi](../daftar-materi.html)
-[Body OB vs Wick OB →](02-body-ob-vs-wick-ob.html)
+> [!tip] Pesan Mentor
+> Jika Anda melihat sebuah OB di chart, selalu tanyakan pada diri sendiri, "Apakah masuk akal bagi bank besar untuk melakukan transaksi di area harga ini?" Trading bukan sekadar mencari bentuk candle, tapi mencari alasan *mengapa* harga bergerak dari titik tersebut.

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 29 — Trade Management Advanced](index.html)
-
-Bagian 29 — Trade Management Advanced
-
 # Target dan [[Partial Take Profit]]: Mengelola Hasil Secara Objektif
 
-**Analogi Amy:** "Entry yang sehat adalah awal dari sebuah peluang, tetapi exit yang sehat adalah akhir dari sebuah keberhasilan. Banyak trader gagal bukan karena tidak bisa masuk ke pasar, melainkan karena tidak tahu kapan harus keluar. Target harus lahir dari narasi market, bukan dari rasa takut atau serakah."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Entry yang sehat adalah awal dari sebuah peluang, tetapi exit yang sehat adalah akhir dari sebuah keberhasilan. Banyak trader gagal bukan karena tidak bisa masuk ke pasar, melainkan karena tidak tahu kapan harus keluar. Target harus lahir dari narasi market, bukan dari rasa takut atau serakah."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -343,8 +340,3 @@ Di bab berikutnya, kita akan membahas **[[Do Not Chase]]**, agar kamu tidak masu
 ## Catatan
 
 *Tugas praktik: lihat 5 trade terakhir kamu. Apakah kamu sudah punya target yang jelas sebelum entry? Apakah target itu didasarkan pada internal atau [[External Liquidity]]? Lalu coba simulasikan satu skenario sederhana: tentukan TP1 di [[Internal Liquidity]] dan TP2 di [[External Liquidity]]. Catat apakah pendekatan itu membuat kamu lebih tenang saat posisi sedang berjalan.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[Daftar Materi](../daftar-materi.html)
-[Checklist Setelah Entry: Mengelola Posisi dengan Kepala Dingin →](02-checklist-setelah-entry-mengelola-posisi-dengan-kepala-dingin.html)

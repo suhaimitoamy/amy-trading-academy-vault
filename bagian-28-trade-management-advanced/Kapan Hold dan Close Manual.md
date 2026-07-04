@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 28 — Trade Management Advanced](index.html)
-
-Bagian 28 — Trade Management Advanced
-
 # [[Kapan Hold dan Close Manual]]
 
-Halo kembali! Melanjutkan pembahasan kita di ranah **Trade Management Advanced**, kali ini kita akan menghadapi salah satu dilema terbesar yang sering dialami oleh setiap trader: *"Haruskah saya menahan (hold) posisi ini sampai menyentuh Take Profit, atau haruskah saya menutupnya secara manual (close manual) sekarang juga?"*
+> [!info] Ikhtisar
+> Halo kembali! Melanjutkan pembahasan kita di ranah **Trade Management Advanced**, kali ini kita akan menghadapi salah satu dilema terbesar yang sering dialami oleh setiap trader: *"Haruskah saya menahan (hold) posisi ini sampai menyentuh Take Profit, atau haruskah saya menutupnya secara manual (close manual) sekarang juga?"*
 
 Dilema ini adalah medan pertempuran psikologis. Jika kamu *hold* dan ternyata harga berbalik mengenai Stop Loss, kamu akan merasa bodoh karena tidak menutupnya saat masih biru. Sebaliknya, jika kamu *close manual* lebih awal, lalu harga melesat menyentuh target Take Profit aslimu, kamu akan disiksa oleh rasa penyesalan (FOMO) karena kehilangan potensi keuntungan yang jauh lebih besar.
 
@@ -26,8 +23,6 @@ Dalam ICT, kita sangat menyukai *Displacement* (pergerakan harga yang cepat dan 
 
 Konsep terpenting dalam SMC/ICT adalah **[[Draw on Liquidity]] (DOL)**. Harga selalu bergerak seperti magnet menuju area likuiditas (seperti *Equal Highs/Lows*, *Previous Daily High/Low*, atau *Unmitigated [[Order Block]]*). Selama harga belum menyentuh DOL utamanya, probabilitas harga untuk melanjutkan arah masih sangat tinggi. Jangan tutup posisi hanya karena kamu merasa "sudah untung cukup banyak". Biarkan harga menyelesaikan tugasnya mencapai magnet likuiditas tersebut.
 
-**Catatan Amy:** Jangan terlalu sering memelototi *floating profit/loss* di platform MT4/MT5 kamu. Melihat angka uang yang bergerak naik turun akan memicu emosi primitif (serakah dan takut). Gantilah tampilan ke persentase, atau lebih baik lagi, tutup layar aplikasimu dan pantau saja struktur harganya (chart) di TradingView. Fokus pada apa yang dilakukan *candle*, bukan pada saldo uangnya.
-
 ## 2. Kapan Kita Harus Melakukan Close Manual?
 
 Sama pentingnya dengan kemampuan *Hold*, mengetahui kapan harus keluar dari pasar lebih awal (Close Manual) adalah bentuk pertahanan diri (defensive trade management). Kamu tidak boleh bersikap kaku (rigid). Jika market mengubah ceritanya, kamu juga harus mengubah rencanamu. Berikut adalah sinyal kuat untuk melakukan *Close Manual* sebelum harga mengenai SL atau BE:
@@ -48,7 +43,8 @@ Trading memiliki elemen waktu (Time & Price). Jika kamu entry di *[[London Sessi
 
 Jika kamu memiliki posisi terbuka dan dalam 10 menit ke depan akan dirilis berita makroekonomi krusial seperti NFP (Non-Farm Payroll), CPI, atau FOMC, **tutuplah posisimu**, kecuali posisimu sudah sangat jauh dalam keadaan profit dan SL sudah di Break Even. Rilis berita besar sering kali menciptakan volatilitas ekstrem (whipsaw) yang dapat menyapu bersih SL dan TP dalam hitungan detik. SMC tidak menyarankan berjudi dengan berita.
 
-**Penting:** *Close Manual* bukan berarti keluar karena panik. *Close Manual* harus menjadi keputusan logis yang berbasis data grafik. Jika kamu keluar karena jantungmu berdebar kencang melihat 1 candle merah kecil, itu namanya panik. Jika kamu keluar karena candle merah tersebut mematahkan *swing low* penting (MSS), itu namanya manajemen risiko.
+> [!warning]
+> *Close Manual* bukan berarti keluar karena panik. *Close Manual* harus menjadi keputusan logis yang berbasis data grafik. Jika kamu keluar karena jantungmu berdebar kencang melihat 1 candle merah kecil, itu namanya panik. Jika kamu keluar karena candle merah tersebut mematahkan *swing low* penting (MSS), itu namanya manajemen risiko.
 
 ## 3. Strategi "Time-Based Exit" (Keluar Berdasarkan Waktu)
 
@@ -66,6 +62,5 @@ Di materi selanjutnya, kita akan menggabungkan semua konsep ini dan menaikkan le
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← Partial TP dan Break Even](01-partial-tp-dan-break-even.html)
-[Daftar Materi](../daftar-materi.html)
-[Scaling In dan Scaling Out →](03-scaling-in-dan-scaling-out.html)
+> [!tip] Pesan Mentor
+> Jangan terlalu sering memelototi *floating profit/loss* di platform MT4/MT5 kamu. Melihat angka uang yang bergerak naik turun akan memicu emosi primitif (serakah dan takut). Gantilah tampilan ke persentase, atau lebih baik lagi, tutup layar aplikasimu dan pantau saja struktur harganya (chart) di TradingView. Fokus pada apa yang dilakukan *candle*, bukan pada saldo uangnya.

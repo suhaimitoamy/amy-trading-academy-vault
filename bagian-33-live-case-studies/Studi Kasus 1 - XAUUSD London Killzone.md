@@ -1,6 +1,7 @@
 # Studi Kasus 1 - XAUUSD London Killzone
 
-Mari kita bedah eksekusi *live* pada pair XAUUSD selama sesi London.
+> [!info] Ikhtisar
+> Mari kita bedah eksekusi *live* pada pair XAUUSD selama sesi London.
 
 ## 1. Konteks Harian (Daily Bias)
 - **Tren Harian**: Bullish.
@@ -23,7 +24,7 @@ Mari kita bedah eksekusi *live* pada pair XAUUSD selama sesi London.
 ## 4. Eksekusi (Distribusi)
 - **Entry**: Buy Limit ditempatkan di dalam FVG m15 tersebut.
 - **Stop Loss**: Ditempatkan sedikit di bawah *Swing Low* yang menyapu Asian Low tadi. Jangan letakkan pas di garis ujung *wick*, beri jarak untuk *spread*.
-- **Take Profit**: 
+- **Take Profit**:
   - Partial Take Profit 1 (TP1) di *Asian High* (Buy Side Liquidity terdekat).
   - Full Take Profit (TP2) di *Previous Day High* (Sesuai Daily Bias).
 

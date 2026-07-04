@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 20 — IDM / [[Inducement]] Masterclass]([[index.html]])
-
-Bagian 20 — IDM / [[Inducement]] Masterclass
-
 # [[IDM Sebelum BOS]]
 
-Selamat datang di materi **[[IDM Sebelum BOS]]**. Pembahasan ini merupakan gerbang utama menuju pemahaman tingkat lanjut dalam **IDM / [[Inducement]] Masterclass**. Pada tahap ini, kita tidak lagi hanya melihat market dari kacamata *[[Support|support]]* dan *[[Resistance|resistance]]* tradisional, melainkan menukik jauh ke dalam mekanika sejati yang menggerakkan harga: *Liquidity* dan jebakan (*trap*) yang dipasang oleh *Smart Money*.
+> [!info] Ikhtisar
+> Selamat datang di materi **[[IDM Sebelum BOS]]**. Pembahasan ini merupakan gerbang utama menuju pemahaman tingkat lanjut dalam **IDM / [[Inducement]] Masterclass**. Pada tahap ini, kita tidak lagi hanya melihat market dari kacamata *[[Support|support]]* dan *[[Resistance|resistance]]* tradisional, melainkan menukik jauh ke dalam mekanika sejati yang menggerakkan harga: *Liquidity* dan jebakan (*trap*) yang dipasang oleh *Smart Money*.
 
 ## Apa Itu [[Inducement]] (IDM)?
 
@@ -22,7 +19,8 @@ Trader ritel sering kali menganggap *pullback* minor ini sebagai *Higher Low* ya
 
 Sebelum *Smart Money* melanjutkan dorongan harga ke atas untuk memecahkan *Higher High* dan mengkonfirmasi BOS yang sesungguhnya, mereka WAJIB mengumpulkan bahan bakar. Bahan bakar itu adalah *Stop Loss* dari para trader ritel tadi. Harga akan turun tajam secara tiba-tiba, menyapu area *pullback* minor (IDM), memakan semua *Stop Loss*, dan seketika berbalik arah melesat ke atas untuk mencetak BOS.
 
-**Penting:** Jika Anda melihat harga menembus titik tertinggi (High) sebelumnya tetapi harga BELUM menyapu IDM (pullback minor yang valid di bawahnya), maka itu bukanlah BOS yang sah. Itu hanyalah ekspansi awal atau *engineered liquidity* yang bersiap untuk berbalik arah dengan lebih keras ke bawah nanti. Kita menyebut struktur ini "belum terkonfirmasi".
+> [!warning]
+> Jika Anda melihat harga menembus titik tertinggi (High) sebelumnya tetapi harga BELUM menyapu IDM (pullback minor yang valid di bawahnya), maka itu bukanlah BOS yang sah. Itu hanyalah ekspansi awal atau *engineered liquidity* yang bersiap untuk berbalik arah dengan lebih keras ke bawah nanti. Kita menyebut struktur ini "belum terkonfirmasi".
 
 ## Mengapa Smart Money Membutuhkan IDM?
 
@@ -45,8 +43,6 @@ Untuk menghindari jebakan berulang ini, Anda harus melatih mata Anda memetakan g
 5. **Konfirmasi Struktur:** Setelah IDM tersapu, barulah titik *High* tertinggi di puncak tadi resmi terkonfirmasi sebagai *Higher High* yang valid.
 6. **Konfirmasi BOS:** Hanya ketika harga berhasil memantul dari bawah, naik kembali, dan tutup (*body close*) menembus di atas *Higher High* yang telah dikonfirmasi tadi, barulah kita sah menyebutnya sebagai peristiwa **Break of Structure (BOS)** yang valid.
 
-**Catatan Amy:** Banyak trader frustrasi karena merasa "Harga seolah punya mata, selalu tahu di mana Stop Loss saya diletakkan". Percayalah, harga tidak peduli siapa Anda. Tetapi algoritma HFT (High-Frequency Trading) sangat tahu di mana pola psikologi massa meletakkan pelindung modal mereka. IDM adalah peta harta karun bagi algoritma. Belajarlah membaca peta ini agar Anda tidak menjadi pihak yang diburu, melainkan trader cerdas yang berburu bersama Smart Money.
-
 ## Mitos "[[Support dan Resistance]]" dalam Konteks IDM
 
 Sering kali, level IDM bertepatan persis dengan area yang oleh buku teks klasik disebut sebagai *Minor [[Support]]* atau *Minor [[Resistance]]*. Selama puluhan tahun, buku teks mengajarkan satu mantra: "Beli saat harga menyentuh [[Support|support]], Jual saat harga menyentuh [[Resistance|resistance]]". Di era algoritma modern, inilah jebakan terbesarnya.
@@ -67,8 +63,5 @@ Bagi yang tidak memahami IDM, mereka akan marah dan menuduh "Broker saya bermain
 
 Pada akhirnya, mengidentifikasi [[IDM Sebelum BOS]] adalah perihal kedisiplinan dan kesabaran ekstra. Anda sedang diajarkan untuk tidak bersikap reaktif. Biarkan pasar yang datang ke zona Anda setelah mereka menyelesaikan "tugas kotor" memberesihkan para trader yang tidak sabar. Pada materi selanjutnya, kita akan membahas lebih dalam apa yang sebenarnya harus Anda lakukan **setelah** harga berhasil menyapu IDM ini, dan bagaimana mengeksekusi *entry* presisi tinggi bagaikan seorang *sniper* pasar modal.
 
-Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
-
-[← Internal dan External Liquidity](../bagian-19-liquidity-masterclass/03-internal-dan-external-liquidity.html)
-[Daftar Materi](../daftar-materi.html)
-[Entry Setelah IDM Tersapu →](02-entry-setelah-idm-tersapu.html)
+> [!tip] Pesan Mentor
+> Banyak trader frustrasi karena merasa "Harga seolah punya mata, selalu tahu di mana Stop Loss saya diletakkan". Percayalah, harga tidak peduli siapa Anda. Tetapi algoritma HFT (High-Frequency Trading) sangat tahu di mana pola psikologi massa meletakkan pelindung modal mereka. IDM adalah peta harta karun bagi algoritma. Belajarlah membaca peta ini agar Anda tidak menjadi pihak yang diburu, melainkan trader cerdas yang berburu bersama Smart Money.

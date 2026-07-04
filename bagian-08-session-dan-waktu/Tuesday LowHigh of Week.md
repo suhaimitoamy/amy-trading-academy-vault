@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 08 — Session dan Waktu](index.html)
-
-Bagian 08 — Session dan Waktu
-
 # Tuesday Low/High of Week
 
 ## Selasa: Pencipta Titik Ekstrem Mingguan
 
-Dalam analisa *[[Weekly Profile]]*, hari Selasa memegang peranan yang sangat vital. Secara statistik (terutama di pasar forex dan XAUUSD), hari Selasa adalah hari yang paling sering membentuk titik Terendah (Low of the Week) pada minggu yang Bullish, atau titik Tertinggi (High of the Week) pada minggu yang Bearish.
+> [!info] Ikhtisar
+> Dalam analisa *[[Weekly Profile]]*, hari Selasa memegang peranan yang sangat vital. Secara statistik (terutama di pasar forex dan XAUUSD), hari Selasa adalah hari yang paling sering membentuk titik Terendah (Low of the Week) pada minggu yang Bullish, atau titik Tertinggi (High of the Week) pada minggu yang Bearish.
 
 Mengapa Selasa? Bayangkan siklus mingguan sebagai sebuah pertunjukan. Hari Senin adalah saat penonton baru datang dan duduk (konsolidasi, akumulasi awal). Hari Selasa adalah saat "drama" sesungguhnya dimulai. Algoritma (Smart Money) akan melakukan gerakan tipuan untuk membersihkan likuiditas sebelum tren utama mingguan dimulai.
 
@@ -32,5 +29,3 @@ Logikanya sama persis, hanya dibalik. Jika minggu ini diproyeksikan TURUN:
 ### Aturan Emas Bertrading di Hari Selasa
 
 Kunci sukses trading di hari Selasa adalah **kesabaran**. Biarkan algoritma melakukan tugas kotornya terlebih dahulu. Jangan mencoba menebak di mana ujung penurunan atau kenaikannya. Tunggu harga mengambil likuiditas hari Senin, bereaksi di level penting (POI), lalu berikan konfirmasi pembalikan di timeframe kecil. Itulah saat terbaik untuk menekan tombol eksekusi.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.

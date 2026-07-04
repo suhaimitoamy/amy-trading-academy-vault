@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 29 — Trade Management Advanced](index.html)
-
-Bagian 29 — Trade Management Advanced
-
 # Pyramiding dan Scaling In Position: Strategi Agresif yang Terukur
 
-**Analogi Amy:** "Menambah posisi saat sedang menang adalah salah satu cara tercepat untuk menumbuhkan akun, namun juga cara tercepat untuk menghancurkannya jika dilakukan tanpa perhitungan. Pyramiding dan Scaling In adalah teknik manajemen posisi tingkat lanjut yang membedakan antara trader yang hanya 'mencoba untung' dan trader yang 'memaksimalkan peluang'."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Menambah posisi saat sedang menang adalah salah satu cara tercepat untuk menumbuhkan akun, namun juga cara tercepat untuk menghancurkannya jika dilakukan tanpa perhitungan. Pyramiding dan Scaling In adalah teknik manajemen posisi tingkat lanjut yang membedakan antara trader yang hanya 'mencoba untung' dan trader yang 'memaksimalkan peluang'."
 
 ## Masalah yang Sering Menjebak Trader
 
@@ -83,9 +80,3 @@ Menguasai teknik *Pyramiding* dan *Scaling In* akan mengubah cara kamu melihat p
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Mencari trigger lebih dulu lalu mencari alasan setelah posisi terbuka. Urutan yang sehat adalah validasi dulu, trigger kemudian.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Bedanya Exit Objektif vs Exit Emosional](06-bedanya-exit-objektif-vs-exit-emosional.html)
-[Daftar Materi](../daftar-materi.html)
-[Cara [[Membaca Trade yang Gagal]] →](08-cara-membaca-trade-yang-gagal.html)

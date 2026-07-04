@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 19 — POI Selection Masterclass](index.html)
-
-Bagian 19 — POI Selection Masterclass
-
 # [[POI dalam Trend vs POI dalam Range]]
 
-**Analogi Amy:** "Market adalah entitas yang dinamis, tidak statis. POI yang sama bisa menjadi peluang emas dalam satu kondisi, dan jebakan mematikan di kondisi lainnya. Kunci keberhasilan adalah memahami irama pasar dan menyesuaikan tarian kamu dengannya."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Market adalah entitas yang dinamis, tidak statis. POI yang sama bisa menjadi peluang emas dalam satu kondisi, dan jebakan mematikan di kondisi lainnya. Kunci keberhasilan adalah memahami irama pasar dan menyesuaikan tarian kamu dengannya."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -371,9 +368,3 @@ Lalu untuk masing-masing contoh, tandai:
 * bagaimana target liquiditynya berbeda
 
 Latihan ini akan membantu kamu terbiasa menyesuaikan cara baca area dengan kondisi market yang sebenarnya.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[POI Utama vs POI Sekunder]]: Hierarki Peluang di Chart kamu](03-poi-utama-vs-poi-sekunder-hierarki-peluang-di-chart-kamu.html)
-[Daftar Materi](../daftar-materi.html)
-[Checklist Menilai Kekuatan POI →](05-checklist-menilai-kekuatan-poi.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 26 — OTE & Standard Deviation Targeting](index.html)
-
-Bagian 26 — [[OTE]] & Standard Deviation Targeting
-
 # [[Dealing Range, Premium, dan Discount]]
 
-**Analogi Amy:** "Bukan hanya *apa* yang kamu beli, tetapi *di mana* kamu membelinya. Lokasi entry adalah perbedaan antara trader yang cerdas dan trader yang emosional."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Bukan hanya *apa* yang kamu beli, tetapi *di mana* kamu membelinya. Lokasi entry adalah perbedaan antara trader yang cerdas dan trader yang emosional."
 
 ## Masalah yang Sering Menjebak Trader
 
@@ -329,9 +326,3 @@ Latihan: buka chart kamu, lalu:
 * tandai area premium, equilibrium, dan discount
 * lihat di mana OB atau FVG berada
 * perhatikan apakah reaksi terbaik muncul dari lokasi yang sesuai dengan logika buy murah dan sell mahal
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Proyeksi Target dengan Standard Deviation Fibonacci](02-proyeksi-target-dengan-standard-deviation-fibonacci.html)
-[Daftar Materi](../daftar-materi.html)
-[Consequent Encroachment (CE): Presisi di Jantung Imbalance →](04-consequent-encroachment-ce-presisi-di-jantung-imbalance.html)

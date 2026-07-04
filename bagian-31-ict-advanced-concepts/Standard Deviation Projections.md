@@ -30,7 +30,7 @@ Proyeksi ini digunakan ketika kita memiliki dua hal:
 ## Kriteria Eksekusi
 - **Entry:** Masuk menggunakan model biasa (MSS + FVG di dalam kisaran harga setelah manipulasi selesai).
 - **Invalidasi (SL):** Di ujung titik manipulasi ekstrem (swing High/Low dari [[Judas Swing]]).
-- **Target (DOL):** 
+- **Target (DOL):**
   - TP 1 (Parsial): Level -1.0 hingga -1.5.
   - TP Utama: Level -2.0 hingga -2.5.
   - Jika ini hari tren besar (Trending Day), pegang sisa posisi hingga level -4.0.

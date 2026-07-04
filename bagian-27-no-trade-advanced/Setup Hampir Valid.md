@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 27 — No Trade Advanced](index.html)
-
-Bagian 27 — No Trade Advanced
-
 # [[Setup Hampir Valid]]
 
-Salah satu tantangan psikologis terbesar bagi trader yang sudah mulai memahami *Smart Money Concepts* (SMC) dan *Inner Circle Trader* (ICT) adalah menghadapi "[[Setup Hampir Valid]]". Bayangkan situasi ini: Kamu memiliki *trading plan* yang berisi 5 kriteria utama untuk sebuah entri. Ketika kamu memantau chart, kamu melihat 4 dari 5 kriteria tersebut sudah terpenuhi. Semuanya tampak bagus, arahnya jelas, namun ada satu hal kecil yang mengganjal—mungkin *[[Fair Value Gap]]* (FVG) kurang jelas, atau harga sedikit meleset dari *[[Killzone]]*.
+> [!info] Ikhtisar
+> Salah satu tantangan psikologis terbesar bagi trader yang sudah mulai memahami *Smart Money Concepts* (SMC) dan *Inner Circle Trader* (ICT) adalah menghadapi "[[Setup Hampir Valid]]". Bayangkan situasi ini: Kamu memiliki *trading plan* yang berisi 5 kriteria utama untuk sebuah entri. Ketika kamu memantau chart, kamu melihat 4 dari 5 kriteria tersebut sudah terpenuhi. Semuanya tampak bagus, arahnya jelas, namun ada satu hal kecil yang mengganjal—mungkin *[[Fair Value Gap]]* (FVG) kurang jelas, atau harga sedikit meleset dari *[[Killzone]]*.
 
 Di sinilah suara-suara kecil di kepalamu mulai membenarkan situasi: *"Ah, ini sudah cukup bagus kok,"* atau *"Kalau tidak masuk sekarang, nanti ketinggalan kereta."* Namun, ketahuilah bahwa setup yang "hampir valid" pada dasarnya adalah **setup yang tidak valid**. Selamat datang di materi **[[Setup Hampir Valid]]**, sebuah pelajaran krusial tentang disiplin dan bagaimana melindungi modalmu dari godaan kompromi.
 
@@ -23,8 +20,6 @@ Sebagai trader SMC/ICT tingkat lanjut, kamu harus memiliki daftar periksa (*chec
 * **Displacement (Momentum Break):** Di *Lower Timeframe* (LTF), harga membuat *Change of Character* (CHoCH), namun gerakannya sangat lambat, tidak ada *[[Fair Value Gap]]* (FVG) yang tercipta dari pergerakan tersebut. Tanpa *Displacement* yang meninggalkan FVG, CHoCH tersebut hanyalah pergerakan *choppy* yang lemah, bukan intervensi institusi.
 * **[[Killzone]] Timing:** Semuanya sempurna, tetapi terjadi pada jam 11 malam waktu New York (Asian Session yang sangat lambat). Kurangnya volume membuat pergerakan harga tidak bisa dipercaya.
 
-**Catatan Amy:** Jika kamu mendapati dirimu me-*zoom in* dan me-*zoom out* chart berulang kali, mengubah-ubah *timeframe* dari M5 ke M3 lalu ke M1 hanya untuk mencari "alasan pembenaran" agar bisa *entry*, berhentilah. Itu adalah tanda paling jelas bahwa setup tersebut tidak valid. Setup A+ akan langsung melompat ke matamu tanpa perlu dipaksa.
-
 ## Ilusi "Takut Ketinggalan" (FOMO) dan Pembenaran Logis
 
 Mengapa kita sering jatuh ke dalam perangkap [[Setup Hampir Valid]]? Jawabannya adalah dopamin dan FOMO (*Fear of Missing Out*). Sebagai manusia, kita memiliki kebutuhan bawaan untuk "melakukan sesuatu" demi mendapatkan hasil. Berdiam diri melihat chart selama 3 jam tanpa mengklik tombol *Buy/Sell* terasa seperti membuang-buang waktu bagi trader pemula.
@@ -33,7 +28,8 @@ Oleh karena itu, otak kita mulai melakukan **pembenaran logis**. Otak akan memfi
 
 Ini adalah kebiasaan yang sangat merusak (*toxic*). Setiap kali kamu *entry* pada setup B- atau C, kamu bukan hanya merisikokan uang, tapi kamu sedang melatih otakmu untuk melanggar aturan. Perlahan tapi pasti, disiplinmu akan terkikis. Hari ini kamu mengabaikan ketiadaan *[[Inducement]]*, besok kamu mungkin akan mengabaikan *Stop Loss*.
 
-**Penting:** Bahaya terbesar dari mengambil "[[Setup Hampir Valid]]" BUKANLAH saat kamu mengalami *loss*. Bahaya terbesarnya adalah saat kamu **PROFIT**. Mengapa? Karena market baru saja memberikanmu *reward* atas perilaku buruk (melanggar aturan). Ini akan membuatmu mengulangi kesalahan yang sama di masa depan dengan ukuran lot yang lebih besar, dan pada akhirnya market akan menghukummu tanpa ampun.
+> [!warning]
+> Bahaya terbesar dari mengambil "[[Setup Hampir Valid]]" BUKANLAH saat kamu mengalami *loss*. Bahaya terbesarnya adalah saat kamu **PROFIT**. Mengapa? Karena market baru saja memberikanmu *reward* atas perilaku buruk (melanggar aturan). Ini akan membuatmu mengulangi kesalahan yang sama di masa depan dengan ukuran lot yang lebih besar, dan pada akhirnya market akan menghukummu tanpa ampun.
 
 ## Biaya Tersembunyi: Menguras Modal Emosional
 
@@ -49,6 +45,5 @@ Jika *trading plan*-mu memiliki 5 syarat utama, maka 4.5 syarat yang terpenuhi b
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← POI Bagus Tapi Tidak Entry](01-poi-bagus-tapi-tidak-entry.html)
-[Daftar Materi](../daftar-materi.html)
-[Entry Terlambat dan RR Rusak →](03-entry-terlambat-dan-rr-rusak.html)
+> [!tip] Pesan Mentor
+> Jika kamu mendapati dirimu me-*zoom in* dan me-*zoom out* chart berulang kali, mengubah-ubah *timeframe* dari M5 ke M3 lalu ke M1 hanya untuk mencari "alasan pembenaran" agar bisa *entry*, berhentilah. Itu adalah tanda paling jelas bahwa setup tersebut tidak valid. Setup A+ akan langsung melompat ke matamu tanpa perlu dipaksa.

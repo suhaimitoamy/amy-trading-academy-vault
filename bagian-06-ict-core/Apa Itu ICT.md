@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 06 — ICT Core](index.html)
-
-Bagian 06 — ICT Core
-
 # [[Apa Itu ICT]]
 
-Bagi sebagian orang, mendengar kata "ICT" mungkin terdengar seperti belajar bahasa alien. Ada *[[Fair Value Gap]]* (FVG), *[[Order Block]]* (OB), *[[Liquidity Sweep]]*, dan banyak istilah lainnya. Tapi tenang, mari kita bahas pelan-pelan pakai bahasa tongkrongan.
+> [!info] Ikhtisar
+> Bagi sebagian orang, mendengar kata "ICT" mungkin terdengar seperti belajar bahasa alien. Ada *[[Fair Value Gap]]* (FVG), *[[Order Block]]* (OB), *[[Liquidity Sweep]]*, dan banyak istilah lainnya. Tapi tenang, mari kita bahas pelan-pelan pakai bahasa tongkrongan.
 
 ## Mengenal ICT (Inner Circle Trader)
 
@@ -18,7 +15,8 @@ Kalau kamu pernah belajar trading ritel biasa ([[Support]] & [[Resistance]], Tre
 
 Tapi dalam kacamata ICT, konsepnya dibalik. Level [[Support dan Resistance]] yang sering disentuh itu justru dipandang sebagai **Liquidity (Likuiditas)**. [[Apa Itu Liquidity]]? Anggap saja seperti bahan bakar. Kalau banyak trader ritel pasang *Stop Loss* (SL) di bawah [[Support]], maka di bawah [[Support]] itu banyak "uang" yang menganggur. Algoritma institusi butuh uang itu untuk mengeksekusi order besar mereka. Jadi, harga akan dengan sengaja menembus [[Support]] (menjemput SL ritel) sebelum akhirnya terbang naik.
 
-**Feynman Analogy:** Bayangkan paus (institusi) ingin makan sekumpulan ikan teri (trader ritel). Ikan teri ini sering berkumpul di satu tempat perlindungan ([[Support]]/[[Resistance]]). Paus akan menabrak tempat perlindungan itu, memakan ikan terinya, lalu berenang menjauh. ICT mengajarkan kita untuk tidak menjadi ikan teri, melainkan berenang di samping paus.
+> [!quote] Analogi
+> Bayangkan paus (institusi) ingin makan sekumpulan ikan teri (trader ritel). Ikan teri ini sering berkumpul di satu tempat perlindungan ([[Support]]/[[Resistance]]). Paus akan menabrak tempat perlindungan itu, memakan ikan terinya, lalu berenang menjauh. ICT mengajarkan kita untuk tidak menjadi ikan teri, melainkan berenang di samping paus.
 
 ## Konsep Inti dalam ICT
 
@@ -33,12 +31,10 @@ Ada beberapa pilar utama dalam ICT yang akan terus kita pelajari ke depannya:
 
 Karena kita harus memprogram ulang cara berpikir kita. Dulu mungkin kamu senang kalau melihat "Double Bottom" karena itu tanda mau naik. Sekarang, di ICT, kamu justru waspada melihat Double Bottom, karena di bawahnya adalah **Sell-side Liquidity (SSL)** yang rawan dimakan / disapu (*sweep*).
 
-**Peringatan Pemula:** Kesalahan terbesar pemula ICT adalah menghafal istilah tanpa mengerti konteks. Menandai semua FVG di chart, atau menandai semua OB. Ujung-ujungnya chart penuh coretan dan bingung sendiri. Pahami \*ceritanya\*, bukan sekadar \*polanya\*.
+> [!warning]
+> Kesalahan terbesar pemula ICT adalah menghafal istilah tanpa mengerti konteks. Menandai semua FVG di chart, atau menandai semua OB. Ujung-ujungnya chart penuh coretan dan bingung sendiri. Pahami \*ceritanya\*, bukan sekadar \*polanya\*.
 
 Di bab-bab selanjutnya, kita akan membedah konsep-konsep ini pelan-pelan. Mulai dari Context (Konteks), memahami kerangka waktu besar (HTF), hingga pola konfirmasi entry seperti CISD dan MSS. Nikmati prosesnya, jangan terburu-buru.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Propulsion Block](../bagian-05-smart-money-concept/13-propulsion-block.html)
-[Daftar Materi](../daftar-materi.html)
 [Context is King →](../bagian-06-ict-core/02-context-is-king.html)

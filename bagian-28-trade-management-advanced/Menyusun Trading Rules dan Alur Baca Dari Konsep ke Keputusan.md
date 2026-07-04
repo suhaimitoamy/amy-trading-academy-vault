@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 28 — Advanced Entry Workflow](index.html)
-
-Bagian 28 — Advanced Entry Workflow
-
 # Menyusun Trading Rules dan Alur Baca: Dari Konsep ke Keputusan
 
-**Analogi Amy:** "Ilmu yang banyak tanpa urutan yang benar hanya akan menciptakan kebingungan di depan layar. Trading profesional bukan tentang seberapa banyak indikator atau konsep yang kamu tahu, melainkan seberapa rapi kamu merangkai konsep-konsep tersebut menjadi satu alur berpikir yang bisa diulang setiap hari."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Ilmu yang banyak tanpa urutan yang benar hanya akan menciptakan kebingungan di depan layar. Trading profesional bukan tentang seberapa banyak indikator atau konsep yang kamu tahu, melainkan seberapa rapi kamu merangkai konsep-konsep tersebut menjadi satu alur berpikir yang bisa diulang setiap hari."
 
 ## Masalah yang Sering Menjebak Trader
 
@@ -94,9 +91,3 @@ Saat kamu mulai memiliki alur baca yang tetap, grafik tidak lagi terlihat sepert
 ## Catatan
 
 *Tugas Praktik: Tuliskan Alur Baca kamu sendiri dalam selembar kertas atau dokumen digital. Gunakan urutan 6 langkah yang telah dibahas. Terapkan alur ini pada 5 peluang trading berikutnya (bisa di akun demo atau backtest). Catat apakah alur ini membuat kamu merasa lebih tenang dan teratur saat trading. Jika ada langkah yang terasa kurang pas, sesuaikan dengan gaya trading kamu.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Disiplin Eksekusi: Menjalankan Rencana Tanpa Kompromi](04-disiplin-eksekusi-menjalankan-rencana-tanpa-kompromi.html)
-[Daftar Materi](../daftar-materi.html)
-[Liquidity Grab ke MSS ke Entry: Flow Chart Praktis →](06-liquidity-grab-ke-mss-ke-entry-flow-chart-praktis.html)

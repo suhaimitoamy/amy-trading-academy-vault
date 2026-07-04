@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 28 — Advanced Entry Workflow](index.html)
-
-Bagian 28 — Advanced Entry Workflow
-
 # Disiplin Eksekusi: Menjalankan Rencana Tanpa Kompromi
 
-**Analogi Amy:** "Analisis yang hebat tidak akan pernah menghasilkan keuntungan jika tidak dibarengi dengan eksekusi yang disiplin. Trading bukan tentang seberapa pintar kamu menebak arah pasar, melainkan seberapa setia kamu pada rencana yang telah kamu buat sendiri. Disiplin adalah jembatan antara rencana dan hasil."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Analisis yang hebat tidak akan pernah menghasilkan keuntungan jika tidak dibarengi dengan eksekusi yang disiplin. Trading bukan tentang seberapa pintar kamu menebak arah pasar, melainkan seberapa setia kamu pada rencana yang telah kamu buat sendiri. Disiplin adalah jembatan antara rencana dan hasil."
 
 ## Masalah yang Sering Menjebak Trader
 
@@ -88,9 +85,3 @@ Disiplin eksekusi adalah bentuk tertinggi dari rasa hormat terhadap diri sendiri
 ## Catatan
 
 *Tugas Praktik: Buatlah checklist sederhana berisi 5 kriteria utama kamu sebelum entry (misalnya: Bias, POI, Time, Sweep, MSS). Gunakan checklist ini untuk 10 trade berikutnya. Jangan lakukan entry jika ada satu kriteria yang tidak tercentang. Setelah 10 trade, evaluasi bagaimana checklist ini membantu kamu tetap disiplin dan mengurangi kesalahan emosional.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Do Not Chase]]: Disiplin Menunggu Lokasi yang Sehat](03-do-not-chase-disiplin-menunggu-lokasi-yang-sehat.html)
-[Daftar Materi](../daftar-materi.html)
-[Menyusun Trading Rules dan Alur Baca: Dari Konsep ke Keputusan →](05-menyusun-trading-rules-dan-alur-baca-dari-konsep-ke-keputusan.html)

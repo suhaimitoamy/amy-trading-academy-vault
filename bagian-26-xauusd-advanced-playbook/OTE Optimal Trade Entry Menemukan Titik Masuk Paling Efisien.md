@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 26 — OTE & Standard Deviation Targeting](index.html)
-
-Bagian 26 — [[OTE]] & Standard Deviation Targeting
-
 # [[OTE]]: [[Optimal Trade Entry]]: Menemukan Titik Masuk Paling Efisien
 
-**Analogi Amy:** "Arah yang benar tidak akan menyelamatkan kamu jika lokasi masuk kamu buruk. [[Optimal Trade Entry]] ([[OTE]]) bukan sekadar angka pada alat Fibonacci; ia adalah zona di mana risiko berada pada titik terendah dan potensi keuntungan berada pada titik tertinggi. Belajarlah untuk menunggu harga datang kepada kamu di area yang paling menguntungkan."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Arah yang benar tidak akan menyelamatkan kamu jika lokasi masuk kamu buruk. [[Optimal Trade Entry]] ([[OTE]]) bukan sekadar angka pada alat Fibonacci; ia adalah zona di mana risiko berada pada titik terendah dan potensi keuntungan berada pada titik tertinggi. Belajarlah untuk menunggu harga datang kepada kamu di area yang paling menguntungkan."
 
 ## Area Bagus Tetap Butuh Ukuran yang Masuk Akal
 
@@ -93,8 +90,3 @@ Menguasai [[OTE]] akan mengubah kamu dari trader yang reaktif menjadi trader yan
 ## Catatan
 
 *Tugas Praktik: Buka chart XAU/Gold. Cari 5 pergerakan expansion yang jelas. Tarik Fibonacci dan lihat apakah harga melakukan retracement ke zona [[OTE]] (0.62–0.79) sebelum melanjutkan trennya. Perhatikan level mana (0.62, 0.705, atau 0.79) yang paling sering memberikan reaksi tajam. Catat temuan kamu.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[Daftar Materi](../daftar-materi.html)
-[Proyeksi Target dengan Standard Deviation Fibonacci →](02-proyeksi-target-dengan-standard-deviation-fibonacci.html)

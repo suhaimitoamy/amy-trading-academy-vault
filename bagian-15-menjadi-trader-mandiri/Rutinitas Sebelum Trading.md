@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 15 — Menjadi Trader Mandiri](index.html)
-
-Bagian 15 — Menjadi Trader Mandiri
-
 # [[Rutinitas Sebelum Trading]]
 
-Pernahkah kamu melihat seorang pilot yang langsung masuk ke kokpit, menyalakan mesin, dan langsung lepas landas? Tentu tidak. Pilot memiliki *pre-flight checklist* yang panjang untuk memastikan cuaca aman, instrumen berfungsi, dan bahan bakar cukup. Jika ada satu indikator yang merah, mereka tidak akan terbang.
+> [!info] Ikhtisar
+> Pernahkah kamu melihat seorang pilot yang langsung masuk ke kokpit, menyalakan mesin, dan langsung lepas landas? Tentu tidak. Pilot memiliki *pre-flight checklist* yang panjang untuk memastikan cuaca aman, instrumen berfungsi, dan bahan bakar cukup. Jika ada satu indikator yang merah, mereka tidak akan terbang.
 
 Sebagai trader mandiri, kamu adalah pilot untuk akunmu sendiri. **[[Rutinitas Sebelum Trading]]** adalah *checklist* wajib yang harus kamu lakukan sebelum tanganmu gatal memegang *mouse* dan mencari tombol Buy/Sell. Tanpa rutinitas ini, kamu masuk ke market secara reaktif dan impulsif.
 
@@ -48,12 +45,7 @@ Setelah melakukan *mapping*, tulis skenariomu. Jangan menebak harga pasti ke man
 
 Rutinitas ini akan terasa membosankan di minggu-minggu pertama. Kadang kamu gatal ingin langsung buka MT4/MT5 dan "mencari uang cepat". Tapi percayalah, trader profesional adalah orang yang paling disiplin dengan rutinitas membosankan mereka.
 
-**Peringatan:** Jika kamu baru membuka layar, belum cek *News*, belum tarik garis, dan langsung *entry* hanya karena melihat candle panjang berwarna hijau... itu bukan trading, itu berjudi pakai emosi.
+> [!warning]
+> Jika kamu baru membuka layar, belum cek *News*, belum tarik garis, dan langsung *entry* hanya karena melihat candle panjang berwarna hijau... itu bukan trading, itu berjudi pakai emosi.
 
 Siapkan dirimu sebelum masuk ke medan perang. Rutinitas yang baik adalah fondasi dari psikologi yang stabil.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Membuat Playbook Pribadi](../bagian-15-menjadi-trader-mandiri/03-membuat-playbook-pribadi.html)
-[Daftar Materi](../daftar-materi.html)
-[Rutinitas Setelah Trading →](../bagian-15-menjadi-trader-mandiri/05-rutinitas-setelah-trading.html)

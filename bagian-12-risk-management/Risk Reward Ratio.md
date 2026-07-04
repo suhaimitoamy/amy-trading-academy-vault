@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 12 — Risk Management](index.html)
-
-Bagian 12 — Risk Management
-
 # [[Risk Reward Ratio]]
 
-Di bab sebelumnya, kita sempat menyinggung pertanyaan: *"Kalau kita membatasi risiko cuma 1% per trade, bagaimana caranya saldo kita bisa berkembang secara signifikan?"* Jawabannya ada pada satu konsep matematis yang disebut **[[Risk Reward Ratio]] (R:R)**.
+> [!info] Ikhtisar
+> Di bab sebelumnya, kita sempat menyinggung pertanyaan: *"Kalau kita membatasi risiko cuma 1% per trade, bagaimana caranya saldo kita bisa berkembang secara signifikan?"* Jawabannya ada pada satu konsep matematis yang disebut **[[Risk Reward Ratio]] (R:R)**.
 
 [[Risk Reward Ratio]] adalah rasio perbandingan antara seberapa besar risiko yang kamu ambil (Risk) dengan potensi keuntungan yang kamu targetkan (Reward) dalam satu setup trading.
 
@@ -45,7 +42,3 @@ Berdasarkan logika di atas, kita menerapkan aturan emas dalam menyeleksi peluang
 Manajemen risiko bukan cuma soal membatasi kerugian, tapi juga memastikan bahwa ketika kita "benar", hadiah (reward) yang kita dapatkan jauh lebih besar daripada risiko yang kita pertaruhkan. Dengan memahami [[Risk per Trade]] dan [[Risk Reward Ratio]], fondasi keamanan akunmu sudah 80% terbangun.
 
 Di bab berikutnya, kita akan membahas masalah teknis yang sering ditanyakan: *"Oke, risk-nya sudah kutentukan. RR-nya juga sudah 1:2. Tapi bagaimana [[Cara Hitung Lot]] di MetaTrader supaya loss-nya pas sesuai risk yang kumau?"* Mari kita bahas di "[[Cara Hitung Lot]]".
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Risk per Trade](../bagian-12-risk-management/02-risk-per-trade.html)[Daftar Materi](../daftar-materi.html)[Cara Hitung Lot →](../bagian-12-risk-management/04-cara-hitung-lot.html)

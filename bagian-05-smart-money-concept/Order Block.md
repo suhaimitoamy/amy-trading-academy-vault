@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 05 — Smart Money Concept](index.html)
-
-Bagian 05 — Smart Money Concept
-
 # [[Order Block]]
 
-Dari semua konsep yang ada di dalam SMC, **[[Order Block]] (OB)** mungkin adalah salah satu yang paling populer dan paling sering disalahpahami. Banyak trader pemula yang menganggap bahwa *setiap* candle dengan warna yang berlawanan sebelum pergerakan besar adalah [[Order Block]] yang valid. Akibatnya, mereka menandai terlalu banyak area di chart dan bingung sendiri.
+> [!info] Ikhtisar
+> Dari semua konsep yang ada di dalam SMC, **[[Order Block]] (OB)** mungkin adalah salah satu yang paling populer dan paling sering disalahpahami. Banyak trader pemula yang menganggap bahwa *setiap* candle dengan warna yang berlawanan sebelum pergerakan besar adalah [[Order Block]] yang valid. Akibatnya, mereka menandai terlalu banyak area di chart dan bingung sendiri.
 
 Di bab ini, kita akan meluruskan pemahaman tentang apa itu [[Order Block]] sebenarnya, bagaimana Smart Money membentuknya, dan bagaimana kita bisa menggunakannya dengan presisi.
 
@@ -19,7 +16,8 @@ Jadi, [[Order Block]] adalah jejak dari tindakan manipulasi tersebut.
 * **Bullish [[Order Block]]:** Candle turun terakhir (bearish candle) sebelum harga meledak naik dengan kuat.
 * **Bearish [[Order Block]]:** Candle naik terakhir (bullish candle) sebelum harga terjun bebas dengan kuat.
 
-**Mindset Shift:** [[Order Block]] BUKANLAH sekadar candle. [[Order Block]] adalah sebuah "peristiwa" di mana institusi besar menempatkan dana mereka. Candle yang kita gambar di chart hanyalah *representasi visual* dari peristiwa tersebut.
+> [!note]
+> [[Order Block]] BUKANLAH sekadar candle. [[Order Block]] adalah sebuah "peristiwa" di mana institusi besar menempatkan dana mereka. Candle yang kita gambar di chart hanyalah *representasi visual* dari peristiwa tersebut.
 
 ## Logika Mengapa Harga Memantul di [[Order Block]]
 
@@ -49,7 +47,8 @@ Ini yang paling penting. Jangan menandai sembarang candle sebagai [[Order Block]
 * **Untuk Bullish OB:** Tandai keseluruhan candle turun terakhir, mulai dari ujung ekor atas (High) sampai ujung ekor bawah (Low). Area kotak ini adalah zona entry kamu.
 * **Untuk Bearish OB:** Tandai keseluruhan candle naik terakhir, mulai dari ujung ekor atas (High) sampai ujung ekor bawah (Low).
 
-**Tips Akurasi:** Terkadang, satu candle memiliki badan yang kecil tapi ekor yang sangat panjang. Dalam kasus seperti ini, banyak trader profesional ICT hanya menandai bagian badan candle (body) ke pembukaannya (open), karena sebagian besar volume transaksi berkumpul di area badan tersebut.
+> [!tip]
+> Terkadang, satu candle memiliki badan yang kecil tapi ekor yang sangat panjang. Dalam kasus seperti ini, banyak trader profesional ICT hanya menandai bagian badan candle (body) ke pembukaannya (open), karena sebagian besar volume transaksi berkumpul di area badan tersebut.
 
 ## Kapan Kita Boleh Entry?
 
@@ -60,7 +59,3 @@ Gunakan filter utama kita: **[[Premium dan Discount]]**.
 * Jika ada Bullish [[Order Block]] di area Premium, acuhkan! Itu sangat mungkin adalah pancingan ([[Inducement]]).
 
 Di bab berikutnya, kita akan mendalami lebih jauh bagaimana menyeleksi [[Order Block]] ini menjadi setup yang *High Probability*.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Fair Value Gap](../bagian-05-smart-money-concept/07-fair-value-gap.html)[Daftar Materi](../daftar-materi.html)[High Probability [[Order Block]] →](../bagian-05-smart-money-concept/09-high-probability-order-block.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced]([[index.html]])
-
-Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced
-
 # PDH dan PDL: Level Kunci Liquidity Harian
 
-**Analogi Amy:** "Dalam intraday trading, **PDH** dan **PDL** adalah dua level liquidity yang paling jelas dan paling sering dipakai market. Memahami bagaimana harga berinteraksi dengan level ini akan sangat membantu dalam membaca bias harian, sweep, dan target delivery."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Dalam intraday trading, **PDH** dan **PDL** adalah dua level liquidity yang paling jelas dan paling sering dipakai market. Memahami bagaimana harga berinteraksi dengan level ini akan sangat membantu dalam membaca bias harian, sweep, dan target delivery."
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
@@ -405,9 +402,3 @@ Di titik inilah pembacaan intraday menjadi jauh lebih dewasa.
 ## Catatan
 
 *Tugas praktik: setiap hari sebelum sesi London atau New York dimulai, tandai PDH dan PDL di chart kamu. Lalu amati apakah market lebih dulu sweep, reject, atau breakout level tersebut. Catat juga apakah interaksi itu terjadi searah dengan bias harian dan apakah setelahnya muncul MSS atau displacement yang jelas.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[OHLC dan OLHC]]: Membaca Urutan Pembentukan Candle Harian](04-ohlc-dan-olhc-membaca-urutan-pembentukan-candle-harian.html)
-[Daftar Materi](../daftar-materi.html)
-[Power of 3 (PO3): Logika Tersembunyi di Balik Candle Harian →](06-power-of-3-po3-logika-tersembunyi-di-balik-candle-harian.html)

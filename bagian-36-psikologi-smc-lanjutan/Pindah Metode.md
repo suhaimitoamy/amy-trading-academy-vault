@@ -1,6 +1,7 @@
 # Pindah Metode
 
-Catatan tentang kebiasaan mengganti metode terlalu cepat.
+> [!info] Ikhtisar
+> Catatan tentang kebiasaan mengganti metode terlalu cepat.
 
 ## Catatan
 

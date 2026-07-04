@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 29 — Backtest Advanced](index.html)
-
-Bagian 29 — Backtest Advanced
-
 # [[Review Mingguan dan Expectancy]]
 
-Selamat datang di materi **[[Review Mingguan dan Expectancy]]**. Salah satu rahasia terbesar yang membedakan antara 1% \*trader\* elit yang konsisten mencetak profit (\*funded trader\* atau manajer \*prop firm\*) dengan 99% \*retail trader\* yang selalu kehilangan uang adalah pada rutinitas pasca-perdagangan mereka. \*Trader\* amatir selesai trading pada hari Jumat, menutup laptop, dan melupakan pasar hingga Senin pagi. Di sisi lain, \*trader\* profesional mendedikasikan waktu di akhir pekan untuk melakukan kalibrasi menyeluruh. Inilah tahap puncak dari **Backtest Advanced**.
+> [!info] Ikhtisar
+> Selamat datang di materi **[[Review Mingguan dan Expectancy]]**. Salah satu rahasia terbesar yang membedakan antara 1% \*trader\* elit yang konsisten mencetak profit (\*funded trader\* atau manajer \*prop firm\*) dengan 99% \*retail trader\* yang selalu kehilangan uang adalah pada rutinitas pasca-perdagangan mereka. \*Trader\* amatir selesai trading pada hari Jumat, menutup laptop, dan melupakan pasar hingga Senin pagi. Di sisi lain, \*trader\* profesional mendedikasikan waktu di akhir pekan untuk melakukan kalibrasi menyeluruh. Inilah tahap puncak dari **Backtest Advanced**.
 
 Dalam materi ini, kita akan membahas dua komponen vital yang harus ada dalam kehidupan seorang \*trader\* profesional: Proses *Weekly Review* ([[Review Mingguan]]) dan pemahaman mendalam tentang *Trading Expectancy* (Harapan Matematis).
 
@@ -23,8 +20,6 @@ Selain \*trade\* yang Anda eksekusi, pelajari juga \*setup\* A+ yang terjadi nam
 ### 3. Kalibrasi Bias Makro (Macro Level)
 
 Langkah selanjutnya adalah membersihkan chart (Hapus semua \*drawings\*) dan mulai melakukan Top-Down Analysis ulang. Lihat \*Weekly Chart\* (Grafik Mingguan) dan \*Daily Chart\* (Grafik Harian). Di mana \*[[Draw on Liquidity]]\* (DOL) selanjutnya? Apakah minggu depan akan cenderung \*bullish\*, \*bearish\*, atau sekadar \*consolidation\*? Tandai \*Key Levels\* (seperti \*Daily FVG\* atau \*Weekly Old High/Low\*) yang akan menjadi POI Anda minggu depan. Anda sedang membuat \*blueprint\* pertempuran.
-
-**Catatan Amy:** Jangan pernah memulai hari Senin tanpa \*Weekly Review\*. Anda akan tersesat di tengah hiruk-pikuk \*Lower Timeframe\* karena Anda tidak memiliki peta dari \*Higher Timeframe\*. \*Failing to plan is planning to fail.\*
 
 ## Memahami Trading Expectancy (Harapan Matematis)
 
@@ -55,7 +50,8 @@ Expectancy = (1.2R) - (0.6R)
 
 Apa arti dari **+0.6R** ini? Artinya, **setiap kali Anda menekan tombol eksekusi (meskipun hasilnya loss nantinya), secara statistik sistem Anda baru saja mencetak keuntungan rata-rata sebesar 0.6R**. Jika Anda merisikokan $100 per trade, rata-rata sistem Anda menghasilkan $60 per eksekusi dalam jangka panjang yang sangat panjang (ratusan trade).
 
-**Penting:** Rahasia dari SMC dan ICT bukanlah memiliki \*win rate\* 90%. Rahasianya adalah menangkap asimetri risiko. Jika Anda disiplin memotong kerugian dengan cepat (-1R) dan membiarkan keuntungan mengalir menuju target likuiditas terdekat (+3R hingga +5R), sistem Anda akan memiliki expectancy positif yang tidak bisa dihancurkan, bahkan jika \*win rate\* Anda turun hingga 35%.
+> [!warning]
+> Rahasia dari SMC dan ICT bukanlah memiliki \*win rate\* 90%. Rahasianya adalah menangkap asimetri risiko. Jika Anda disiplin memotong kerugian dengan cepat (-1R) dan membiarkan keuntungan mengalir menuju target likuiditas terdekat (+3R hingga +5R), sistem Anda akan memiliki expectancy positif yang tidak bisa dihancurkan, bahkan jika \*win rate\* Anda turun hingga 35%.
 
 ## Berpikir dalam Rangkaian Eksekusi (Thinking in Probabilities)
 
@@ -65,6 +61,5 @@ Anda akan memahami hukum probabilitas sebagaimana Mark Douglas mengajarkannya da
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← Valid Win dan Invalid Win](02-valid-win-dan-invalid-win.html)
-[Daftar Materi](../daftar-materi.html)
-[A+ FVG Setup →](../bagian-30-a-plus-setup-library/01-a-plus-fvg-setup.html)
+> [!tip] Pesan Mentor
+> Jangan pernah memulai hari Senin tanpa \*Weekly Review\*. Anda akan tersesat di tengah hiruk-pikuk \*Lower Timeframe\* karena Anda tidak memiliki peta dari \*Higher Timeframe\*. \*Failing to plan is planning to fail.\*

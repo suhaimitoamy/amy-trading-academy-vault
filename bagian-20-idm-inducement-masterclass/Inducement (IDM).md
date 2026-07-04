@@ -23,4 +23,3 @@ Kesalahan terbesar trader SMC pemula adalah memetakan BOS setiap kali candle men
 - **Entry:** Tunggu harga menembus IDM (Sweeps IDM). Setelah IDM tersapu, kamu bisa entry di *Extreme [[Order Block]]* yang berada di bawah/atas IDM tersebut.
 - **Invalidasi (SL):** Sedikit di bawah/atas Extreme [[Order Block]] (titik struktur yang tervalidasi).
 - **Target (DOL):** Swing High/Low utama atau likuiditas eksternal di ujung arah tren.
-

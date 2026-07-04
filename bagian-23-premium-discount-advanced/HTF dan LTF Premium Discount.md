@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 23 — Premium Discount Advanced](index.html)
-
-Bagian 23 — Premium Discount Advanced
-
 # [[HTF dan LTF Premium Discount]]
 
-Selamat datang di materi **[[HTF dan LTF Premium Discount]]**. Pada pelajaran sebelumnya, Anda telah mempelajari cara menarik *[[Dealing Range]]* yang benar. Sekarang, kita akan membawa pemahaman itu ke tingkat yang jauh lebih dalam dengan menggabungkan dua dimensi waktu sekaligus: *Higher Timeframe* (HTF) dan *Lower Timeframe* (LTF). Ini adalah rahasia eksekusi presisi tinggi (*sniper entries*) dalam metodologi Smart Money Concepts (SMC) dan Inner Circle Trader (ICT).
+> [!info] Ikhtisar
+> Selamat datang di materi **[[HTF dan LTF Premium Discount]]**. Pada pelajaran sebelumnya, Anda telah mempelajari cara menarik *[[Dealing Range]]* yang benar. Sekarang, kita akan membawa pemahaman itu ke tingkat yang jauh lebih dalam dengan menggabungkan dua dimensi waktu sekaligus: *Higher Timeframe* (HTF) dan *Lower Timeframe* (LTF). Ini adalah rahasia eksekusi presisi tinggi (*sniper entries*) dalam metodologi Smart Money Concepts (SMC) dan Inner Circle Trader (ICT).
 
 ## Sifat Fraktal Pasar: Konsep Matryoshka
 
@@ -47,7 +44,8 @@ Di sinilah keajaiban probabilitas tertinggi (A+ Setup) terjadi. Anda mengeksekus
 
 Kondisi ini disebut sebagai **Discount of a Discount** (Murahnya dari yang murah). Ketika institusi besar membeli di area ini, ledakan harga ke atas (ekspansi) biasanya sangat cepat, impulsif, dan memberikan *Risk-to-Reward Ratio* (RR) yang sangat masif, sering kali mencapai 1:5, 1:10, atau lebih, karena *Stop Loss* Anda dilindungi oleh struktur LTF, sementara *Target Profit* Anda adalah *Swing High* HTF.
 
-**Penting:** Bahaya terbesar adalah terjebak membeli di *Premium LTF* meskipun Anda berada di *Discount HTF*. Selalu ingat bahwa meskipun HTF sudah "Murah", harga di LTF masih bisa terlalu "Mahal" dalam skalanya sendiri. Selalu tunggu keselarasan ganda ini.
+> [!warning]
+> Bahaya terbesar adalah terjebak membeli di *Premium LTF* meskipun Anda berada di *Discount HTF*. Selalu ingat bahwa meskipun HTF sudah "Murah", harga di LTF masih bisa terlalu "Mahal" dalam skalanya sendiri. Selalu tunggu keselarasan ganda ini.
 
 ## Premium/Discount Matrix (Matriks Eksekusi)
 
@@ -58,12 +56,9 @@ Untuk memudahkan memori visual Anda, gunakan panduan matriks berikut saat Anda m
 * **Premium HTF + Discount LTF =** Area abu-abu. Harga murah di LTF tapi sangat mahal secara struktural. Sangat rawan manipulasi (*bull trap*).
 * **Discount HTF + Premium LTF =** Area bersiap. Harga sudah murah secara makro, tapi Anda harus menunggu harga LTF turun untuk mengeksekusi (jangan kejar harga).
 
-**Catatan Amy:** Kunci dari teknik ini adalah *KESABARAN*. Anda harus rela membiarkan harga masuk ke POI (Point of Interest) HTF Anda, lalu dengan tenang menunggu algoritma di LTF menyelesaikan manipulasinya. Menunggu 1 setup di mana [[HTF dan LTF]] berada pada sinkronisasi Premium/Discount yang sempurna jauh lebih berharga daripada mengambil 10 setup biasa yang tidak jelas arah makronya.
-
 Pemahaman mendalam mengenai bagaimana HTF Premium/Discount memandu arah, dan bagaimana LTF Premium/Discount memberikan entri presisi dengan risiko minimal, adalah perbedaan nyata antara retail trader yang sering menjadi likuiditas, dan trader cerdas yang mengikuti jejak langkah institusi. Di bab berikutnya, kita akan membahas lebih spesifik lagi apa yang sebenarnya kita cari di dalam zona Premium atau Discount tersebut: Apakah itu [[OTE]], FVG, atau [[Order Block]]?
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← [[Dealing Range]] yang Benar](01-dealing-range-yang-benar.html)
-[Daftar Materi](../daftar-materi.html)
-[OTE vs FVG vs OB →](03-ote-vs-fvg-vs-ob.html)
+> [!tip] Pesan Mentor
+> Kunci dari teknik ini adalah *KESABARAN*. Anda harus rela membiarkan harga masuk ke POI (Point of Interest) HTF Anda, lalu dengan tenang menunggu algoritma di LTF menyelesaikan manipulasinya. Menunggu 1 setup di mana [[HTF dan LTF]] berada pada sinkronisasi Premium/Discount yang sempurna jauh lebih berharga daripada mengambil 10 setup biasa yang tidak jelas arah makronya.

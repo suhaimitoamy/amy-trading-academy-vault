@@ -1,7 +1,8 @@
 # Friday Profit Taking Profile
 
 > [!info] Ikhtisar
-> **Friday Profit Taking Profile** adalah kondisi di mana pasar berbalik dari tren mingguannya karena institusi menutup posisi mereka sebelum akhir pekan. Mirip dengan [[TGIF]], namun ini lebih menekankan pada mekanisme penutupan posisi (liquidation) di sesi siang/sore (PM Session).
+> > [!info] Ikhtisar
+> > **Friday Profit Taking Profile** adalah kondisi di mana pasar berbalik dari tren mingguannya karena institusi menutup posisi mereka sebelum akhir pekan. Mirip dengan [[TGIF]], namun ini lebih menekankan pada mekanisme penutupan posisi (liquidation) di sesi siang/sore (PM Session).
 
 ### 🧐 Apa itu Friday Profit Taking?
 Selama seminggu, jika pasar sudah bergerak jauh dari harga pembukaan (Open) hari Senin dan telah menyentuh target likuiditas utamanya (DOL), maka tidak ada alasan bagi algoritma untuk terus mendorong harga. Hari Jumat siang biasanya menjadi waktu *rebalancing* harga.

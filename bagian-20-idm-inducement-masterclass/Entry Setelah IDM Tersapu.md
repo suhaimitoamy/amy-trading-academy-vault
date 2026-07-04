@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 20 — IDM / [[Inducement]] Masterclass]([[index.html]])
-
-Bagian 20 — IDM / [[Inducement]] Masterclass
-
 # [[Entry Setelah IDM Tersapu]]
 
-Selamat datang di materi **[[Entry Setelah IDM Tersapu]]**. Jika pada materi sebelumnya Anda telah belajar secara mendalam bagaimana mengidentifikasi dan memetakan [[Inducement]] (IDM), kini kita melangkah ke bagian yang paling krusial: *Eksekusi Entry*. Mengetahui di mana jebakan institusi berada adalah satu hal yang hebat, tetapi mengetahui kapan persisnya harus "menarik pelatuk" setelah jebakan itu memakan korban adalah keahlian utama yang membedakan trader profesional dari pemula.
+> [!info] Ikhtisar
+> Selamat datang di materi **[[Entry Setelah IDM Tersapu]]**. Jika pada materi sebelumnya Anda telah belajar secara mendalam bagaimana mengidentifikasi dan memetakan [[Inducement]] (IDM), kini kita melangkah ke bagian yang paling krusial: *Eksekusi Entry*. Mengetahui di mana jebakan institusi berada adalah satu hal yang hebat, tetapi mengetahui kapan persisnya harus "menarik pelatuk" setelah jebakan itu memakan korban adalah keahlian utama yang membedakan trader profesional dari pemula.
 
 ## Apa yang Terjadi Setelah IDM Tersapu?
 
@@ -21,8 +18,6 @@ Dalam *Smart Money Concepts* (SMC), ada dua metodologi utama untuk masuk ke pasa
 Jika setelah harga menyapu IDM, harga tersebut langsung terjun menyentuh *[[Order Block]]* (OB) yang sangat valid dan masih segar (*fresh* atau *unmitigated*) yang berada di area diskon ekstrim, Anda bisa langsung menempatkan *Buy Limit* di area OB tersebut tanpa ragu.
 
 Keuntungan utama dari gaya *Risk Entry* adalah Anda hampir tidak akan pernah tertinggal pergerakan (*missed trade*). Sering kali harga hanya menyentuh dengan ujung sumbu (*wick*) pada ujung atas OB lalu langsung melesat terbang. Namun, kekurangannya adalah risiko yang terpapar sedikit lebih tinggi. Jika institusi memutuskan mereka membutuhkan likuiditas yang lebih dalam (misalnya masih ada OB lain yang lebih besar di bawahnya lagi), *Stop Loss* Anda bisa saja tersapu (*sweep*) sebelum harga benar-benar naik.
-
-**Catatan Amy:** Jangan pernah mengambil \*Risk Entry\* jika [[Order Block]] yang Anda tandai letaknya HANYA berjarak beberapa pips tepat di bawah IDM. Algoritma sering kali akan menembusnya karena OB tersebut masih dianggap sebagai bagian dari likuiditas IDM itu sendiri. Pilihlah OB yang berada cukup jauh di dasar struktur, yang kita sebut sebagai *Extreme OB*.
 
 ### 2. Confirmation Entry (Menggunakan CHoCH di Timeframe Lebih Kecil)
 
@@ -46,7 +41,8 @@ Satu hal yang paling sering menjebak trader pemula saat mencari \*Confirmation E
 
 Untuk memastikan CHoCH itu punya probabilitas tinggi dan valid, pastikan bahwa pergerakan naik yang menembus *Lower High* (mencetak CHoCH) terjadi secara **sangat impulsif dan meninggalkan *[[Fair Value Gap]]* (FVG)**. Harus ada momentum yang jelas (*displacement*). Jika harga merangkak naik secara perlahan, lemah, dan korektif, itu bukanlah jejak langkah institusi yang sedang masuk; itu hanyalah pergerakan *retail* yang akan segera dihancurkan oleh gelombang pergerakan turun selanjutnya.
 
-**Penting:** CHoCH yang paling kuat (*high probability*) adalah CHoCH yang terjadi secara spesifik **SETELAH** harga menyapu likuiditas penting atau mengambil titik terendah di sesi krusial seperti *Asian Session Low*, *[[London Session]] Low*, atau *Previous Day Low*. Ingat, dalam SMC, konteks waktu (*Time*) dan likuiditas (*Price*) adalah segalanya.
+> [!warning]
+> CHoCH yang paling kuat (*high probability*) adalah CHoCH yang terjadi secara spesifik **SETELAH** harga menyapu likuiditas penting atau mengambil titik terendah di sesi krusial seperti *Asian Session Low*, *[[London Session]] Low*, atau *Previous Day Low*. Ingat, dalam SMC, konteks waktu (*Time*) dan likuiditas (*Price*) adalah segalanya.
 
 ## Target Keuntungan (Take Profit) yang Logis
 
@@ -62,8 +58,5 @@ Memasuki pasar setelah IDM tersapu bukan berarti Anda memiliki tiket emas untuk 
 
 Pegang teguh filosofi ini di dalam pikiran Anda: *Biarkan pasar yang datang dan membuktikan niatnya kepada Anda, bukan Anda yang setengah mati menebak niat pasar*. Dengan melatih kesabaran untuk menunggu konfirmasi yang solid setelah sapuan [[Inducement]], Anda secara otomatis telah menempatkan diri Anda di sisi institusi (*Smart Money*), bukan lagi berada di sisi kerumunan *retail trader* yang secara rutin disembelih menjadi bahan bakar pergerakan likuiditas.
 
-Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
-
-[← IDM Sebelum BOS](01-idm-sebelum-bos.html)
-[Daftar Materi](../daftar-materi.html)
-[IDM yang Invalid →](03-idm-yang-invalid.html)
+> [!tip] Pesan Mentor
+> Jangan pernah mengambil \*Risk Entry\* jika [[Order Block]] yang Anda tandai letaknya HANYA berjarak beberapa pips tepat di bawah IDM. Algoritma sering kali akan menembusnya karena OB tersebut masih dianggap sebagai bagian dari likuiditas IDM itu sendiri. Pilihlah OB yang berada cukup jauh di dasar struktur, yang kita sebut sebagai *Extreme OB*.

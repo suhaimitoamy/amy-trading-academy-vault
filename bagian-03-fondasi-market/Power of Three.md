@@ -1,7 +1,8 @@
 # [[Power of Three (PO3)]] / AMD
 
 > [!info] Ikhtisar
-> **[[Power of Three (PO3)]]** adalah fondasi utama bagaimana Smart Money merancang pergerakan harga sebuah candle (terutama candle harian). PO3 dikenal juga sebagai siklus **AMD (Accumulation, Manipulation, Distribution)**. Memahami PO3 berarti Anda mampu membaca anatomi candle harian (OHLC/O-H-L-C) dari awal pembukaan hingga penutupan.
+> > [!info] Ikhtisar
+> > **[[Power of Three (PO3)]]** adalah fondasi utama bagaimana Smart Money merancang pergerakan harga sebuah candle (terutama candle harian). PO3 dikenal juga sebagai siklus **AMD (Accumulation, Manipulation, Distribution)**. Memahami PO3 berarti Anda mampu membaca anatomi candle harian (OHLC/O-H-L-C) dari awal pembukaan hingga penutupan.
 
 ## 1. Apa Itu [[Power of Three (PO3)]]?
 PO3 adalah tiga tahapan siklus pergerakan harga yang dilakukan oleh bank dan institusi:

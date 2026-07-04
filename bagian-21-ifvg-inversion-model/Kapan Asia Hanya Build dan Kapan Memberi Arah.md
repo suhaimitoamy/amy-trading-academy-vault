@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 21 — Session Timing Advanced](index.html)
-
-Bagian 21 — Session Timing Advanced
-
 # [[Kapan Asia Hanya Build dan Kapan Memberi Arah]]
 
-**Analogi Amy:** "Sesi Asia bukan sekadar waktu sepi yang bisa diabaikan. Kadang ia hanya membangun liquidity, tetapi di hari lain ia justru mulai memperlihatkan arah yang perlu dihormati. Kuncinya adalah membaca fungsi geraknya, bukan sekadar melihat apakah candle-nya kecil atau besar."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Sesi Asia bukan sekadar waktu sepi yang bisa diabaikan. Kadang ia hanya membangun liquidity, tetapi di hari lain ia justru mulai memperlihatkan arah yang perlu dihormati. Kuncinya adalah membaca fungsi geraknya, bukan sekadar melihat apakah candle-nya kecil atau besar."
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
@@ -391,8 +388,3 @@ Dan justru dari kemampuan membedakan dua fungsi inilah kualitas pembacaan intrad
 ## Catatan
 
 *Tugas praktik: amati sesi Asia selama beberapa hari. Klasifikasikan tiap hari apakah Asia lebih dekat ke build atau directional. Lalu bandingkan bagaimana London merespons struktur itu. Catat kapan London lebih sering sweep dulu, dan kapan ia lebih sering menghormati arah yang sudah dimulai Asia.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[Daftar Materi](../daftar-materi.html)
-[Kapan Asia Membuat Jebakan untuk London →](02-kapan-asia-membuat-jebakan-untuk-london.html)

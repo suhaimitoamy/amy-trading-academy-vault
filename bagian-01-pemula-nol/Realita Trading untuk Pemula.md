@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 01 — Pemula Nol](index.html)
-
-Bagian 01 — Pemula Nol
-
 # [[Realita Trading untuk Pemula]]
 
 ![[02-realita-trading-untuk-pemula-1781955711759-1.jpg]]
 
-Mari kita bicara jujur. Media sosial sering kali memberikan gambaran yang terlalu indah tentang trading. Kamu mungkin sering melihat orang pamer mobil mewah, liburan ke luar negeri, atau profit biru-biru ribuan dolar hanya bermodal rebahan sambil menatap layar HP. Kelihatannya sangat mudah dan instan, bukan?
+> [!info] Ikhtisar
+> Mari kita bicara jujur. Media sosial sering kali memberikan gambaran yang terlalu indah tentang trading. Kamu mungkin sering melihat orang pamer mobil mewah, liburan ke luar negeri, atau profit biru-biru ribuan dolar hanya bermodal rebahan sambil menatap layar HP. Kelihatannya sangat mudah dan instan, bukan?
 
 Tapi, selamat datang di dunia nyata. Kalau kamu masuk ke market dengan harapan bisa langsung kaya dalam sebulan, kamu sedang berjalan menuju jurang. Realita trading itu jauh dari kata instan, dan bab ini akan membongkar apa yang sebenarnya terjadi di balik layar.
 
@@ -77,8 +74,4 @@ Tradinglah dengan uang dingin (uang yang kalau hilang pun tidak akan mengganggu 
 
 Proses ini butuh waktu. Tapi kalau kamu konsisten, disiplin mematuhi aturanmu sendiri, dan tidak menyerah di tengah jalan, trading bisa menjadi skill seumur hidup yang memberikan kebebasan finansial yang sebenarnya.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-01-pemula-nol/01-apa-itu-trading.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-01-pemula-nol/03-market-forex-gold-indeks-crypto.html)

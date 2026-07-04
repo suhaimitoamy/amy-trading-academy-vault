@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 06 — ICT Core](index.html)
-
-Bagian 06 — ICT Core
-
 # [[FVG sebagai Entry Area]]
 
-Setelah kita belajar mengenali arah (Context) dan tanda pembalikan arah (CISD & MSS), pertanyaan selanjutnya adalah: **Di mana tepatnya kita masuk (Entry)?** Salah satu senjata andalan di ICT adalah menggunakan **[[Fair Value Gap]] (FVG)** sebagai area Entry.
+> [!info] Ikhtisar
+> Setelah kita belajar mengenali arah (Context) dan tanda pembalikan arah (CISD & MSS), pertanyaan selanjutnya adalah: **Di mana tepatnya kita masuk (Entry)?** Salah satu senjata andalan di ICT adalah menggunakan **[[Fair Value Gap]] (FVG)** sebagai area Entry.
 
 ## Mengingat Kembali FVG
 
@@ -18,7 +15,8 @@ Dalam kacamata algoritma, celah ini adalah area yang "tidak efisien" (Inefficien
 * **Stop Loss Kecil:** Karena FVG seringkali terbentuk di Timeframe kecil setelah MSS, kamu bisa memasang Stop Loss (SL) tepat di bawah/di atas struktur ayunan (Swing) terakhir dengan jarak yang sangat tipis.
 * **Konfirmasi Institusi:** FVG hanya terbentuk jika ada volume uang yang sangat besar masuk ke pasar secara tiba-tiba (Displacement). Dengan menumpang di FVG, kamu memastikan bahwa kamu berenang bersama paus, bukan ikan teri.
 
-**Feynman Analogy:** Bayangkan kamu sedang mengecat dinding rumah dengan kuas besar. Kalau kamu mengayunkan kuas terlalu cepat, pasti ada bagian dinding yang bolong-bolong tidak terkena cat (FVG). Mau tidak mau, kamu harus menarik kuasmu kembali ke area yang bolong itu untuk menambalnya, barulah kamu bisa lanjut mengecat bagian lain.
+> [!quote] Analogi
+> Bayangkan kamu sedang mengecat dinding rumah dengan kuas besar. Kalau kamu mengayunkan kuas terlalu cepat, pasti ada bagian dinding yang bolong-bolong tidak terkena cat (FVG). Mau tidak mau, kamu harus menarik kuasmu kembali ke area yang bolong itu untuk menambalnya, barulah kamu bisa lanjut mengecat bagian lain.
 
 ## Cara Entry menggunakan FVG
 
@@ -32,8 +30,5 @@ Mari kita rangkum SOP (Standar Operasional Prosedur) untuk Entry dengan FVG:
 
 **Jebakan Pemula:** Kesalahan fatal pemula adalah melihat FVG di tengah jalan (tanpa didahului Sweep atau MSS), lalu langsung pasang Limit Order di sana. Ingat, FVG di area yang salah sering kali digunakan algoritma sebagai "target penembusan", bukan tempat memantul. **[[Context is King]]!**
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sweep lalu MSS](../bagian-06-ict-core/09-sweep-lalu-mss.html)
-[Daftar Materi](../daftar-materi.html)
 [OB + FVG Combination →](../bagian-06-ict-core/11-ob-fvg-combination.html)

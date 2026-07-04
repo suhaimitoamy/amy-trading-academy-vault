@@ -9,7 +9,8 @@
 ## 2. Mengapa CPI Berbeda?
 Dibandingkan dengan NFP atau FOMC yang sering menghasilkan pergerakan dua arah (*whipsaw*), **CPI seringkali menghasilkan pergerakan satu arah yang kuat (Trend Day)**. Algoritma [[IPDA]] menggunakan volatilitas CPI untuk mendistribusikan harga secara ekspansif menuju *[[Draw on Liquidity]]* (DOL) bulanan atau mingguan.
 
-Jika inflasi rilis lebih tinggi dari perkiraan, DXY (Dollar) biasanya melesat naik, menghancurkan pasangan mata uang XXX/USD (seperti EUR/USD, GBP/USD) ke bawah.
+> [!info] Ikhtisar
+> Jika inflasi rilis lebih tinggi dari perkiraan, DXY (Dollar) biasanya melesat naik, menghancurkan pasangan mata uang XXX/USD (seperti EUR/USD, GBP/USD) ke bawah.
 
 ## 3. Bagaimana Cara Mengidentifikasi Setup CPI?
 

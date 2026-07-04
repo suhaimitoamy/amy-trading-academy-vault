@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 07 — Bias dan Top Down](index.html)
-
-Bagian 07 — Bias dan Top Down
-
 # [[Top Down Analysis]]
 
-Bayangkan kamu sedang menonton film detektif. Kamu tidak bisa langsung melompat ke 10 menit terakhir untuk tahu siapa pembunuhnya. Kamu harus menonton dari awal untuk membangun *cerita* dan memahami motifnya. Di dunia trading, proses merangkai cerita dari gambaran besar ke detail terkecil ini disebut **[[Top Down Analysis]]**.
+> [!info] Ikhtisar
+> Bayangkan kamu sedang menonton film detektif. Kamu tidak bisa langsung melompat ke 10 menit terakhir untuk tahu siapa pembunuhnya. Kamu harus menonton dari awal untuk membangun *cerita* dan memahami motifnya. Di dunia trading, proses merangkai cerita dari gambaran besar ke detail terkecil ini disebut **[[Top Down Analysis]]**.
 
 *[[Top Down Analysis]]* adalah fondasi utama bagi *Price Action Trader*. Ini adalah teknik menganalisa pergerakan harga yang dimulai dari *Timeframe* paling besar (Makro), lalu diturunkan perlahan ke *Timeframe* eksekusi (Mikro). Tujuannya agar kita tidak tersesat dalam *noise* (gangguan) grafik kecil yang sering kali menipu.
 
@@ -59,7 +56,3 @@ Contoh cerita yang baik:
 Kesalahan fatal yang sering terjadi adalah **Bottom Up Analysis** (menganalisa dari bawah ke atas). Trader bangun tidur, langsung buka chart M5, lihat harga naik kencang, langsung berasumsi "Ini tren naik!", lalu Buy. Padahal, kenaikan di M5 itu hanyalah manipulasi kecil menuju *Supply Area* besar di H4 yang siap membanting harga ke dasar laut.
 
 Mulailah kebiasaan yang benar dari sekarang: **Selalu *zoom out* (perbesar skala) sebelum kamu *zoom in* (perkecil skala).**
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← M15 Orderflow](../bagian-07-bias-dan-top-down/07-m15-orderflow.html)[Daftar Materi](../daftar-materi.html)[Menentukan [[Draw on Liquidity]] →](../bagian-07-bias-dan-top-down/09-menentukan-draw-on-liquidity.html)

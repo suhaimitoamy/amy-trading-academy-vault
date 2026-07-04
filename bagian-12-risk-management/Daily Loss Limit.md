@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 12 — Risk Management](index.html)
-
-Bagian 12 — Risk Management
-
 # [[Daily Loss Limit]]
 
-Oke, kamu sudah menetapkan [[Risk per Trade]] sebesar 1%. Artinya, setiap kali kamu salah, kamu "cuma" kehilangan 1%. Terdengar aman, kan? Sayangnya, membatasi risiko per transaksi saja ternyata belum cukup untuk menyelamatkan akunmu.
+> [!info] Ikhtisar
+> Oke, kamu sudah menetapkan [[Risk per Trade]] sebesar 1%. Artinya, setiap kali kamu salah, kamu "cuma" kehilangan 1%. Terdengar aman, kan? Sayangnya, membatasi risiko per transaksi saja ternyata belum cukup untuk menyelamatkan akunmu.
 
 Kenapa? Karena kita manusia, dan emosi manusia itu sangat rapuh. Ketika seorang pemula terkena Stop Loss berulang kali, muncullah sifat "Revenge Trading" atau balas dendam ke market. *"Wah, masa SL lagi? Aku harus balikin modalku hari ini juga!"* Akhirnya, meskipun [[Risk per Trade]]-nya dijaga 1%, dia open posisi sampai 10 kali dalam sehari secara asal-asalan. Hasilnya? Akunnya tetap amblas 10% dalam satu hari.
 
@@ -41,7 +38,3 @@ Membaca ini memang mudah, tapi mempraktekkannya saat ekuitas sedang merah darah 
 [[Daily Loss Limit]] adalah pelindung terakhir yang mencegah hari buruk (bad day) berubah menjadi hari kebangkrutan (blown account). Disiplin pada [[Daily Loss Limit]] adalah ciri utama kedewasaan seorang trader.
 
 Terkait dengan batas rugi ini, ada satu lagi aturan operasional yang tidak kalah penting: Berapa kali sebenarnya kita boleh menekan tombol entry dalam sehari? Mari kita bahas di **[[Maksimal Entry per Hari]]**.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Cara Hitung Lot](../bagian-12-risk-management/04-cara-hitung-lot.html)[Daftar Materi](../daftar-materi.html)[Maksimal Entry per Hari →](../bagian-12-risk-management/06-maksimal-entry-per-hari.html)

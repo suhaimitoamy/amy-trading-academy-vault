@@ -1,7 +1,8 @@
 # Checklist XAUUSD Sebelum Entry: SOP Harian
 
 > [!info] Ikhtisar
-> Gold (XAUUSD) adalah instrumen kesayangan institusi dengan volatilitas masif. Market ini sangat mekanis dan patuh pada waktu (Killzones) serta *Liquidity Sweeps*. **Jangan pernah trading Gold secara acak**. Disiplin pada SOP harian adalah kunci.
+> > [!info] Ikhtisar
+> > Gold (XAUUSD) adalah instrumen kesayangan institusi dengan volatilitas masif. Market ini sangat mekanis dan patuh pada waktu (Killzones) serta *Liquidity Sweeps*. **Jangan pernah trading Gold secara acak**. Disiplin pada SOP harian adalah kunci.
 
 ## 🕰️ 1. Filter Waktu & Sesi (Time & Price)
 Algoritma bergerak sesuai dengan jam operasional perbankan dunia.
@@ -31,4 +32,3 @@ Setelah [[Liquidity Sweep]] terjadi di level penting:
 ## 🛡️ 5. Proteksi & Target
 - **Invalidasi (SL):** Selalu letakkan Stop Loss tepat di luar ekor terpanjang dari *Sweep Candle*. Jangan beri ruang lebih dari 20-30 pips di Gold. Jika skenario salah, biarkan SL kena dengan kerugian kecil.
 - **Target (DOL):** Targetkan *low hanging fruit* (Likuiditas terdekat), 50% TP awal (partial) di 20-30 pips pertama, pindah SL ke BE (Breakeven).
-

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 25 — Turtle Soup & Smart Money Reversal](index.html)
-
-Bagian 25 — [[Turtle Soup]] & Smart Money Reversal
-
 # [[Change in State of Delivery (CISD) (Memahami Perubahan Algoritma Pasar)]]
 
-**Analogi Amy:** "Pasar tidak hanya berubah arah; ia berubah cara bergeraknya. CISD adalah tanda bahwa market berhenti mencari liquidity di satu sisi dan mulai mengirim harga ke sisi lainnya."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Pasar tidak hanya berubah arah; ia berubah cara bergeraknya. CISD adalah tanda bahwa market berhenti mencari liquidity di satu sisi dan mulai mengirim harga ke sisi lainnya."
 
 ## Gerakan Besar Belum Tentu Gerakan Benar
 
@@ -277,8 +274,3 @@ Dengan latihan, kamu akan mulai melihat bahwa market bergerak dengan pola yang b
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[False Displacement]] dan Cara Membedakannya (Menghindari Jebakan Momentum)](04-false-displacement-dan-cara-membedakannya-menghindari-jebakan-momentum.html)
-[Daftar Materi](../daftar-materi.html)

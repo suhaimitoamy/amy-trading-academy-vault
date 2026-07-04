@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 23 — ICT Macro & Silver Bullet Model](index.html)
-
-Bagian 23 — ICT Macro & Silver Bullet Model
-
 # Macro ICT (Time Windows): Detail Timing di Balik Pergerakan Harga
 
-**Analogi Amy:** "Banyak trader sudah memahami sesi dan [[Killzone]], tetapi belum memahami **Macro Time Windows**. Padahal di dalam sesi yang sama, market sering tidak bergerak merata. Ada menit-menit tertentu ketika algoritma mulai lebih aktif mengambil liquidity, membentuk shift, lalu mendeliver harga dengan lebih efisien."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Banyak trader sudah memahami sesi dan [[Killzone]], tetapi belum memahami **Macro Time Windows**. Padahal di dalam sesi yang sama, market sering tidak bergerak merata. Ada menit-menit tertentu ketika algoritma mulai lebih aktif mengambil liquidity, membentuk shift, lalu mendeliver harga dengan lebih efisien."
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
@@ -392,9 +389,3 @@ Di bab berikutnya, pembahasan bisa bergerak ke **[[NDOG]] dan [[NWOG]]**, yaitu 
 ## Catatan
 
 *Tugas praktik: amati chart pada jendela Macro New York selama beberapa hari. Perhatikan apakah di menit-menit itu lebih sering muncul sweep, MSS, atau continuation yang jelas. Lalu bandingkan dengan pergerakan di luar Macro untuk melihat apakah kualitas delivery memang terasa lebih rapi.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Silver Bullet Session ICT: Mencari Setup Presisi di Waktu Emas](01-silver-bullet-session-ict-mencari-setup-presisi-di-waktu-emas.html)
-[Daftar Materi](../daftar-materi.html)
-[London Kill Zone dan New York Kill Zone →](03-london-kill-zone-dan-new-york-kill-zone.html)

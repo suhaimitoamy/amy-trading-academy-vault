@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 28 — Advanced Entry Workflow](index.html)
-
-Bagian 28 — Advanced Entry Workflow
-
 # Invalidation dan Stop Loss: Melindungi Logika Trading, Bukan Ego
 
-**Analogi Amy:** "Salah satu ciri trader yang belum matang adalah menempatkan batas risiko hanya berdasarkan rasa nyaman. Salah satu ciri trader yang mulai dewasa adalah menempatkan batas risiko berdasarkan invalidasi ide. Batas risiko yang sehat harus lahir dari logika, bukan dari harapan."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Salah satu ciri trader yang belum matang adalah menempatkan batas risiko hanya berdasarkan rasa nyaman. Salah satu ciri trader yang mulai dewasa adalah menempatkan batas risiko berdasarkan invalidasi ide. Batas risiko yang sehat harus lahir dari logika, bukan dari harapan."
 
 ## Entry Itu Urutan, Bukan Reaksi Panik
 
@@ -334,9 +331,3 @@ Catat hasil evaluasi kamu. Fokuskan pada hubungan antara invalidasi, Stop Loss, 
 ## Kesimpulan Bab
 
 Eksekusi yang baik bukan hanya entry tepat, tetapi juga risiko jelas, target objektif, dan disiplin saat market tidak sesuai rencana.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Dari Validasi ke Trigger](01-dari-validasi-ke-trigger.html)
-[Daftar Materi](../daftar-materi.html)
-[Do Not Chase: Disiplin Menunggu Lokasi yang Sehat →](03-do-not-chase-disiplin-menunggu-lokasi-yang-sehat.html)

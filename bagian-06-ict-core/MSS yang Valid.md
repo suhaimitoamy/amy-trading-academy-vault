@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 06 — ICT Core](index.html)
-
-Bagian 06 — ICT Core
-
 # [[MSS yang Valid]]
 
-Kalau CISD adalah tanda-tanda awal perubahan arah, maka **MSS ([[Market Structure Shift]])** adalah konfirmasi resmi bahwa tren (struktur pasar) benar-benar telah bergeser. MSS adalah momen di mana harga tidak sekadar memecah satu candle, tapi memecah struktur Swing utuh.
+> [!info] Ikhtisar
+> Kalau CISD adalah tanda-tanda awal perubahan arah, maka **MSS ([[Market Structure Shift]])** adalah konfirmasi resmi bahwa tren (struktur pasar) benar-benar telah bergeser. MSS adalah momen di mana harga tidak sekadar memecah satu candle, tapi memecah struktur Swing utuh.
 
 ## Apa Beda Break of Structure (BOS) dan MSS?
 
@@ -21,7 +18,8 @@ Tidak semua tembusan itu MSS. Seringkali itu hanya [[Liquidity Sweep]] (harga me
 2. **Harus Ada Displacement (Gerakan Kuat):** Saat harga menembus Swing Low/High, gerakannya harus kencang. Harus ada candle-candle besar yang percaya diri (seringkali meninggalkan FVG). Kalau tembusnya pelan-pelan merayap, jangan dipercaya.
 3. **Harus Close Body (Opsional tapi Disarankan):** Untuk pemula, sangat disarankan mencari MSS yang mana body candle-nya ditutup (Close) melewati Swing point tersebut. Kalau cuma sumbu (Wick) yang lewat, anggap saja itu *Sweep*, bukan MSS.
 
-**Feynman Analogy:** Bayangkan tembok bendungan. Kalau air merembes pelan-pelan melewati batas tembok (tembus pelan), bendungan masih aman. Tapi kalau tiba-tiba ada ombak raksasa yang menjebol tembok sampai pecah berantakan (Displacement), itu berarti pertahanan bendungan sudah hancur total (MSS valid).
+> [!quote] Analogi
+> Bayangkan tembok bendungan. Kalau air merembes pelan-pelan melewati batas tembok (tembus pelan), bendungan masih aman. Tapi kalau tiba-tiba ada ombak raksasa yang menjebol tembok sampai pecah berantakan (Displacement), itu berarti pertahanan bendungan sudah hancur total (MSS valid).
 
 ## Cara Menggunakan MSS untuk Entry
 
@@ -34,8 +32,5 @@ MSS bukanlah sinyal Entry langsung. MSS adalah tanda bahwa kamu sudah boleh **me
 
 **Ingat:** MSS harus memecah Swing Point yang valid, bukan sekadar memecah sembarang candle. Cari pola "V" atau "Λ" yang jelas di chart untuk menentukan Swing Low dan Swing High.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← CISD Bearish](../bagian-06-ict-core/07-cisd-bearish.html)
-[Daftar Materi](../daftar-materi.html)
 [Sweep lalu MSS →](../bagian-06-ict-core/09-sweep-lalu-mss.html)

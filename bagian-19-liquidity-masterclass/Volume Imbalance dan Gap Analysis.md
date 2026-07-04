@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 19 — POI Selection Masterclass](index.html)
-
-Bagian 19 — POI Selection Masterclass
-
 # [[Volume Imbalance dan Gap]] Analysis
 
-**Analogi Amy:** "Market tidak hanya meninggalkan jejak melalui struktur dan candle. Ia juga meninggalkan imbalance melalui cara harga bergerak terlalu cepat, terlalu kosong, atau terlalu berat di satu sisi. Di situlah trader mulai melihat kualitas pergerakan, bukan hanya arahnya."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Market tidak hanya meninggalkan jejak melalui struktur dan candle. Ia juga meninggalkan imbalance melalui cara harga bergerak terlalu cepat, terlalu kosong, atau terlalu berat di satu sisi. Di situlah trader mulai melihat kualitas pergerakan, bukan hanya arahnya."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -366,9 +363,3 @@ Untuk masing-masing contoh, catat:
 * apakah volume mendukung
 * apakah gap itu mendukung continuation atau justru memberi peringatan
 * bagaimana kaitannya dengan bias HTF dan [[Draw on Liquidity|draw on liquidity]]
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Kapan POI Tumpang Tindih Menjadi Kekuatan dan Kapan Menjadi Bias](06-kapan-poi-tumpang-tindih-menjadi-kekuatan-dan-kapan-menjadi-bias.html)
-[Daftar Materi](../daftar-materi.html)
-[Rejection Block dan Vacuum Block →](08-rejection-block-dan-vacuum-block.html)

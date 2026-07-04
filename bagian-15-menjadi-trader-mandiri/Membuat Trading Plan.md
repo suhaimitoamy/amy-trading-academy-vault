@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 15 — Menjadi Trader Mandiri](index.html)
-
-Bagian 15 — Menjadi Trader Mandiri
-
 # [[Membuat Trading Plan]]
 
-Trading tanpa *Trading Plan* itu ibarat membangun rumah tanpa *blueprint* (cetak biru). Mungkin kamu tahu cara menyusun batu bata, tapi tanpa panduan yang jelas, rumah yang kamu bangun bisa runtuh sewaktu-waktu. Dalam trading, "runtuh" artinya akun kamu *Margin Call* atau MC.
+> [!info] Ikhtisar
+> Trading tanpa *Trading Plan* itu ibarat membangun rumah tanpa *blueprint* (cetak biru). Mungkin kamu tahu cara menyusun batu bata, tapi tanpa panduan yang jelas, rumah yang kamu bangun bisa runtuh sewaktu-waktu. Dalam trading, "runtuh" artinya akun kamu *Margin Call* atau MC.
 
 Banyak trader yang menganggap *Trading Plan* itu ribet dan membuang waktu. Padahal, justru ini adalah perisai pelindung utama yang akan menjaga kamu dari keputusan impulsif, balas dendam pada market, dan kerugian fatal. Mari kita buat *Trading Plan* yang sederhana tapi kuat.
 
@@ -57,9 +54,3 @@ Menulis rencana itu mudah, mematuhinya yang butuh perjuangan. Biasanya trader ga
 **Aturan Emas:** *Trading Plan* yang buruk tapi dieksekusi dengan disiplin masih lebih baik daripada *Trading Plan* jenius yang tidak pernah dipatuhi.
 
 Jadikan *Trading Plan* sebagai "Bos" kamu. Dalam bisnis trading mandiri, kamu adalah pegawainya. Tugasmu bukan menebak masa depan, tugasmu hanyalah menjalankan perintah dari sang Bos (Trading Plan) tanpa protes.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Dari Belajar ke Eksekusi](../bagian-15-menjadi-trader-mandiri/01-dari-belajar-ke-eksekusi.html)
-[Daftar Materi](../daftar-materi.html)
-[Membuat Playbook Pribadi →](../bagian-15-menjadi-trader-mandiri/03-membuat-playbook-pribadi.html)

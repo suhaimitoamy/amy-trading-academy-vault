@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 21 — Session Timing Advanced](index.html)
-
-Bagian 21 — Session Timing Advanced
-
 # [[Kapan New York Mengonfirmasi London dan Kapan Membatalkannya]]?
 
-**Analogi Amy:** "London sering memberi arah awal harian, tetapi New York sering menjadi sesi yang menguji apakah arah itu benar-benar sehat. Jika London membuka cerita, maka New York sering menjadi hakim yang memutuskan apakah cerita itu dilanjutkan atau dibatalkan."
+> [!info] Ikhtisar
+> **Analogi Amy:** "London sering memberi arah awal harian, tetapi New York sering menjadi sesi yang menguji apakah arah itu benar-benar sehat. Jika London membuka cerita, maka New York sering menjadi hakim yang memutuskan apakah cerita itu dilanjutkan atau dibatalkan."
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
@@ -366,9 +363,3 @@ Di bab berikutnya, pembahasan bisa bergerak ke perbandingan **[[Judas Swing]] Lo
 ## Catatan
 
 *Tugas praktik: amati beberapa hari terakhir lalu catat berapa kali New York mengonfirmasi London dan berapa kali ia membatalkannya. Tandai apakah target liquidity utama London sudah tercapai sebelum pembatalan terjadi, lalu lihat apakah ada sweep terhadap high atau low London sebelum MSS lawan arah muncul.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Kapan New York Memberi Reversal dan Kapan Memberi Continuation](04-kapan-new-york-memberi-reversal-dan-kapan-memberi-continuation.html)
-[Daftar Materi](../daftar-materi.html)
-[Bedanya [[Judas Swing London vs New York]] →](06-bedanya-judas-swing-london-vs-new-york.html)

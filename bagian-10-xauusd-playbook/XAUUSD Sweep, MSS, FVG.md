@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 10 — XAUUSD Playbook](index.html)
-
-Bagian 10 — XAUUSD Playbook
-
 # [[XAUUSD Sweep, MSS, FVG]]
 
-Jika kamu hanya boleh menggunakan satu buah jurus (setup) untuk bertarung di ganasnya pasar Gold, maka pola inilah yang harus kamu kuasai sampai di luar kepala. Rangkaian kejadian **Sweep -> MSS -> FVG** adalah "Tiga Pilar Suci" (Holy Trinity) dari strategi *Smart Money Concepts (SMC)*.
+> [!info] Ikhtisar
+> Jika kamu hanya boleh menggunakan satu buah jurus (setup) untuk bertarung di ganasnya pasar Gold, maka pola inilah yang harus kamu kuasai sampai di luar kepala. Rangkaian kejadian **Sweep -> MSS -> FVG** adalah "Tiga Pilar Suci" (Holy Trinity) dari strategi *Smart Money Concepts (SMC)*.
 
 Ini adalah sebuah pola mekanis. Artinya, ia bekerja seperti daftar periksa (checklist). Jika satu bagian saja tidak ada di *chart*, maka kamu tidak boleh masuk pasar. Mari kita bedah ketiga langkah ini satu per satu agar kamu tahu persis kapan harus menarik pelatuk.
 
@@ -49,7 +46,3 @@ Bayangkan kamu sedang mengintai chart Gold M5 di awal Sesi New York:
 4. Harga kemudian turun perlahan, menyentuh FVG-mu (order Buy aktif), lalu kembali meledak naik dengan kuat menuju *Take Profit*-mu.
 
 Pola mekanis **Sweep -> MSS -> FVG** ini terbentuk hampir setiap malam di XAUUSD. Kamu tidak perlu mengetahui segala macam indikator yang rumit; cukup latih matamu untuk jeli melihat urutan ketiga peristiwa ini secara beruntun, dan rasakan bagaimana akurasi *trading*-mu meningkat secara drastis.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← XAUUSD New York Model](../bagian-10-xauusd-playbook/07-xauusd-new-york-model.html)[Daftar Materi](../daftar-materi.html)[XAUUSD Scalping M15, M5, M1 →](../bagian-10-xauusd-playbook/09-xauusd-scalping-m15-m5-m1.html)

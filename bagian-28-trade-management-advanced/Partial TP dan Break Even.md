@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 28 — Trade Management Advanced](index.html)
-
-Bagian 28 — Trade Management Advanced
-
 # [[Partial TP dan Break Even]]
 
-Halo, selamat datang di materi **Partial TP (Take Profit) dan Break Even (BE)**! Sampai di titik ini, kamu sudah memahami banyak sekali teori tentang struktur pasar (Market Structure), likuiditas, [[Order Block]], hingga [[Fair Value Gap]]. Namun, mari kita bicara jujur: seberapa sering kamu mendapatkan *setup* yang sempurna, profit sudah berjalan lumayan, tapi pada akhirnya berbalik arah dan menyentuh Stop Loss (SL)? Sakit, kan?
+> [!info] Ikhtisar
+> Halo, selamat datang di materi **Partial TP (Take Profit) dan Break Even (BE)**! Sampai di titik ini, kamu sudah memahami banyak sekali teori tentang struktur pasar (Market Structure), likuiditas, [[Order Block]], hingga [[Fair Value Gap]]. Namun, mari kita bicara jujur: seberapa sering kamu mendapatkan *setup* yang sempurna, profit sudah berjalan lumayan, tapi pada akhirnya berbalik arah dan menyentuh Stop Loss (SL)? Sakit, kan?
 
 Itulah mengapa kita memasuki ranah **Trade Management Advanced**. Bagian ini bukan lagi soal *"di mana saya harus masuk (entry)?"* melainkan *"apa yang harus saya lakukan setelah saya berada di dalam pasar?"*. Trade management adalah nyawa dari seorang trader profesional. Strategi entry terbaik sekalipun tidak akan menghasilkan akun yang bertumbuh jika tidak dibarengi dengan kemampuan manajemen posisi yang baik.
 
@@ -22,8 +19,6 @@ Dalam metode SMC dan ICT, kita sering kali menargetkan *Risk to Reward* (RR) yan
 
 Di setiap ayunan inilah ada risiko market bisa berbalik total. Dengan mengambil Partial TP di area logis (seperti target likuiditas terdekat), kita mengurangi tekanan psikologis. Kalaupun harga berbalik menyentuh SL atau Break Even, kita sudah *profit* di trade tersebut.
 
-**Catatan Amy:** Banyak trader terjebak pada ego ingin memamerkan hasil RR 1:10 penuh. Jangan biarkan ego menghancurkan akunmu. "Pecundang akan fokus pada seberapa banyak uang yang bisa mereka menangkan, pemenang fokus pada seberapa banyak uang yang bisa mereka lindungi." Selalu amankan sebagian keuntunganmu!
-
 ## 2. Di Mana Kita Harus Melakukan Partial TP?
 
 Dalam konsep ICT/SMC, kita tidak melakukan Partial TP secara asal atau hanya berdasarkan *feeling*. Kita menggunakan area yang memiliki probabilitas tinggi untuk menyebabkan harga bereaksi atau berbalik. Berikut adalah titik-titik krusial untuk mengambil sebagian profit:
@@ -40,7 +35,8 @@ Terkadang harga berbalik tajam ketika menyentuh *[[Breaker Block]]* dari sisi ya
 
 Dalam ICT, waktu sangat penting. Jika kamu *hold* posisi buy dari *[[London Session]]* dan sebentar lagi memasuki *New York [[Killzone]]*, akan sangat bijak jika kamu mengambil Partial TP sebelum volatilitas NY terjadi. Sering kali NY session akan membuat *[[Judas Swing]]* (pergerakan palsu) yang bisa saja menyapu posisimu sebelum kembali searah.
 
-**Penting:** Jangan melakukan Partial TP terlalu dini sebelum harga mencapai target logis pertamanya. Mengambil 50% profit di RR 1:0.5 akan merusak *win-rate expectancy* kamu dalam jangka panjang. Idealnya, Partial TP pertama dilakukan setidaknya pada RR 1:1 atau 1:2.
+> [!warning]
+> Jangan melakukan Partial TP terlalu dini sebelum harga mencapai target logis pertamanya. Mengambil 50% profit di RR 1:0.5 akan merusak *win-rate expectancy* kamu dalam jangka panjang. Idealnya, Partial TP pertama dilakukan setidaknya pada RR 1:1 atau 1:2.
 
 ## 3. Seni Memindahkan Stop Loss ke Break Even (BE)
 
@@ -80,12 +76,12 @@ Mari kita lihat bagaimana proses ini berjalan dalam satu skenario lengkap.
 4. **Break Even:** Karena harga sudah menembus *swing high* yang valid, kamu memindahkan SL dari 1.0480 menjadi 1.0501 (Break Even). Sisa posisi 0.5 Lot kini berstatus *Risk-Free*.
 5. **Hasil Akhir:** Jika harga lanjut ke 1.0580, sisa 0.5 Lot-mu akan take profit penuh. Jika harga tiba-tiba berbalik dan mengenai 1.0501, kamu keluar tanpa kerugian pada sisa lot, namun kamu sudah mengantongi profit dari Partial TP sebelumnya. Kamu menang!
 
-**Catatan Amy:** Jangan pernah menyesali *trade* yang berbalik mengenai BE setelah kamu mengambil Partial TP. Rasa takut tertinggal (FOMO) dan rasa serakah (Greed) adalah musuh terbesar di tahap ini. Fokuslah pada kedisiplinan mengeksekusi rencana *Trade Management*-mu. Konsistensi dalam melindungi modal adalah kunci kebebasan finansial di trading.
-
 Dengan menguasai [[Partial TP dan Break Even]], kamu tidak hanya melindungi modalmu secara matematis, tetapi juga melindungi mentalmu dari fluktuasi emosi saat melihat *floating profit* yang besar tiba-tiba menghilang. Berlatihlah di akun demo untuk membiasakan refleks mekanikal ini sebelum menerapkannya dengan uang sungguhan. Di materi selanjutnya, kita akan membahas lebih dalam mengenai kapan saat yang tepat untuk *Hold* posisi secara maksimal dan kapan harus *Close Manual* sebelum menyentuh target.
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← Entry Terlambat dan RR Rusak](../bagian-27-no-trade-advanced/03-entry-terlambat-dan-rr-rusak.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan Hold dan Close Manual →](02-kapan-hold-dan-close-manual.html)
+> [!tip] Pesan Mentor
+> Banyak trader terjebak pada ego ingin memamerkan hasil RR 1:10 penuh. Jangan biarkan ego menghancurkan akunmu. "Pecundang akan fokus pada seberapa banyak uang yang bisa mereka menangkan, pemenang fokus pada seberapa banyak uang yang bisa mereka lindungi." Selalu amankan sebagian keuntunganmu!
+
+> [!tip] Pesan Mentor
+> Jangan pernah menyesali *trade* yang berbalik mengenai BE setelah kamu mengambil Partial TP. Rasa takut tertinggal (FOMO) dan rasa serakah (Greed) adalah musuh terbesar di tahap ini. Fokuslah pada kedisiplinan mengeksekusi rencana *Trade Management*-mu. Konsistensi dalam melindungi modal adalah kunci kebebasan finansial di trading.

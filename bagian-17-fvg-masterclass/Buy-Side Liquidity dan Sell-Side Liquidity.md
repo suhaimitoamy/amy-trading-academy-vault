@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 17 — Advanced Liquidity Mapping](index.html)
-
-Bagian 17 — Advanced Liquidity Mapping
-
 # [[Buy-Side Liquidity dan Sell-Side Liquidity]]
 
-**Analogi gampangnya:** Bayangkan market seperti orang yang mau mengambil barang di rak. Kadang dia cuma menyentuh rak, kadang mengambil satu barang, dan kadang memborong sampai rak kosong. Sweep, grab, dan run juga seperti itu: bentuknya mirip, tapi niatnya berbeda.
+> [!info] Ikhtisar
+> **Analogi gampangnya:** Bayangkan market seperti orang yang mau mengambil barang di rak. Kadang dia cuma menyentuh rak, kadang mengambil satu barang, dan kadang memborong sampai rak kosong. Sweep, grab, dan run juga seperti itu: bentuknya mirip, tapi niatnya berbeda.
 
 ## 1. Buy-Side Liquidity
 
@@ -64,8 +61,3 @@ Membaca semua break sebagai perubahan arah. Struktur kecil bisa berubah tanpa me
 ## Kesimpulan Bab
 
 Struktur membantu membaca arah, sedangkan liquidity membantu membaca target. Keduanya harus dipakai bersama.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[Daftar Materi](../daftar-materi.html)
-[Equal Highs dan Equal Lows →](02-equal-highs-dan-equal-lows.html)

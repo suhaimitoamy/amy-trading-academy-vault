@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 17 — Advanced Liquidity Mapping](index.html)
-
-Bagian 17 — Advanced Liquidity Mapping
-
 # [[Internal dan External Liquidity]] (Memetakan Target Kecil vs Target Besar)]]
 
-**Analogi Amy:** "Pasar bergerak seperti ombak di lautan; ada riak kecil di permukaan dan ada arus besar di kedalaman. Memahami perbedaan antara liquidity internal dan eksternal adalah kunci untuk mengetahui apakah harga sedang melakukan koreksi sementara atau sedang menuju tujuan akhirnya."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Pasar bergerak seperti ombak di lautan; ada riak kecil di permukaan dan ada arus besar di kedalaman. Memahami perbedaan antara liquidity internal dan eksternal adalah kunci untuk mengetahui apakah harga sedang melakukan koreksi sementara atau sedang menuju tujuan akhirnya."
 
 ## Area Bagus Tetap Butuh Ukuran yang Masuk Akal
 
@@ -388,9 +385,3 @@ Dengan memahami kasta liquidity ini, kamu tidak lagi menjadi trader yang buta te
 ## Catatan
 
 *Konsep ini adalah jembatan penting menuju pembahasan struktur yang lebih dalam. Pastikan kamu benar-benar bisa membedakan mana high/low yang hanya target kecil di dalam range, dan mana yang menjadi target besar di luar struktur aktif.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Draw on Liquidity](03-draw-on-liquidity.html)
-[Daftar Materi](../daftar-materi.html)
-[Liquidity Void dan Cara Mengisinya (Memahami Imbalance Harga yang Impulsif) →](05-liquidity-void-dan-cara-mengisinya-memahami-imbalance-harga-yang-impulsi.html)

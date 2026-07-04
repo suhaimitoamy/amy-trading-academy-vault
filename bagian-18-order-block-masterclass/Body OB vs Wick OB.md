@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 18 — [[Order Block]] Masterclass]([[index.html]])
-
-Bagian 18 — [[Order Block]] Masterclass
-
 # [[Body OB vs Wick OB]]
 
-Selamat datang kembali di **[[Order Block]] Masterclass**! Setelah kita mampu mengidentifikasi mana [[Order Block]] yang valid dan mana yang hanya jebakan (SMT), pertanyaan selanjutnya yang paling sering ditanyakan oleh trader adalah: *"Di bagian candle mana tepatnya saya harus meletakkan entry? Apakah di badan (body) candle, atau di sumbu (wick)-nya?"*.
+> [!info] Ikhtisar
+> Selamat datang kembali di **[[Order Block]] Masterclass**! Setelah kita mampu mengidentifikasi mana [[Order Block]] yang valid dan mana yang hanya jebakan (SMT), pertanyaan selanjutnya yang paling sering ditanyakan oleh trader adalah: *"Di bagian candle mana tepatnya saya harus meletakkan entry? Apakah di badan (body) candle, atau di sumbu (wick)-nya?"*.
 
 Pertanyaan ini mungkin terdengar sederhana, namun jawabannya menentukan seberapa akurat tingkat eksekusi Anda. Mengetahui kapan harus menggunakan Body dan kapan harus menggunakan Wick akan membedakan antara Anda mendapatkan entry "sniper" (zero drawdown) dengan Anda tertinggal kereta karena harga tidak menyentuh limit order Anda. Mari kita kupas tuntas anatomi dari sebuah [[Order Block]].
 
@@ -15,8 +12,6 @@ Sebelum kita memutuskan mana yang akan digunakan, kita harus kembali ke dasar ba
 **Body (Badan Candle)** merepresentasikan volume murni. Ini adalah kesepakatan harga di mana sebagian besar transaksi terjadi selama periode waktu tersebut. Body adalah "daging" dari pergerakan. Di situlah institusi telah mengunci pesanan mereka.
 
 **Wick (Sumbu/Ekor Candle)** merepresentasikan penolakan harga (rejection) atau manipulasi ekstrem. Wick adalah area di mana harga bergerak cepat, mengambil likuiditas, dan langsung ditarik kembali. Dalam konsep SMC, sebuah wick panjang sering kali menyembunyikan [[Order Block]] di timeframe yang jauh lebih kecil (LTF). Misalnya, sumbu panjang di Timeframe H4, jika Anda turun (zoom-in) ke Timeframe M15, bentuknya adalah sebuah body [[Order Block]] yang utuh.
-
-**Catatan Amy:** Sebuah prinsip ICT yang sangat kuat adalah: *"Bodies tell the story, wicks do the damage."* (Badan candle menceritakan tren utama, sumbu candle yang melakukan perusakan/pengambilan likuiditas).
 
 ## Kapan Menggunakan Body [[Order Block]]?
 
@@ -32,7 +27,8 @@ Jika candle terakhir sebelum pergerakan impulsif (misalnya candle bearish terakh
 
 Saat tren sedang bergerak sangat kuat dan agresif, pullback (koreksi harga) seringkali sangat dangkal. Harga hanya butuh menyentuh area paling atas dari body OB (untuk setup Buy) sekadar untuk mengambil sisa pesanan kecil sebelum langsung melesat kembali. Jika Anda ngotot menunggu harga masuk lebih dalam ke area wick bawah, Anda akan sering tertinggal momen.
 
-**Penting:** Ketika Anda menggunakan Body OB untuk entry, Stop Loss (SL) **harus selalu** diletakkan beberapa pips di bawah ujung Wick terjauh dari OB tersebut, *bukan* di bawah body. Memberi ruang bernapas untuk SL sangat krusial untuk menghindari lonjakan *spread*.
+> [!warning]
+> Ketika Anda menggunakan Body OB untuk entry, Stop Loss (SL) **harus selalu** diletakkan beberapa pips di bawah ujung Wick terjauh dari OB tersebut, *bukan* di bawah body. Memberi ruang bernapas untuk SL sangat krusial untuk menghindari lonjakan *spread*.
 
 ## Kapan Menggunakan Wick (Sumbu) Sebagai OB Utama?
 
@@ -65,8 +61,5 @@ Sebagai kesimpulan, tidak ada jawaban kaku apakah harus selalu pakai Body atau s
 
 Setelah kita membedah OB secara mendalam, di materi berikutnya kita akan menghadapi perdebatan terpanas dalam dunia SMC: Jika dalam satu area terdapat OB dan juga FVG, mana yang lebih kuat dan mana yang harus kita pilih untuk menempatkan entry? Mari kita siapkan catatan dan lanjut ke pelajaran selanjutnya!
 
-Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
-
-[← OB Valid vs OB Palsu](01-ob-valid-vs-ob-palsu.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan OB Lebih Kuat dari FVG →](03-kapan-ob-lebih-kuat-dari-fvg.html)
+> [!tip] Pesan Mentor
+> Sebuah prinsip ICT yang sangat kuat adalah: *"Bodies tell the story, wicks do the damage."* (Badan candle menceritakan tren utama, sumbu candle yang melakukan perusakan/pengambilan likuiditas).

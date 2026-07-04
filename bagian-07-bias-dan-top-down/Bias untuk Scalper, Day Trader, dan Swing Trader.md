@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 07 — Bias dan Top Down](index.html)
-
-Bagian 07 — Bias dan Top Down
-
 # [[Bias untuk Scalper, Day Trader, dan Swing Trader]]
 
-Setiap trader punya gaya dan preferensi masing-masing. Ada yang suka menahan posisi berhari-hari (Swing), ada yang menutup posisi sebelum pasar tutup setiap hari (Day Trader), dan ada yang cuma masuk pasar hitungan menit (Scalper). Karena target dan waktu tahan posisinya berbeda, **cara menggunakan Daily Bias juga harus disesuaikan.**
+> [!info] Ikhtisar
+> Setiap trader punya gaya dan preferensi masing-masing. Ada yang suka menahan posisi berhari-hari (Swing), ada yang menutup posisi sebelum pasar tutup setiap hari (Day Trader), dan ada yang cuma masuk pasar hitungan menit (Scalper). Karena target dan waktu tahan posisinya berbeda, **cara menggunakan Daily Bias juga harus disesuaikan.**
 
 Salah satu kesalahan paling konyol yang sering dilakukan pemula adalah: masuk pasar sebagai Scalper, tapi pas posisi *floating minus*, mendadak berubah pikiran jadi Swing Trader dengan alasan, "Wah, daily bias-nya masih mendukung kok!" Ini adalah resep instan untuk menghancurkan akunmu.
 
@@ -41,7 +38,3 @@ Scalper adalah sniper yang bergerak cepat. Mereka mengincar profit kecil-kecil (
 Sebelum pusing menentukan bias, tanyakan dulu pada dirimu: **Kamu tipe trader yang mana?** Apakah kamu punya waktu luang berjam-jam untuk pantau chart (Scalper/Day Trader), atau kamu sibuk kerja dan cuma bisa lihat chart pagi/malam hari (Swing)?
 
 Sesuaikan penggunaan timeframe bias dengan waktu luang dan ketahanan mentalmu. Jangan mencoba memakai baju yang ukurannya tidak pas untuk tubuhmu.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Bias Bukan Ramalan](../bagian-07-bias-dan-top-down/02-bias-bukan-ramalan.html)[Daftar Materi](../daftar-materi.html)[IRL dan ERL untuk Bias →](../bagian-07-bias-dan-top-down/04-irl-erl-untuk-bias.html)

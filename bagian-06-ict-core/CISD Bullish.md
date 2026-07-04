@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 06 — ICT Core](index.html)
-
-Bagian 06 — ICT Core
-
 # [[CISD Bullish]]
 
-Sekarang mari kita bedah bentuk spesifik dari **[[CISD Bullish]]** (Change in State of Delivery ke arah naik). Ini adalah sinyal pertama yang memberitahu kita bahwa market mungkin sudah lelah turun dan siap untuk memantul ke atas.
+> [!info] Ikhtisar
+> Sekarang mari kita bedah bentuk spesifik dari **[[CISD Bullish]]** (Change in State of Delivery ke arah naik). Ini adalah sinyal pertama yang memberitahu kita bahwa market mungkin sudah lelah turun dan siap untuk memantul ke atas.
 
 ## Syarat Terjadinya [[CISD Bullish]]
 
@@ -33,8 +30,5 @@ Kalau kamu sudah melihat [[CISD Bullish]] yang valid di Timeframe Kecil (misal M
 
 **Peringatan:** Kalau gerakan naik yang menembus candle bearish itu gerakannya pelan-pelan (cuma candle kecil-kecil, tidak ada FVG, tidak ada Displacement), lupakan saja. CISD yang bagus selalu ditandai dengan gerakan energi yang besar (Displacement) dari institusi.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Change in State of Delivery](../bagian-06-ict-core/05-change-in-state-of-delivery.html)
-[Daftar Materi](../daftar-materi.html)
 [CISD Bearish →](../bagian-06-ict-core/07-cisd-bearish.html)

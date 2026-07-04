@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 20 — FVG, OB, CE & IFVG Decision Model](index.html)
-
-Bagian 20 — FVG, OB, CE & IFVG Decision Model
-
 # Inversion [[Fair Value Gap]] (IFVG): Saat [[Support]] Menjadi [[Resistance]]
 
-**Analogi Amy:** "Market tidak selalu menghormati area yang kita gambar. Namun, saat sebuah area imbalance ditembus, ia tidak hilang begitu saja—ia seringkali berubah fungsi menjadi senjata bagi arah yang berlawanan."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Market tidak selalu menghormati area yang kita gambar. Namun, saat sebuah area imbalance ditembus, ia tidak hilang begitu saja—ia seringkali berubah fungsi menjadi senjata bagi arah yang berlawanan."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -363,9 +360,3 @@ Lakukan hal yang sama pada **Bearish FVG** yang berubah menjadi [[Support|suppor
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Entry hanya karena melihat OB atau FVG, tanpa mengecek bias, premium-discount, session, dan target liquidity.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Consequent Encroachment (CE): Presisi di Jantung Imbalance](03-consequent-encroachment-ce-presisi-di-jantung-imbalance.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan FVG Lebih Kuat daripada OB? Memilih Senjata yang Tepat →](05-kapan-fvg-lebih-kuat-daripada-ob-memilih-senjata-yang-tepat.html)

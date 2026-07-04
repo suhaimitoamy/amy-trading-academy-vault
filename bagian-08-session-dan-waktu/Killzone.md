@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 08 — Session dan Waktu](index.html)
-
-Bagian 08 — Session dan Waktu
-
 # [[Killzone]]
 
 ## Membidik di Waktu yang Tepat: [[Killzone]]
 
-Dalam dunia militer, **[[Killzone]]** adalah area spesifik di mana penyergapan dilakukan karena memberikan keuntungan taktis maksimal. Dalam trading, konsep [[Killzone]] (populer dalam metode ICT/SMC) merujuk pada jendela waktu yang sangat sempit dan spesifik di mana probabilitas munculnya setup berkualitas tinggi (A+ Setup) sangatlah besar.
+> [!info] Ikhtisar
+> Dalam dunia militer, **[[Killzone]]** adalah area spesifik di mana penyergapan dilakukan karena memberikan keuntungan taktis maksimal. Dalam trading, konsep [[Killzone]] (populer dalam metode ICT/SMC) merujuk pada jendela waktu yang sangat sempit dan spesifik di mana probabilitas munculnya setup berkualitas tinggi (A+ Setup) sangatlah besar.
 
 Mengapa kita butuh [[Killzone]]? Karena market tidak bergerak secara efisien selama 24 jam. Algoritma penggerak harga dirancang untuk melakukan tugas utamanya (seperti menyapu likuiditas atau berekspansi) hanya pada jam-jam tertentu. Di luar jam tersebut, market seringkali hanya bergerak *choppy* (naik-turun lambat) dan penuh jebakan.
 
@@ -44,5 +41,3 @@ Agar strategi ini berhasil, Anda harus disiplin. Berikut adalah aturan yang waji
 2. **Jangan Paksa Menarik Pelatuk:** Jika jendela waktu [[Killzone]] sudah habis (misal sudah lewat jam 10 pagi waktu NY) dan tidak ada setup yang masuk akal, tutup laptop Anda. Jangan mencari-cari alasan untuk masuk posisi. Besok market masih buka.
 
 **Ingat:** Waktu adalah filter terbaik. Level [[Support]]/[[Resistance]] atau Supply/Demand sehebat apa pun akan mudah tembus jika diuji pada waktu yang salah, namun akan sangat kuat jika dihormati tepat di dalam [[Killzone]].
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.

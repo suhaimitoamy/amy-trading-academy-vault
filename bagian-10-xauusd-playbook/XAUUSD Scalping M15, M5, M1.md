@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 10 — XAUUSD Playbook](index.html)
-
-Bagian 10 — XAUUSD Playbook
-
 # [[XAUUSD Scalping M15, M5, M1]]
 
-Banyak *trader* pemula yang mengira *scalping* berarti membuka chart 1 Menit (M1), memelototi pergerakan naik turun *tick*, lalu menekan tombol *Buy* atau *Sell* setiap kali melihat indikator bersilangan. Itu bukanlah *scalping* profesional, itu adalah berjudi buta dengan pergerakan acak (noise) pasar. Di instrumen seliar Gold, cara seperti itu akan membuat akunmu margin call (MC) dalam hitungan jam.
+> [!info] Ikhtisar
+> Banyak *trader* pemula yang mengira *scalping* berarti membuka chart 1 Menit (M1), memelototi pergerakan naik turun *tick*, lalu menekan tombol *Buy* atau *Sell* setiap kali melihat indikator bersilangan. Itu bukanlah *scalping* profesional, itu adalah berjudi buta dengan pergerakan acak (noise) pasar. Di instrumen seliar Gold, cara seperti itu akan membuat akunmu margin call (MC) dalam hitungan jam.
 
 *Scalping* yang benar dan presisi membutuhkan kerja sama dari tiga *Timeframe* (TF) yang berbeda. Kita menyebutnya **Multi-Timeframe Analysis**. Mari kita pelajari struktur komando ketiganya: **M15 sebagai Bos penentu arah, M5 sebagai Filter konfirmasi, dan M1 sebagai Pelatuk (Trigger) sniper.**
 
@@ -46,7 +43,3 @@ Setelah kamu melihat konfirmasi tanda reaksi yang valid di M5, turunlah selangka
 Di ruang hampa (tanpa sandaran POI besar), TF M1 adalah pembohong besar. Ia akan terus-menerus membentuk ilusi MSS palsu ke atas dan ke bawah setiap 5 menit. Jika kamu mudah tergoda *entry* pada setiap MSS di M1 tanpa dukungan landasan TF besar, akunmu akan luluh lantak tergerus *Stop Loss* berkali-kali.   
   
 **Ingat Hukumnya: Pola M1 HANYA VALID jika ia terbentuk DI DALAM Kotak M15!**
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← XAUUSD Sweep, MSS, FVG](../bagian-10-xauusd-playbook/08-xauusd-sweep-mss-fvg.html)[Daftar Materi](../daftar-materi.html)[Cara Menentukan SL/TP Gold →](../bagian-10-xauusd-playbook/10-cara-menentukan-sl-tp-gold.html)

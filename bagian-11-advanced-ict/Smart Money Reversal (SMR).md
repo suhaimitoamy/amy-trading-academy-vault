@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 11 — Advanced ICT](index.html)
-
-Bagian 11 — Advanced ICT
-
 # [[Smart Money Reversal (SMR)]]
 
-Di bab sebelumnya, kita sudah membahas struktur lengkap dari [[Buy Model dan Sell Model]]. Keduanya memiliki satu titik kritis yang menjadi penentu arah: **[[Smart Money Reversal (SMR)]]**.
+> [!info] Ikhtisar
+> Di bab sebelumnya, kita sudah membahas struktur lengkap dari [[Buy Model dan Sell Model]]. Keduanya memiliki satu titik kritis yang menjadi penentu arah: **[[Smart Money Reversal (SMR)]]**.
 
 SMR adalah titik di mana tren "palsu" (sisi kiri kurva) berakhir, dan tren "sebenarnya" (sisi kanan kurva) dimulai. Ini adalah momen saat "Uang Pintar" (Institusi/Algoritma) masuk ke pasar secara masif untuk membalikkan arah.
 
@@ -45,7 +42,3 @@ Trader ICT yang cerdas tidak peduli dengan titik absolut terbawah atau teratas. 
 5. Lakukan entry di sana dengan Stop Loss di bawah ayunan terendah SMR. Targetkan Original Consolidation.
 
 **Ingat:** SMR adalah saklar yang mengubah mode market dari akumulasi/distribusi menjadi ekspansi ke arah yang berlawanan. Jika kamu bisa mengidentifikasi saklar ini dengan benar, 80% pekerjaan analisamu sudah selesai.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Buy Model dan Sell Model](../bagian-11-advanced-ict/02-buy-model-sell-model.html)[Daftar Materi](../daftar-materi.html)[Stair Step Pattern →](../bagian-11-advanced-ict/04-stair-step-pattern.html)

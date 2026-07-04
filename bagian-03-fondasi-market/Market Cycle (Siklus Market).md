@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 03 — Fondasi Market](index.html)
-
-Bagian 03 — Fondasi Market
-
 # [[Market Cycle (Siklus Market)]]
 
 ![[06-market-cycle-1782104571812-1.jpg]]
 
-Kalau sebelumnya kita membedah market dari skala kecil (seperti *[[Power of Three]]* di dalam satu candle), sekarang kita akan mundur sedikit (*zoom out*). Kalau kita melihat chart dari kacamata burung (timeframe besar seperti H4 atau Daily), kita akan melihat sebuah pola raksasa yang terus berulang sepanjang masa. Ini disebut **Market Cycle** atau Siklus Market.
+> [!info] Ikhtisar
+> Kalau sebelumnya kita membedah market dari skala kecil (seperti *[[Power of Three]]* di dalam satu candle), sekarang kita akan mundur sedikit (*zoom out*). Kalau kita melihat chart dari kacamata burung (timeframe besar seperti H4 atau Daily), kita akan melihat sebuah pola raksasa yang terus berulang sepanjang masa. Ini disebut **Market Cycle** atau Siklus Market.
 
 ## Musim dalam Trading
 
@@ -54,8 +51,4 @@ Kesalahan terbesar trader retail adalah tidak tahu mereka sedang berada di fase 
 
 Dengan mengenali Market Cycle, kamu tidak akan lagi mengeluh, "Kok setiap aku Buy harga langsung turun? Kok setiap aku Sell harga langsung terbang?" Itu terjadi karena kamu selalu entry di ujung fase Siklus!
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-03-fondasi-market/05-jangan-entry-saat-consolidation.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-03-fondasi-market/07-bos-choch-mss.html)

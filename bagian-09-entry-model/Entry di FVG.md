@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 09 — Entry Model](index.html)
-
-Bagian 09 — Entry Model
-
 # [[Entry di FVG]]
 
-Halo, Sobat Trader! Selamat, kamu telah mencapai salah satu materi paling dinanti. Sampai pada tahap ini, fondasi tradingmu seharusnya sudah cukup kokoh. Kamu sudah belajar cara membaca struktur untuk mengetahui ke mana arah harga akan pergi (*Directional Bias*), dan kamu juga sudah mahir menggunakan meteran sakti (Fibonacci Retracement) untuk memetakan di mana letak area diskon atau premium (*[[Optimal Trade Entry]] / [[OTE]]*). Sekarang, mari kita pecahkan teka-teki terpentingnya: **Kapan tepatnya kita harus menarik pelatuk dan benar-benar menekan tombol Buy atau Sell?**
+> [!info] Ikhtisar
+> Halo, Sobat Trader! Selamat, kamu telah mencapai salah satu materi paling dinanti. Sampai pada tahap ini, fondasi tradingmu seharusnya sudah cukup kokoh. Kamu sudah belajar cara membaca struktur untuk mengetahui ke mana arah harga akan pergi (*Directional Bias*), dan kamu juga sudah mahir menggunakan meteran sakti (Fibonacci Retracement) untuk memetakan di mana letak area diskon atau premium (*[[Optimal Trade Entry]] / [[OTE]]*). Sekarang, mari kita pecahkan teka-teki terpentingnya: **Kapan tepatnya kita harus menarik pelatuk dan benar-benar menekan tombol Buy atau Sell?**
 
 Mengingat area [[OTE]] (antara 0.62 hingga 0.79) itu cukup luas, kita tidak bisa asal menebak di titik mana harga akan berbalik. Kita membutuhkan pelatuk (*trigger*) yang sangat spesifik, akurat, dan memiliki jejak institusi yang kuat. Di sinilah **[[Fair Value Gap]] (FVG)** tampil ke panggung sebagai pahlawan utama kita. FVG adalah salah satu instrumen entry yang paling difavoritkan, paling sering terbentuk di pasar, dan bisa dibilang paling kuat dalam gudang senjata trader SMC dan ICT. Alasannya sederhana: FVG bekerja layaknya magnet raksasa yang secara natural menarik algoritma harga untuk menghampirinya.
 
@@ -57,7 +54,3 @@ Banyak trader pemula yang gigit jari dan menangis histeris karena Stop Loss mere
 Titik Swing Ekstrim ini bertindak sebagai benteng pertahanan terakhir dari sebuah struktur. Jika titik Swing ini sampai jebol oleh harga, maka itu memberikan pesan yang jelas bahwa analisamu memang sudah salah total, dan narasi tren memang belum bersedia berubah arah. Pada titik itulah, kamu berlapang dada dan pantas menerima *loss* yang terukur demi menyelamatkan dan mengamankan modalmu yang lebih besar untuk peluang trading hari esok.
 
 Tugas praktikalmu sekarang: Segera buka chart favoritmu, mulailah mengidentifikasi arah tren secara objektif, cari tarikan dorongan kuat (*Displacement*) yang memecah struktur, dan tandai kotak-kotak FVG cantik yang bersembunyi di dalam area pelukan [[OTE]]. Latihlah mata dan intuisimu setiap hari untuk mengenali pola "Jalan Berlubang" berprobabilitas tinggi ini!
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Fibonacci OTE](../bagian-09-entry-model/06-fibonacci-ote.html)[Daftar Materi](../daftar-materi.html)[Entry di [[Order Block]] →](../bagian-09-entry-model/08-entry-di-order-block.html)

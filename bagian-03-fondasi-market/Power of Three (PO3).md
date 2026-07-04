@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 03 — Fondasi Market](index.html)
-
-Bagian 03 — Fondasi Market
-
 # [[Power of Three (PO3)]]
 
 ![[04-power-of-three-1782101340652-1.jpg]]
 
-Di bab sebelumnya kita sudah membahas tentang siklus AMD (Accumulation, Manipulation, Distribution). Nah, **[[Power of Three (PO3)]]** adalah wujud nyata dari siklus AMD tersebut yang tercetak di dalam satu batang *Candlestick*. Konsep ini pertama kali dipopulerkan dalam metodologi ICT (Inner Circle Trader).
+> [!info] Ikhtisar
+> Di bab sebelumnya kita sudah membahas tentang siklus AMD (Accumulation, Manipulation, Distribution). Nah, **[[Power of Three (PO3)]]** adalah wujud nyata dari siklus AMD tersebut yang tercetak di dalam satu batang *Candlestick*. Konsep ini pertama kali dipopulerkan dalam metodologi ICT (Inner Circle Trader).
 
 Dengan memahami PO3, kamu bisa membedah anatomi sebuah candle dan memprediksi pergerakan market harian dengan akurasi yang menakutkan.
 
@@ -49,8 +46,4 @@ Dengan entry di bawah harga Open pada hari yang Bullish, kamu benar-benar masuk 
 
 Inilah yang membuat [[Power of Three]] disebut sebagai rahasia entry dengan tingkat presisi tinggi layaknya penembak jitu (sniper).
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-03-fondasi-market/03-accumulation-manipulation-distribution.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-03-fondasi-market/05-jangan-entry-saat-consolidation.html)

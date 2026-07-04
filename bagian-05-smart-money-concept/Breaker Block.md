@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 05 — Smart Money Concept](index.html)
-
-Bagian 05 — Smart Money Concept
-
 # [[Breaker Block]]
 
-Dalam trading konvensional, kamu mungkin sering mendengar istilah **"[[Support]] Become [[Resistance]] (SBR)"** atau **"[[Resistance]] Become [[Support]] (RBS)"**. Saat sebuah area [[Support|support]] ditembus kuat ke bawah, ia sering kali berubah fungsi menjadi area [[Resistance|resistance]] yang menahan harga naik.
+> [!info] Ikhtisar
+> Dalam trading konvensional, kamu mungkin sering mendengar istilah **"[[Support]] Become [[Resistance]] (SBR)"** atau **"[[Resistance]] Become [[Support]] (RBS)"**. Saat sebuah area [[Support|support]] ditembus kuat ke bawah, ia sering kali berubah fungsi menjadi area [[Resistance|resistance]] yang menahan harga naik.
 
 Dalam Smart Money Concept (SMC), kita memiliki versi yang jauh lebih spesifik, tajam, dan memiliki probabilitas tinggi dari konsep tersebut, yang dinamakan **[[Breaker Block]]**.
 
@@ -49,7 +46,3 @@ Mari kita luruskan penamaannya agar tidak bingung:
 5. Cek apakah ada **[[Fair Value Gap]] (FVG)** di dekat [[Breaker Block]] tersebut. Jika [[Breaker Block]] sejajar dengan FVG, itu adalah setup dengan probabilitas yang sangat luar biasa tinggi (sering disebut *Unicorn Setup* dalam ICT).
 
 [[Breaker Block]] sangat ampuh saat market sedang dalam fase *Reversal* (pembalikan arah tren besar). Saat tren berbalik, OB-OB lama akan dihancurkan dan bertransformasi menjadi [[Breaker Block]] yang memandu arah tren baru.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← High Probability Order Block](../bagian-05-smart-money-concept/09-high-probability-order-block.html)[Daftar Materi](../daftar-materi.html)[Mitigation Block →](../bagian-05-smart-money-concept/11-mitigation-block.html)

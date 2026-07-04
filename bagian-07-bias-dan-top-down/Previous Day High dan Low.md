@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 07 — Bias dan Top Down](index.html)
-
-Bagian 07 — Bias dan Top Down
-
 # [[Previous Day High dan Low]]
 
-Bagi seorang *Day Trader*, tidak ada level yang lebih penting dan sering dilihat setiap harinya selain **Previous Day High (PDH)** dan **Previous Day Low (PDL)**. Kedua level ini adalah kompas harianmu. Jika kamu membuka chart di pagi hari dan belum menandai level tertinggi dan terendah dari pergerakan harga kemarin, kamu ibarat mengemudi dengan mata tertutup.
+> [!info] Ikhtisar
+> Bagi seorang *Day Trader*, tidak ada level yang lebih penting dan sering dilihat setiap harinya selain **Previous Day High (PDH)** dan **Previous Day Low (PDL)**. Kedua level ini adalah kompas harianmu. Jika kamu membuka chart di pagi hari dan belum menandai level tertinggi dan terendah dari pergerakan harga kemarin, kamu ibarat mengemudi dengan mata tertutup.
 
 ## Kenapa PDH dan PDL Sangat Penting?
 
@@ -48,7 +45,3 @@ Level ini sangat ampuh jika digabungkan dengan bias harianmu (yang sudah dibahas
 * Jika **Daily Bias = BEARISH**: Kamu berharap harga naik dulu mengambil PDH di awal sesi. Setelah PDH disapu, harga akan dibanting turun, dan targetmu adalah PDL.
 
 Dengan menguasai PDH dan PDL, kamu tidak akan lagi bingung di mana mencari *entry point* yang akurat dan di mana meletakkan target *Take Profit* yang masuk akal setiap harinya.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← IRL dan ERL untuk Bias](../bagian-07-bias-dan-top-down/04-irl-erl-untuk-bias.html)[Daftar Materi](../daftar-materi.html)[Daily Candle [[OHLC dan OLHC]] →](../bagian-07-bias-dan-top-down/06-daily-candle-ohlc-olhc.html)

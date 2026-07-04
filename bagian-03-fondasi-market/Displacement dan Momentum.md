@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 03 — Fondasi Market](index.html)
-
-Bagian 03 — Fondasi Market
-
 # [[Displacement dan Momentum]]
 
 ![[08-displacement-dan-momentum-1782176308111-1.jpg]]
 
-Di bab sebelumnya kita belajar bahwa [[Market Structure Shift]] (MSS) tidak akan sah kalau tidak ada **Displacement**. Tapi sebenarnya, apa sih wujud Displacement itu di dalam chart? Dan kenapa ini jadi kunci rahasia trader SMC/ICT?
+> [!info] Ikhtisar
+> Di bab sebelumnya kita belajar bahwa [[Market Structure Shift]] (MSS) tidak akan sah kalau tidak ada **Displacement**. Tapi sebenarnya, apa sih wujud Displacement itu di dalam chart? Dan kenapa ini jadi kunci rahasia trader SMC/ICT?
 
 Sederhananya: Displacement adalah bukti otentik alias "sidik jari" bahwa Institusi Besar (Smart Money) baru saja masuk ke dalam pasar.
 
@@ -53,8 +50,4 @@ Sebagai trader retail yang cerdas, kita tidak bertugas memicu ledakan harga. Kit
 
 Ketika kamu melihat Displacement menjebol struktur (MSS), jangan langsung melompat mengejarnya. Biarkan harga lari. Tunggu sampai harga tersebut *kehabisan napas* dan kembali mundur pelan-pelan (Retracement) ke arah jejak ban atau asap tebal tadi (area FVG). Di situlah kita pasang posisi, bersiap menumpang saat harga kembali melesat kencang searah dorongan awalnya.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-03-fondasi-market/07-bos-choch-mss.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-04-liquidity/01-apa-itu-liquidity.html)

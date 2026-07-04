@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 18 — Advanced Sweep & Delivery Model](index.html)
-
-Bagian 18 — Advanced Sweep & Delivery Model
-
 # [[Apa Itu Liquidity]] Grab? (Reaksi Awal Setelah Sapuan)
 
-**Analogi Amy:** "Setelah sapuan terjadi, pasar sering memberikan reaksi awal. [[Liquidity Grab]] adalah momen ketika harga baru saja mengambil liquidity, tetapi belum memberikan konfirmasi penuh bahwa pergerakan besar berikutnya benar-benar siap dimulai."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Setelah sapuan terjadi, pasar sering memberikan reaksi awal. [[Liquidity Grab]] adalah momen ketika harga baru saja mengambil liquidity, tetapi belum memberikan konfirmasi penuh bahwa pergerakan besar berikutnya benar-benar siap dimulai."
 
 ## Gerakan Besar Belum Tentu Gerakan Benar
 
@@ -396,9 +393,3 @@ Saat kamu mulai memahami **[[Liquidity Grab]]**, kamu akan menjadi trader yang j
 ## Catatan
 
 *Bab ini adalah jembatan penting antara sweep dan delivery. Pastikan kamu benar-benar bisa membedakan antara reaksi awal yang masih rapuh dan pergerakan yang sudah matang, karena di bab berikutnya pembahasan akan naik ke tahap saat market benar-benar mulai “berlari” menuju target berikutnya.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Apa Itu Liquidity]] Sweep? (Seni Membaca [[Liquidity Sweep]])](01-apa-itu-liquidity-sweep-seni-membaca-sapuan-liquidity.html)
-[Daftar Materi](../daftar-materi.html)
-[Apa itu [[Liquidity Run]]? (Momen Harga Mulai Berlari) →](03-apa-itu-liquidity-run-momen-harga-mulai-berlari.html)

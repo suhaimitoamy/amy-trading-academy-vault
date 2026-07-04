@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 19 — POI Selection Masterclass](index.html)
-
-Bagian 19 — POI Selection Masterclass
-
 # [[Kapan POI Diabaikan]]? Seni Memilih yang Terbaik
 
-**Analogi Amy:** "Bukanlah setiap sinyal yang harus kamu ikuti, melainkan kemampuan untuk membedakan antara bisikan pasar yang penting dan kebisingan yang menyesatkan. Trader yang bijak tahu kapan harus bertindak, dan yang lebih penting, kapan harus diam."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Bukanlah setiap sinyal yang harus kamu ikuti, melainkan kemampuan untuk membedakan antara bisikan pasar yang penting dan kebisingan yang menyesatkan. Trader yang bijak tahu kapan harus bertindak, dan yang lebih penting, kapan harus diam."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -345,9 +342,3 @@ Latihan ini akan membantu kamu membangun kebiasaan memilih hanya area terbaik.
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Entry hanya karena melihat OB atau FVG, tanpa mengecek bias, premium-discount, session, dan target liquidity.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Memilih POI yang Benar: Seni Menyaring Peluang](01-memilih-poi-yang-benar-seni-menyaring-peluang.html)
-[Daftar Materi](../daftar-materi.html)
-[POI Utama vs POI Sekunder: Hierarki Peluang di Chart kamu →](03-poi-utama-vs-poi-sekunder-hierarki-peluang-di-chart-kamu.html)

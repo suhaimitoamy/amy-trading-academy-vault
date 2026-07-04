@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 19 — POI Selection Masterclass](index.html)
-
-Bagian 19 — POI Selection Masterclass
-
 # [[Rejection Block dan Vacuum Block]]
 
-**Analogi Amy:** "Market tidak selalu bergerak dengan rapi. Kadang ia menolak harga dengan sangat keras, kadang ia melesat terlalu cepat sampai meninggalkan ruang kosong. Dua jejak ini sering diabaikan, padahal justru sangat penting untuk membaca niat market."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Market tidak selalu bergerak dengan rapi. Kadang ia menolak harga dengan sangat keras, kadang ia melesat terlalu cepat sampai meninggalkan ruang kosong. Dua jejak ini sering diabaikan, padahal justru sangat penting untuk membaca niat market."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -374,8 +371,3 @@ Untuk masing-masing contoh, catat:
 * apakah ada displacement lanjutan
 * apakah area itu berada di premium/discount yang sehat
 * bagaimana harga bereaksi saat kembali ke area tersebut
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Volume Imbalance dan Gap]] Analysis](07-volume-imbalance-dan-gap-analysis.html)
-[Daftar Materi](../daftar-materi.html)

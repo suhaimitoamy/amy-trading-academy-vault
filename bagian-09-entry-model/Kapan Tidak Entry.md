@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 09 — Entry Model](index.html)
-
-Bagian 09 — Entry Model
-
 # [[Kapan Tidak Entry]]
 
-Di dunia trading, ada satu keahlian level "dewa" yang jarang disadari oleh para pemula, yaitu: **Keahlian untuk diam dan tidak menekan tombol entry sama sekali.** Memang terdengar aneh. Namanya juga "trader" (pedagang), bukankah seharusnya kita terus bertransaksi? Jawabannya adalah sebuah "Tidak" yang sangat tegas.
+> [!info] Ikhtisar
+> Di dunia trading, ada satu keahlian level "dewa" yang jarang disadari oleh para pemula, yaitu: **Keahlian untuk diam dan tidak menekan tombol entry sama sekali.** Memang terdengar aneh. Namanya juga "trader" (pedagang), bukankah seharusnya kita terus bertransaksi? Jawabannya adalah sebuah "Tidak" yang sangat tegas.
 
 Banyak pemula yang kecanduan klik Buy dan Sell. Buka chart, langsung gatal ingin masuk posisi. Lihat candle hijau sedikit, langsung buy. Lihat candle merah panjang, langsung sell. Perilaku ini bukan trading, melainkan berjudi. Trader profesional tahu persis bahwa melindungi modal jauh lebih penting daripada memaksakan diri mencari peluang yang sebenarnya tidak ada. Terkadang, posisi terbaik adalah *tidak punya posisi (flat/no position)*.
 
@@ -28,8 +25,6 @@ Kalender ekonomi adalah sahabat terbaik trader. Jika ada jadwal rilis berita bes
 
 Saat berita besar keluar, likuiditas bisa mengering sesaat, spread (selisih harga jual dan beli dari broker) melebar gila-gilaan, dan harga bisa meloncat tak karuan ke atas lalu ke bawah dalam hitungan detik. Bahkan jika analisamu benar, Stop Loss-mu bisa tersapu habis oleh "jarum" candle panjang sebelum harga bergerak ke arah yang kamu harapkan. Biarkan debunya mereda, tunggu 15-30 menit setelah berita, baru cari peluang entry yang lebih aman.
 
-**Catatan Penting:** Berjudi saat rilis NFP atau CPI bukanlah cara trading yang bertahan lama. Kamu mungkin menang sekali dua kali karena beruntung, tapi satu kali terseret akan menghanguskan seluruh keuntunganmu. Jadilah trader, bukan penjudi.
-
 ## 3. Saat Tidak Ada Konfirmasi Jelas di [[Killzone]]
 
 Kamu sudah punya "Bias" arah market. Harga sudah masuk ke area POI (Point of Interest) kamu seperti FVG atau [[Order Block]] di timeframe besar (H1/H4). Tapi saat kamu zoom-in ke M15 atau M5, harga cuma diam atau terus menembus area tersebut tanpa menunjukkan tanda-tanda berhenti (tanpa *[[Market Structure Shift]]* atau *ChoCh*).
@@ -48,10 +43,8 @@ Ini nyambung dengan materi sebelumnya. Jika kamu melihat peluang entry, tapi jar
 
 Jangan memaksakan mengambil trade yang "pelit" potensi keuntungan tapi meminta risiko besar. Biarkan saja peluang itu lewat. Cari setup lain yang memberikan Risk:Reward jauh lebih menguntungkan.
 
-**Prinsip Emas:** Uang yang tidak hilang karena kamu tidak entry di setup buruk adalah keuntungan yang tidak terlihat. Disiplin menahan diri adalah tanda kedewasaan seorang trader profesional.
+> [!note]
+> Uang yang tidak hilang karena kamu tidak entry di setup buruk adalah keuntungan yang tidak terlihat. Disiplin menahan diri adalah tanda kedewasaan seorang trader profesional.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Take Profit ke Liquidity](../bagian-09-entry-model/12-take-profit-ke-liquidity.html)
-[Daftar Materi](../daftar-materi.html)
-[Karakter XAUUSD →](../bagian-10-xauusd-playbook/01-karakter-xauusd.html)
+> [!tip] Pesan Mentor
+> Berjudi saat rilis NFP atau CPI bukanlah cara trading yang bertahan lama. Kamu mungkin menang sekali dua kali karena beruntung, tapi satu kali terseret akan menghanguskan seluruh keuntunganmu. Jadilah trader, bukan penjudi.

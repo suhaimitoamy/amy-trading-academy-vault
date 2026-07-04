@@ -22,5 +22,6 @@ Karena IOF memberi tahu kita *siapa yang memegang kendali*. Apakah *Market Maker
 - **Invalidasi (SL)**: Kegagalan harga untuk mempertahankan struktur dasar IOF (misalnya, *body close* melewati OB yang seharusnya melindungi tren).
 - **Target (DOL)**: Targetkan likuiditas jangka pendek, harian, atau mingguan (searah dengan IOF).
 
-> [!tip] Pesan Mentor
-> "*If you don't know the Order Flow, you don't know anything.*" Jangan pernah melawan IOF dari timeframe makro. Terkadang tren di M15 terlihat sangat naik, tapi kalau Daily IOF adalah bearish dan harga baru saja mengenai Premium Array harian, pergerakan naik M15 itu hanyalah jebakan!
+> [!info] Ikhtisar
+> > [!tip] Pesan Mentor
+> > "*If you don't know the Order Flow, you don't know anything.*" Jangan pernah melawan IOF dari timeframe makro. Terkadang tren di M15 terlihat sangat naik, tapi kalau Daily IOF adalah bearish dan harga baru saja mengenai Premium Array harian, pergerakan naik M15 itu hanyalah jebakan!

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced]([[index.html]])
-
-Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced
-
 # [[ICT Weekly Profiles]]: Memahami Siklus Mingguan
 
-**Analogi Amy:** "Pasar tidak bergerak tanpa jadwal. Sebagaimana ada ritme harian dalam pembentukan satu buah candle (Power of 3), ada ritme mingguan dalam pembentukan sekumpulan hari. Mengetahui '[[Weekly Profile]]' (Profil Mingguan) apa yang sedang dimainkan oleh algoritma memberi kamu hak istimewa untuk mengetahui hari apa kamu harus bertrading sangat agresif, dan hari apa kamu harus menahan diri sepenuhnya."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Pasar tidak bergerak tanpa jadwal. Sebagaimana ada ritme harian dalam pembentukan satu buah candle (Power of 3), ada ritme mingguan dalam pembentukan sekumpulan hari. Mengetahui '[[Weekly Profile]]' (Profil Mingguan) apa yang sedang dimainkan oleh algoritma memberi kamu hak istimewa untuk mengetahui hari apa kamu harus bertrading sangat agresif, dan hari apa kamu harus menahan diri sepenuhnya."
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
@@ -74,8 +71,3 @@ Dengan menambahkan pemahaman tentang siklus mingguan, kamu telah melengkapi anal
 ## Kesalahan Umum yang Perlu Dihindari
 
 Menumpuk terlalu banyak konsep advanced sampai chart menjadi penuh bias. Semakin tinggi level materi, semakin penting disiplin menyaring informasi.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Power of 3 (PO3): Logika Tersembunyi di Balik Candle Harian](06-power-of-3-po3-logika-tersembunyi-di-balik-candle-harian.html)
-[Daftar Materi](../daftar-materi.html)

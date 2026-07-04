@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 26 — XAUUSD Advanced Playbook](index.html)
-
-Bagian 26 — XAUUSD Advanced Playbook
-
 # [[XAUUSD Liquidity Map]]: Memetakan Bahan Bakar Market
 
-Selamat datang di materi **[[XAUUSD Liquidity Map]]**. Pembahasan ini adalah puncak dari eksekusi tingkat lanjut dalam **XAUUSD Advanced Playbook**. Jika Anda telah memahami cara kerja waktu (Killzones) dan sifat volatilitas berita (High Impact News), maka bagian yang hilang dari teka-teki ini adalah mengetahui *ke mana* harga sebenarnya sedang ditarik. Jawabannya selalu satu kata: **Likuiditas**.
+> [!info] Ikhtisar
+> Selamat datang di materi **[[XAUUSD Liquidity Map]]**. Pembahasan ini adalah puncak dari eksekusi tingkat lanjut dalam **XAUUSD Advanced Playbook**. Jika Anda telah memahami cara kerja waktu (Killzones) dan sifat volatilitas berita (High Impact News), maka bagian yang hilang dari teka-teki ini adalah mengetahui *ke mana* harga sebenarnya sedang ditarik. Jawabannya selalu satu kata: **Likuiditas**.
 
 Dalam metode Smart Money Concepts (SMC) dan Inner Circle Trader (ICT), ada sebuah ungkapan terkenal: *"Jika Anda tidak bisa melihat di mana likuiditas berada di grafik, maka besar kemungkinan Anda-lah likuiditasnya."* Ini berarti jika \*Stop Loss\* Anda diletakkan di tempat yang sama persis dengan mayoritas \*retail trader\*, maka \*Stop Loss\* Anda adalah bahan bakar bagi pergerakan institusi.
 
@@ -13,8 +10,6 @@ Dalam metode Smart Money Concepts (SMC) dan Inner Circle Trader (ICT), ada sebua
 Harga bergerak dari satu titik likuiditas ke titik likuiditas lainnya (*Liquidity to Liquidity*). *Smart Money* (Bank Sentral, Institusi Keuangan Besar) memperdagangkan lot yang sangat masif, sering kali mencapai ribuan hingga puluhan ribu lot standar. Jika mereka menekan tombol *Buy* untuk volume sebesar itu di harga pasar (\*Market Execution\*), akan terjadi kekurangan \*Sell orders\* secara drastis, sehingga harga akan melonjak tajam, dan mereka akan mendapatkan rata-rata harga masuk yang sangat buruk (\*Slippage\* parah).
 
 Untuk menghindari hal ini, sebelum mereka melakukan *Buy*, mereka harus memancing \*retail trader\* untuk melakukan *Sell*, begitu juga sebaliknya. Tempat terbaik untuk menemukan ribuan \*Buy orders\* atau \*Sell orders\* otomatis adalah di level-level *Stop Loss* atau *Pending Order (Breakout)*. Kumpulan order ini disebut sebagai **Liquidity Pools** atau kolam likuiditas.
-
-**Catatan Amy:** XAUUSD adalah instrumen yang memiliki "sayap" yang sangat panjang (sering mencetak *wick* panjang di chart). Ini bukan kebetulan! *Wicks* ini adalah jejak algoritma [[IPDA]] yang menjangkau area likuiditas sesaat sebelum membalikkan arah.
 
 ## Dua Kategori Utama Likuiditas
 
@@ -79,6 +74,5 @@ Dengan menguasai **Liquidity Map**, \*chart\* Gold Anda yang tadinya terlihat \*
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← Gold Saat News Besar](02-gold-saat-news-besar.html)
-[Daftar Materi](../daftar-materi.html)
-[POI Bagus Tapi Tidak Entry →](../bagian-27-no-trade-advanced/01-poi-bagus-tapi-tidak-entry.html)
+> [!tip] Pesan Mentor
+> XAUUSD adalah instrumen yang memiliki "sayap" yang sangat panjang (sering mencetak *wick* panjang di chart). Ini bukan kebetulan! *Wicks* ini adalah jejak algoritma [[IPDA]] yang menjangkau area likuiditas sesaat sebelum membalikkan arah.

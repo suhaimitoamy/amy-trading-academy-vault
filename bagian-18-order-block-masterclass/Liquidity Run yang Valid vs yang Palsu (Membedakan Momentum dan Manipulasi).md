@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 18 — Advanced Sweep & Delivery Model](index.html)
-
-Bagian 18 — Advanced Sweep & Delivery Model
-
 # [[Liquidity Run yang Valid vs yang Palsu (Membedakan Momentum dan Manipulasi)]]
 
-**Analogi Amy:** "Kecepatan sering menipu. Pergerakan yang terlihat kuat belum tentu valid. Yang penting bukan seberapa cepat harga bergerak, tetapi apakah pergerakan itu benar-benar melanjutkan *Delivery* atau hanya mengambil liquidity lalu berbalik."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Kecepatan sering menipu. Pergerakan yang terlihat kuat belum tentu valid. Yang penting bukan seberapa cepat harga bergerak, tetapi apakah pergerakan itu benar-benar melanjutkan *Delivery* atau hanya mengambil liquidity lalu berbalik."
 
 ## Gerakan Besar Belum Tentu Gerakan Benar
 
@@ -259,9 +256,3 @@ Dari situ kamu akan melihat bahwa tidak semua momentum itu sama.
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Displacement (Tanda Kehadiran Smart Money)](06-displacement-tanda-kehadiran-smart-money.html)
-[Daftar Materi](../daftar-materi.html)
-[False Displacement dan Cara Membedakannya (Menghindari Jebakan Momentum) →](08-false-displacement-dan-cara-membedakannya-menghindari-jebakan-momentum.html)

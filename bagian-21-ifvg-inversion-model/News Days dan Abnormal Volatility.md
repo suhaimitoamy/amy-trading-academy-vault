@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 21 — Session Timing Advanced](index.html)
-
-Bagian 21 — Session Timing Advanced
-
 # [[News Days dan Abnormal Volatility]]
 
-**Analogi Amy:** "Berita adalah katalis, bukan penyebab utama. Market sering memakai berita sebagai alasan untuk mempercepat *delivery* menuju target liquidity yang lebih besar. Karena itu, yang berubah saat news bukan hanya kecepatannya, tetapi juga cara market bergerak."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Berita adalah katalis, bukan penyebab utama. Market sering memakai berita sebagai alasan untuk mempercepat *delivery* menuju target liquidity yang lebih besar. Karena itu, yang berubah saat news bukan hanya kecepatannya, tetapi juga cara market bergerak."
 
 ## Masalah yang Sering Menjebak Trader
 
@@ -350,9 +347,3 @@ Di bab berikutnya, pembahasan akan masuk ke **AMD (Accumulation, Manipulation, D
 ## Catatan
 
 *Tugas praktik: buka kalender ekonomi lalu pilih hari ketika ada rilis besar seperti NFP, CPI, atau FOMC. Amati chart pada waktu rilisnya. Tandai high dan low yang disapu, lalu lihat apakah harga akhirnya bergerak menuju objective HTF yang sebenarnya sudah terlihat sebelumnya. Catat juga apakah timeframe kecil masih layak dipakai, atau justru lebih aman kembali ke konteks H1 dan H4.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Opening Gap dan Session]] Transitions](07-opening-gap-dan-session-transitions.html)
-[Daftar Materi](../daftar-materi.html)
-[London Kill Zone dan New York Kill Zone →](09-london-kill-zone-dan-new-york-kill-zone.html)

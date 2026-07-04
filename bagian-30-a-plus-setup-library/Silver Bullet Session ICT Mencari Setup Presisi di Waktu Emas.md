@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 30 — A+ Setup Library & Full Checklist](index.html)
-
-Bagian 30 — A+ Setup Library & Full Checklist
-
 # [[Silver Bullet Session]] ICT: Mencari Setup Presisi di Waktu Emas
 
-**Analogi Amy:** "Dalam trading, *kapan* sering sama pentingnya dengan *apa* dan *di mana*. Silver Bullet adalah jendela waktu spesifik ketika market lebih sering memberi setup yang presisi, efisien, dan selaras dengan pengambilan liquidity."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Dalam trading, *kapan* sering sama pentingnya dengan *apa* dan *di mana*. Silver Bullet adalah jendela waktu spesifik ketika market lebih sering memberi setup yang presisi, efisien, dan selaras dengan pengambilan liquidity."
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
@@ -453,9 +450,3 @@ Dan justru dari kombinasi **waktu**, **liquidity**, dan **struktur** itulah setu
 ## Catatan
 
 *Tugas praktik: tandai jendela Silver Bullet pada chart kamu selama beberapa hari. Amati apakah di dalam window itu terjadi sweep, MSS, dan FVG yang jelas. Catat mana yang benar-benar selaras dengan bias dan [[Draw on Liquidity]], lalu bandingkan hasilnya dengan setup yang kamu temukan di luar jam tersebut.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Turtle Soup Model A]] dan Model B (Memanfaatkan Jebakan Liquidity)](05-turtle-soup-model-a-dan-model-b-memanfaatkan-jebakan-liquidity.html)
-[Daftar Materi](../daftar-materi.html)
-[Market Maker Models (MMXM): Peta Besar Pengiriman Harga →](07-market-maker-models-mmxm-peta-besar-pengiriman-harga.html)

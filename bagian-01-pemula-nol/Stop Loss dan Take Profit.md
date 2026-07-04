@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 01 — Pemula Nol](index.html)
-
-Bagian 01 — Pemula Nol
-
 # [[Stop Loss dan Take Profit]]
 
 ![[07-stop-loss-take-profit-1781964936953-1.jpg]]
 
-Bayangkan kamu sedang mengendarai mobil balap yang kecepatannya luar biasa tinggi. Mesinnya canggih, bensinnya penuh. Tapi, saat kamu melihat ke bawah... **mobil itu tidak punya rem.** Apakah kamu berani menginjak pedal gasnya? Tentu saja tidak, karena kamu tahu tabrakan maut tinggal menunggu waktu.
+> [!info] Ikhtisar
+> Bayangkan kamu sedang mengendarai mobil balap yang kecepatannya luar biasa tinggi. Mesinnya canggih, bensinnya penuh. Tapi, saat kamu melihat ke bawah... **mobil itu tidak punya rem.** Apakah kamu berani menginjak pedal gasnya? Tentu saja tidak, karena kamu tahu tabrakan maut tinggal menunggu waktu.
 
 Di dunia trading, mobil balap itu adalah market, dan **rem** itu adalah **Stop Loss (SL)**. Sementara itu, **Take Profit (TP)** adalah garis finish atau stasiun tujuanmu. Mari kita bahas dua fitur keselamatan paling krusial yang disediakan oleh setiap broker ini.
 
@@ -63,8 +60,4 @@ Biarkan hasil akhirnya hanya salah satu dari dua ini: **Menyentuh SL (kamu rugi 
 
 Membuka posisi tanpa Stop Loss itu seperti melompat dari pesawat tanpa parasut. Mungkin satu atau dua kali kamu kebetulan jatuh di atas tumpukan jerami dan selamat, tapi cepat atau lambat, kamu pasti akan hancur lebur. Disiplin menggunakan SL dan TP adalah pembatas yang membedakan antara trader profesional dan orang yang buang-buang uang.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-01-pemula-nol/06-leverage-margin-equity-balance.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-01-pemula-nol/08-risk-sebelum-entry.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 06 — ICT Core](index.html)
-
-Bagian 06 — ICT Core
-
 # [[Context is King]]
 
-Di dunia trading, apalagi saat belajar ICT, ada satu mantra sakti yang harus selalu kamu ingat: **"[[Context is King]]" (Konteks adalah Raja)**. Sebagus apa pun setup atau indikator yang kamu temukan, kalau konteks pasarnya tidak mendukung, kemungkinan besar kamu akan rugi.
+> [!info] Ikhtisar
+> Di dunia trading, apalagi saat belajar ICT, ada satu mantra sakti yang harus selalu kamu ingat: **"[[Context is King]]" (Konteks adalah Raja)**. Sebagus apa pun setup atau indikator yang kamu temukan, kalau konteks pasarnya tidak mendukung, kemungkinan besar kamu akan rugi.
 
 ## Apa Itu Konteks (Context) dalam Trading?
 
@@ -39,8 +36,5 @@ Mulai sekarang, ubah cara pandangmu. Jadilah **Context Reader (Pembaca Konteks)*
 
 **Ingat:** Setup yang jelek di dalam Konteks yang bagus masih bisa menghasilkan profit. Tapi Setup yang sempurna di dalam Konteks yang salah, hampir pasti berakhir Stop Loss (SL). **[[Context is King]]!**
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Apa Itu ICT](../bagian-06-ict-core/01-apa-itu-ict.html)
-[Daftar Materi](../daftar-materi.html)
 [HTF dan LTF →](../bagian-06-ict-core/03-htf-ltf.html)

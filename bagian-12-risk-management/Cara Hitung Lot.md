@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 12 — Risk Management](index.html)
-
-Bagian 12 — Risk Management
-
 # [[Cara Hitung Lot]]
 
-Oke, kamu sudah paham bahwa membatasi risiko ([[Risk per Trade]]) itu wajib, dan kamu sudah menentukan misalnya akan merisikokan maksimal 1% per trade. Pertanyaan praktis berikutnya yang pasti muncul adalah:
+> [!info] Ikhtisar
+> Oke, kamu sudah paham bahwa membatasi risiko ([[Risk per Trade]]) itu wajib, dan kamu sudah menentukan misalnya akan merisikokan maksimal 1% per trade. Pertanyaan praktis berikutnya yang pasti muncul adalah:
 
 *"Kak Amy, kalau modalku $1.000, aku mau rugi 1% ($10) saat kena Stop Loss. Jarak dari entry ke SL-nya adalah 30 pips. Nah, waktu di aplikasi MetaTrader, aku harus ngetik lot berapa supaya ruginya pas $10?"*
 
@@ -74,7 +71,3 @@ Bagi pengguna MT4 atau MT5 di laptop, ada banyak indikator gratis (seperti Magic
 Jangan pernah malas menghitung lot! Memasukkan lot sembarangan karena buru-buru (FOMO) adalah awal dari kehancuran akun. Biasakan dirimu: Lihat setup -> Pasang tool di TradingView -> Lihat angka Lot-nya -> Buka HP/MetaTrader -> Ketik lot sesuai arahan TradingView -> Entry.
 
 Kalau kamu sudah disiplin mengatur [[Risk per Trade]] dan tahu [[Cara Hitung Lot]], maka selanjutnya kamu harus tahu kapan harus berhenti trading dalam sehari, yang akan kita bahas di **[[Daily Loss Limit]]**.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Risk Reward Ratio](../bagian-12-risk-management/03-risk-reward-ratio.html)[Daftar Materi](../daftar-materi.html)[Daily Loss Limit →](../bagian-12-risk-management/05-daily-loss-limit.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 15 — Menjadi Trader Mandiri](index.html)
-
-Bagian 15 — Menjadi Trader Mandiri
-
 # [[Membuat Playbook Pribadi]]
 
-Kalau kamu pernah menonton pertandingan olahraga seperti basket atau American football, pelatih selalu memegang papan catatan yang berisi berbagai strategi serangan dan pertahanan. Catatan itu disebut **Playbook**. Di dalam trading, konsep ini juga sama pentingnya.
+> [!info] Ikhtisar
+> Kalau kamu pernah menonton pertandingan olahraga seperti basket atau American football, pelatih selalu memegang papan catatan yang berisi berbagai strategi serangan dan pertahanan. Catatan itu disebut **Playbook**. Di dalam trading, konsep ini juga sama pentingnya.
 
 Banyak trader yang mengandalkan ingatan untuk mengenali pola di *chart*. Masalahnya, ingatan manusia itu bias dan mudah terpengaruh emosi. Saat *live market* bergerak cepat, *setup* yang jelek pun bisa terlihat bagus di matamu karena kamu sedang "haus" ingin *entry*. Di sinilah *Playbook* menyelamatkanmu.
 
@@ -53,9 +50,3 @@ Bruce Lee pernah berkata: *"Aku tidak takut pada orang yang berlatih 10.000 tend
 **Aturan Eksekusi:** Jika saat kamu melihat *live market* dan bentuk chart-nya TIDAK ADA yang mirip dengan gambar di dalam *Playbook*-mu, maka hari itu kamu **TIDAK TRADING**. Sesederhana itu.
 
 *Playbook* adalah cara terbaik untuk mengubah trading dari "menebak-nebak" menjadi "mengeksekusi sistem". Jadikan ini sebagai senjata rahasiamu.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Membuat Trading Plan](../bagian-15-menjadi-trader-mandiri/02-membuat-trading-plan.html)
-[Daftar Materi](../daftar-materi.html)
-[Rutinitas Sebelum Trading →](../bagian-15-menjadi-trader-mandiri/04-rutinitas-sebelum-trading.html)

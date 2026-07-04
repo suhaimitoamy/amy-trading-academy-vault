@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 28 — Advanced Entry Workflow](index.html)
-
-Bagian 28 — Advanced Entry Workflow
-
 # [[Dari Validasi ke Trigger]]
 
-**Analogi Amy:** "Salah satu perubahan paling penting dalam trading adalah berhenti mencari entry instan dan mulai memahami urutan berpikir sebelum entry. Entry yang sehat jarang dimulai dari trigger; ia dimulai dari validasi, lalu berakhir di trigger."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Salah satu perubahan paling penting dalam trading adalah berhenti mencari entry instan dan mulai memahami urutan berpikir sebelum entry. Entry yang sehat jarang dimulai dari trigger; ia dimulai dari validasi, lalu berakhir di trigger."
 
 ## Entry Itu Urutan, Bukan Reaksi Panik
 
@@ -403,8 +400,3 @@ Mencari trigger lebih dulu lalu mencari alasan setelah posisi terbuka. Urutan ya
 ## Kesimpulan Bab
 
 Eksekusi yang baik bukan hanya entry tepat, tetapi juga risiko jelas, target objektif, dan disiplin saat market tidak sesuai rencana.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[Daftar Materi](../daftar-materi.html)
-[Invalidation dan Stop Loss: Melindungi Logika Trading, Bukan Ego →](02-invalidation-dan-stop-loss-melindungi-logika-trading-bukan-ego.html)

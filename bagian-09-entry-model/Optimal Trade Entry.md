@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 09 — Entry Model](index.html)
-
-Bagian 09 — Entry Model
-
 # [[Optimal Trade Entry]]
 
-Bayangkan kamu sudah lama mengincar sebuah smartphone terbaru yang harganya belasan juta rupiah. Tiba-tiba, kamu mendengar kabar bahwa minggu depan akan ada "Flash Sale" besar-besaran di mana smartphone incaranmu itu akan didiskon hingga 70%. Apa yang akan kamu lakukan? Sebagai pembeli yang cerdas, kamu pasti akan menahan diri, menyimpan uangmu sekarang, dan menunggu saat hari diskon tiba untuk membelinya dengan harga miring.
+> [!info] Ikhtisar
+> Bayangkan kamu sudah lama mengincar sebuah smartphone terbaru yang harganya belasan juta rupiah. Tiba-tiba, kamu mendengar kabar bahwa minggu depan akan ada "Flash Sale" besar-besaran di mana smartphone incaranmu itu akan didiskon hingga 70%. Apa yang akan kamu lakukan? Sebagai pembeli yang cerdas, kamu pasti akan menahan diri, menyimpan uangmu sekarang, dan menunggu saat hari diskon tiba untuk membelinya dengan harga miring.
 
 Prinsip sederhana dalam berbelanja ini rupanya adalah rahasia terbesar dari profitabilitas institusi raksasa di pasar finansial. Di dalam dunia Smart Money Concepts (SMC), kita menyebut konsep berbelanja barang diskon ini sebagai **[[Optimal Trade Entry]] ([[OTE]])**.
 
@@ -29,7 +26,8 @@ Dari pembagian ini, kita mendapatkan dua wilayah utama:
 * **Zona Premium (Di atas level 50%):** Ini adalah wilayah barang mahal. Jika kamu melihat tren sedang naik (bullish), **jangan pernah mencari setup Buy di zona ini!** Harga sedang di tingkat grosir, dan institusi siap-siap jualan. Sebaliknya, jika tren sedang turun (bearish), inilah zona yang paling ideal untuk mencari setup Sell karena kamu menjual barang dari harga tertingginya.
 * **Zona Discount (Di bawah level 50%):** Ini adalah wilayah barang murah atau zona diskon. Jika tren sedang naik, di sinilah kamu harus sabar menunggu harga turun (pullback) sebelum kamu menekan tombol Buy. Membeli di area ini berarti kamu membeli aset dengan harga eceran termurah, persis seperti yang dilakukan bank besar.
 
-**Prinsip Grosir vs Eceran:** Institusi raksasa tidak pernah membeli barang yang sedang di-hype. Mereka selalu membeli secara diam-diam di harga grosir terbawah (Discount), lalu menjualnya kembali saat trader retail sedang berebut beli di harga yang sudah sangat tinggi (Premium). Jadilah trader yang berpikir seperti pemilik toko, bukan seperti pembeli FOMO!
+> [!note]
+> Institusi raksasa tidak pernah membeli barang yang sedang di-hype. Mereka selalu membeli secara diam-diam di harga grosir terbawah (Discount), lalu menjualnya kembali saat trader retail sedang berebut beli di harga yang sudah sangat tinggi (Premium). Jadilah trader yang berpikir seperti pemilik toko, bukan seperti pembeli FOMO!
 
 ## Di Mana Letak Pasti [[Optimal Trade Entry]]?
 
@@ -39,10 +37,7 @@ Mengapa zona yang sangat dalam ini begitu spesial? Jawabannya ada pada hitung-hi
 
 Area [[OTE]] ini secara alami akan memberimu rasio *Risk to Reward* (RR) yang fantastis, seperti 1:3, 1:4, atau bahkan lebih. Dengan RR sebesar ini, kamu tidak perlu selalu benar di setiap *trade*. Bahkan dengan *win rate* (tingkat kemenangan) hanya 40%, akunmu akan tetap bertumbuh secara eksponensial dalam jangka panjang.
 
-**Perhatian:** [[OTE]] bukanlah sulap yang membuat hargamu pasti berbalik. Jangan pernah meletakkan *Limit Order* buta-buta hanya karena harga sudah masuk ke level 70%. Area [[OTE]] adalah tempat untuk **mencari konfirmasi lanjutan**. Pastikan di dalam zona [[OTE]] tersebut terdapat pertemuan (confluence) dengan area manipulasi lain seperti *[[Fair Value Gap]] (FVG)* atau *[[Order Block]]*, agar probabilitas kemenanganmu semakin solid.
+> [!warning]
+> [[OTE]] bukanlah sulap yang membuat hargamu pasti berbalik. Jangan pernah meletakkan *Limit Order* buta-buta hanya karena harga sudah masuk ke level 70%. Area [[OTE]] adalah tempat untuk **mencari konfirmasi lanjutan**. Pastikan di dalam zona [[OTE]] tersebut terdapat pertemuan (confluence) dengan area manipulasi lain seperti *[[Fair Value Gap]] (FVG)* atau *[[Order Block]]*, agar probabilitas kemenanganmu semakin solid.
 
 Untuk mempermudah penarikan garis persentase ini secara akurat di dalam chart, kita akan menggunakan alat ukur yang paling populer di kalangan trader, yaitu *Fibonacci Retracement*. Kita akan membedah cara *setting* alat ini secara detail di materi selanjutnya!
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← ICT 2022 Entry Model](../bagian-09-entry-model/04-ict-2022-entry-model.html)[Daftar Materi](../daftar-materi.html)[Fibonacci OTE →](../bagian-09-entry-model/06-fibonacci-ote.html)

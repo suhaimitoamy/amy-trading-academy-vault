@@ -1,14 +1,9 @@
-[Beranda](../index.html) › [Bagian 17 — FVG Masterclass](index.html)
-
-Bagian 17 — FVG Masterclass
-
 # [[Kapan FVG Lebih Kuat dari OB]]
 
-Selamat tiba di penghujung **Masterclass FVG**! Mari kita bahas sebuah skenario yang mungkin sudah ribuan kali membuatmu memukul meja karena kesal: Harga bergerak agresif menciptakan struktur baru (\*Break of Structure\*), meninggalkan sebuah **[[Fair Value Gap]] (FVG)** besar dan sebuah **[[Order Block]] (OB)** di ujung paling bawah (atau atas). Kamu, sebagai \*trader\* SMC yang "sabar", meletakkan \*Limit Order\* di OB karena ingin mendapat \*entry\* paling presisi dengan \*stop loss\* sekecil mungkin.
+> [!info] Ikhtisar
+> Selamat tiba di penghujung **Masterclass FVG**! Mari kita bahas sebuah skenario yang mungkin sudah ribuan kali membuatmu memukul meja karena kesal: Harga bergerak agresif menciptakan struktur baru (\*Break of Structure\*), meninggalkan sebuah **[[Fair Value Gap]] (FVG)** besar dan sebuah **[[Order Block]] (OB)** di ujung paling bawah (atau atas). Kamu, sebagai \*trader\* SMC yang "sabar", meletakkan \*Limit Order\* di OB karena ingin mendapat \*entry\* paling presisi dengan \*stop loss\* sekecil mungkin.
 
 Lalu, apa yang terjadi? Harga turun lambat, menyentuh FVG, berbalik arah dengan sangat kencang, dan terbang jauh ke arah targetmu... sementara \*order\*-mu di OB sama sekali **tidak tersentuh**. Terdengar familier?
-
-**Catatan Amy:** Fenomena "ketinggalan kereta" karena terlalu kaku menunggu \*[[Order Block]]\* adalah penyakit paling umum di kalangan praktisi SMC. Hari ini kita akan menyembuhkannya dengan memahami kapan sebuah FVG memiliki kekuatan gravitasional yang jauh lebih besar daripada OB.
 
 ## Analogi Kereta Ekspres vs Kereta Lokal
 
@@ -38,7 +33,8 @@ Sekarang, bagaimana jika kamu menemukan FVG dan OB yang letaknya berhimpitan ata
 
 Ketika batas bawah sebuah FVG bertepatan dengan batas atas sebuah OB, area tersebut menjadi tembok beton bagi harga. Ketidakseimbangan (FVG) menarik harga ke dalam, dan kumpulan pesanan di OB menendangnya keluar. Pada skenario ini, kamu tidak perlu repot memilih. Pasanglah \*entry\*-mu pada batas awal pertemuan antara FVG dan OB tersebut.
 
-**Penting:** Jangan pernah mencoba menangkap pisau jatuh! Bahkan jika kamu sangat yakin sebuah FVG lebih kuat dari OB, jangan pasang \*Limit Order\* secara buta jika harga sedang terjun bebas menjelang rilis berita \*high impact\* (seperti NFP atau CPI). Berita ekonomi selalu mencari likuiditas terdalam, yang berarti mereka dengan mudah akan menembus FVG untuk menyentuh OB, atau bahkan menyapu batas bawah OB tersebut (\*Stop Hunt\*).
+> [!warning]
+> Jangan pernah mencoba menangkap pisau jatuh! Bahkan jika kamu sangat yakin sebuah FVG lebih kuat dari OB, jangan pasang \*Limit Order\* secara buta jika harga sedang terjun bebas menjelang rilis berita \*high impact\* (seperti NFP atau CPI). Berita ekonomi selalu mencari likuiditas terdalam, yang berarti mereka dengan mudah akan menembus FVG untuk menyentuh OB, atau bahkan menyapu batas bawah OB tersebut (\*Stop Hunt\*).
 
 ## Faktor Waktu (Time and Price)
 
@@ -57,8 +53,5 @@ Jika kamu masih kesulitan memutuskan, berikut adalah aturan main termudah yang b
 
 Dengan teknik ini, kamu menggabungkan probabilitas FVG yang agresif dengan konfirmasi presisi dari LTF. Kamu tidak akan pernah lagi ketinggalan kereta yang berhenti di stasiun transit, dan kamu tidak akan tertabrak saat kereta memutuskan melaju terus ke stasiun utama!
 
-Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
-
-[← CE FVG, Full Fill, dan Entry Cepat](02-ce-fvg-full-fill-dan-entry-cepat.html)
-[Daftar Materi](../daftar-materi.html)
-[OB Valid vs OB Palsu →](../bagian-18-order-block-masterclass/01-ob-valid-vs-ob-palsu.html)
+> [!tip] Pesan Mentor
+> Fenomena "ketinggalan kereta" karena terlalu kaku menunggu \*[[Order Block]]\* adalah penyakit paling umum di kalangan praktisi SMC. Hari ini kita akan menyembuhkannya dengan memahami kapan sebuah FVG memiliki kekuatan gravitasional yang jauh lebih besar daripada OB.

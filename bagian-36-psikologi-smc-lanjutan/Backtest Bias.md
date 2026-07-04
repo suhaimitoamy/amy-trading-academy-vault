@@ -1,6 +1,7 @@
 # Backtest Bias
 
-Backtest Bias adalah kondisi ketika hasil belajar terlihat terlalu rapi karena chart sudah selesai bergerak.
+> [!info] Ikhtisar
+> Backtest Bias adalah kondisi ketika hasil belajar terlihat terlalu rapi karena chart sudah selesai bergerak.
 
 ## Catatan
 

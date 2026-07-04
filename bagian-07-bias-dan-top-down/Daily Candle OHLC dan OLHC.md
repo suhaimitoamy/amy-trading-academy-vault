@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 07 — Bias dan Top Down](index.html)
-
-Bagian 07 — Bias dan Top Down
-
 # [[Daily Candle OHLC dan OLHC]]
 
-Jika kamu pernah belajar *candlestick* dasar, kamu pasti tahu bahwa setiap *candle* terbentuk dari 4 komponen: **Open** (Harga Buka), **High** (Harga Tertinggi), **Low** (Harga Terendah), dan **Close** (Harga Tutup). Atau sering disingkat OHLC.
+> [!info] Ikhtisar
+> Jika kamu pernah belajar *candlestick* dasar, kamu pasti tahu bahwa setiap *candle* terbentuk dari 4 komponen: **Open** (Harga Buka), **High** (Harga Tertinggi), **Low** (Harga Terendah), dan **Close** (Harga Tutup). Atau sering disingkat OHLC.
 
 Tapi tahukah kamu, bahwa urutan terbentuknya 4 titik tersebut dalam *Daily Candle* (Candle Harian) adalah **rahasia terbesar bagaimana Smart Money menggerakkan harga ([[Power of Three]] / AMD)**? Kalau kamu paham rahasia ini, kamu tidak akan mudah ditipu oleh gerakan "palsu" di pagi hari.
 
@@ -49,7 +46,3 @@ Kronologinya berkebalikan:
 Mengerti urutan [[OHLC dan OLHC]] membuatmu menjadi trader yang **sabar**. Saat kamu bangun pagi, melihat bias Bearish, tapi harga di Sesi London malah meroket naik... kamu tidak akan panik. Kamu akan tersenyum dan berkata, *"Bagus, Smart Money sedang membentuk titik High (H). Aku akan tunggu sampai manipulasi selesai, lalu aku Sell di atas Midnight Open untuk ikut fase Low (L) ke bawah."*
 
 Ingat, dalam trading institusional: waktu (Time) sama pentingnya dengan harga (Price). Tandai garis *Midnight Open* di chart-mu setiap hari, dan gunakan itu sebagai pemisah antara harga mahal (Premium) dan harga murah (Discount) harian.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Previous Day High dan Low](../bagian-07-bias-dan-top-down/05-previous-day-high-low.html)[Daftar Materi](../daftar-materi.html)[M15 Orderflow →](../bagian-07-bias-dan-top-down/07-m15-orderflow.html)

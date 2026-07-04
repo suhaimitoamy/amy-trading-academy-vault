@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 04 — Liquidity](index.html)
-
-Bagian 04 — Liquidity
-
 # [[Liquidity Sweep]]
 
 ![[06-liquidity-sweep-1782201054708-1.jpg]]
 
-Setelah kita tahu di mana uang ([[Liquidity Pool]]) disembunyikan, pertanyaan selanjutnya adalah: apa yang terjadi ketika harga akhirnya menyentuh area tersebut? Dalam metodologi SMC/ICT, cara harga bereaksi saat menembus [[Liquidity Pool]] akan menentukan apakah kita akan mendapatkan peluang entry yang bagus atau tidak.
+> [!info] Ikhtisar
+> Setelah kita tahu di mana uang ([[Liquidity Pool]]) disembunyikan, pertanyaan selanjutnya adalah: apa yang terjadi ketika harga akhirnya menyentuh area tersebut? Dalam metodologi SMC/ICT, cara harga bereaksi saat menembus [[Liquidity Pool]] akan menentukan apakah kita akan mendapatkan peluang entry yang bagus atau tidak.
 
 Reaksi pertama dan yang paling dicari oleh trader SMC adalah **[[Liquidity Sweep]]** (sering disingkat Sweep). Bagi trader ritel klasik, fenomena ini sering bikin frustrasi dan biasanya mereka sebut sebagai *Fakeout* atau *False Breakout* (penembusan palsu). Mari kita pelajari mengapa ini terjadi dan bagaimana memanfaatkannya.
 
@@ -58,8 +55,4 @@ Mengetahui adanya Sweep bukan berarti kamu langsung klik Buy atau Sell. Kita but
 
 **Pesan Penting:** Di ICT/SMC, kita sering mendengar mantra *"[[Turtle Soup]]"*. Ini adalah istilah dari buku legendaris Street Smarts untuk menggambarkan strategi trading yang mengeksploitasi false breakout ([[Liquidity Sweep]]) ini. Jangan jadi ritel yang terjebak breakout palsu, jadilah trader yang menunggangi pembalikan arahnya.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-04-liquidity/05-liquidity-pool.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-04-liquidity/07-liquidity-grab.html)

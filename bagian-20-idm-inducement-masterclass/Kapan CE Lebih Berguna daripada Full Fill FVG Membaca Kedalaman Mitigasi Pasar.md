@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 20 — FVG, OB, CE & IFVG Decision Model](index.html)
-
-Bagian 20 — FVG, OB, CE & IFVG Decision Model
-
 # Kapan CE Lebih Berguna daripada Full Fill FVG? Membaca Kedalaman Mitigasi Pasar
 
-**Analogi Amy:** "Market tidak selalu membutuhkan pengisian penuh untuk melanjutkan arah. Dalam kondisi tertentu, sentuhan ke titik keseimbangan sudah cukup. Di sinilah trader perlu belajar membedakan mitigasi yang efisien dari mitigasi yang lebih dalam."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Market tidak selalu membutuhkan pengisian penuh untuk melanjutkan arah. Dalam kondisi tertentu, sentuhan ke titik keseimbangan sudah cukup. Di sinilah trader perlu belajar membedakan mitigasi yang efisien dari mitigasi yang lebih dalam."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -289,9 +286,3 @@ Latihan: cari 5 FVG di chart kamu, lalu catat untuk masing-masing:
 * apakah market saat itu terlihat agresif atau justru melambat
 
 Latihan ini akan membantu kamu membiasakan diri membaca kedalaman mitigasi dengan lebih fleksibel.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Kapan OB Lebih Kuat]] daripada FVG? Memilih Fondasi yang Kokoh](06-kapan-ob-lebih-kuat-daripada-fvg-memilih-fondasi-yang-kokoh.html)
-[Daftar Materi](../daftar-materi.html)
-[Inversion Entry Model: Memanfaatkan Kegagalan Menjadi Peluang →](08-inversion-entry-model-memanfaatkan-kegagalan-menjadi-peluang.html)

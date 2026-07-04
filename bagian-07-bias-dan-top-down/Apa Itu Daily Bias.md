@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 07 — Bias dan Top Down](index.html)
-
-Bagian 07 — Bias dan Top Down
-
 # [[Apa Itu Daily Bias]]
 
-Di dunia trading, istilah **Daily Bias** sering banget disebut. Tapi banyak trader pemula yang bingung dan akhirnya menganggap bias itu seperti ramalan sakti. Padahal, *daily bias* jauh lebih sederhana dari itu.
+> [!info] Ikhtisar
+> Di dunia trading, istilah **Daily Bias** sering banget disebut. Tapi banyak trader pemula yang bingung dan akhirnya menganggap bias itu seperti ramalan sakti. Padahal, *daily bias* jauh lebih sederhana dari itu.
 
 Secara harfiah, "bias" berarti kecenderungan. Jadi, **Daily Bias adalah kecenderungan arah pergerakan harga dalam satu hari tertentu**. Apakah hari ini harga lebih cenderung naik (Bullish) atau turun (Bearish)? Itulah inti dari daily bias.
 
@@ -14,7 +11,8 @@ Bayangkan kamu adalah seorang nelayan yang mau melaut. Sebelum berangkat, kamu p
 
 Dalam trading, **Daily Bias adalah arah anginnya**. Kalau bias hari ini adalah bullish (naik), maka posisi yang paling aman dan punya probabilitas menang tertinggi adalah *Buy* (Long). Begitu juga sebaliknya, kalau bias bearish (turun), posisi terbaik adalah *Sell* (Short).
 
-**Prinsip Penting:** *Trend is your friend*. Mengikuti daily bias berarti kita berenang searah dengan arus besar (Smart Money), bukan melawannya.
+> [!note]
+> *Trend is your friend*. Mengikuti daily bias berarti kita berenang searah dengan arus besar (Smart Money), bukan melawannya.
 
 ## Kenapa Kita Butuh Daily Bias?
 
@@ -53,7 +51,3 @@ Daily Bias adalah peta jalan (roadmap) harianmu. Tanpa bias, kamu hanya akan mer
 *"Hari ini, harga lebih cenderung ke mana? Bullish atau Bearish?"*
 
 Kalau kamu belum bisa menjawab pertanyaan ini dengan yakin, **jangan buka posisi!** Lebih baik duduk diam mengamati chart daripada membuang uang tanpa alasan yang jelas.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← OB + FVG Combination](../bagian-06-ict-core/11-ob-fvg-combination.html)[Daftar Materi](../daftar-materi.html)[Bias Bukan Ramalan →](../bagian-07-bias-dan-top-down/02-bias-bukan-ramalan.html)

@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 03 — Fondasi Market](index.html)
-
-Bagian 03 — Fondasi Market
-
 # [[Harga Bergerak karena Apa]]
 
 ![[01-harga-bergerak-karena-apa-1782042229052-1.jpg]]
 
-Pernah nggak kamu duduk mandangin chart, ngeliat harga naik turun, terus kepikiran: "Sebenarnya, siapa sih yang mindahin harga ini? Kok bisa tiba-tiba terbang, kok bisa tiba-tiba terjun bebas?"
+> [!info] Ikhtisar
+> Pernah nggak kamu duduk mandangin chart, ngeliat harga naik turun, terus kepikiran: "Sebenarnya, siapa sih yang mindahin harga ini? Kok bisa tiba-tiba terbang, kok bisa tiba-tiba terjun bebas?"
 
 Banyak trader pemula mengira harga bergerak karena *indikator*. Mereka pikir, "Oh, karena RSI-nya udah overbought, makanya harga turun." Atau, "Oh, karena garis Moving Average-nya silang (crossover), makanya harga naik." Ini pemahaman yang salah total.
 
@@ -67,8 +64,4 @@ Kalau kita tahu di mana Institusi kemungkinan besar mengambil bahan bakar, kita 
 
 Pahami konsep pergerakan harga ini sebagai fondasi utama kamu. Di bab-bab selanjutnya, kita akan mulai membedah bagaimana wujud jejak kaki Institusi ini di chart menggunakan konsep SMC/ICT.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](01-harga-bergerak-karena-apa.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](02-expansion-retracement-reversal-consolidation.html)

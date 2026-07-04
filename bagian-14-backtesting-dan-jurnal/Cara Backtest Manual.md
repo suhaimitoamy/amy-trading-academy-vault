@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 14 — Backtesting dan Jurnal](index.html)
-
-Bagian 14 — Backtesting dan Jurnal
-
 # [[Cara Backtest Manual]]
 
-Setelah kamu mengerti mengapa backtesting itu wajib, pertanyaan selanjutnya adalah: *"Lalu, bagaimana cara memulainya?"* Bagi pemula, tidak perlu langsung membeli perangkat lunak (software) backtesting yang mahal atau belajar coding untuk membuat robot. Cara paling efektif untuk belajar di awal adalah dengan **Backtest Manual**.
+> [!info] Ikhtisar
+> Setelah kamu mengerti mengapa backtesting itu wajib, pertanyaan selanjutnya adalah: *"Lalu, bagaimana cara memulainya?"* Bagi pemula, tidak perlu langsung membeli perangkat lunak (software) backtesting yang mahal atau belajar coding untuk membuat robot. Cara paling efektif untuk belajar di awal adalah dengan **Backtest Manual**.
 
 Backtest manual berarti kamu sendiri yang menggeser chart ke masa lalu, mengamati pergerakan harga satu per satu (seolah-olah sedang *live*), mencari setup sesuai dengan strategi kamu, lalu mencatat hasilnya. Proses ini sedikit memakan waktu, tapi dampaknya terhadap "jam terbang" visualmu (screen time) sangatlah luar biasa.
 
@@ -22,7 +19,8 @@ Sebelum kamu membuka chart, pastikan tiga hal ini sudah siap:
 
 Pilih satu pair, misalnya EURUSD. Geser chart ke masa lalu (misal 3 bulan atau 6 bulan yang lalu). Jangan pilih-pilih bulan tertentu hanya karena grafiknya terlihat bagus. Turun di tanggal acak, lalu potong chart di area tersebut menggunakan *Bar Replay* (jika ada), atau sembunyikan sisi kanan layar dengan kertas agar matamu tidak "mencuri pandang" ke masa depan.
 
-**Peringatan:** Jika kamu sudah tahu bahwa harga akan naik (karena tidak sengaja melihat ujung chart), backtest kamu akan bias. Kamu akan tiba-tiba mencari alasan untuk "Buy" saja. Jujurlah pada diri sendiri.
+> [!warning]
+> Jika kamu sudah tahu bahwa harga akan naik (karena tidak sengaja melihat ujung chart), backtest kamu akan bias. Kamu akan tiba-tiba mencari alasan untuk "Buy" saja. Jujurlah pada diri sendiri.
 
 ### Langkah 2: Lakukan Analisa Top-Down
 
@@ -44,14 +42,11 @@ Apapun hasilnya, **catat di jurnalmu**. Jangan abaikan trade yang rugi dengan al
 
 Catat tanggal, jam, RR, hasil akhir, serta ambil *screenshot* sebelum entry dan sesudah hasilnya keluar. Kamu butuh data mentah ini untuk dievaluasi nantinya.
 
-**Tips:** Saat manual backtest, sangat wajar jika kamu menemukan "kebingungan" di awal. "Ini masuk setup nggak ya?" Kalau kamu bingung, berarti SOP strategimu kurang spesifik. Perjelas lagi aturannya.
+> [!tip]
+> Saat manual backtest, sangat wajar jika kamu menemukan "kebingungan" di awal. "Ini masuk setup nggak ya?" Kalau kamu bingung, berarti SOP strategimu kurang spesifik. Perjelas lagi aturannya.
 
 ## Target dari Latihan Ini
 
 Lakukan proses ini secara berulang minimal untuk 100 kali setup (bukan 100 hari, tapi 100 kali mengambil peluang trading). Saat kamu sudah mencatat 100 *trades* dengan aturan yang persis sama, kamu baru bisa menilai apakah sistem trading tersebut layak dilanjutkan (profitable) atau harus dibuang.
 
 Melalui [[Cara Backtest Manual]], matamu akan sangat terbiasa mengenali pola (pattern recognition). Nantinya, saat kamu melihat pergerakan harga di *live market*, otakmu secara otomatis akan merespons dengan cepat karena sudah melihat pola yang sama terbentuk berulang-ulang di masa lalu.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Kenapa Backtesting Wajib](../bagian-14-backtesting-dan-jurnal/02-kenapa-backtesting-wajib.html)[Daftar Materi](../daftar-materi.html)[Template Backtesting →](../bagian-14-backtesting-dan-jurnal/04-template-backtesting.html)

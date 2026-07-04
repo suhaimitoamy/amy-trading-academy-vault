@@ -1,6 +1,7 @@
 # Cara Setting TradingView untuk SMC
 
-Agar analisa *Smart Money Concept* (SMC) dan ICT Anda presisi, workspace TradingView Anda harus bersih dan objektif.
+> [!info] Ikhtisar
+> Agar analisa *Smart Money Concept* (SMC) dan ICT Anda presisi, workspace TradingView Anda harus bersih dan objektif.
 
 ## 1. Bersihkan Chart (Naked Chart)
 Trader institusi tidak menggunakan indikator osilator seperti RSI, MACD, atau Stochastic.

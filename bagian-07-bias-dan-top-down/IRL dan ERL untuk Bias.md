@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 07 — Bias dan Top Down](index.html)
-
-Bagian 07 — Bias dan Top Down
-
 # [[IRL dan ERL untuk Bias]]
 
-Kalau kamu sudah paham konsep likuiditas (bahwa market bergerak untuk menjemput Stop Loss orang lain sebagai bahan bakar), sekarang kita akan hubungkan konsep itu dengan Daily Bias. Untuk menentukan bias yang kuat, kita wajib paham siklus perpindahan antara **Internal Range Liquidity (IRL)** dan **External Range Liquidity (ERL)**.
+> [!info] Ikhtisar
+> Kalau kamu sudah paham konsep likuiditas (bahwa market bergerak untuk menjemput Stop Loss orang lain sebagai bahan bakar), sekarang kita akan hubungkan konsep itu dengan Daily Bias. Untuk menentukan bias yang kuat, kita wajib paham siklus perpindahan antara **Internal Range Liquidity (IRL)** dan **External Range Liquidity (ERL)**.
 
 Konsep ini sering disebut sebagai **Algorithmic [[Price Delivery]]** (Pengiriman Harga Berbasis Algoritma). Market itu tidak bergerak acak; dia punya mesin (algoritma) yang tugasnya memindahkan harga dari satu kolam likuiditas ke kolam likuiditas lainnya.
 
@@ -53,7 +50,3 @@ Membaca bias bukanlah menebak-nebak. Ini adalah seni mengamati dari mana harga d
 *"Kalau bensin di dalam (IRL) sudah diisi, saatnya ngebut ke luar (ERL). Kalau bensin di luar (ERL) sudah habis disedot, saatnya balik ke dalam (IRL) untuk isi ulang."*
 
 Selalu gunakan *Daily Chart* untuk melihat *puzzle* ini, lalu eksekusi di timeframe yang lebih kecil.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Bias untuk Scalper, Day Trader, dan Swing Trader](../bagian-07-bias-dan-top-down/03-bias-untuk-scalper-daytrader-swing.html)[Daftar Materi](../daftar-materi.html)[Previous Day High dan Low →](../bagian-07-bias-dan-top-down/05-previous-day-high-low.html)

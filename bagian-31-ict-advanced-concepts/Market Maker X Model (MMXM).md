@@ -17,7 +17,7 @@ Untuk **MMSM (Sell Model)**:
 Karena ia menceritakan narasi yang lengkap. Retail trader sering terjebak membeli di puncak SSoC, padahal Smart Money sedang membongkar posisi beli mereka (distribusi) untuk mulai menjual. Dengan memahami MMXM, kita tidak menebak arah, melainkan menyelaraskan diri di fase yang tepat.
 
 ## Kapan & Bagaimana Mengidentifikasinya?
-Cari Original Consolidation di timeframe H1 atau M15. Saat harga bergerak menjauh dan mendekati Key Level HTF, bersiaplah mencari **Smart Money Reversal**. 
+Cari Original Consolidation di timeframe H1 atau M15. Saat harga bergerak menjauh dan mendekati Key Level HTF, bersiaplah mencari **Smart Money Reversal**.
 
 > [!tip] Low Risk Entry
 > Jangan pernah mencoba menebak SMR. Tunggu hingga SMR terbentuk, lalu cari **Low Risk Sell (LRS)** di kaki pertama SSoC, setelah [[Market Structure Shift]] (MSS) terjadi.

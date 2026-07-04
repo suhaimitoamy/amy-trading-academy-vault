@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 21 — Session Timing Advanced](index.html)
-
-Bagian 21 — Session Timing Advanced
-
 # [[Kapan London Memberi Reversal dan Kapan Memberi Continuation]]
 
-**Analogi Amy:** "London adalah sesi yang sangat aktif, tetapi juga sangat mudah disalahpahami. Banyak trader melihat gerakan cepat di awal London lalu mengira arah hari itu sudah jelas, padahal market bisa saja baru menyelesaikan manipulasi sebelum delivery yang sebenarnya dimulai."
+> [!info] Ikhtisar
+> **Analogi Amy:** "London adalah sesi yang sangat aktif, tetapi juga sangat mudah disalahpahami. Banyak trader melihat gerakan cepat di awal London lalu mengira arah hari itu sudah jelas, padahal market bisa saja baru menyelesaikan manipulasi sebelum delivery yang sebenarnya dimulai."
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
@@ -418,9 +415,3 @@ Di bab berikutnya, pembahasan bisa bergeser ke bagaimana **New York** merespons 
 ## Catatan
 
 *Tugas praktik: amati sesi London selama beberapa hari. Catat apakah harga lebih dulu menyapu high Asia atau low Asia. Lalu lihat apakah setelah itu muncul MSS atau justru continuation structure. Tandai mana yang benar-benar reversal dan mana yang continuation, lalu hubungkan dengan daily bias serta [[Draw on Liquidity]] hari itu.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Kapan Asia Membuat Jebakan untuk London](02-kapan-asia-membuat-jebakan-untuk-london.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan New York Memberi Reversal dan Kapan Memberi Continuation →](04-kapan-new-york-memberi-reversal-dan-kapan-memberi-continuation.html)

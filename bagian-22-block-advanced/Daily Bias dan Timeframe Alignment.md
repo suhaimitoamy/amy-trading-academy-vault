@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced]([[index.html]])
-
-Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced
-
 # [[Daily Bias dan Timeframe Alignment]]
 
-**Analogi Amy:** Salah satu pertanyaan paling penting sebelum entry adalah: **hari ini market lebih cenderung ke mana?** Dalam pembelajaran ICT, ini disebut sebagai **daily bias**. Namun daily bias yang sehat bukan lahir dari tebakan. Ia lahir dari penyelarasan konteks besar, objective liquidity, lokasi harga, dan timing intraday.
+> [!info] Ikhtisar
+> **Analogi Amy:** Salah satu pertanyaan paling penting sebelum entry adalah: **hari ini market lebih cenderung ke mana?** Dalam pembelajaran ICT, ini disebut sebagai **daily bias**. Namun daily bias yang sehat bukan lahir dari tebakan. Ia lahir dari penyelarasan konteks besar, objective liquidity, lokasi harga, dan timing intraday.
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
@@ -538,8 +535,3 @@ Di titik itulah kualitas analisis mulai benar-benar naik. Trader tidak lagi hany
 ## Catatan
 
 Materi ini bersifat edukatif dan bukan rekomendasi finansial. Gunakan untuk membangun kebiasaan membaca market dari konteks besar ke kecil, lalu selaraskan bias dengan liquidity, lokasi harga, dan timing sesi sebelum mencari entry.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[Daftar Materi](../daftar-materi.html)
-[ICT Weekly Profiles →](02-ict-weekly-profiles.html)

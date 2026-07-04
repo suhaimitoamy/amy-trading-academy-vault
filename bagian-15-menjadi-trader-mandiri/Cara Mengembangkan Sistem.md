@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 15 — Menjadi Trader Mandiri](index.html)
-
-Bagian 15 — Menjadi Trader Mandiri
-
 # [[Cara Mengembangkan Sistem]]
 
-Banyak trader yang terjebak dalam siklus *"System Hopping"* (kutu loncat sistem). Hari ini mereka pakai *Moving Average*, besok setelah kena *Stop Loss* (SL) dua kali, mereka ganti pakai *Bollinger Bands*. Lusa kena SL lagi, pindah belajar *Smart Money Concepts (SMC)*. Sampai kapan pun, mereka tidak akan pernah konsisten.
+> [!info] Ikhtisar
+> Banyak trader yang terjebak dalam siklus *"System Hopping"* (kutu loncat sistem). Hari ini mereka pakai *Moving Average*, besok setelah kena *Stop Loss* (SL) dua kali, mereka ganti pakai *Bollinger Bands*. Lusa kena SL lagi, pindah belajar *Smart Money Concepts (SMC)*. Sampai kapan pun, mereka tidak akan pernah konsisten.
 
 Tidak ada sistem trading yang 100% sempurna atau tidak pernah rugi (*Holy Grail*). Sistem yang bagus adalah sistem yang kamu buat, kamu pahami kelemahannya, dan kamu sempurnakan secara bertahap seiring berjalannya waktu.
 
@@ -24,7 +21,8 @@ Jika setelah 20 *trade* hasilnya kurang memuaskan, jangan buang sistem tersebut!
 * **Target Take Profit:** Apakah kamu sering profit tapi kemudian harga berbalik sebelum menyentuh TP akhirmu? Coba ubah aturan menjadi: "Ambil 50% profit di rasio 1:1, dan biarkan sisanya (Runner)."
 * **Timeframe Konfirmasi:** Apakah kamu terlalu cepat masuk dan sering terjebak *Fakeout*? Ubah syarat konfirmasi dari M5 ke M15. Kamu akan masuk sedikit lebih telat, tapi lebih aman.
 
-**Penting:** Ingat, setiap kali kamu mengubah satu variabel, kamu harus melakukan uji coba lagi selama 20 *trade* ke depan untuk melihat dampaknya.
+> [!warning]
+> Ingat, setiap kali kamu mengubah satu variabel, kamu harus melakukan uji coba lagi selama 20 *trade* ke depan untuk melihat dampaknya.
 
 ## Sistem vs Kondisi Market
 
@@ -35,9 +33,3 @@ Tugasmu dalam mengembangkan sistem bukan mencari cara agar sistemmu selalu profi
 **Jangan Over-Optimized:** Jangan mencoba menyempurnakan sistem hingga *Win Rate* 95% di Backtest dengan menambah 10 indikator dan aturan rumit. Di *Live Market* yang dinamis, sistem yang terlalu kaku justru akan mudah hancur. Pertahankan kesederhanaan.
 
 Mengembangkan sistem adalah sebuah perjalanan. Jurnal tradingmu adalah kompasnya, dan kesabaranmu adalah bahan bakarnya.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Kapan Harus Istirahat](../bagian-15-menjadi-trader-mandiri/06-kapan-harus-istirahat.html)
-[Daftar Materi](../daftar-materi.html)
-[Jangan Bergantung Sinyal →](../bagian-15-menjadi-trader-mandiri/08-jangan-bergantung-sinyal.html)

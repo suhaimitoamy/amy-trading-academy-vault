@@ -1,16 +1,14 @@
-[Beranda](../index.html) › [Bagian 08 — Session dan Waktu](index.html)
-
-Bagian 08 — Session dan Waktu
-
 # Wednesday Low/High of Week
 
 ## Rabu: Rencana Cadangan Smart Money
 
-Meskipun hari Selasa secara statistik paling sering mencetak titik ekstrem (High/Low) mingguan, pasar finansial bukanlah ilmu pasti yang kaku. Terkadang, algoritma membutuhkan lebih banyak waktu, atau mereka sedang menunggu rilis berita ekonomi besar (High Impact News) untuk menggerakkan harga.
+> [!info] Ikhtisar
+> Meskipun hari Selasa secara statistik paling sering mencetak titik ekstrem (High/Low) mingguan, pasar finansial bukanlah ilmu pasti yang kaku. Terkadang, algoritma membutuhkan lebih banyak waktu, atau mereka sedang menunggu rilis berita ekonomi besar (High Impact News) untuk menggerakkan harga.
 
 Jika hari Selasa berlalu tanpa adanya pembentukan High atau Low yang jelas (misalnya Selasa hanya bergerak *sideways* atau *choppy*), maka tugas tersebut akan diserahkan kepada hari **Rabu**.
 
-**Konsep Penting:** Hari Rabu adalah hari pembalikan pertengahan minggu (Mid-Week Reversal). Jika Senin dan Selasa bergerak ke satu arah dengan pelan, Rabu seringkali menjadi hari di mana arah tersebut dihancurkan dan tren sebenarnya dimulai.
+> [!important]
+> Hari Rabu adalah hari pembalikan pertengahan minggu (Mid-Week Reversal). Jika Senin dan Selasa bergerak ke satu arah dengan pelan, Rabu seringkali menjadi hari di mana arah tersebut dihancurkan dan tren sebenarnya dimulai.
 
 ### Skenario Wednesday Low/High
 
@@ -32,5 +30,3 @@ Saat berita keluar, harga akan bergerak liar ke satu arah (menyapu likuiditas), 
 Sebagai trader, Anda harus fleksibel. Jika hari Selasa setup Anda gagal atau tidak muncul, jangan paksa market. Beritahu diri Anda: *"Oke, mungkin Smart Money menunda manipulasinya sampai hari Rabu."*
 
 Tetap pantau area *Point of Interest* (POI) Anda. Jika pada hari Rabu harga akhirnya menembus level likuiditas penting (seperti High hari Selasa) dan kemudian memberikan konfirmasi pembalikan arah ([[Market Structure Shift]]), maka itulah peluang emas Anda. Entry di hari Rabu dengan posisi searah tren mingguan masih menyisakan ruang profit yang sangat besar hingga hari Kamis atau Jumat pagi.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.

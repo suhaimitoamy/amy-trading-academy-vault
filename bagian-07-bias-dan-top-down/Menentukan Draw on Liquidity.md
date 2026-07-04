@@ -1,14 +1,12 @@
-[Beranda](../index.html) › [Bagian 07 — Bias dan Top Down](index.html)
-
-Bagian 07 — Bias dan Top Down
-
 # [[Menentukan Draw on Liquidity]]
 
-Dalam bahasa Inggris sehari-hari, kata "Draw" bisa berarti menarik (seperti menarik laci) atau sesuatu yang menarik perhatian. Dalam *Smart Money Concepts (SMC)*, **[[Draw on Liquidity]] (DOL) adalah magnet yang menarik harga menuju suatu level tertentu.**
+> [!info] Ikhtisar
+> Dalam bahasa Inggris sehari-hari, kata "Draw" bisa berarti menarik (seperti menarik laci) atau sesuatu yang menarik perhatian. Dalam *Smart Money Concepts (SMC)*, **[[Draw on Liquidity]] (DOL) adalah magnet yang menarik harga menuju suatu level tertentu.**
 
 Harga di pasar keuangan tidak pernah bergerak secara acak. Ia bergerak layaknya misil pencari panas. Namun alih-alih mencari panas, harga mencari "likuiditas" (uang dari Stop Loss trader lain atau area ketidakseimbangan). Jika kamu bisa menebak ke arah mana misil itu akan terbang, kamu bisa menumpang di atasnya dengan aman.
 
-**Peringatan Keras:** Ada pepatah terkenal di kalangan trader institusional: *"Jika kamu membuka chart dan tidak tahu di mana letak likuiditasnya, maka bersiaplah, karena uang KAMULAH yang akan jadi likuiditasnya."*
+> [!warning]
+> Ada pepatah terkenal di kalangan trader institusional: *"Jika kamu membuka chart dan tidak tahu di mana letak likuiditasnya, maka bersiaplah, karena uang KAMULAH yang akan jadi likuiditasnya."*
 
 ## Dua Target Utama Magnet (DOL)
 
@@ -39,7 +37,3 @@ Menentukan DOL adalah langkah pamungkas setelah kamu menentukan *Daily Bias*. Ji
 ## Kesimpulan
 
 *Daily Bias* dan *[[Draw on Liquidity]] (DOL)* adalah saudara kembar yang tidak bisa dipisahkan. Bias memberimu arah kompas (Utara/Selatan), sedangkan DOL memberimu koordinat GPS (titik spesifik yang harus dituju). Jika kedua hal ini sudah jelas di kepalamu, percayalah, mencari peluang (setup) untuk *entry* akan terasa seratus kali lebih mudah dan santai.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Top Down Analysis](../bagian-07-bias-dan-top-down/08-top-down-analysis.html)[Daftar Materi](../daftar-materi.html)[Skenario Bullish, Bearish, dan Netral →](../bagian-07-bias-dan-top-down/10-skenario-bullish-bearish-netral.html)

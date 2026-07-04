@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 02 — Membaca Chart](index.html)
-
-Bagian 02 — Membaca Chart
-
 # [[Wick, Body, dan Momentum]]
 
 ![[04-wick-body-dan-momentum-1782015130138-1.jpg]]
 
-Setelah kita tahu bahwa candle punya warna (Bullish dan Bearish) serta elemen dasar (Open, High, Low, Close), sekarang saatnya kita belajar membaca "nada suara" dari candle tersebut. Apakah pasarnya sedang berteriak penuh semangat? Ataukah pasarnya sedang berbisik ragu-ragu?
+> [!info] Ikhtisar
+> Setelah kita tahu bahwa candle punya warna (Bullish dan Bearish) serta elemen dasar (Open, High, Low, Close), sekarang saatnya kita belajar membaca "nada suara" dari candle tersebut. Apakah pasarnya sedang berteriak penuh semangat? Ataukah pasarnya sedang berbisik ragu-ragu?
 
 Untuk mengetahui hal itu, kita menggunakan konsep **Momentum**. Momentum adalah seberapa kuat dorongan harga ke satu arah tertentu. Di dalam chart, momentum ini bisa kita baca dengan mudah lewat perbandingan ukuran antara **Body** (Badan) dan **Wick** (Sumbu) sebuah candle.
 
@@ -52,8 +49,4 @@ Banyak trader pemula sibuk menghafal puluhan nama pola candlestick berbahasa Jep
 
 Dengan memahami interaksi antara ketebalan Body (Momentum) dan panjangnya Wick (Rejection), kamu tidak perlu lagi menghafal nama-nama pola. Matamu akan secara otomatis bisa membaca drama pertempuran yang disajikan oleh setiap candlestick. Di bab berikutnya, kita akan belajar bagaimana cerita dari candle ini berubah wujud ketika kita melihatnya dari "kacamata" waktu yang berbeda (Timeframe).
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-02-membaca-chart/03-bullish-bearish-candle.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-02-membaca-chart/05-timeframe-dan-fractal.html)

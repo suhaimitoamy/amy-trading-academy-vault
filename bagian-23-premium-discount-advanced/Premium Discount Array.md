@@ -29,5 +29,6 @@ Ini menyaring di mana institusi kemungkinan besar memiliki minat (*interest*). J
 - **Invalidasi (SL)**: Di bawah ujung *[[Dealing Range]]* ekstrim.
 - **Target (DOL)**: *Premium/Discount Array* di sisi yang berseberangan.
 
-> [!tip] Pesan Mentor
-> Tidak semua [[PD Array]] akan memantulkan harga. Algoritma akan memilih satu yang sejalan dengan "Naratif Waktu". Kombinasikan [[PD Array]] ini dengan Killzones (Waktu sesi yang tepat) untuk mendapatkan akurasi mematikan!
+> [!info] Ikhtisar
+> > [!tip] Pesan Mentor
+> > Tidak semua [[PD Array]] akan memantulkan harga. Algoritma akan memilih satu yang sejalan dengan "Naratif Waktu". Kombinasikan [[PD Array]] ini dengan Killzones (Waktu sesi yang tepat) untuk mendapatkan akurasi mematikan!

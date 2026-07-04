@@ -1,10 +1,10 @@
-[Beranda](../index.html) › [Bagian 16 — Advanced Market Structure Reading](index.html)
-
-Bagian 16 — Advanced Market Structure Reading
-
 # [[Complex Structure dan Sub-Structure (Memahami Lapisan Pasar yang Berlapis)]]
 
-**Analogi Amy:** "Pasar adalah sebuah labirin yang terorganisir. Apa yang terlihat seperti kekacauan di permukaan sebenarnya adalah susunan struktur yang saling mengunci. Memahami sub-struktur adalah kunci untuk melihat keteraturan di tengah kompleksitas."
+> [!info] Ikhtisar
+> Pasar memiliki lapisan-lapisan struktur yang saling mengunci. Memahami perbedaan antara struktur utama (main structure) dan sub-struktur (internal structure) adalah kunci untuk melihat keteraturan di tengah kompleksitas chart yang terlihat berantakan.
+
+> [!quote] Analogi
+> "Pasar adalah sebuah labirin yang terorganisir. Apa yang terlihat seperti kekacauan di permukaan sebenarnya adalah susunan struktur yang saling mengunci. Memahami sub-struktur adalah kunci untuk melihat keteraturan di tengah kompleksitas."
 
 ## Jangan Semua Patah Struktur Dianggap Sinyal
 
@@ -387,37 +387,24 @@ Padahal di sanalah sering muncul entry presisi.
 
 Padahal justru ada keteraturan yang lebih halus di dalamnya.
 
-## 15. Glosarium Bab 12
+> [!note] Glosarium
+> * **Main Structure:** Struktur utama yang membentuk arah dominan market pada timeframe tertentu.
+> * **Sub-Structure / Internal Structure:** Struktur internal yang berada di dalam satu leg atau range struktur utama.
+> * **Trading Range:** Area antara high dan low utama yang sedang aktif.
+> * **CHoCH (Change of Character):** Perubahan karakter awal pada struktur kecil yang bisa menandai potensi shift lokal.
+> * **MSS ([[Market Structure Shift]]):** Pergeseran struktur yang menunjukkan perpindahan dominasi.
+> * **Fraktal:** Sifat market yang membuat pola serupa muncul di berbagai skala.
+> * **Internal Move:** Pergerakan harga yang terjadi sepenuhnya di dalam range struktur utama.
+> * **[[Internal Liquidity]] / [[External Liquidity]]:** liquidity kecil di dalam range vs liquidity besar di luar range.
 
-* **Main Structure:** Struktur utama yang membentuk arah dominan market pada timeframe tertentu.
-* **Sub-Structure / Internal Structure:** Struktur internal yang berada di dalam satu leg atau range struktur utama.
-* **Trading Range:** Area antara high dan low utama yang sedang aktif.
-* **CHoCH (Change of Character):** Perubahan karakter awal pada struktur kecil yang bisa menandai potensi shift lokal.
-* **MSS ([[Market Structure Shift]]):** Pergeseran struktur yang menunjukkan perpindahan dominasi.
-* **Fraktal:** Sifat market yang membuat pola serupa muncul di berbagai skala.
-* **Internal Move:** Pergerakan harga yang terjadi sepenuhnya di dalam range struktur utama.
-* **[[Internal Liquidity]] / [[External Liquidity]]:** liquidity kecil di dalam range vs liquidity besar di luar range.
+> [!abstract] Ringkasan
+> * Market memiliki lapisan struktur, bukan satu garis lurus.
+> * **Main structure** adalah kompas arah utama.
+> * **Sub-structure** adalah detail internal yang membantu timing dan refinement.
+> * Sub-structure sering aktif saat retracement dan konsolidasi.
+> * Banyak [[Inducement]] dan shift kecil terjadi di level sub-structure.
+> * Jangan mengubah bias utama hanya karena melihat perubahan di sub-structure.
+> * Pahami lapisan struktur agar chart yang terlihat rumit menjadi jauh lebih sederhana.
 
-## 16. Ringkasan Bab
-
-* Market memiliki lapisan struktur, bukan satu garis lurus.
-* **Main structure** adalah kompas arah utama.
-* **Sub-structure** adalah detail internal yang membantu timing dan refinement.
-* Sub-structure sering aktif saat retracement dan konsolidasi.
-* Banyak [[Inducement]] dan shift kecil terjadi di level sub-structure.
-* Jangan mengubah bias utama hanya karena melihat perubahan di sub-structure.
-* Pahami lapisan struktur agar chart yang terlihat rumit menjadi jauh lebih sederhana.
-
-## Penutup
-
-Dengan memahami **complex structure** dan **sub-structure**, kamu tidak lagi akan merasa bingung saat melihat chart yang terlihat berantakan. Kamu mulai bisa memisahkan mana yang benar-benar penting dan mana yang hanya detail internal. Dari sinilah trader naik level: bukan lagi sekadar melihat banyak garis, tetapi memahami bahwa market memang bergerak dalam susunan struktur yang saling mengunci dan saling melengkapi.
-
-## Catatan
-
-*Materi ini adalah jembatan penting menuju pemahaman fase-fase lanjutan market. Begitu kamu mampu melihat lapisan struktur dengan jernih, banyak konsep seperti [[Inducement]], MSS kecil, continuation, dan retracement akan terasa jauh lebih mudah dipahami.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Inducement]] vs. Break of Structure (BOS)](03-[[Inducement]]-vs-break-of-structure-bos.html)
-[Daftar Materi](../daftar-materi.html)
-[High [[Resistance]] vs. Low [[Resistance]] [[Liquidity Run]] (HRLR vs LRLR) →](05-high-[[Resistance|resistance]]-vs-low-[[Resistance|resistance]]-liquidity-run-hrlr-vs-lrlr.html)
+> [!tip] Pesan Mentor
+> Materi ini adalah jembatan penting menuju pemahaman fase-fase lanjutan market. Begitu kamu mampu melihat lapisan struktur dengan jernih, banyak konsep seperti [[Inducement]], MSS kecil, continuation, dan retracement akan terasa jauh lebih mudah dipahami. Kamu tidak lagi akan merasa bingung saat melihat chart yang terlihat berantakan — kamu mulai bisa memisahkan mana yang benar-benar penting dan mana yang hanya detail internal.

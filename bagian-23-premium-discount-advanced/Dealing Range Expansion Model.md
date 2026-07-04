@@ -21,5 +21,6 @@ Harga di bawah 50% = Discount (Murah, ideal untuk Beli).
 - **Invalidasi (SL)**: Struktur *swing* utama di ujung rentang tertembus oleh *body candle*.
 - **Target (DOL)**: Menuju sisi luar dari *[[Dealing Range]]* (likuiditas di *Swing High/Low* yang baru terbentuk).
 
-> [!tip] Pesan Mentor
-> Jangan pernah mengejar harga yang sedang lari (ekspansi). Biarkan dia membentuk *[[Dealing Range]]*, temukan garis tengahnya, lalu bersabarlah menunggu harga kembali padamu dengan harga diskon atau premium yang pantas.
+> [!info] Ikhtisar
+> > [!tip] Pesan Mentor
+> > Jangan pernah mengejar harga yang sedang lari (ekspansi). Biarkan dia membentuk *[[Dealing Range]]*, temukan garis tengahnya, lalu bersabarlah menunggu harga kembali padamu dengan harga diskon atau premium yang pantas.

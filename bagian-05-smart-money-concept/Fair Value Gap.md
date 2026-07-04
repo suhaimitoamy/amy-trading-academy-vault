@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 05 — Smart Money Concept](index.html)
-
-Bagian 05 — Smart Money Concept
-
 # [[Fair Value Gap]]
 
-Pernahkah kamu melihat harga meledak naik atau turun dengan sangat cepat, meninggalkan candle besar yang panjang tanpa ekor yang berarti? Pergerakan secepat itu sering kali meninggalkan "jejak" berupa kekosongan di chart. Dalam Smart Money Concept, kekosongan inilah yang kita sebut dengan **[[Fair Value Gap]] (FVG)** atau terkadang disebut *Imbalance*.
+> [!info] Ikhtisar
+> Pernahkah kamu melihat harga meledak naik atau turun dengan sangat cepat, meninggalkan candle besar yang panjang tanpa ekor yang berarti? Pergerakan secepat itu sering kali meninggalkan "jejak" berupa kekosongan di chart. Dalam Smart Money Concept, kekosongan inilah yang kita sebut dengan **[[Fair Value Gap]] (FVG)** atau terkadang disebut *Imbalance*.
 
 FVG adalah salah satu elemen [[PD Array]] yang paling populer dan paling sering digunakan. Kenapa? Karena ia bertindak seperti "magnet" bagi harga. Alam semesta membenci kekosongan, begitu juga dengan market finansial. Harga punya kecenderungan yang sangat kuat untuk kembali dan mengisi kekosongan tersebut sebelum melanjutkan tren aslinya.
 
@@ -58,7 +55,3 @@ Jangan melihat setiap gap di chart dan langsung pasang *limit order*. Ini kesala
 * FVG harus berada di zona yang tepat: Cari Bullish FVG hanya di zona Discount, dan Bearish FVG hanya di zona Premium.
 
 Jika kamu mematuhi aturan ini, FVG akan menjadi senjata andalan yang probabilitas menangnya sangat tinggi.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← PD Array](../bagian-05-smart-money-concept/06-pd-array.html)[Daftar Materi](../daftar-materi.html)[Order Block →](../bagian-05-smart-money-concept/08-order-block.html)

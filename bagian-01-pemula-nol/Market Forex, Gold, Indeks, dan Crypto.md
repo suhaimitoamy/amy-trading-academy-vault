@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 01 — Pemula Nol](index.html)
-
-Bagian 01 — Pemula Nol
-
 # [[Market Forex, Gold, Indeks, dan Crypto]]
 
 ![[03-market-forex-gold-indeks-crypto-1781956261399-1.jpg]]
 
-Di dunia finansial, ada banyak "lapak" tempat kamu bisa berdagang. Sama seperti di dunia nyata, ada pasar tradisional yang jualan sayur, ada bursa mobil bekas, ada juga mall mewah yang jualan barang bermerek. Masing-masing tempat punya karakter pembeli dan pergerakan harga yang berbeda-beda.
+> [!info] Ikhtisar
+> Di dunia finansial, ada banyak "lapak" tempat kamu bisa berdagang. Sama seperti di dunia nyata, ada pasar tradisional yang jualan sayur, ada bursa mobil bekas, ada juga mall mewah yang jualan barang bermerek. Masing-masing tempat punya karakter pembeli dan pergerakan harga yang berbeda-beda.
 
 Dalam trading, kita menyebut "lapak-lapak" ini sebagai **Market** atau **Instrumen Trading**. Secara umum, ada empat instrumen utama yang paling sering diperdagangkan oleh trader ritel seperti kita: Forex (Mata Uang), Komoditas (terutama Gold), Indeks Saham, dan Cryptocurrency. Mari kita bedah satu per satu agar kamu tahu medan perangnya.
 
@@ -64,8 +61,4 @@ Jangan menjadi trader "kutu loncat". Pagi-pagi trading Forex karena lihat Euro l
 
 Fokuslah pada satu pair, misalnya XAU/USD (Gold) atau EUR/USD. Pelajari jam berapa dia biasanya aktif bergerak. Pelajari bagaimana reaksi harganya saat mendekati area [[Support]]/[[Resistance]] penting. Kalau kamu sudah bisa profit konsisten di satu instrumen, skill itu akan dengan mudah menular ke instrumen lainnya.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-01-pemula-nol/02-realita-trading-untuk-pemula.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-01-pemula-nol/04-buy-sell-profit-loss.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 17 — Advanced Liquidity Mapping](index.html)
-
-Bagian 17 — Advanced Liquidity Mapping
-
 # [[Liquidity Void dan Cara Mengisinya (Memahami Imbalance Harga yang Impulsif)]]
 
-**Analogi Amy:** "Pasar membenci kekosongan. Ketika harga meledak terlalu cepat, ia meninggalkan jejak inefisiensi yang harus diseimbangkan kembali. Liquidity Void adalah janji pasar untuk kembali, memberikan peluang bagi mereka yang sabar menunggu pengisiannya."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Pasar membenci kekosongan. Ketika harga meledak terlalu cepat, ia meninggalkan jejak inefisiensi yang harus diseimbangkan kembali. Liquidity Void adalah janji pasar untuk kembali, memberikan peluang bagi mereka yang sabar menunggu pengisiannya."
 
 ## Masalah yang Sering Menjebak Trader
 
@@ -391,9 +388,3 @@ Memahami **Liquidity Void** akan memberi kamu keunggulan dalam membaca ke mana h
 ## Catatan
 
 *Materi ini adalah bagian penting dari fondasi pembacaan imbalance harga. Semakin kamu terbiasa melihat void, gap, FVG, dan CE sebagai satu keluarga besar konsep imbalance, semakin mudah kamu membaca kapan market sedang agresif, kapan sedang kosong, dan kapan kemungkinan akan kembali mengisi area yang ditinggalkannya.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Internal dan External Liquidity]] (Memetakan Target Kecil vs Target Besar)](04-internal-dan-external-liquidity-memetakan-target-kecil-vs-target-besar.html)
-[Daftar Materi](../daftar-materi.html)
-[Trendline Liquidity dan Retail Patterns (Membongkar Jebakan Pola Ritel) →](06-trendline-liquidity-dan-retail-patterns-membongkar-jebakan-pola-ritel.html)

@@ -1,6 +1,7 @@
 # Analysis Freeze
 
-Catatan ini membahas kondisi ketika proses analisis menjadi terlalu berat karena terlalu banyak konfirmasi.
+> [!info] Ikhtisar
+> Catatan ini membahas kondisi ketika proses analisis menjadi terlalu berat karena terlalu banyak konfirmasi.
 
 ## Poin Utama
 

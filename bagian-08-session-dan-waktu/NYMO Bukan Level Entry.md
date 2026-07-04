@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 08 — Session dan Waktu](index.html)
-
-Bagian 08 — Session dan Waktu
-
 # [[NYMO Bukan Level Entry]]
 
 ## Klarifikasi Penting: NYMO Bukanlah [[Support]] / [[Resistance]]
 
-Setelah mempelajari betapa kuatnya konsep New York Midnight Open (NYMO), banyak trader pemula yang jatuh ke dalam satu kesalahan fatal yang sangat umum: **Mereka menjadikan garis NYMO sebagai level Entry.**
+> [!info] Ikhtisar
+> Setelah mempelajari betapa kuatnya konsep New York Midnight Open (NYMO), banyak trader pemula yang jatuh ke dalam satu kesalahan fatal yang sangat umum: **Mereka menjadikan garis NYMO sebagai level Entry.**
 
 Mereka menarik garis horizontal di harga pembukaan tengah malam New York, lalu langsung memasang *Buy Limit* atau *Sell Limit* tepat di garis tersebut, berharap harga akan memantul sempurna layaknya sebuah tembok beton. Ini adalah pemahaman yang sepenuhnya keliru dan berbahaya.
 
@@ -19,7 +16,8 @@ Dalam trading, NYMO hanya memberi Anda **izin (permission)**, bukan pemicu (trig
 * Garis NYMO memberi tahu Anda: *"Oke, sekarang harga sudah berada di zona Diskon (di bawah NYMO). Secara matematis, sekarang aman untuk mencari peluang Buy."*
 * Tetapi, di mana tepatnya Anda Buy? Jawabannya **BUKAN** di garis NYMO.
 
-**Prinsip Eksekusi:** Entry Anda harus didasarkan pada *Point of Interest* (POI) institusional seperti [[Order Block]] (OB), [[Fair Value Gap]] (FVG), atau area Breaker yang letaknya bersembunyi di DALAM zona diskon (di bawah NYMO).
+> [!note]
+> Entry Anda harus didasarkan pada *Point of Interest* (POI) institusional seperti [[Order Block]] (OB), [[Fair Value Gap]] (FVG), atau area Breaker yang letaknya bersembunyi di DALAM zona diskon (di bawah NYMO).
 
 ### Proses Eksekusi yang Benar
 
@@ -36,5 +34,3 @@ Berikut adalah urutan logika yang benar saat menggunakan NYMO dalam sebuah skena
 Jika Anda meletakkan *Buy Limit* tepat di garis NYMO, posisi Anda akan langsung terseret *floating minus* (rugi sementara) yang sangat besar ketika institusi melakukan *[[Judas Swing]]* (manipulasi awal ke bawah) untuk menyapu likuiditas yang berada jauh di bawah NYMO. Seringkali, Stop Loss Anda akan tersentuh sebelum harga benar-benar berbalik naik.
 
 **Kesimpulan:** Jangan pernah perlakukan NYMO sebagai [[Support]] atau [[Resistance]]. Perlakukan NYMO sebagai alat untuk mengukur apakah harga saat ini sudah cukup "masuk akal" bagi Smart Money untuk memulai pergerakan utamanya.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.

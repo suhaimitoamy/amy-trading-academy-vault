@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 19 — Liquidity Masterclass](index.html)
-
-Bagian 19 — Liquidity Masterclass
-
 # [[Internal dan External Liquidity]]
 
-Selamat datang di materi **[[Internal dan External Liquidity]]**. Pembahasan ini adalah bagian paling krusial dari eksekusi tingkat lanjut dalam **Liquidity Masterclass**. Setelah Anda memahami apa itu likuiditas, bagaimana fungsinya sebagai target dan *trigger*, serta bagaimana membedakan *Sweep* dan *Run*, sekarang saatnya kita menyatukan semua kepingan \*puzzle\* tersebut. Kita akan mempelajari bagaimana algoritma (*Smart Money*) memindahkan harga dari satu titik ke titik lain secara sistematis menggunakan konsep Likuiditas Internal dan Eksternal.
+> [!info] Ikhtisar
+> Selamat datang di materi **[[Internal dan External Liquidity]]**. Pembahasan ini adalah bagian paling krusial dari eksekusi tingkat lanjut dalam **Liquidity Masterclass**. Setelah Anda memahami apa itu likuiditas, bagaimana fungsinya sebagai target dan *trigger*, serta bagaimana membedakan *Sweep* dan *Run*, sekarang saatnya kita menyatukan semua kepingan \*puzzle\* tersebut. Kita akan mempelajari bagaimana algoritma (*Smart Money*) memindahkan harga dari satu titik ke titik lain secara sistematis menggunakan konsep Likuiditas Internal dan Eksternal.
 
 Bayangkan pergerakan pasar layaknya ritme pernapasan manusia. Anda menarik napas (mengumpulkan energi ke dalam), lalu menghembuskan napas (mengeluarkan energi keluar). Atau bayangkan sebuah karet gelang yang direntangkan ke luar batasnya, lalu dilepaskan sehingga terpental kembali ke titik tengahnya. Seperti itulah algoritma pengiriman harga (*Interbank [[Price Delivery]] Algorithm* / [[IPDA]]) bekerja. Pasar secara abadi bergerak bolak-balik antara *External Range Liquidity* (ERL) dan *Internal Range Liquidity* (IRL).
 
@@ -31,8 +28,6 @@ Ketika harga bergerak kencang ke satu arah untuk membentuk sebuah *range*, perge
 * **Order Blocks (OB):** Area di mana institusi menyuntikkan pesanan besar terakhir mereka sebelum pergerakan impulsif terjadi.
 * *Minor/Short-term Swing Highs* dan *Lows* yang berada di dalam *range* utama.
 
-**Catatan Amy:** Jika Anda masih bingung, gunakan analogi rumah. *[[External Liquidity]]* adalah pagar depan dan tembok belakang rumah Anda (batas luar). Sedangkan *[[Internal Liquidity]]* adalah perabotan, meja, dan sofa yang ada di dalam rumah tersebut (batas dalam).
-
 ## Siklus Abadi Pergerakan Harga (The Delivery Cycle)
 
 Ini adalah rahasia terbesar (*Holy Grail*) dari Smart Money Concepts: **Pasar HANYA bergerak dari [[External Liquidity]] ke [[Internal Liquidity]], dan dari [[Internal Liquidity]] kembali ke [[External Liquidity]].** Tidak ada pengecualian.
@@ -51,7 +46,8 @@ Kini harga terus turun dan akhirnya menyentuh (*tap*) ke dalam H4 FVG ([[Interna
 
 Begitu harga menyeimbangkan IRL ini dan menunjukkan reaksi penolakan, ke mana target algoritma berikutnya? Algoritma sekarang akan mengarahkan harga keluar menuju **External Range Liquidity** (ERL) yang baru. Targetnya adalah menembus *Swing High* yang baru saja terbentuk, atau mengejar *Previous Day High* berikutnya untuk mengambil kumpulan Stop Loss baru.
 
-**Penting:** Mengetahui di mana posisi Anda berada dalam siklus "Eksternal ke Internal" atau "Internal ke Eksternal" adalah inti dari penentuan Bias Harian (*Daily Bias*). Jika Anda tahu harga baru saja memantul dari IRL, maka Anda harus mencari posisi searah tren menuju ERL. Jangan melawan arus!
+> [!warning]
+> Mengetahui di mana posisi Anda berada dalam siklus "Eksternal ke Internal" atau "Internal ke Eksternal" adalah inti dari penentuan Bias Harian (*Daily Bias*). Jika Anda tahu harga baru saja memantul dari IRL, maka Anda harus mencari posisi searah tren menuju ERL. Jangan melawan arus!
 
 ## Bagaimana Menerapkannya dalam Trading Sehari-hari?
 
@@ -71,8 +67,5 @@ Misalkan harga turun dan menyentuh H4 FVG ([[Internal Liquidity]]). Jangan langs
 
 Sebagai penutup, berhentilah melihat pergerakan *candlestick* sebagai \*chaos\* (kekacauan) yang tidak berpola. Pasar sangat terstruktur. Ia bernapas keluar (External) dan bernapas ke dalam (Internal). Dengan mengidentifikasi siklus IRL dan ERL ini secara presisi, Anda tidak hanya memprediksi arah pasar, Anda membaca lembaran kode algoritma institusi yang sebenarnya.
 
-Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
-
-[← Sweep vs Run](02-sweep-vs-run.html)
-[Daftar Materi](../daftar-materi.html)
-[IDM Sebelum BOS →](../bagian-20-idm-[[Inducement]]-masterclass/01-idm-sebelum-bos.html)
+> [!tip] Pesan Mentor
+> Jika Anda masih bingung, gunakan analogi rumah. *[[External Liquidity]]* adalah pagar depan dan tembok belakang rumah Anda (batas luar). Sedangkan *[[Internal Liquidity]]* adalah perabotan, meja, dan sofa yang ada di dalam rumah tersebut (batas dalam).

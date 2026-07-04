@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 02 — Membaca Chart](index.html)
-
-Bagian 02 — Membaca Chart
-
 # [[Apa Itu Chart]]
 
 ![[01-apa-itu-chart-1782011786497-1.jpg]]
 
-Pernahkah kamu melihat grafik rumah sakit yang naik turun? Atau mungkin grafik detak jantung di film-film? Di dunia trading, kita juga punya grafik semacam itu yang biasa kita sebut sebagai **Chart**. Bagi orang awam, melihat chart trading itu seperti melihat bahasa alien: pusing, rumit, dan bikin sakit mata. Tapi tenang saja, setelah kamu paham cara kerjanya, chart itu nggak lebih dari sebuah buku cerita.
+> [!info] Ikhtisar
+> Pernahkah kamu melihat grafik rumah sakit yang naik turun? Atau mungkin grafik detak jantung di film-film? Di dunia trading, kita juga punya grafik semacam itu yang biasa kita sebut sebagai **Chart**. Bagi orang awam, melihat chart trading itu seperti melihat bahasa alien: pusing, rumit, dan bikin sakit mata. Tapi tenang saja, setelah kamu paham cara kerjanya, chart itu nggak lebih dari sebuah buku cerita.
 
 Ibaratnya begini: bayangkan kamu sedang berada di sebuah pasar tradisional. Kamu melihat penjual tomat berteriak, "Tomat sekilo sepuluh ribu!" Lalu ada ibu-ibu yang menawar, "Delapan ribu aja ya, Bang!" Dari hasil tawar-menawar itu, akhirnya disepakati harga sembilan ribu rupiah. Nah, chart adalah rekaman atau jejak dari seluruh proses tawar-menawar (transaksi) yang terjadi di pasar tersebut, dari waktu ke waktu.
 
@@ -69,8 +66,4 @@ Bayangkan kamu sedang melihat lukisan besar. Kalau hidungmu terlalu menempel ke 
 
 Sekarang kamu sudah paham konsep dasar tentang [[Apa Itu Chart]]. Di bab selanjutnya, kita akan mulai membedah bahasa utama yang digunakan dalam chart, yaitu Candlestick. Siapkan dirimu, karena kita akan belajar membaca cerita di balik setiap lilin-lilin tersebut.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-01-pemula-nol/09-cara-belajar-trading-yang-benar.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-02-membaca-chart/02-candlestick-open-high-low-close.html)

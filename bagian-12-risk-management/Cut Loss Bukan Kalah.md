@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 12 — Risk Management](index.html)
-
-Bagian 12 — Risk Management
-
 # [[Cut Loss Bukan Kalah]]
 
-Salah satu hambatan terbesar bagi trader untuk menjadi konsisten profit bukan terletak pada strategi teknikalnya, melainkan pada **sudut pandang (mindset)** mereka terhadap kerugian. Sejak kecil di sekolah, kita dididik bahwa jawaban yang salah (nilai merah) adalah sebuah kegagalan dan harus dihindari. Otak kita diprogram untuk membenci kekalahan.
+> [!info] Ikhtisar
+> Salah satu hambatan terbesar bagi trader untuk menjadi konsisten profit bukan terletak pada strategi teknikalnya, melainkan pada **sudut pandang (mindset)** mereka terhadap kerugian. Sejak kecil di sekolah, kita dididik bahwa jawaban yang salah (nilai merah) adalah sebuah kegagalan dan harus dihindari. Otak kita diprogram untuk membenci kekalahan.
 
 Ketika kamu membawa pola pikir "sekolah" ini ke dalam *chart*, bencana dimulai. Saat analisamu salah dan posisi terkena Stop Loss (Cut Loss), kamu merasa bahwa kamu "gagal", kamu "kalah" dari market, atau kamu merasa bodoh. Akibatnya, kamu jadi takut mengambil keputusan, atau lebih parah lagi, menolak untuk memasang Stop Loss sama sekali karena tidak mau "kalah".
 
@@ -39,7 +36,3 @@ Sebaliknya, kalau kamu untung $1000 tapi dengan cara tidak memakai Stop Loss dan
 Berhentilah melihat *Cut Loss* sebagai musuh. Jadikan *Cut Loss* sebagai sahabat yang menyelamatkan hidupmu dan uangmu. Dengan menerima *Cut Loss* sebagai biaya operasional, kamu akan trading dengan jiwa yang jauh lebih tenang, tanpa rasa takut berlebihan.
 
 Di bab terakhir bagian ini, kita akan merangkum semuanya menjadi satu kesatuan: **[[Membuat Rules Risk Pribadi]]** agar kamu punya panduan tertulis yang jelas sebelum terjun ke market.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Floating Minus dan Harapan](../bagian-12-risk-management/08-floating-minus-dan-harapan.html)[Daftar Materi](../daftar-materi.html)[Membuat Rules Risk Pribadi →](../bagian-12-risk-management/10-membuat-rules-risk-pribadi.html)

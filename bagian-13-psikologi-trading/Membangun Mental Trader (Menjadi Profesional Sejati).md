@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 13 — Psikologi Trading](index.html)
-
-Bagian 13 — Psikologi Trading
-
 # [[Membangun Mental Trader (Menjadi Profesional Sejati)]]
 
-Setelah membahas dan mendiagnosis berbagai penyakit psikologis kronis di bab-bab sebelumnya (mulai dari FOMO, *Revenge Trading*, *Overtrade*, hingga ketidakmampuan menerima kerugian), sekarang saatnya kita masuk ke fase penyembuhan. Di bab penutup psikologi ini, kita akan membahas bagaimana cara membangun ulang fondasi mentalitasmu, mengubah *mindset* dari seorang "penjudi amatir yang emosional" menjadi "pengusaha trading yang profesional dan dingin".
+> [!info] Ikhtisar
+> Setelah membahas dan mendiagnosis berbagai penyakit psikologis kronis di bab-bab sebelumnya (mulai dari FOMO, *Revenge Trading*, *Overtrade*, hingga ketidakmampuan menerima kerugian), sekarang saatnya kita masuk ke fase penyembuhan. Di bab penutup psikologi ini, kita akan membahas bagaimana cara membangun ulang fondasi mentalitasmu, mengubah *mindset* dari seorang "penjudi amatir yang emosional" menjadi "pengusaha trading yang profesional dan dingin".
 
 ## Pondasi Utama: Trading Adalah Bisnis, Bukan Mesin ATM
 
@@ -44,9 +41,3 @@ Mental yang kuat tidak jatuh dari langit, ia dibentuk dari rutinitas harian yang
 * **Setelah Trade Selesai:** Buka "Jurnal Emosi". Tulis bagaimana perasaanmu saat menahan posisi tadi. Apakah kamu FOMO? Evaluasi dirimu, bukan nominal profitmu.
 
 **Kesimpulan Besar Psikologi Trading:** Kesuksesan finansialmu di *trading* itu 20% berasal dari seberapa canggih strategi teknikalmu, dan 80% berasal dari seberapa tangguh kemampuanmu mengendalikan dirimu sendiri. Kamu tidak akan pernah bisa menaklukkan *market*; kamu hanya bisa menaklukkan dirimu sendiri.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Menerima Loss](../bagian-13-psikologi-trading/09-menerima-loss.html)
-[Daftar Materi](../daftar-materi.html)
-[Apa Itu Backtesting →](../bagian-14-backtesting-dan-jurnal/01-apa-itu-backtesting.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 28 — Advanced Entry Workflow](index.html)
-
-Bagian 28 — Advanced Entry Workflow
-
 # [[Do Not Chase]]: Disiplin Menunggu Lokasi yang Sehat
 
-**Analogi Amy:** "Pasar adalah mesin yang memindahkan uang dari orang yang tidak sabar ke orang yang sabar. Mengejar harga adalah tanda bahwa kamu sedang dikendalikan oleh market, bukan sedang menjalankan rencana. Peluang yang terlewat jauh lebih murah daripada entry buruk yang dipaksakan."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Pasar adalah mesin yang memindahkan uang dari orang yang tidak sabar ke orang yang sabar. Mengejar harga adalah tanda bahwa kamu sedang dikendalikan oleh market, bukan sedang menjalankan rencana. Peluang yang terlewat jauh lebih murah daripada entry buruk yang dipaksakan."
 
 ## Entry Itu Urutan, Bukan Reaksi Panik
 
@@ -340,9 +337,3 @@ Di bab berikutnya, kita akan membahas **Disiplin Eksekusi**, agar kemampuan menu
 ## Catatan
 
 *Tugas praktik: ingat satu trade lama yang kamu ambil karena mengejar harga. Catat di mana entry idealnya, di mana kamu benar-benar masuk, lalu bandingkan RR-nya. Setelah itu, tulis satu aturan pribadi yang akan kamu pegang mulai sekarang, misalnya: jika harga sudah terlalu jauh dari POI, saya tidak akan masuk dan akan menunggu struktur baru.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Invalidation dan Stop Loss: Melindungi Logika Trading, Bukan Ego](02-invalidation-dan-stop-loss-melindungi-logika-trading-bukan-ego.html)
-[Daftar Materi](../daftar-materi.html)
-[Disiplin Eksekusi: Menjalankan Rencana Tanpa Kompromi →](04-disiplin-eksekusi-menjalankan-rencana-tanpa-kompromi.html)

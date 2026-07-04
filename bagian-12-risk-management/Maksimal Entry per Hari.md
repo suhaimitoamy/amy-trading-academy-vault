@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 12 — Risk Management](index.html)
-
-Bagian 12 — Risk Management
-
 # [[Maksimal Entry per Hari]]
 
-Di bab sebelumnya kita sudah membahas [[Daily Loss Limit]] (batas jumlah uang yang boleh hilang). Nah, konsep yang berjalan berdampingan dengan itu adalah **[[Maksimal Entry per Hari]]**, atau seberapa banyak "peluru" yang boleh kamu tembakkan ke market dalam kurun waktu 24 jam.
+> [!info] Ikhtisar
+> Di bab sebelumnya kita sudah membahas [[Daily Loss Limit]] (batas jumlah uang yang boleh hilang). Nah, konsep yang berjalan berdampingan dengan itu adalah **[[Maksimal Entry per Hari]]**, atau seberapa banyak "peluru" yang boleh kamu tembakkan ke market dalam kurun waktu 24 jam.
 
 ## Penyakit Mematikan: Overtrading
 
@@ -45,7 +42,3 @@ Kalau kamu tidak punya aturan batas entry harian, ada dua hal yang pasti merugik
 Membatasi diri hanya boleh entry 2-3 kali sehari akan memaksa otak bawah sadarmu untuk menjadi sangat selektif. Saat melihat setup, otakmu akan bertanya: *"Apakah setup yang kulihat ini cukup pantas untuk menghabiskan 1 dari 2 jatah peluruku hari ini?"* Kalau jawabannya ragu-ragu, kamu akan otomatis melewatinya. Kualitas tradingmu akan naik drastis dengan aturan sederhana ini.
 
 Berbicara soal entry berkali-kali, ada satu penyakit turunan dari overtrading yang lebih parah, yaitu menumpuk posisi di satu tempat saat floating minus. Kita bahas bahayanya di materi **[[Jangan Layering Sembarangan]]**.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Daily Loss Limit](../bagian-12-risk-management/05-daily-loss-limit.html)[Daftar Materi](../daftar-materi.html)[Jangan Layering Sembarangan →](../bagian-12-risk-management/07-jangan-layering-sembarangan.html)

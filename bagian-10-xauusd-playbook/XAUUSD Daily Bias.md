@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 10 — XAUUSD Playbook](index.html)
-
-Bagian 10 — XAUUSD Playbook
-
 # [[XAUUSD Daily Bias]]
 
-Sebelum kamu turun ke Timeframe kecil (M5 atau M1) untuk mencari posisi *Buy* atau *Sell*, ada satu tugas wajib yang tidak boleh dilewatkan: **Menentukan Daily Bias**. Tanpa Daily Bias yang jelas, kamu akan terombang-ambing oleh pergerakan cepat Gold, sering terjebak *buy* di pucuk (harga tertinggi) atau *sell* di lembah (harga terendah).
+> [!info] Ikhtisar
+> Sebelum kamu turun ke Timeframe kecil (M5 atau M1) untuk mencari posisi *Buy* atau *Sell*, ada satu tugas wajib yang tidak boleh dilewatkan: **Menentukan Daily Bias**. Tanpa Daily Bias yang jelas, kamu akan terombang-ambing oleh pergerakan cepat Gold, sering terjebak *buy* di pucuk (harga tertinggi) atau *sell* di lembah (harga terendah).
 
 ## [[Apa Itu Daily Bias]]?
 
@@ -55,7 +52,3 @@ Terkadang, kamu sudah yakin menetapkan bias *Bullish*, tapi harga di sesi London
 **Jangan dilawan.** Jika *Market Structure* di Timeframe menengah (H1 atau M15) sudah patah dan terjadi *[[Market Structure Shift]]* kuat yang melawan biasmu, terimalah fakta bahwa biasmu hari ini salah. Tidak perlu malu. Duduklah di pinggir lapangan (jangan masuk posisi), atau ubah biasmu dan ikuti arus yang baru jika *setup* balikan-nya (reversal) memenuhi syarat.
 
 Mempunyai Daily Bias yang ketat akan menyelamatkanmu dari penyakit *overtrading* (tekan Buy kena SL, lalu marah balas tekan Sell kena SL lagi). Disiplinlah pada biasmu, dan biarkan Gold melakukan pergerakan liarnya sampai *setup* yang searah dengan biasmu muncul di layar dengan jelas.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Waktu Terbaik Trading Gold](../bagian-10-xauusd-playbook/03-waktu-terbaik-trading-gold.html)[Daftar Materi](../daftar-materi.html)[XAUUSD Liquidity Map →](../bagian-10-xauusd-playbook/05-xauusd-liquidity-map.html)

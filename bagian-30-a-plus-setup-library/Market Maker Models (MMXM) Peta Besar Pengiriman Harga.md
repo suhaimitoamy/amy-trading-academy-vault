@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 30 — A+ Setup Library & Full Checklist](index.html)
-
-Bagian 30 — A+ Setup Library & Full Checklist
-
 # Market Maker Models (MMXM): Peta Besar Pengiriman Harga
 
-**Analogi Amy:** "Harga tidak bergerak secara acak mencari pembeli atau penjual. Harga dikirimkan (*delivered*) oleh algoritma dari satu [[Liquidity Pool]] ke [[Liquidity Pool]] lainnya. Market Maker Models (MMXM) adalah cara baca kerja tertinggi yang mengungkap bagaimana siklus pengumpulan, manipulasi, dan distribusi ini berulang di semua timeframe."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Harga tidak bergerak secara acak mencari pembeli atau penjual. Harga dikirimkan (*delivered*) oleh algoritma dari satu [[Liquidity Pool]] ke [[Liquidity Pool]] lainnya. Market Maker Models (MMXM) adalah cara baca kerja tertinggi yang mengungkap bagaimana siklus pengumpulan, manipulasi, dan distribusi ini berulang di semua timeframe."
 
 ## Setelah Entry, Tugasmu Bukan Lagi Menebak
 
@@ -73,9 +70,3 @@ Memahami MMXM berarti kamu akhirnya bisa "Melihat Matrix" dari pasar. Kamu tidak
 ## Kesalahan Umum yang Perlu Dihindari
 
 Menumpuk terlalu banyak konsep advanced sampai chart menjadi penuh bias. Semakin tinggi level materi, semakin penting disiplin menyaring informasi.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Silver Bullet Session ICT: Mencari Setup Presisi di Waktu Emas](06-silver-bullet-session-ict-mencari-setup-presisi-di-waktu-emas.html)
-[Daftar Materi](../daftar-materi.html)
-[Checklist Sebelum Entry: Filter Terakhir Sebelum Eksekusi →](08-checklist-sebelum-entry-filter-terakhir-sebelum-eksekusi.html)

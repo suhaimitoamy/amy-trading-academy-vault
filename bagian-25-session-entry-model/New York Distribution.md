@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 25 — Session Entry Model](index.html)
-
-Bagian 25 — Session Entry Model
-
 # [[New York Distribution]]
 
-Selamat datang di materi terakhir dari Bagian 25: **[[New York Distribution]]**. Jika Anda telah mengikuti pelajaran kita dengan saksama, Anda kini memahami bagaimana sebuah siklus harian dibangun. Kita mulai dari fase *Accumulation* di Sesi Asia yang mengumpulkan pesanan. Kemudian kita melihat fase *Manipulation* ([[Judas Swing]]) di Sesi London yang menjebak trader dan memicu *Stop Loss*. Kini, saatnya kita membahas babak pamungkas: Ke mana harga akan pergi selanjutnya? Jawabannya ada pada fase **Distribution**.
+> [!info] Ikhtisar
+> Selamat datang di materi terakhir dari Bagian 25: **[[New York Distribution]]**. Jika Anda telah mengikuti pelajaran kita dengan saksama, Anda kini memahami bagaimana sebuah siklus harian dibangun. Kita mulai dari fase *Accumulation* di Sesi Asia yang mengumpulkan pesanan. Kemudian kita melihat fase *Manipulation* ([[Judas Swing]]) di Sesi London yang menjebak trader dan memicu *Stop Loss*. Kini, saatnya kita membahas babak pamungkas: Ke mana harga akan pergi selanjutnya? Jawabannya ada pada fase **Distribution**.
 
 ## Apa itu Fase Distribusi?
 
@@ -46,8 +43,6 @@ Bagaimana kita mengaplikasikan semua pengetahuan dari tiga pelajaran terakhir in
 2. **Sesi London (Manipulation):** Memasuki jam 02:00 EST, Anda melihat harga tiba-tiba jatuh menembus Asian Low. Retail trader yang antre *Sell Stop* semuanya terseret masuk. Anda sabar menunggu. Tiba-tiba di M5 terjadi penolakan kuat ke atas, mematahkan struktur (MSS) dan meninggalkan FVG. Anda pasang Buy Limit di FVG tersebut. Posisi Anda tereksekusi. Harga melesat naik.
 3. **Sesi New York (Distribution):** Memasuki jam 07:00 EST, harga sudah bergerak naik namun belum mencapai target Asian High yang Anda incar. New York membuka sesi dengan sedikit koreksi turun, menyentuh [[Order Block]] H1, lalu meledak naik menghantam Asian High. Posisi Buy Anda menyentuh *Take Profit*. Tugas institusi membagikan (mendistribusi) posisi mereka ke tangan *breakout buyer* terlambat telah selesai.
 
-**Catatan Amy:** Anda tidak perlu, dan bahkan **tidak seharusnya**, mencoba men-tradingkan semua sesi setiap harinya. Menatap layar selama 12 jam hanya akan merusak psikologi Anda. Pilihlah satu jendela waktu yang paling cocok dengan jadwal hidup Anda. Jika Anda tidur nyenyak di malam hari dan melewatkan Sesi London, fokuslah mencari *setup* New York Continuation di pagi hari waktu setempat Anda. Konsistensi dalam satu [[Killzone]] jauh lebih menguntungkan daripada berspekulasi di sepanjang hari.
-
 ## Kesimpulan Bagian 25
 
 Siklus AMD (*Accumulation, Manipulation, Distribution*) yang terjadi melintasi Sesi Asia, London, dan New York adalah cetak biru pergerakan pasar yang dikendalikan algoritma antarbank. Setelah Anda melatih mata Anda untuk melihat pola waktu dan harga ini secara berulang-ulang, grafik yang dulunya tampak acak dan membingungkan akan mulai terlihat seperti sebuah naskah drama yang sudah ditulis dengan sangat rapi.
@@ -56,6 +51,5 @@ Tetaplah berlatih menggambar Asia Range, mengamati [[Judas Swing]] di London, da
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← London Manipulation](02-london-manipulation.html)
-[Daftar Materi](../daftar-materi.html)
-[Karakter Gold per Session →](../bagian-26-xauusd-advanced-playbook/01-karakter-gold-per-session.html)
+> [!tip] Pesan Mentor
+> Anda tidak perlu, dan bahkan **tidak seharusnya**, mencoba men-tradingkan semua sesi setiap harinya. Menatap layar selama 12 jam hanya akan merusak psikologi Anda. Pilihlah satu jendela waktu yang paling cocok dengan jadwal hidup Anda. Jika Anda tidur nyenyak di malam hari dan melewatkan Sesi London, fokuslah mencari *setup* New York Continuation di pagi hari waktu setempat Anda. Konsistensi dalam satu [[Killzone]] jauh lebih menguntungkan daripada berspekulasi di sepanjang hari.

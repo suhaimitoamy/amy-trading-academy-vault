@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 11 — Advanced ICT](index.html)
-
-Bagian 11 — Advanced ICT
-
 # STDV: Accumulation → Manipulation
 
-Setelah kamu tahu cara *setting* Fibonacci untuk Standard Deviation (STDV), sekarang kita akan mempraktikkannya untuk membaca fase pasar. Dalam ICT, siklus harian pasar biasanya bergerak dalam tiga fase: **Accumulation (Akumulasi), Manipulation (Manipulasi), dan Distribution (Distribusi)** atau disingkat AMD.
+> [!info] Ikhtisar
+> Setelah kamu tahu cara *setting* Fibonacci untuk Standard Deviation (STDV), sekarang kita akan mempraktikkannya untuk membaca fase pasar. Dalam ICT, siklus harian pasar biasanya bergerak dalam tiga fase: **Accumulation (Akumulasi), Manipulation (Manipulasi), dan Distribution (Distribusi)** atau disingkat AMD.
 
 Di bab ini, kita akan fokus pada pertanyaan: *"Saat pasar melakukan Manipulasi (fakeout/[[Judas Swing]]), sampai sejauh mana harga akan bergerak menjebak ritel sebelum akhirnya berbalik arah?"*
 
@@ -35,7 +32,3 @@ Jika ya, maka probabilitas bahwa gerakan turun itu HANYALAH manipulasi ([[Judas 
 **Manfaat Teknik Ini:** Teknik ini mencegah kamu tersapu oleh gerakan palsu (fakeout). Saat ritel trader panik karena melihat harga menembus [[Support|support]] dengan kuat, kamu tetap tenang karena tahu harga sedang menuju target STDV Manipulasinya sebelum akhirnya berbalik.
 
 Setelah manipulasi selesai dan harga berbalik arah, fase selanjutnya adalah **Distribusi**. Bagaimana cara mengukur target akhir distribusi? Kita bahas di bab berikutnya.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Standard Deviation Projection](../bagian-11-advanced-ict/06-standard-deviation-projection.html)[Daftar Materi](../daftar-materi.html)[STDV Manipulation → Distribution →](../bagian-11-advanced-ict/08-stdv-manipulation-distribution.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 05 — Smart Money Concept](index.html)
-
-Bagian 05 — Smart Money Concept
-
 # [[Stop Hunt dan False Breakout]]
 
-Di bab sebelumnya, kita sudah bahas bagaimana Smart Money membutuhkan "bensin" alias likuiditas untuk menggerakkan harga. Nah, bensin terbesar di market itu ada di mana? Betul, di kumpulan Stop Loss para retail trader. Proses Smart Money menjemput atau menyapu bersih Stop Loss ini sering kita sebut dengan istilah **Stop Hunt**.
+> [!info] Ikhtisar
+> Di bab sebelumnya, kita sudah bahas bagaimana Smart Money membutuhkan "bensin" alias likuiditas untuk menggerakkan harga. Nah, bensin terbesar di market itu ada di mana? Betul, di kumpulan Stop Loss para retail trader. Proses Smart Money menjemput atau menyapu bersih Stop Loss ini sering kita sebut dengan istilah **Stop Hunt**.
 
 Bagi retail trader, fenomena ini sering dikira sebagai **False Breakout** (Breakout Palsu). Dua istilah ini merujuk pada kejadian yang sama di chart, tapi dilihat dari dua sudut pandang yang berbeda.
 
@@ -73,7 +70,3 @@ Kamu tidak bisa menghentikan Stop Hunt, karena itu hukum alam di market. Tapi ka
 * **Cari Konfirmasi Pembalikan:** Setelah harga menyapu level itu dan kembali masuk ke range sebelumnya dengan kuat (meninggalkan ekor panjang), barulah kamu mencari setup entry yang searah dengan pembalikan tersebut di time frame yang lebih kecil.
 
 Dengan sabar menunggu Smart Money bekerja, kamu tidak lagi menjadi bensin yang dibakar oleh mereka. Sebaliknya, kamu bisa "nebeng" di kursi penumpang saat mobil Smart Money sudah siap melaju kencang!
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Smart Money vs Retail](../bagian-05-smart-money-concept/01-smart-money-vs-retail.html)[Daftar Materi](../daftar-materi.html)[Inducement →](../bagian-05-smart-money-concept/03-[[Inducement]].html)

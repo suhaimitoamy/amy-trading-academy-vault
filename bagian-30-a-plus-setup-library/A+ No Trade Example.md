@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 30 — A+ Setup Library](index.html)
-
-Bagian 30 — A+ Setup Library
-
 # [[A+ No Trade Example]]
 
-Selamat datang di materi **[[A+ No Trade Example]]**. Pembahasan ini adalah bagian paling krusial—namun sering kali diabaikan—dalam eksekusi tingkat lanjut di **A+ Setup Library**. Jika di materi sebelumnya kita diajarkan kapan harus menarik pelatuk dan masuk ke pasar, di sini kita akan mengupas tuntas seni dan mekanika psikologis di balik keputusan untuk *tidak* menekan tombol apa pun. Dalam dunia trading institusional, kemampuan untuk mengenali kapan harus diam sering kali menyelamatkan lebih banyak uang daripada kemampuan mengenali setup terbaik.
+> [!info] Ikhtisar
+> Selamat datang di materi **[[A+ No Trade Example]]**. Pembahasan ini adalah bagian paling krusial—namun sering kali diabaikan—dalam eksekusi tingkat lanjut di **A+ Setup Library**. Jika di materi sebelumnya kita diajarkan kapan harus menarik pelatuk dan masuk ke pasar, di sini kita akan mengupas tuntas seni dan mekanika psikologis di balik keputusan untuk *tidak* menekan tombol apa pun. Dalam dunia trading institusional, kemampuan untuk mengenali kapan harus diam sering kali menyelamatkan lebih banyak uang daripada kemampuan mengenali setup terbaik.
 
 ## Seni Tidak Melakukan Apa-apa (The Art of Doing Nothing)
 
@@ -12,7 +9,8 @@ Ada sebuah ungkapan klasik dalam dunia bisnis dan trading profesional: *"A penny
 
 Banyak trader pemula, terutama mereka yang baru saja beralih dari sistem indikator tradisional (seperti *Moving Average* atau *Stochastic*) menuju sistem Smart Money Concepts (SMC), sering kali menderita sindrom FOMO (*Fear Of Missing Out*) yang parah. Mereka memaksakan sebuah [[Fair Value Gap]] (FVG) kecil atau sebuah [[Order Block]] (OB) yang samar-samar agar terlihat seperti Setup A+, padahal kriteria market secara keseluruhan sedang kacau balau. Ingatlah selalu pada analogi seorang *sniper*: seorang penembak jitu militer yang sangat terlatih tidak akan pernah membuang pelurunya pada setiap daun atau bayangan yang bergerak di semak-semak. Ia akan mengatur posisinya, menenangkan napasnya, dan duduk diam berjam-jam, atau bahkan berhari-hari, hanya untuk menunggu satu target utama yang sempurna masuk ke dalam jarak tembak optimalnya dengan probabilitas keberhasilan nyaris mutlak.
 
-**Penting:** Tugas Anda sebagai trader independen profesional bukanlah mencari alasan untuk melakukan transaksi setiap hari. Tugas fundamental Anda adalah **melindungi modal** yang Anda miliki, dan hanya memaparkannya pada risiko (*risk exposure*) ketika probabilitas kemenangan benar-benar berpihak kepada Anda secara sistematis dan matematis.
+> [!warning] Penting
+> Tugas Anda sebagai trader independen profesional bukanlah mencari alasan untuk melakukan transaksi setiap hari. Tugas fundamental Anda adalah **melindungi modal** yang Anda miliki, dan hanya memaparkannya pada risiko (*risk exposure*) ketika probabilitas kemenangan benar-benar berpihak kepada Anda secara sistematis dan matematis.
 
 ## Kondisi yang Membatalkan Setup (The Deal Breakers)
 
@@ -57,6 +55,3 @@ Mengklasifikasikan sebuah pergerakan harga yang seolah-olah menggiurkan sebagai 
 Oleh karena itu, latih dan kuasailah seni menahan diri dengan sekuat tenaga. Ketika suatu hari Anda bisa melihat sebuah pergerakan harga yang berayun agresif naik-turun dan Anda bisa dengan tenang melipat tangan sambil berkata pada diri sendiri, "Itu bukan bagian dari setup saya, saya biarkan saja ia berlalu," maka ketahuilah, pada detik itulah Anda telah sukses bertransisi dari sekadar seorang penjudi market (*retail gambler*) menjadi seorang penembak jitu profesional (*sniper trader*) yang sejati.
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
-
-[← A+ Liquidity dan IDM Setup](02-a-plus-liquidity-dan-idm-setup.html)
-[Daftar Materi](../daftar-materi.html)

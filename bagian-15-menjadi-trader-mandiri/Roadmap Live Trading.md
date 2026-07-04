@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 15 — Menjadi Trader Mandiri](index.html)
-
-Bagian 15 — Menjadi Trader Mandiri
-
 # [[Roadmap Live Trading]]
 
-Selamat! Kamu telah mencapai akhir dari rangkaian materi inti *[[Amy FX Academy]]*. Kamu sudah belajar cara membaca struktur pasar, mencari area likuiditas, menentukan manajemen risiko, hingga menjaga rutinitas harian. Tapi, perjalanan aslimu baru saja akan dimulai.
+> [!info] Ikhtisar
+> Selamat! Kamu telah mencapai akhir dari rangkaian materi inti *[[Amy FX Academy]]*. Kamu sudah belajar cara membaca struktur pasar, mencari area likuiditas, menentukan manajemen risiko, hingga menjaga rutinitas harian. Tapi, perjalanan aslimu baru saja akan dimulai.
 
 Menjadi trader mandiri bukanlah proses semalam. Ini adalah profesi sungguhan yang membutuhkan waktu berbulan-bulan (bahkan bertahun-tahun) untuk dikuasai. Agar kamu tidak tersesat atau kehabisan modal di tengah jalan, ikuti **[[Roadmap Live Trading]]** berikut ini secara berurutan.
 
@@ -43,8 +40,3 @@ Fokus di fase ini adalah **Mendapatkan Akses ke Modal Besar**.
 **Pesan Penutup:** Proses ini tidak bisa dipercepat. Jika kamu mencoba melompat dari Fase 1 langsung ke Fase 4 dengan modal besar, market akan "menghukum" kelancanganmu dengan cara yang sangat mahal. Kesabaran adalah pembeda utama antara 90% trader yang gagal dan 10% trader yang sukses.
 
 Teruslah belajar, disiplin dengan jurnalmu, dan jangan pernah berhenti memperbaiki diri. Sampai jumpa di puncak kesuksesan, Trader Mandiri!
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Jangan Bergantung Sinyal](../bagian-15-menjadi-trader-mandiri/08-jangan-bergantung-sinyal.html)
-[Daftar Materi](../daftar-materi.html)

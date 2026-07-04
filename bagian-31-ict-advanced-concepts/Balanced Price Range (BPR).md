@@ -1,12 +1,13 @@
 # Balanced Price Range (BPR)
 
-**Balanced Price Range (BPR)** atau Rentang Harga Seimbang adalah konsep penyempurnaan dari [[Fair Value Gap]] (FVG) yang sangat mematikan. Sementara FVG adalah jejak kaki ketidakseimbangan harga yang ditinggalkan oleh satu pihak (misal: *Buy Side Imbalance*), BPR adalah bukti terjadinya pertempuran brutal dua sisi yang berakhir dengan dominasi absolut secara instan.
+> [!info] Ikhtisar
+> **Balanced Price Range (BPR)** atau Rentang Harga Seimbang adalah konsep penyempurnaan dari [[Fair Value Gap]] (FVG) yang sangat mematikan. Sementara FVG adalah jejak kaki ketidakseimbangan harga yang ditinggalkan oleh satu pihak (misal: *Buy Side Imbalance*), BPR adalah bukti terjadinya pertempuran brutal dua sisi yang berakhir dengan dominasi absolut secara instan.
 
 BPR adalah salah satu dari sedikit *[[PD Array]]* tingkat atas dalam ekosistem *Inner Circle Trader (ICT)* yang jarang dipahami oleh trader amatir.
 
 ## Anatomi Terjadinya BPR
 
-BPR terjadi saat dua buah FVG yang berbeda arah tercipta secara beruntun dan saling menumpuk satu sama lain pada area harga yang persis sama. 
+BPR terjadi saat dua buah FVG yang berbeda arah tercipta secara beruntun dan saling menumpuk satu sama lain pada area harga yang persis sama.
 
 Langkah penciptaannya (Contoh BPR Bearish):
 1. Algoritma menciptakan sebuah lilin/candle agresif ke atas (Lilin Bullish besar), yang meninggalkan sebuah celah **FVG Bullish**.
@@ -19,13 +20,13 @@ Langkah penciptaannya (Contoh BPR Bearish):
 
 Ketika harga menari agresif ke atas dan ke bawah meninggalkan dua celah, algoritma [[IPDA]] telah **menyeimbangkan** zona tersebut dari kedua sisi. Tidak ada lagi kepentingan algoritma untuk kembali berlama-lama di dalam zona tersebut.
 
-Akibatnya, BPR menjadi seperti tembok beton. 
+Akibatnya, BPR menjadi seperti tembok beton.
 
 ## Cara Entry Menggunakan BPR
 
 - BPR sangat sering berfungsi sebagai titik penolakan tajam (*sharp rejection*).
 - Ketika harga perlahan-lahan mencoba kembali naik ke area BPR Bearish yang tercipta, harga seringkali tidak akan menembus ke tengah-tengahnya apalagi menutupnya secara penuh (seperti sifat FVG biasa).
-- Harga akan menyentuh **ambang batas (ujung) area perpotongan** dari BPR tersebut, dan langsung bereaksi agresif menolak ke bawah seketika (sering meninggalkan *wick/ekor* panjang). 
+- Harga akan menyentuh **ambang batas (ujung) area perpotongan** dari BPR tersebut, dan langsung bereaksi agresif menolak ke bawah seketika (sering meninggalkan *wick/ekor* panjang).
 
 ## Kekuatan Ekstrem BPR
 

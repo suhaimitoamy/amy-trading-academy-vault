@@ -1,6 +1,7 @@
 # Latihan - Sweep
 
-## A. Identifikasi
+> [!info] Ikhtisar
+> ## A. Identifikasi
 
 Buka XAUUSD M15. Cari 3 contoh sweep dalam 2 minggu terakhir.
 

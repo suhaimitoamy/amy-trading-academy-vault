@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 27 — No Trade Advanced](index.html)
-
-Bagian 27 — No Trade Advanced
-
 # [[Entry Terlambat dan RR Rusak]]
 
-Ada satu rasa sakit dalam trading yang terkadang terasa lebih menyengat daripada sebuah *Stop Loss*: rasa sakit karena **analisamu benar, tetapi kamu tidak ikut masuk ke dalam pasar**. Kamu sudah memetakan chart dengan sempurna, menemukan *[[Order Block]]* (OB) yang solid, melihat *[[Liquidity Sweep]]*, dan menunggu konfirmasi. Namun, mungkin kamu sedang ke toilet, membalas pesan, atau sekadar ragu-ragu selama lima menit. Ketika matamu kembali ke layar, harga sudah melesat jauh ke arah yang kamu prediksikan.
+> [!info] Ikhtisar
+> Ada satu rasa sakit dalam trading yang terkadang terasa lebih menyengat daripada sebuah *Stop Loss*: rasa sakit karena **analisamu benar, tetapi kamu tidak ikut masuk ke dalam pasar**. Kamu sudah memetakan chart dengan sempurna, menemukan *[[Order Block]]* (OB) yang solid, melihat *[[Liquidity Sweep]]*, dan menunggu konfirmasi. Namun, mungkin kamu sedang ke toilet, membalas pesan, atau sekadar ragu-ragu selama lima menit. Ketika matamu kembali ke layar, harga sudah melesat jauh ke arah yang kamu prediksikan.
 
 Dalam kepanikan dan rasa *Fear of Missing Out* (FOMO) yang memuncak, kamu menekan tombol *Buy/Sell* secara impulsif, mengejar harga yang sedang berlari. Selamat, kamu baru saja melakukan salah satu kesalahan paling fatal dalam eksekusi tingkat lanjut. Selamat datang di materi **[[Entry Terlambat dan RR Rusak]]**, di mana kita akan membahas mengapa *setup* yang sempurna bisa berubah menjadi racun mematikan hanya karena kamu terlambat beberapa pips.
 
@@ -39,7 +36,8 @@ Beberapa trader mencoba mengakali *entry* terlambat ini dengan memperkecil ukura
 
 Meskipun secara manajemen risiko dolar ini aman, ini tetaplah keputusan yang bodoh secara probabilitas. Mengapa? Karena potensi keuntunganmu menyusut drastis. Kamu menahan risiko yang sama (1%), tetapi imbal hasil yang kamu harapkan mungkin hanya 0.6%. Memasukkan uang ke dalam peluang yang secara statistik merugikan adalah ciri penjudi, bukan trader profesional.
 
-**Penting:** Jangan pernah menggeser *Stop Loss* ke tempat yang tidak logis (misalnya di tengah-tengah *candle* impulsif) hanya untuk memaksakan rasio RR 1:2 saat kamu *entry* terlambat. Market sering kali akan melakukan *pullback* atau *retest*, menyapu SL prematur tersebut, sebelum akhirnya benar-benar melesat ke arah target.
+> [!warning]
+> Jangan pernah menggeser *Stop Loss* ke tempat yang tidak logis (misalnya di tengah-tengah *candle* impulsif) hanya untuk memaksakan rasio RR 1:2 saat kamu *entry* terlambat. Market sering kali akan melakukan *pullback* atau *retest*, menyapu SL prematur tersebut, sebelum akhirnya benar-benar melesat ke arah target.
 
 ## Mekanika Retracement: Kesempatan Kedua atau Relakan
 
@@ -51,8 +49,6 @@ Setelah harga bergerak impulsif meninggalkan POI utama, ia sering kali meninggal
 **2. Let It Go (Relakan)**  
 Terkadang harga bergerak dalam kondisi *runaway market*. Ia melesat tanpa melihat ke belakang dan tidak memberikan *pullback* sama sekali. Jika ini terjadi, **relakanlah**. Tutup chart tersebut. Bernapaslah dalam-dalam dan katakan pada dirimu sendiri: *"Saya benar secara analisis, itu adalah modal kepercayaan diri untuk trade berikutnya. Tidak ada uang yang hilang."*
 
-**Catatan Amy:** Benar secara analisis tapi tidak mendapatkan uang jauh lebih baik daripada salah mengeksekusi dan kehilangan uang. Melindungi modalmu untuk setup A+ berikutnya adalah tugas utamamu. Pasar valuta asing mentransaksikan triliunan dolar setiap hari; akan **selalu** ada kereta berikutnya.
-
 ## Kesimpulan: Disiplin adalah Kunci
 
 Aturan emas dalam *No Trade Advanced* adalah memiliki batasan (*threshold*) RR minimum yang kaku. Bagi kebanyakan profesional, batas itu adalah 1:2. Jika keterlambatanmu mengeksekusi membuat potensi RR menyusut menjadi 1:1.9, maka setup itu batal. Ketegasan inilah yang membedakan mereka yang konsisten mencetak profit dari mereka yang siklus akunnya selalu naik-turun (*boom and bust*).
@@ -61,6 +57,5 @@ Jangan biarkan ego ("saya harus ikut cuan karena tebakan saya benar") merusak si
 
 Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
 
-[← Setup Hampir Valid](02-setup-hampir-valid.html)
-[Daftar Materi](../daftar-materi.html)
-[Partial TP dan Break Even →](../bagian-28-trade-management-advanced/01-partial-tp-dan-break-even.html)
+> [!tip] Pesan Mentor
+> Benar secara analisis tapi tidak mendapatkan uang jauh lebih baik daripada salah mengeksekusi dan kehilangan uang. Melindungi modalmu untuk setup A+ berikutnya adalah tugas utamamu. Pasar valuta asing mentransaksikan triliunan dolar setiap hari; akan **selalu** ada kereta berikutnya.

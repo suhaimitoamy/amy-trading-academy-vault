@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 14 — Backtesting dan Jurnal](index.html)
-
-Bagian 14 — Backtesting dan Jurnal
-
 # [[Review Mingguan]]
 
-Banyak trader yang rajin mencatat jurnal dari Senin sampai Jumat, namun ketika hari Sabtu tiba, mereka menutup laptop dan melupakan semuanya. Baru di hari Senin berikutnya, mereka kembali ke market dan mengulangi kesalahan yang sama. Membuat jurnal tanpa melakukan **[[Review Mingguan]] (Weekly Review)** ibarat merekam pertandingan sepak bola tapi tidak pernah menonton ulang rekamannya untuk mengevaluasi strategi.
+> [!info] Ikhtisar
+> Banyak trader yang rajin mencatat jurnal dari Senin sampai Jumat, namun ketika hari Sabtu tiba, mereka menutup laptop dan melupakan semuanya. Baru di hari Senin berikutnya, mereka kembali ke market dan mengulangi kesalahan yang sama. Membuat jurnal tanpa melakukan **[[Review Mingguan]] (Weekly Review)** ibarat merekam pertandingan sepak bola tapi tidak pernah menonton ulang rekamannya untuk mengevaluasi strategi.
 
 Pasar forex, crypto, maupun saham tutup di akhir pekan (kecuali crypto). Waktu luang di hari Sabtu atau Minggu adalah saat yang paling krusial bagi seorang trader profesional. Di sinilah proses pendewasaan (growth) benar-benar terjadi.
 
@@ -48,7 +45,3 @@ Misalnya, dari review minggu ini kamu menyadari bahwa kamu rugi besar karena nek
 ## Kesimpulan
 
 Tidak ada strategi yang sempurna, dan tidak ada trader yang tidak pernah melakukan kesalahan. Pembeda antara trader yang sukses bertahan 10 tahun dan yang hancur dalam 1 bulan adalah kemampuan mereka untuk mengevaluasi diri. [[Review Mingguan]] adalah *feedback loop* (putaran umpan balik) yang akan terus menyempurnakan strategi dan psikologimu seiring berjalannya waktu. Jadikan ini sebagai rutinitas suci setiap akhir pekan.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Jurnal Trading](../bagian-14-backtesting-dan-jurnal/07-jurnal-trading.html)[Daftar Materi](../daftar-materi.html)[Mengukur Winrate, RR, dan Drawdown →](../bagian-14-backtesting-dan-jurnal/09-mengukur-winrate-rr-drawdown.html)

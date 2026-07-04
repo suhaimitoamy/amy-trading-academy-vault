@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 11 — Advanced ICT](index.html)
-
-Bagian 11 — Advanced ICT
-
 # [[Symmetrical Return (Pengiriman Harga Simetris)]]
 
-Pernahkah kamu melipat sebuah kertas yang ada coretan tintanya, lalu saat dibuka, coretan itu menjiplak persis di sisi sebelahnya? Dalam konsep ICT, market sering kali berperilaku seperti kertas yang dilipat tersebut. Inilah yang disebut dengan **Symmetrical Return** atau *Symmetrical [[Price Delivery]]*.
+> [!info] Ikhtisar
+> Pernahkah kamu melipat sebuah kertas yang ada coretan tintanya, lalu saat dibuka, coretan itu menjiplak persis di sisi sebelahnya? Dalam konsep ICT, market sering kali berperilaku seperti kertas yang dilipat tersebut. Inilah yang disebut dengan **Symmetrical Return** atau *Symmetrical [[Price Delivery]]*.
 
 Symmetrical Return adalah prinsip bahwa cara harga turun (di sisi kiri kurva) akan menjadi "cetakan" bagi cara harga naik (di sisi kanan kurva), dan sebaliknya.
 
@@ -41,7 +38,3 @@ Banyak trader yang bingung kapan harus *Take Profit* (TP) atau kapan harus membi
 ## Kesimpulan
 
 Symmetrical Return mengajarkan kita untuk selalu **melihat ke kiri**. Sebelum kamu entry atau menentukan target TP, lihat bagaimana cara harga melewati area tersebut sebelumnya. Chart yang bersih di kiri akan menghasilkan pergerakan yang bersih di kanan.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Stair Step Pattern](../bagian-11-advanced-ict/04-stair-step-pattern.html)[Daftar Materi](../daftar-materi.html)[Standard Deviation Projection →](../bagian-11-advanced-ict/06-standard-deviation-projection.html)

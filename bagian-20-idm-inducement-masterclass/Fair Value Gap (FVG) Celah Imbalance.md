@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 20 — FVG, OB, CE & IFVG Decision Model](index.html)
-
-Bagian 20 — FVG, OB, CE & IFVG Decision Model
-
 # [[Fair Value Gap]] (FVG): Celah Imbalance
 
-**Analogi Amy:** "Pasar adalah mesin yang mencari efisiensi. FVG adalah bukti bahwa pasar sedang tidak efisien, dan ia akan kembali untuk memperbaikinya."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Pasar adalah mesin yang mencari efisiensi. FVG adalah bukti bahwa pasar sedang tidak efisien, dan ia akan kembali untuk memperbaikinya."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -334,8 +331,3 @@ Latihan: cari 5 contoh FVG di chart kamu, lalu tandai:
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Entry hanya karena melihat OB atau FVG, tanpa mengecek bias, premium-discount, session, dan target liquidity.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[Daftar Materi](../daftar-materi.html)
-[Order Block (OB): Jejak Kaki Sang Gajah →](02-order-block-ob-jejak-kaki-sang-gajah.html)

@@ -7,6 +7,7 @@
 >
 > Lokasi utama: `bagian-31-ict-advanced-concepts/SMT Divergence.md`
 
-File ini dipertahankan sementara sebagai penanda agar pembaca lama tidak bingung saat mencari materi dari bagian-11.
+> [!info] Ikhtisar
+> File ini dipertahankan sementara sebagai penanda agar pembaca lama tidak bingung saat mencari materi dari bagian-11.
 
 Untuk belajar materi lengkap, buka file SMT Divergence di bagian-31 ICT Advanced Concepts.

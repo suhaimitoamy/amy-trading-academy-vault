@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 18 — Advanced Sweep & Delivery Model](index.html)
-
-Bagian 18 — Advanced Sweep & Delivery Model
-
 # Mengapa Breakout Sering Menipu? (Membongkar Logika Manipulasi Level)
 
-**Analogi Amy:** "Breakout yang terlihat paling meyakinkan di mata trader ritel sering kali justru menjadi jebakan yang paling menguntungkan bagi pelaku besar. Pasar tidak menembus level untuk membuat semua orang untung. Pasar menembus level karena di sanalah liquidity berkumpul."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Breakout yang terlihat paling meyakinkan di mata trader ritel sering kali justru menjadi jebakan yang paling menguntungkan bagi pelaku besar. Pasar tidak menembus level untuk membuat semua orang untung. Pasar menembus level karena di sanalah liquidity berkumpul."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -207,9 +204,3 @@ kamu akan mulai melihat pola yang sama berulang.
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Apa Itu Liquidity]] Run? (Momen Harga Mulai Berlari)](03-apa-itu-liquidity-run-momen-harga-mulai-berlari.html)
-[Daftar Materi](../daftar-materi.html)
-[Delivery Sequence (Memahami Alur Pergerakan Harga) →](05-delivery-sequence-memahami-alur-pergerakan-harga.html)

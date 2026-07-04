@@ -1,24 +1,15 @@
-[Beranda](../index.html) › [Bagian 04 — Liquidity](index.html)
-
-Bagian 04 — Liquidity
-
 # [[External Liquidity]]
 
 ![[10-external-liquidity-1782904559730-1.jpg]]
 
-
-
-Dalam metode SMC/ICT, pergerakan harga bukanlah sesuatu yang bergerak bebas tanpa tujuan. Harga selalu bergerak seperti pendulum yang berayun dari satu titik ekstrem ke titik ekstrem lainnya, dan mampir ke titik tengah untuk mengisi tenaga. Untuk membaca arah ayunan pendulum ini, kita membagi likuiditas ke dalam dua ruang lingkup spasial: **[[External Liquidity]]** (likuiditas luar) dan **[[Internal Liquidity]]** (likuiditas dalam).
-
-
+> [!info] Ikhtisar
+> Dalam metode SMC/ICT, pergerakan harga bukanlah sesuatu yang bergerak bebas tanpa tujuan. Harga selalu bergerak seperti pendulum yang berayun dari satu titik ekstrem ke titik ekstrem lainnya, dan mampir ke titik tengah untuk mengisi tenaga. Untuk membaca arah ayunan pendulum ini, kita membagi likuiditas ke dalam dua ruang lingkup spasial: **[[External Liquidity]]** (likuiditas luar) dan **[[Internal Liquidity]]** (likuiditas dalam).
 
 Di bab ini, kita akan fokus pada bagian luarnya terlebih dahulu: **External Range Liquidity (ERL)**. Bayangkan ini sebagai tembok benteng terluar dari sebuah kastil. Ini adalah batas maksimal dari pergerakan harga pada suatu rentang waktu tertentu.
 
 ## Apa Itu [[External Liquidity]]?
 
 ![[10-external-liquidity-1782904559730-2.jpg]]
-
-
 
 **[[External Liquidity]]** adalah [[Liquidity Pool|liquidity pool]] yang berada tepat di luar batas atas dan batas bawah dari sebuah *Price Range* (rentang harga) yang sedang aktif. Secara sederhana, ini adalah [[Buy Side Liquidity]] (BSL) yang bersemayam di atas **Swing High** utama, dan [[Sell Side Liquidity]] (SSL) yang bersemayam di bawah **Swing Low** utama.
 
@@ -68,7 +59,3 @@ Pemahaman tentang [[External Liquidity]] akan menyelamatkanmu dari kebiasaan "Me
 Sebaliknya, pada momen itulah kamu mulai mencari konfirmasi pelemahan arah di Time Frame kecil (seperti M15 atau M5) untuk melakukan entry **Sell**, dengan target area Internal (FVG) yang ada di bawahnya.
 
 Memahami batasan ekstrem ini (External) adalah syarat wajib sebelum kita membedah apa yang terjadi di bagian dalam (Internal), yang akan kita bahas di bab selanjutnya.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Sweep vs Run](../bagian-04-liquidity/09-sweep-vs-run.html)[Daftar Materi](../daftar-materi.html)[Internal Liquidity →](../bagian-04-liquidity/11-internal-liquidity.html)

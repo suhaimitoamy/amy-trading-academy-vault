@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 12 — Risk Management](index.html)
-
-Bagian 12 — Risk Management
-
 # [[Floating Minus dan Harapan]]
 
-Ada sebuah paradoks aneh yang menjangkiti hampir 90% trader pemula: **Ketika posisi sedang profit $5, mereka langsung panik dan buru-buru menutup posisi (Take Profit prematur). Tapi ketika posisi sedang minus $50, mereka tiba-tiba menjadi sangat sabar dan rela menunggunya berhari-hari.**
+> [!info] Ikhtisar
+> Ada sebuah paradoks aneh yang menjangkiti hampir 90% trader pemula: **Ketika posisi sedang profit $5, mereka langsung panik dan buru-buru menutup posisi (Take Profit prematur). Tapi ketika posisi sedang minus $50, mereka tiba-tiba menjadi sangat sabar dan rela menunggunya berhari-hari.**
 
 Kenapa ini bisa terjadi? Jawabannya ada pada jebakan psikologis yang paling mematikan dalam trading: **Harapan (Hope)**.
 
@@ -42,7 +39,3 @@ Lalu bagaimana cara agar tidak terjebak dalam "harapan palsu" market?
 ## Kesimpulan
 
 Buang jauh-jauh emosi dan harapan saat trading. Bertradinglah seperti robot yang tidak punya perasaan. Ketika posisi mengenai Stop Loss, jangan dianggap sebagai sebuah tragedi atau kegagalan. Di bab selanjutnya, **[[Cut Loss Bukan Kalah]]**, kita akan membahas cara merubah *mindset* saat menerima kerugian agar psikologimu tetap sehat.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Jangan Layering Sembarangan](../bagian-12-risk-management/07-jangan-layering-sembarangan.html)[Daftar Materi](../daftar-materi.html)[Cut Loss Bukan Kalah →](../bagian-12-risk-management/09-cut-loss-bukan-kalah.html)

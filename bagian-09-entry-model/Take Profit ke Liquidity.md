@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 09 — Entry Model](index.html)
-
-Bagian 09 — Entry Model
-
 # [[Take Profit ke Liquidity]]
 
-Bayangkan kamu sudah melakukan analisis dengan sangat teliti. Kamu menemukan [[Order Block]], menunggu konfirmasi, lalu klik "Buy". Harga benar-benar naik sesuai prediksimu! Kamu senang luar biasa. Profit sudah hijau. Tapi, karena kamu berharap harga akan naik sampai ke langit, kamu biarkan saja. Tiba-tiba, dari warna hijau yang indah, harga berbalik tajam dan menyentuh Stop Loss kamu. Dari cuan jadi boncos. Rasanya sakit, kan?
+> [!info] Ikhtisar
+> Bayangkan kamu sudah melakukan analisis dengan sangat teliti. Kamu menemukan [[Order Block]], menunggu konfirmasi, lalu klik "Buy". Harga benar-benar naik sesuai prediksimu! Kamu senang luar biasa. Profit sudah hijau. Tapi, karena kamu berharap harga akan naik sampai ke langit, kamu biarkan saja. Tiba-tiba, dari warna hijau yang indah, harga berbalik tajam dan menyentuh Stop Loss kamu. Dari cuan jadi boncos. Rasanya sakit, kan?
 
 Inilah yang sering terjadi pada trader pemula. Mereka tahu kapan harus masuk (entry), tapi kebingungan kapan harus keluar (exit). Banyak yang pakai cara *feeling*, "Kayaknya udah cukup deh." Atau pakai cara yang terlalu kaku, "Pokoknya aku harus Take Profit (TP) di rasio Risk:Reward 1:3 titik." Padahal, market tidak peduli dengan target khayalanmu. Market hanya peduli pada satu hal: **Liquidity (Likuiditas)**.
 
@@ -57,9 +54,3 @@ Kesalahan fatal lainnya adalah terlalu kaku dengan garis TP. Misal, target kamu 
 **Peringatan Serius:** Garis Take Profit hanyalah area estimasi. Jangan terlalu kaku. Jika kamu melihat momentum harga mulai melemah saat mendekati area likuiditas targetmu, atau ada tanda-tanda pembalikan struktur di timeframe kecil, jangan ragu untuk menutup posisi secara manual (Close All). Jangan sampai profit besar yang sudah di depan mata hangus hanya karena kamu mengejar 2 pips terakhir yang tidak seberapa.
 
 Trading itu soal probabilitas dan mengumpulkan keuntungan secara konsisten. Saat market sudah memberimu keuntungan, ambil. Jangan biarkan market mengambilnya kembali. *Pay yourself first!*
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Stop Loss Berdasarkan Struktur](../bagian-09-entry-model/11-stop-loss-berdasarkan-struktur.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan Tidak Entry →](../bagian-09-entry-model/13-kapan-tidak-entry.html)

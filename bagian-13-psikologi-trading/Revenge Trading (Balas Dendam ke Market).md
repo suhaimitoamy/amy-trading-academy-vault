@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 13 — Psikologi Trading](index.html)
-
-Bagian 13 — Psikologi Trading
-
 # [[Revenge Trading (Balas Dendam ke Market)]]
 
-**Revenge Trading** (Trading Balas Dendam) adalah tindakan impulsif di mana seorang trader mencoba secara paksa dan agresif untuk mendapatkan kembali uang yang baru saja hilang akibat posisinya terkena Stop Loss (SL). Ini adalah penyakit lanjutan yang sering kali terjadi hanya dalam hitungan detik setelah kerugian dicetak di layar.
+> [!info] Ikhtisar
+> **Revenge Trading** (Trading Balas Dendam) adalah tindakan impulsif di mana seorang trader mencoba secara paksa dan agresif untuk mendapatkan kembali uang yang baru saja hilang akibat posisinya terkena Stop Loss (SL). Ini adalah penyakit lanjutan yang sering kali terjadi hanya dalam hitungan detik setelah kerugian dicetak di layar.
 
 Reaksi ini sangatlah natural bagi manusia. Ketika kita di dunia nyata kehilangan sesuatu yang berharga, insting primitif kita akan menyuruh kita untuk merebutnya kembali saat itu juga. Di kehidupan sosial, bersikap ngotot mungkin kadang berhasil. Tapi di hadapan market global yang dikendalikan triliunan dolar, insting balas dendam ini adalah resep pasti menuju kebangkrutan total (*Margin Call*).
 
@@ -44,9 +41,3 @@ Rugi $50? Anggap saja kamu baru membayar tagihan listrik atau biaya kebersihan u
 Ini adalah rahasia psikologi yang jarang dibahas. Warna hijau dan merah pada *candlestick* (bawaan pabrik) sebenarnya secara visual mendistraksi dan memancing emosi (hijau memicu euforia, merah memicu bahaya/panik). Jika kamu merasa sangat mudah terpancing emosi setelah loss, cobalah masuk ke *setting* indikator dan ubah warna *candle* menjadi netral (abu-abu, hitam, atau putih). Chart yang *monochrome* akan sangat membantu mendinginkan pikiran dan menghilangkan ilusi kepanikan visual.
 
 **Fakta Pahit:** Market itu benda mati. Dia tidak punya perasaan, tidak tahu siapa nama kamu, dan sama sekali tidak punya hutang untuk mengembalikan uangmu. Memarahi market dan mencoba membalas dendam sama konyol dan bodohnya dengan memarahi laut karena ombaknya telah membuat bajumu basah.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← FOMO](../bagian-13-psikologi-trading/02-fomo.html)
-[Daftar Materi](../daftar-materi.html)
-[Takut Cut Loss →](../bagian-13-psikologi-trading/04-takut-cut-loss.html)

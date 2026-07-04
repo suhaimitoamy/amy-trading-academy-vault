@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 05 — Smart Money Concept](index.html)
-
-Bagian 05 — Smart Money Concept
-
 # [[Inducement]]
 
 ![[03-inducement-1782957914336-1.jpg]]
 
-Pernah dengar istilah **[[Inducement]]** (IDM)? Dalam bahasa Indonesia, [[Inducement]] artinya "bujukan" atau "pancingan". Di market, [[Inducement]] adalah jebakan atau pancingan yang sengaja dibuat oleh Smart Money untuk menggiring retail trader agar masuk ke pasar terlalu cepat (early entry) atau menaruh Stop Loss di tempat yang salah.
+> [!info] Ikhtisar
+> Pernah dengar istilah **[[Inducement]]** (IDM)? Dalam bahasa Indonesia, [[Inducement]] artinya "bujukan" atau "pancingan". Di market, [[Inducement]] adalah jebakan atau pancingan yang sengaja dibuat oleh Smart Money untuk menggiring retail trader agar masuk ke pasar terlalu cepat (early entry) atau menaruh Stop Loss di tempat yang salah.
 
 Kalau di bab sebelumnya kita membahas Stop Hunt (menyapu Stop Loss yang sudah ada), [[Inducement]] adalah cara Smart Money **menciptakan** kumpulan Stop Loss baru itu.
 
@@ -68,7 +65,3 @@ Langkah-langkahnya:
 5. Inilah saat yang tepat untuk mencari konfirmasi Buy.
 
 Dengan menunggu [[Inducement]] diambil, probabilitas setup kamu akan meningkat drastis. Kamu tidak lagi menjadi orang yang menyediakan likuiditas (korban), tapi kamu trading tepat *setelah* likuiditas itu diambil oleh Smart Money. Kamu ikut menumpang ombak besar mereka.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Stop Hunt dan False Breakout](../bagian-05-smart-money-concept/02-stop-hunt-dan-false-breakout.html)[Daftar Materi](../daftar-materi.html)[Premium dan Discount →](../bagian-05-smart-money-concept/04-premium-discount.html)

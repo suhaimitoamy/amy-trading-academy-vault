@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 15 — Menjadi Trader Mandiri](index.html)
-
-Bagian 15 — Menjadi Trader Mandiri
-
 # [[Rutinitas Setelah Trading]]
 
-Banyak trader berpikir bahwa pekerjaan mereka selesai saat posisi di-*close* dan profit (atau loss) masuk ke saldo akun. Mereka langsung menutup laptop atau pindah ke grafik lain untuk mencari peluang baru. Ini adalah kebiasaan buruk yang akan memperlambat perkembanganmu.
+> [!info] Ikhtisar
+> Banyak trader berpikir bahwa pekerjaan mereka selesai saat posisi di-*close* dan profit (atau loss) masuk ke saldo akun. Mereka langsung menutup laptop atau pindah ke grafik lain untuk mencari peluang baru. Ini adalah kebiasaan buruk yang akan memperlambat perkembanganmu.
 
 Trader profesional tahu bahwa "uang sungguhan" tidak hanya dibuat saat *entry*, tetapi juga dibuat di meja evaluasi setelah trading selesai. **[[Rutinitas Setelah Trading]]** adalah waktu di mana kamu belajar dari pasar dan dari dirimu sendiri. Tanpa evaluasi, kamu hanya akan mengulangi kesalahan yang sama bertahun-tahun.
 
@@ -44,9 +41,3 @@ Jika batas *loss* harianmu sudah tercapai, tutup layar. Jika target profitmu sud
 **Aturan Besi:** Pasar forex/gold buka 24 jam sehari, 5 hari seminggu. Peluang tidak akan habis. Yang bisa habis adalah saldo (Balance) dan mentalmu. *Go touch some grass.* Nikmati hidupmu di luar layar.
 
 [[Rutinitas Setelah Trading]] inilah yang membedakan seorang "penjudi" dengan seorang "pengusaha". Pengusaha selalu melakukan pembukuan dan evaluasi kinerja bisnisnya setiap hari.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Rutinitas Sebelum Trading](../bagian-15-menjadi-trader-mandiri/04-rutinitas-sebelum-trading.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan Harus Istirahat →](../bagian-15-menjadi-trader-mandiri/06-kapan-harus-istirahat.html)

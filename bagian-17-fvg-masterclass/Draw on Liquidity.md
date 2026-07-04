@@ -1,7 +1,3 @@
-[Beranda](../index.html) › [Bagian 17 — Advanced Liquidity Mapping](index.html)
-
-Bagian 17 — Advanced Liquidity Mapping
-
 # [[Draw on Liquidity]]
 
 > [!info] Ikhtisar
@@ -9,7 +5,8 @@ Bagian 17 — Advanced Liquidity Mapping
 
 **Analogi gampangnya:** Bayangkan market seperti orang yang mau mengambil barang di rak. Kadang dia cuma menyentuh rak, kadang mengambil satu barang, dan kadang memborong sampai rak kosong. Sweep, grab, dan run juga seperti itu: bentuknya mirip, tapi niatnya berbeda.
 
-**Peringatan Keras:** *"Jika kamu membuka chart dan tidak tahu di mana letak likuiditasnya, maka bersiaplah, karena uang KAMULAH yang akan jadi likuiditasnya."*
+> [!warning]
+> *"Jika kamu membuka chart dan tidak tahu di mana letak likuiditasnya, maka bersiaplah, karena uang KAMULAH yang akan jadi likuiditasnya."*
 
 ## 1. Arti Sederhananya
 
@@ -99,4 +96,3 @@ Struktur membantu membaca **arah**, liquidity (DOL) membantu membaca **target**.
 
 > [!tip] Catatan Amy
 > Tugasmu bukan mencari lebih banyak entry, tapi menyaring entry berdasarkan ke mana DOL sebenarnya mengarah — mulai dari skala paling besar (Monthly/Weekly) ke skala paling kecil (M5/M1), bukan sebaliknya.
-

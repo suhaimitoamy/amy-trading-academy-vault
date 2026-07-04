@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 15 — Menjadi Trader Mandiri](index.html)
-
-Bagian 15 — Menjadi Trader Mandiri
-
 # [[Jangan Bergantung Sinyal]]
 
-Di era Telegram dan WhatsApp, mendapatkan "Sinyal Trading" sangatlah mudah. Banyak grup yang menawarkan instruksi instan: *"BUY GOLD NOW 2340, SL 2335, TP 2350."* Bagi pemula, ini terlihat seperti jalan pintas menuju kekayaan tanpa perlu pusing menganalisa *chart*.
+> [!info] Ikhtisar
+> Di era Telegram dan WhatsApp, mendapatkan "Sinyal Trading" sangatlah mudah. Banyak grup yang menawarkan instruksi instan: *"BUY GOLD NOW 2340, SL 2335, TP 2350."* Bagi pemula, ini terlihat seperti jalan pintas menuju kekayaan tanpa perlu pusing menganalisa *chart*.
 
 Namun, mari bicara fakta pahit: **Belum pernah ada satu pun trader yang menjadi miliarder, atau sekadar bisa hidup dari trading (full-time), dengan cara membebek (mengekor) sinyal orang lain.** Bergantung pada sinyal adalah cara tercepat untuk menghancurkan mental dan akun tradingmu.
 
@@ -36,9 +33,3 @@ Alih-alih langsung membuka MT4 dan ikut Buy, kamu harus membuka *chart*-mu sendi
 **Tanda Bahaya (Red Flag):** Jauhi grup atau mentor yang menjanjikan "Akurasi 99%" atau "Sinyal Anti-MC". Dalam trading institusional sekalipun, kerugian adalah hal yang normal. Janji kesempurnaan adalah ciri khas penipuan (scam).
 
 Berhentilah menitipkan nasib finansialmu pada ketikan pesan singkat orang asing di Telegram. Bangun sistemmu, buat analisamu, tekan tombolmu sendiri, dan bertanggungjawablah atas hasilnya. Itulah inti dari menjadi **Trader Mandiri**.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Cara Mengembangkan Sistem](../bagian-15-menjadi-trader-mandiri/07-cara-mengembangkan-sistem.html)
-[Daftar Materi](../daftar-materi.html)
-[Roadmap Live Trading →](../bagian-15-menjadi-trader-mandiri/09-roadmap-live-trading.html)

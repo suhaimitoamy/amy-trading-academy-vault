@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 08 — Session dan Waktu](index.html)
-
-Bagian 08 — Session dan Waktu
-
 # [[Weekly Profile]]
 
 ## Melihat Gambaran Besar: [[Weekly Profile]]
 
-Sejauh ini, kita telah membahas bagaimana pergerakan harga memiliki ritme di dalam satu hari (Sesi Asia, London, New York). Namun, tahukah Anda bahwa pola ritme yang sama juga terjadi dalam skala yang lebih besar, yaitu dalam rentang satu minggu penuh?
+> [!info] Ikhtisar
+> Sejauh ini, kita telah membahas bagaimana pergerakan harga memiliki ritme di dalam satu hari (Sesi Asia, London, New York). Namun, tahukah Anda bahwa pola ritme yang sama juga terjadi dalam skala yang lebih besar, yaitu dalam rentang satu minggu penuh?
 
 Inilah yang disebut dengan **[[Weekly Profile]]** (Profil Mingguan). Smart Money tidak hanya merencanakan pergerakan per hari, tetapi mereka memiliki target makro untuk satu minggu. Dengan memahami [[Weekly Profile]], Anda sebagai trader—baik *day trader* maupun *swing trader*—dapat menyelaraskan posisi Anda dengan arus utama institusi.
 
@@ -43,6 +40,5 @@ Mengetahui di hari apa Anda sedang trading akan sangat mempengaruhi agresivitas 
 * **Kamis:** Anda bisa lebih percaya diri menahan (hold) posisi searah tren mingguan.
 * **Jumat:** Jangan terlalu serakah mengejar target baru, karena market cenderung akan *retrace*.
 
-**Catatan Penting:** Ini adalah pola klasik (Classic Profile), bukan hukum fisika yang pasti terjadi setiap minggu 100%. Akan ada minggu-minggu di mana hari Senin langsung berlari tanpa manipulasi (jika ada berita besar), namun pola di atas adalah ritme paling umum yang digunakan algoritma pencetak harga ([[IPDA]]).
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
+> [!tip] Pesan Mentor
+> Ini adalah pola klasik (Classic Profile), bukan hukum fisika yang pasti terjadi setiap minggu 100%. Akan ada minggu-minggu di mana hari Senin langsung berlari tanpa manipulasi (jika ada berita besar), namun pola di atas adalah ritme paling umum yang digunakan algoritma pencetak harga ([[IPDA]]).

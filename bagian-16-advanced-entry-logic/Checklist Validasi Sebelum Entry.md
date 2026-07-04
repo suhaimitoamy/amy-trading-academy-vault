@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 16 — Advanced Entry Logic](index.html)
-
-Bagian 16 — Advanced Entry Logic
-
 # [[Checklist Validasi Sebelum Entry]]
 
-Selamat datang di materi **[[Checklist Validasi Sebelum Entry]]**. Di dunia penerbangan komersial, seorang pilot yang sudah memiliki ribuan jam terbang sekalipun tidak akan pernah lepas landas tanpa membaca *Pre-Flight Checklist*. Mengapa? Karena mengandalkan ingatan belaka di saat-saat krusial adalah resep menuju malapetaka. Prinsip yang sama berlaku dalam *trading* profesional. Pembahasan ini adalah bagian akhir dari **Advanced Entry Logic** yang akan mengubah Anda dari trader yang reaktif (bertindak berdasarkan emosi) menjadi trader yang objektif dan mekanis.
+> [!info] Ikhtisar
+> Checklist validasi 5 pilar yang harus dipenuhi sebelum eksekusi entry, mengadopsi prinsip Pre-Flight Checklist penerbangan untuk mengubah trader dari reaktif (berbasis emosi) menjadi objektif dan mekanis. Jika satu saja kriteria tidak terpenuhi, tindakan terbaik adalah No Trade.
 
 Tanpa daftar periksa (*checklist*) yang baku, pikiran Anda akan mudah tertipu oleh ilusi pergerakan harga. Lilin (candle) besar yang bergerak cepat dapat memicu hormon adrenalin dan mendorong Anda untuk *Fear of Missing Out* (FOMO), melupakan semua analisis yang telah Anda buat. Dengan adanya *checklist* yang harus dipenuhi, Anda bertindak seperti *sniper* yang hanya menarik pelatuk jika semua parameter angin, jarak, dan sasaran sudah selaras dan sempurna.
 
@@ -41,7 +38,8 @@ Ini adalah jantung dari *Advanced Entry Logic*. Jika Anda menggunakan entry kons
 * **Momentum (Displacement):** Setelah sapuan likuiditas, apakah ada pergerakan agresif berlawanan arah yang meninggalkan jejak kekosongan (FVG) yang lebar?
 * **Perubahan Karakter (ChoCh):** Apakah momentum tersebut berhasil mematahkan ayunan struktur terakhir (*swing point*) yang menyebabkan *sweep*?
 
-**Catatan Amy:** Jika *setup* tidak memiliki momentum pergeseran (*displacement*) yang jelas dengan FVG, abaikan. Pergerakan yang lamban dan memudar (*choppy*) adalah tanda bahwa institusi belum berpartisipasi.
+> [!tip] Pesan Mentor — Displacement
+> Jika *setup* tidak memiliki momentum pergeseran (*displacement*) yang jelas dengan FVG, abaikan. Pergerakan yang lamban dan memudar (*choppy*) adalah tanda bahwa institusi belum berpartisipasi.
 
 ### 5. Validasi Risiko dan Manajemen (Risk & Reward)
 
@@ -52,14 +50,10 @@ Tugas utama Anda bukanlah memprediksi harga secara sempurna, melainkan mengelola
 
 ## Menerapkan Disiplin Eksekusi
 
-Dalam *Advanced Execution*, kita tidak sekadar mencari \*setup\*, tetapi menunggu konfirmasi yang selaras antara \*Higher Timeframe\* (HTF) sebagai arah utama (Bias) dan \*Lower Timeframe\* (LTF) sebagai pemicu (Trigger). Lakukan validasi berlapis pada kelima poin di atas.
+Dalam *Advanced Execution*, kita tidak sekadar mencari *setup*, tetapi menunggu konfirmasi yang selaras antara *Higher Timeframe* (HTF) sebagai arah utama (Bias) dan *Lower Timeframe* (LTF) sebagai pemicu (Trigger). Lakukan validasi berlapis pada kelima poin di atas.
 
-**Penting:** *Rule of Thumb: Less is More*. Menunggu satu *setup* A+ (di mana kelima syarat *checklist* tercentang hijau) jauh lebih baik dan profitabel daripada memaksakan lima *setup* berskala C. Kebosanan dalam menunggu adalah pertanda bahwa Anda melakukan *trading* dengan benar. Jika Anda merasa *trading* itu menegangkan dan penuh sensasi, itu pertanda Anda sedang berjudi, bukan berbisnis.
+> [!warning] Less is More
+> *Rule of Thumb: Less is More*. Menunggu satu *setup* A+ (di mana kelima syarat *checklist* tercentang hijau) jauh lebih baik dan profitabel daripada memaksakan lima *setup* berskala C. Kebosanan dalam menunggu adalah pertanda bahwa Anda melakukan *trading* dengan benar. Jika Anda merasa *trading* itu menegangkan dan penuh sensasi, itu pertanda Anda sedang berjudi, bukan berbisnis.
 
-Cetak *checklist* ini. Tempelkan di pinggir monitor Anda. Setiap kali Anda ingin menekan tombol order, bacalah daftar ini dengan keras. Tanyakan pada diri sendiri, *"Apakah saya bertindak secara logis, atau saya sedang dikendalikan oleh emosi untuk membalas dendam pada market?"* Dengan mematuhi proses secara kaku, perlahan tapi pasti, hasil akhir (profitabilitas) akan mengikuti dengan sendirinya.
-
-Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
-
-[← Entry Agresif vs Konservatif](02-entry-agresif-vs-konservatif.html)
-[Daftar Materi](../daftar-materi.html)
-[FVG Kuat vs FVG Lemah →](../bagian-17-fvg-masterclass/01-fvg-kuat-vs-fvg-lemah.html)
+> [!tip] Pesan Mentor
+> Cetak *checklist* ini. Tempelkan di pinggir monitor Anda. Setiap kali Anda ingin menekan tombol order, bacalah daftar ini dengan keras. Tanyakan pada diri sendiri, *"Apakah saya bertindak secara logis, atau saya sedang dikendalikan oleh emosi untuk membalas dendam pada market?"* Dengan mematuhi proses secara kaku, perlahan tapi pasti, hasil akhir (profitabilitas) akan mengikuti dengan sendirinya.

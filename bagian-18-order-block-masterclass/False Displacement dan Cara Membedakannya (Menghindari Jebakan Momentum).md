@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 18 — Advanced Sweep & Delivery Model](index.html)
-
-Bagian 18 — Advanced Sweep & Delivery Model
-
 # [[False Displacement]] dan Cara Membedakannya (Menghindari Jebakan Momentum)
 
-**Analogi Amy:** "Tidak semua ledakan harga adalah awal dari sebuah perjalanan. Kadang, itu hanya gerakan cepat untuk menarik perhatian sebelum market bergerak ke arah sebaliknya."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Tidak semua ledakan harga adalah awal dari sebuah perjalanan. Kadang, itu hanya gerakan cepat untuk menarik perhatian sebelum market bergerak ke arah sebaliknya."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -250,9 +247,3 @@ Perhatikan chart kamu. Cari satu candle besar yang langsung diikuti reversal. Ba
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Liquidity Run yang Valid vs yang Palsu (Membedakan Momentum dan Manipulasi)](07-liquidity-run-yang-valid-vs-yang-palsu-membedakan-momentum-dan-manipulasi.html)
-[Daftar Materi](../daftar-materi.html)
-[Change in State of Delivery (CISD) (Memahami Perubahan Algoritma Pasar) →](09-change-in-state-of-delivery-cisd-memahami-perubahan-algoritma-pasar.html)

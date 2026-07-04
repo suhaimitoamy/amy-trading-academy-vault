@@ -2,9 +2,10 @@
 > [!info] Ikhtisar
 > **BSL** dan **SSL** adalah bahan bakar dasar dari pergerakan pasar. Setiap puncak dan lembah yang kamu lihat di grafik adalah gudang uang, tempat para pedagang ritel meletakkan pesanan pelindung mereka (Stop Loss) atau pesanan *breakout*.
 
-## Apa itu BSL dan SSL?
-- **BSL ([[Buy Side Liquidity]])**: Kumpulan pesanan beli otomatis (*Buy Stops*) yang terletak di atas resistensi, *Old Highs*, puncak ganda (*Equal Highs*). Ritel menaruh pesanan ini sebagai *Stop Loss* untuk posisi jual mereka, atau *Buy Stop* untuk *breakout*.
-- **SSL ([[Sell Side Liquidity]])**: Kumpulan pesanan jual otomatis (*Sell Stops*) yang terletak di bawah dukungan, *Old Lows*, dasar ganda (*Equal Lows*). Ritel menaruh pesanan ini sebagai *Stop Loss* posisi beli, atau *Sell Stop* untuk *breakout*.
+> [!info] Ikhtisar
+> ## Apa itu BSL dan SSL?
+> - **BSL ([[Buy Side Liquidity]])**: Kumpulan pesanan beli otomatis (*Buy Stops*) yang terletak di atas resistensi, *Old Highs*, puncak ganda (*Equal Highs*). Ritel menaruh pesanan ini sebagai *Stop Loss* untuk posisi jual mereka, atau *Buy Stop* untuk *breakout*.
+> - **SSL ([[Sell Side Liquidity]])**: Kumpulan pesanan jual otomatis (*Sell Stops*) yang terletak di bawah dukungan, *Old Lows*, dasar ganda (*Equal Lows*). Ritel menaruh pesanan ini sebagai *Stop Loss* posisi beli, atau *Sell Stop* untuk *breakout*.
 
 ## Mengapa Institusi Membutuhkannya?
 Institusi berdagang dengan volume triliunan dolar. Mereka tidak bisa masuk ke pasar tanpa penggerak lawan (*counterparty*).

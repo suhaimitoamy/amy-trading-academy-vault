@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 11 — Advanced ICT](index.html)
-
-Bagian 11 — Advanced ICT
-
 # [[Unicorn Model]]
 
-Dalam dunia ICT, ada satu pola setup yang sangat diidam-idamkan oleh banyak trader. Pola ini memiliki probabilitas kemenangan (*win rate*) yang sangat tinggi dan biasanya menghasilkan pergerakan harga yang eksplosif. Saking langka dan "magis"-nya setup ini jika terbentuk sempurna, komunitas menyebutnya sebagai **[[Unicorn Model]]**.
+> [!info] Ikhtisar
+> Dalam dunia ICT, ada satu pola setup yang sangat diidam-idamkan oleh banyak trader. Pola ini memiliki probabilitas kemenangan (*win rate*) yang sangat tinggi dan biasanya menghasilkan pergerakan harga yang eksplosif. Saking langka dan "magis"-nya setup ini jika terbentuk sempurna, komunitas menyebutnya sebagai **[[Unicorn Model]]**.
 
 ## Apa Itu [[Unicorn Model]]?
 
@@ -37,7 +34,3 @@ Tidak semua gabungan Breaker dan FVG bisa disebut Unicorn yang berkualitas A+. U
 * **Displacement yang Jelas:** Candle yang menembus struktur (MSS) haruslah candle yang besar dan meyakinkan, bukan candle kecil yang ragu-ragu.
 
 Pada bab berikutnya, kita akan membahas lebih dalam secara teknis mengenai kombinasi Breaker dan FVG ini—termasuk apa yang harus dilakukan jika keduanya tidak tumpang tindih dengan sempurna.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← SMT Divergence](../bagian-11-advanced-ict/09-smt-divergence.html)[Daftar Materi](../daftar-materi.html)[Breaker + FVG Combination →](../bagian-11-advanced-ict/11-breaker-fvg-combination.html)

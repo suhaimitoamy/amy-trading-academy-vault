@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 09 — Entry Model](index.html)
-
-Bagian 09 — Entry Model
-
 # [[Urutan Entry yang Benar]]
 
-Banyak trader di luar sana yang sebenarnya memiliki kemampuan analisa teknikal yang sangat mumpuni. Mereka bisa memetakan *[[Support dan Resistance]]* dengan garis yang rapi, mereka pandai menemukan area *[[Fair Value Gap]]* (FVG) yang tersembunyi, dan bisa mengenali tren besar di pasar dengan presisi layaknya seorang analis profesional. Namun, fenomena aneh sering terjadi: begitu tiba saatnya untuk mengeksekusi—menekan tombol Buy atau Sell—semua pemahaman hebat tadi seolah menguap begitu saja. Eksekusi jadi berantakan, mereka masuk di saat yang salah, dan berujung pada *loss* yang menyakitkan.
+> [!info] Ikhtisar
+> Banyak trader di luar sana yang sebenarnya memiliki kemampuan analisa teknikal yang sangat mumpuni. Mereka bisa memetakan *[[Support dan Resistance]]* dengan garis yang rapi, mereka pandai menemukan area *[[Fair Value Gap]]* (FVG) yang tersembunyi, dan bisa mengenali tren besar di pasar dengan presisi layaknya seorang analis profesional. Namun, fenomena aneh sering terjadi: begitu tiba saatnya untuk mengeksekusi—menekan tombol Buy atau Sell—semua pemahaman hebat tadi seolah menguap begitu saja. Eksekusi jadi berantakan, mereka masuk di saat yang salah, dan berujung pada *loss* yang menyakitkan.
 
 Mengapa hal ironis ini bisa terjadi? Jawabannya sebenarnya sangat sederhana namun sering diabaikan: mereka tidak memiliki **[[Urutan Entry yang Benar]]**. Mereka tahu alatnya, tapi mereka tidak tahu tahapan menggunakannya secara sistematis.
 
@@ -74,9 +71,3 @@ Jangan pernah memaksa-maksakan masuk pasar (*forcing a trade*). Memilih untuk di
 Kesuksesan dan pencapaian konsistensi profit dalam bisnis trading tidak pernah lahir dari sekadar "hoki" atau kepintaran seseorang dalam meramal pergerakan masa depan secara magis. Konsistensi lahir dari kedisiplinan tingkat tinggi yang diulang terus-menerus setiap hari hingga ia berubah menjadi sebuah kebiasaan otomatis di otak bawah sadarmu.
 
 Dengan memaksa dirimu untuk mengikuti SOP *[[Urutan Entry yang Benar]]* ini secara kaku layaknya robot, kamu sebenarnya sedang meredam dua musuh terbesar yang menghancurkan psikologi trader: rasa takut (*fear*) saat ingin masuk pasar, dan keserakahan (*greed*) saat menahan posisi yang salah. Biasakanlah untuk selalu mengecek kelima *checklist* ini secara runut setiap kali telunjukmu gatal ingin mengklik mouse di pasar, dan saksikanlah bagaimana dirimu perlahan bertransformasi menjadi seorang trader yang lebih tenang, rileks, namun mematikan.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Jangan Cari Entry Dulu](../bagian-09-entry-model/01-jangan-cari-entry-dulu.html)
-[Daftar Materi](../daftar-materi.html)
-[Liquidity Grab, MSS, FVG →](../bagian-09-entry-model/03-liquidity-grab-mss-fvg.html)

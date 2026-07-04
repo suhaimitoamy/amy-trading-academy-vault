@@ -1,7 +1,8 @@
 # Resistance (Perspektif ICT)
 
 > [!info] Ikhtisar
-> Seperti halnya [[Support]], **Resistance** dalam pandangan ritel (Analisis Teknikal klasik) adalah "atap" maya yang diyakini akan memantulkan harga turun. Dalam konsep ICT, Resistance hanyalah **Kolam Likuiditas ([[Buy Side Liquidity]] / BSL)** yang berfungsi sebagai magnet harga, atau sebuah **Premium Array** tempat institusi mulai melakukan aksi Jual (Sell).
+> > [!info] Ikhtisar
+> > Seperti halnya [[Support]], **Resistance** dalam pandangan ritel (Analisis Teknikal klasik) adalah "atap" maya yang diyakini akan memantulkan harga turun. Dalam konsep ICT, Resistance hanyalah **Kolam Likuiditas ([[Buy Side Liquidity]] / BSL)** yang berfungsi sebagai magnet harga, atau sebuah **Premium Array** tempat institusi mulai melakukan aksi Jual (Sell).
 
 ## 1. Apa Itu Resistance Menurut ICT?
 Resistance bisa berupa salah satu dari dua elemen ini:

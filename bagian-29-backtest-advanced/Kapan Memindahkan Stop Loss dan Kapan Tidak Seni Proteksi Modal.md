@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 29 — Trade Management Advanced](index.html)
-
-Bagian 29 — Trade Management Advanced
-
 # Kapan Memindahkan Stop Loss dan Kapan Tidak: Seni Proteksi Modal
 
-**Analogi Amy:** "Salah satu keputusan paling sensitif dalam manajemen posisi adalah: **apakah Stop Loss perlu dipindahkan?** Banyak trader memindahkan stop terlalu cepat karena takut, dan banyak juga yang tidak pernah mengamankan posisi walaupun market sudah memberi cukup bukti. Memindahkan Stop Loss bukan hanya soal 'aman', tapi soal menghormati struktur market yang sedang berkembang."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Salah satu keputusan paling sensitif dalam manajemen posisi adalah: **apakah Stop Loss perlu dipindahkan?** Banyak trader memindahkan stop terlalu cepat karena takut, dan banyak juga yang tidak pernah mengamankan posisi walaupun market sudah memberi cukup bukti. Memindahkan Stop Loss bukan hanya soal 'aman', tapi soal menghormati struktur market yang sedang berkembang."
 
 ## Area Bagus Tetap Butuh Ukuran yang Masuk Akal
 
@@ -79,9 +76,3 @@ Memahami kapan harus memindahkan *Stop Loss* adalah bentuk pertahanan modal yang
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Mencari trigger lebih dulu lalu mencari alasan setelah posisi terbuka. Urutan yang sehat adalah validasi dulu, trigger kemudian.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Cara Mengelola Trade yang Sudah Masuk Profit](03-cara-mengelola-trade-yang-sudah-masuk-profit.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan Scale Out dan Kapan Hold Full →](05-kapan-[[Scale-Out]]-dan-kapan-hold-full.html)

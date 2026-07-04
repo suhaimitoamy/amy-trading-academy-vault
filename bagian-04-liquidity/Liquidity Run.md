@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 04 — Liquidity](index.html)
-
-Bagian 04 — Liquidity
-
 # [[Liquidity Run]]
 
-Di dua bab sebelumnya kita belajar bahwa saat harga menyentuh area likuiditas (seperti Old High/Low), harga sering kali ditarik mundur (Sweep/Grab) dan berbalik arah. Lalu, apa yang terjadi jika harga menyentuh area likuiditas, tapi **tidak** berbalik arah? Apa yang terjadi jika harga terus melaju kencang menembus area tersebut? Inilah yang dalam konsep SMC/ICT disebut sebagai **[[Liquidity Run]]**.
+> [!info] Ikhtisar
+> Di dua bab sebelumnya kita belajar bahwa saat harga menyentuh area likuiditas (seperti Old High/Low), harga sering kali ditarik mundur (Sweep/Grab) dan berbalik arah. Lalu, apa yang terjadi jika harga menyentuh area likuiditas, tapi **tidak** berbalik arah? Apa yang terjadi jika harga terus melaju kencang menembus area tersebut? Inilah yang dalam konsep SMC/ICT disebut sebagai **[[Liquidity Run]]**.
 
 Bagi trader ritel, fenomena ini dikenal dengan nama *Breakout* yang sukses. Bagi kita, ini adalah sinyal penting bahwa algoritma sedang melakukan ekspansi ke arah tersebut, dan kita sama sekali tidak boleh melawannya.
 
@@ -41,7 +38,3 @@ Jika kamu mengidentifikasi sebuah [[Liquidity Run]], ikuti langkah-langkah berik
 4. **Entry Searah Tren:** Ketika harga kembali turun ke area FVG atau OB tersebut, itulah titik entry dengan probabilitas tinggi bagi kita untuk bergabung dalam arah tren yang sama dengan Smart Money.
 
 Dengan memahami [[Liquidity Run]], kamu akan tahu kapan harus menahan diri dan kapan waktu yang aman untuk mengikuti arus besar pasar (mengikuti arah pelarian harga).
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Liquidity Grab](../bagian-04-liquidity/07-liquidity-grab.html)[Daftar Materi](../daftar-materi.html)[Sweep vs Run →](../bagian-04-liquidity/09-sweep-vs-run.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 23 — ICT Macro & Silver Bullet Model](index.html)
-
-Bagian 23 — ICT Macro & Silver Bullet Model
-
 # Waktu vs Harga: Mana yang Lebih Penting
 
-**Analogi gampangnya:** Bayangkan kamu sedang menyaring pasir untuk mencari emas. Kalau semua pasir dianggap emas, kamu akan capek sendiri. Materi advanced mengajarkan kamu menyaring: mana yang layak ditunggu, mana yang cukup dilihat, dan mana yang harus dilewati.
+> [!info] Ikhtisar
+> **Analogi gampangnya:** Bayangkan kamu sedang menyaring pasir untuk mencari emas. Kalau semua pasir dianggap emas, kamu akan capek sendiri. Materi advanced mengajarkan kamu menyaring: mana yang layak ditunggu, mana yang cukup dilihat, dan mana yang harus dilewati.
 
 ## 1. Fungsi Harga
 
@@ -67,8 +64,3 @@ Melompat langsung ke istilah teknis tanpa menghubungkannya dengan bentuk visual 
 ## Kesimpulan Bab
 
 Transisi yang sehat terjadi saat istilah teknis tidak lagi terasa asing karena kamu sudah tahu bentuk sederhananya di chart.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← True Day Open, Midnight Open, dan Kill Zones](04-true-day-open-midnight-open-dan-kill-zones.html)
-[Daftar Materi](../daftar-materi.html)

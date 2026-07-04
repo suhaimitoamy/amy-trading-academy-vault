@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 04 — Liquidity](index.html)
-
-Bagian 04 — Liquidity
-
 # [[Apa Itu Liquidity]]
 
 ![[01-apa-itu-liquidity-1782179492153-1.jpg]]
 
-Dalam dunia trading, terutama jika kita belajar konsep Smart Money Concepts (SMC) atau Inner Circle Trader (ICT), kata "Liquidity" atau likuiditas akan sangat sering disebut. Sayangnya, bagi pemula, konsep ini seringkali terdengar seperti bahasa alien. Mari kita bedah pelan-pelan supaya kamu paham betul [[Apa Itu Liquidity]] dan mengapa ini sangat penting.
+> [!info] Ikhtisar
+> Dalam dunia trading, terutama jika kita belajar konsep Smart Money Concepts (SMC) atau Inner Circle Trader (ICT), kata "Liquidity" atau likuiditas akan sangat sering disebut. Sayangnya, bagi pemula, konsep ini seringkali terdengar seperti bahasa alien. Mari kita bedah pelan-pelan supaya kamu paham betul [[Apa Itu Liquidity]] dan mengapa ini sangat penting.
 
 Secara bahasa, liquidity berarti ketersediaan dana atau order di market. Dalam konteks trading, liquidity adalah **uang**. Market tidak bergerak karena ada garis trendline yang ditembus atau karena indikator RSI oversold. Market bergerak karena ada transaksi, ada yang beli dan ada yang jual.
 
@@ -34,7 +31,8 @@ Ketika trader ritel (seperti kita sebelum belajar SMC) melihat level [[Support d
 
 Karena hampir semua trader ritel di seluruh dunia membaca buku yang sama dan diajarkan hal yang sama, maka area di bawah [[Support]] (Old Lows) dan di atas [[Resistance]] (Old Highs) menjadi tempat berkumpulnya jutaan order Stop Loss dan Buy/Sell Stop. Kumpulan order inilah yang kita sebut sebagai **[[Liquidity Pool]]** (kolam likuiditas).
 
-**Ingat ini:** Stop Loss dari trader yang Sell adalah order Buy. Stop Loss dari trader yang Buy adalah order Sell. Institusi memburu Stop Loss ritel bukan karena mereka "jahat", tapi karena mereka butuh order kamu untuk mengeksekusi posisi mereka.
+> [!important]
+> Stop Loss dari trader yang Sell adalah order Buy. Stop Loss dari trader yang Buy adalah order Sell. Institusi memburu Stop Loss ritel bukan karena mereka "jahat", tapi karena mereka butuh order kamu untuk mengeksekusi posisi mereka.
 
 ## Algoritma Harga ([[IPDA]])
 
@@ -59,8 +57,4 @@ Dengan memahami konsep liquidity, kamu tidak akan lagi asal entry hanya karena h
 
 Di bab-bab selanjutnya, kita akan membahas lebih spesifik tentang jenis-jenis liquidity, seperti [[Buy Side Liquidity]] (BSL), [[Sell Side Liquidity]] (SSL), serta bagaimana cara memanfaatkan momentum ketika liquidity ini sedang diambil atau disapu (sweep). Pahami konsep dasarnya di sini: Liquidity adalah uang, dan harga akan selalu mencari uang.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-03-fondasi-market/08-displacement-dan-momentum.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-04-liquidity/02-buy-side-liquidity.html)

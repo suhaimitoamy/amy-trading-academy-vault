@@ -1,6 +1,7 @@
 # Aturan Drawdown dan Cara Menghitungnya
 
-Untuk lolos Prop Firm, bukan seberapa cepat Anda bisa profit 10%, tapi seberapa disiplin Anda **TIDAK** menyentuh batas kerugian (*Drawdown*).
+> [!info] Ikhtisar
+> Untuk lolos Prop Firm, bukan seberapa cepat Anda bisa profit 10%, tapi seberapa disiplin Anda **TIDAK** menyentuh batas kerugian (*Drawdown*).
 
 Ada 2 batas Drawdown utama yang wajib Anda hafal:
 

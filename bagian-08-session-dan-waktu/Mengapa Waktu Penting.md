@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 08 — Session dan Waktu](index.html)
-
-Bagian 08 — Session dan Waktu
-
 # [[Mengapa Waktu Penting]]
 
 ## Bukan Hanya Soal Harga, Tapi Kapan Harga Itu Disentuh
 
-Dalam dunia trading, khususnya bagi pemula, fokus utama seringkali hanya tertuju pada satu hal: **Harga (Price)**. Kita sering sibuk mencari di mana letak [[Support dan Resistance]], di mana [[Order Block]] terbaik, atau di level berapa harga akan berbalik arah. Namun, ada satu dimensi lain yang sama pentingnya, bahkan bisa dibilang lebih penting, yaitu **Waktu (Time)**.
+> [!info] Ikhtisar
+> Dalam dunia trading, khususnya bagi pemula, fokus utama seringkali hanya tertuju pada satu hal: **Harga (Price)**. Kita sering sibuk mencari di mana letak [[Support dan Resistance]], di mana [[Order Block]] terbaik, atau di level berapa harga akan berbalik arah. Namun, ada satu dimensi lain yang sama pentingnya, bahkan bisa dibilang lebih penting, yaitu **Waktu (Time)**.
 
 Konsep inti dalam Smart Money Concept (SMC) dan pendekatan institusional adalah *Price and Time*. Jika Anda hanya memiliki level harga yang bagus tanpa memperhatikan kapan harga tersebut dicapai, kemungkinan besar setup Anda akan gagal atau tidak merespons dengan cepat. Waktu adalah elemen yang memberikan nyawa pada level teknikal Anda.
 
@@ -40,5 +37,3 @@ Dengan memahami waktu, Anda juga belajar untuk disiplin dan menghemat energi. An
 ### Kesimpulan
 
 Waktu adalah filter terbaik untuk setup Anda. Mulai sekarang, setiap kali Anda melihat [[Order Block]], [[Fair Value Gap]] (FVG), atau pola apapun, tanyakan pada diri Anda: *"Jam berapa sekarang? Apakah ini waktu yang tepat bagi market maker untuk menggerakkan harga?"* Jika jawabannya tidak, maka sebaiknya Anda duduk diam dan menunggu jadwal yang tepat tiba.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.

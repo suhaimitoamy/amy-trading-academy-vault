@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 05 — Smart Money Concept](index.html)
-
-Bagian 05 — Smart Money Concept
-
 # [[Propulsion Block]]
 
-Sebagai materi penutup di Bagian 05, kita akan membahas satu elemen [[PD Array]] yang sangat *powerful* namun jarang disadari oleh trader ritel, yaitu **[[Propulsion Block]]**.
+> [!info] Ikhtisar
+> Sebagai materi penutup di Bagian 05, kita akan membahas satu elemen [[PD Array]] yang sangat *powerful* namun jarang disadari oleh trader ritel, yaitu **[[Propulsion Block]]**.
 
 Kata *Propulsion* berarti dorongan atau daya tolak (seperti mesin pendorong pada roket). Dalam chart, [[Propulsion Block]] adalah [[Order Block]] "level dua" yang memberikan dorongan tambahan pada harga yang sedang melaju kencang.
 
@@ -54,7 +51,3 @@ Dengan menguasai *[[Dealing Range]]*, *Premium & Discount*, serta seluruh keluar
 Di Bagian 06 nanti, kita akan masuk ke inti ajaran *Inner Circle Trader* (ICT), di mana kita akan menggabungkan semua konsep ini dengan elemen terpenting dalam trading: **Waktu (Time)**. Karena setup yang sempurna di waktu yang salah, akan tetap menjadi setup yang gagal.
 
 Siapkan dirimu, dan mari kita lanjut ke level berikutnya!
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Rejection Block](../bagian-05-smart-money-concept/12-rejection-block.html)[Daftar Materi](../daftar-materi.html)[Apa Itu ICT →](../bagian-06-ict-core/01-apa-itu-ict.html)

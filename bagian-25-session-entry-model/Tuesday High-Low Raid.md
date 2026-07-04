@@ -1,7 +1,8 @@
 # Tuesday High-Low Raid
 
 > [!info] Ikhtisar
-> **Tuesday High-Low Raid** adalah setup manipulasi di mana hari Selasa menyapu (raid) titik Tertinggi (High) atau Terendah (Low) hari Senin. Tujuannya untuk menjebak *retail traders* sebelum algoritma berbalik dan melaju ke arah tren mingguan yang sebenarnya (True Weekly Direction).
+> > [!info] Ikhtisar
+> > **Tuesday High-Low Raid** adalah setup manipulasi di mana hari Selasa menyapu (raid) titik Tertinggi (High) atau Terendah (Low) hari Senin. Tujuannya untuk menjebak *retail traders* sebelum algoritma berbalik dan melaju ke arah tren mingguan yang sebenarnya (True Weekly Direction).
 
 ### 🧐 Apa itu Tuesday High-Low Raid?
 Dalam profil mingguan klasik ICT (Classic Tuesday Profile), hari Selasa sering kali membentuk *High of the Week* (HOTW) pada tren turun, atau *Low of the Week* (LOTW) pada tren naik. Manipulasi ini terjadi dengan menjadikan level High/Low hari Senin sebagai jebakan likuiditas (*[[Inducement]]*).

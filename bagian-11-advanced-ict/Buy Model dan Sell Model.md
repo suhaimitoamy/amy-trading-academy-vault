@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 11 — Advanced ICT](index.html)
-
-Bagian 11 — Advanced ICT
-
 # [[Buy Model dan Sell Model]]
 
-Setelah memahami gambaran besar dari Market Maker Model (MMXM), sekarang kita akan memecahnya menjadi dua bentuk spesifik yang akan selalu kamu temui di chart: **Market Maker Buy Model (MMBM)** dan **Market Maker Sell Model (MMSM)**.
+> [!info] Ikhtisar
+> Setelah memahami gambaran besar dari Market Maker Model (MMXM), sekarang kita akan memecahnya menjadi dua bentuk spesifik yang akan selalu kamu temui di chart: **Market Maker Buy Model (MMBM)** dan **Market Maker Sell Model (MMSM)**.
 
 Meskipun namanya "Model", jangan bayangkan ini seperti rumus matematika yang kaku. Ini adalah *framework* (kerangka kerja) narasi. Ini cara kita bercerita tentang ke mana harga sedang bergerak, dari mana ia berasal, dan di mana ia akan berakhir.
 
@@ -45,7 +42,3 @@ Meskipun terdengar sederhana, banyak trader terjebak saat mempraktikkannya. Beri
 3. **Lupa Target Akhir:** Banyak trader sudah berhasil entry di sisi kanan kurva, tapi karena takut, mereka *take profit* terlalu cepat. Ingat, target utama MMXM adalah Original Consolidation! Biarkan algoritmanya bekerja mengantarkan harga ke tujuan akhir.
 
 Di bab berikutnya, kita akan membahas lebih dalam komponen paling krusial dari model ini, yaitu titik balik atau **[[Smart Money Reversal (SMR)]]**.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← MMXM Market Maker Model](../bagian-11-advanced-ict/01-mmxm-market-maker-model.html)[Daftar Materi](../daftar-materi.html)[Smart Money Reversal →](../bagian-11-advanced-ict/03-smart-money-reversal.html)

@@ -1,7 +1,8 @@
 # XAUUSD Session Playbook
 
 > [!info] Ikhtisar
-> **XAUUSD Session Playbook** membedah karakteristik Emas di setiap zona waktu perdagangan utama (Asia, London, New York). Setiap sesi memiliki peran spesifik dalam algoritma harian Emas.
+> > [!info] Ikhtisar
+> > **XAUUSD Session Playbook** membedah karakteristik Emas di setiap zona waktu perdagangan utama (Asia, London, New York). Setiap sesi memiliki peran spesifik dalam algoritma harian Emas.
 
 ### 🌙 Sesi Asia (20:00 - 00:00 EST)
 **Karakteristik:** Biasanya lambat, volume rendah, dan cenderung membentuk rentang konsolidasi (*Asian Range*).

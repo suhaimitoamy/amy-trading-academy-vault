@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 11 — Advanced ICT](index.html)
-
-Bagian 11 — Advanced ICT
-
 # [[Kapan Advanced Model Dipakai]]?
 
-Selamat! Kamu telah menyelesaikan pelajaran tentang berbagai model *Advanced ICT*: mulai dari MMXM, [[SMT Divergence]], Standard Deviation, hingga formasi langka seperti [[Unicorn Model]]. Semua konsep ini bagaikan senjata kelas berat (*heavy artillery*) di gudang senjatamu.
+> [!info] Ikhtisar
+> Selamat! Kamu telah menyelesaikan pelajaran tentang berbagai model *Advanced ICT*: mulai dari MMXM, [[SMT Divergence]], Standard Deviation, hingga formasi langka seperti [[Unicorn Model]]. Semua konsep ini bagaikan senjata kelas berat (*heavy artillery*) di gudang senjatamu.
 
 Namun, sebuah bazooka tidak cocok digunakan untuk menangkap lalat. Senjata yang kuat hanya akan efektif jika digunakan di medan perang dan waktu yang tepat. Kesalahan terbesar trader yang baru belajar ICT adalah mencoba memaksakan model-model ini **setiap hari, di setiap sesi, di setiap time frame**.
 
@@ -32,7 +29,3 @@ Banyak trader merasa mereka harus menguasai dan menggunakan SEMUA model ICT. Itu
 Apakah kamu sangat suka *[[Unicorn Model]]*? Fokuslah pada itu. Abaikan MMXM atau pola lainnya jika menurutmu membingungkan. Cari kondisi spesifik di mana Unicorn biasa muncul, latih matamu, dan tunggu dengan sabar sampai setup itu terbentuk.
 
 **Pesan Terakhir di Bab Teknikal:** Kesabaran untuk TIDAK menekan tombol *Buy/Sell* saat setup tidak ada, jauh lebih berharga daripada kemampuan teknikal mana pun. Lindungi modalmu untuk hari di mana *Market Maker* memberimu setup A+ yang jelas.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Breaker + FVG Combination](../bagian-11-advanced-ict/11-breaker-fvg-combination.html)[Daftar Materi](../daftar-materi.html)[Trading Tanpa Risk Itu Bahaya →](../bagian-12-risk-management/01-trading-tanpa-risk-itu-bahaya.html)

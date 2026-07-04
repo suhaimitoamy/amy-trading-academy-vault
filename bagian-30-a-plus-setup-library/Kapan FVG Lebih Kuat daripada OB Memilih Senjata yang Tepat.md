@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 30 — A+ Setup Library & Full Checklist](index.html)
-
-Bagian 30 — A+ Setup Library & Full Checklist
-
 # [[Kapan FVG Lebih Kuat]] daripada OB? Memilih Senjata yang Tepat
 
-**Analogi Amy:** "Dalam pertempuran, kamu tidak selalu menggunakan senjata yang sama. Terkadang, kecepatan dan presisi lebih penting daripada kekuatan mentah. FVG adalah pedang tajam, sementara OB adalah perisai kokoh—keduanya penting, tetapi penggunaannya tergantung pada situasi."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Dalam pertempuran, kamu tidak selalu menggunakan senjata yang sama. Terkadang, kecepatan dan presisi lebih penting daripada kekuatan mentah. FVG adalah pedang tajam, sementara OB adalah perisai kokoh—keduanya penting, tetapi penggunaannya tergantung pada situasi."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -56,7 +53,7 @@ Jadi sejak awal, kamu harus paham:
 
 **Intinya:** OB dan FVG sama-sama penting, tetapi perannya berbeda dalam cerita market.
 
-OB lebih dekat ke “asal komitmen”.  
+OB lebih dekat ke “asal komitmen”.
 FVG lebih dekat ke “jejak dorongan yang terlalu cepat”.
 
 ## 2. Kenapa Kadang FVG Lebih Kuat?
@@ -368,9 +365,3 @@ Setelah itu, catat:
 * apakah lokasi FVG lebih sehat daripada OB
 
 Dari sana kamu akan mulai melihat kapan FVG benar-benar lebih layak diprioritaskan.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Order Block]] yang High Probability](01-order-block-yang-high-probability.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan OB Lebih Kuat daripada FVG? Memilih Fondasi yang Kokoh →](03-kapan-ob-lebih-kuat-daripada-fvg-memilih-fondasi-yang-kokoh.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 09 — Entry Model](index.html)
-
-Bagian 09 — Entry Model
-
 # [[Entry Setelah CISD]]
 
-Dalam SMC dan ICT, kamu mungkin sudah sangat akrab dengan [[Market Structure Shift]] (MSS) atau Break of Structure (BOS). Namun, saat kamu ingin mendapatkan entri sniper dengan Stop Loss yang sangat tipis dan reaksi yang sangat cepat, menunggu MSS terkadang membuatmu terlambat. Di sinilah kamu perlu memahami konsep lanjutan yang disebut **[[Change in State of Delivery (CISD)]]**.
+> [!info] Ikhtisar
+> Dalam SMC dan ICT, kamu mungkin sudah sangat akrab dengan [[Market Structure Shift]] (MSS) atau Break of Structure (BOS). Namun, saat kamu ingin mendapatkan entri sniper dengan Stop Loss yang sangat tipis dan reaksi yang sangat cepat, menunggu MSS terkadang membuatmu terlambat. Di sinilah kamu perlu memahami konsep lanjutan yang disebut **[[Change in State of Delivery (CISD)]]**.
 
 Untuk memahaminya, bayangkan algoritma market sebagai sebuah truk pengiriman barang. Sepanjang pagi, truk ini mendapat instruksi untuk terus melaju ke Utara (mengantarkan harga naik atau *buy-side delivery*). Tiba-tiba, ada telepon dari pusat: "Stop ke Utara, ganti persneling, sekarang antarkan semua barang ke Selatan!" Momen pergeseran arah pengiriman yang terjadi secara instan di dalam mesin algoritma inilah yang disebut CISD. Di chart, ini adalah titik kritis di mana institusi resmi berbalik arah.
 
@@ -42,9 +39,3 @@ Berikut adalah urutan mekanikal untuk mengeksekusi entry berbasis CISD:
 5. **Pasang Stop Loss:** Letakkan SL sedikit di luar ujung ekor dari candle ekstrim (pucuk/lembah) tersebut. Risiko kamu sekarang sangat kecil dibandingkan potensi profitnya.
 
 **Kunci Validasi: BODY CLOSE!** CISD 100% membutuhkan penutupan badan candle (Body Close). Jika harga menembus titik Open ekstrim tersebut hanya dengan ekor (wick/shadow) lalu kembali ditarik, itu **BUKAN CISD**. Itu hanyalah sapuan likuiditas ([[Liquidity Grab]]) lanjutan, dan harga kemungkinan besar akan melanjutkan tren sebelumnya. Sabarlah menanti candle ditutup.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Entry di Order Block](../bagian-09-entry-model/08-entry-di-order-block.html)
-[Daftar Materi](../daftar-materi.html)
-[Entry Setelah Retest →](../bagian-09-entry-model/10-entry-setelah-retest.html)

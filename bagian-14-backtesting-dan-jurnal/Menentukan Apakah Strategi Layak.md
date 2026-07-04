@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 14 — Backtesting dan Jurnal](index.html)
-
-Bagian 14 — Backtesting dan Jurnal
-
 # [[Menentukan Apakah Strategi Layak]]
 
-Setelah melakukan backtesting ratusan kali, mencatat di jurnal, dan menghitung Winrate serta RR, tiba saatnya untuk mengambil keputusan final: **Apakah strategi ini layak dipakai untuk mempertaruhkan uang sungguhan?**
+> [!info] Ikhtisar
+> Setelah melakukan backtesting ratusan kali, mencatat di jurnal, dan menghitung Winrate serta RR, tiba saatnya untuk mengambil keputusan final: **Apakah strategi ini layak dipakai untuk mempertaruhkan uang sungguhan?**
 
 Banyak trader yang ragu-ragu di tahap ini. Mereka terus mencari "kesempurnaan" dan merevisi strategi setiap kali menemukan kelemahan kecil, hingga akhirnya mengalami *Analysis Paralysis* (kelumpuhan analisa). Padahal, tidak ada strategi yang 100% sempurna. Yang ada hanyalah strategi yang memiliki *Positive Expectancy* (Harapan Keuntungan Positif).
 
@@ -54,7 +51,3 @@ Ini adalah kebohongan statistik! Kamu mengubah aturan hanya untuk menghindari lo
 ## Kesimpulan Akhir
 
 Menentukan kelayakan strategi adalah tentang menemukan keseimbangan antara **Angka (Matematika) dan Kenyamanan Diri (Psikologi)**. Jika angkanya positif, drawdown-nya bisa kamu terima tanpa kehilangan tidur di malam hari, dan aturan entry-nya jelas (mekanis), maka selamat: **Kamu sudah memiliki "Mesin Uang" (Edge) milikmu sendiri!** Langkah selanjutnya hanyalah disiplin mengeksekusinya tanpa ragu.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Mengukur Winrate, RR, dan Drawdown](../bagian-14-backtesting-dan-jurnal/09-mengukur-winrate-rr-drawdown.html)[Daftar Materi](../daftar-materi.html)[Dari Belajar ke Eksekusi →](../bagian-15-menjadi-trader-mandiri/01-dari-belajar-ke-eksekusi.html)

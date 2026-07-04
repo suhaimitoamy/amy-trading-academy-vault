@@ -2,7 +2,8 @@
 
 ## Ringkasan
 
-Seasonal tendency dan COT Report adalah alat konteks makro untuk memahami XAUUSD. Keduanya bukan sinyal entry.
+> [!info] Ikhtisar
+> Seasonal tendency dan COT Report adalah alat konteks makro untuk memahami XAUUSD. Keduanya bukan sinyal entry.
 
 ## Seasonal Tendency
 

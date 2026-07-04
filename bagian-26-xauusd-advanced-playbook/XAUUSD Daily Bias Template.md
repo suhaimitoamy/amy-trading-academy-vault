@@ -1,7 +1,8 @@
 # [[XAUUSD Daily Bias]] Template
 
 > [!info] Ikhtisar
-> **[[XAUUSD Daily Bias]] Template** adalah kerangka kerja wajib sebelum kamu menyentuh *chart* intraday Emas (XAUUSD). Gold sangat menghormati level makro (HTF). Tanpa Bias Harian yang jelas, kamu hanya akan dihancurkan oleh volatilitas *whipsaw* Emas.
+> > [!info] Ikhtisar
+> > **[[XAUUSD Daily Bias]] Template** adalah kerangka kerja wajib sebelum kamu menyentuh *chart* intraday Emas (XAUUSD). Gold sangat menghormati level makro (HTF). Tanpa Bias Harian yang jelas, kamu hanya akan dihancurkan oleh volatilitas *whipsaw* Emas.
 
 ### 🧐 Apa itu Bias Harian XAUUSD?
 Ini adalah kompasmu. Ini menentukan apakah hari ini kamu hanya mencari posisi *Buy* (Long), mencari posisi *Sell* (Short), atau justru diam (Stand Aside).

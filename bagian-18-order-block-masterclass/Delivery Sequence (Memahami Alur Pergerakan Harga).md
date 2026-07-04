@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 18 — Advanced Sweep & Delivery Model](index.html)
-
-Bagian 18 — Advanced Sweep & Delivery Model
-
 # [[Delivery Sequence (Memahami Alur Pergerakan Harga)]]
 
-**Analogi Amy:** "Pasar tidak bergerak secara acak dari satu titik ke titik lain. Ia mengikuti alur pengiriman harga yang sistematis. Memahami *[[Delivery Sequence]]* berarti kamu berhenti melihat potongan-potongan kecil dan mulai melihat keseluruhan cerita market."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Pasar tidak bergerak secara acak dari satu titik ke titik lain. Ia mengikuti alur pengiriman harga yang sistematis. Memahami *[[Delivery Sequence]]* berarti kamu berhenti melihat potongan-potongan kecil dan mulai melihat keseluruhan cerita market."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -267,9 +264,3 @@ Saat membuka chart, jangan langsung mencari entry. Coba baca urutannya terlebih 
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Mengapa Breakout Sering Menipu? (Membongkar Logika Manipulasi Level)](04-mengapa-breakout-sering-menipu-membongkar-logika-manipulasi-level.html)
-[Daftar Materi](../daftar-materi.html)
-[Displacement (Tanda Kehadiran Smart Money) →](06-displacement-tanda-kehadiran-smart-money.html)

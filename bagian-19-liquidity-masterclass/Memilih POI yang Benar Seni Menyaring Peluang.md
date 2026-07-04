@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 19 — POI Selection Masterclass](index.html)
-
-Bagian 19 — POI Selection Masterclass
-
 # Memilih POI yang Benar: Seni Menyaring Peluang
 
-**Analogi Amy:** "Masalah trader biasanya bukan kekurangan area, melainkan terlalu banyak area. Memilih POI yang benar adalah tentang kualitas, bukan kuantitas."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Masalah trader biasanya bukan kekurangan area, melainkan terlalu banyak area. Memilih POI yang benar adalah tentang kualitas, bukan kuantitas."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -371,8 +368,3 @@ Setelah itu, lihat berapa sedikit area yang benar-benar layak ditunggu. Di situl
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Entry hanya karena melihat OB atau FVG, tanpa mengecek bias, premium-discount, session, dan target liquidity.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[Daftar Materi](../daftar-materi.html)
-[Kapan POI Diabaikan? Seni Memilih yang Terbaik →](02-kapan-poi-diabaikan-seni-memilih-yang-terbaik.html)

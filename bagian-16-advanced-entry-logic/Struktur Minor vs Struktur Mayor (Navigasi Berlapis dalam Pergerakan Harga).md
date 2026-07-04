@@ -1,10 +1,10 @@
-[Beranda](../index.html) › [Bagian 16 — Advanced Market Structure Reading](index.html)
-
-Bagian 16 — Advanced Market Structure Reading
-
 # [[Struktur Minor vs Struktur Mayor (Navigasi Berlapis dalam Pergerakan Harga)]]
 
-**Analogi Amy:** "Kesalahan terbesar trader adalah melihat pasar secara datar. Pasar adalah sebuah fraktal; di dalam sebuah gelombang besar, terdapat ribuan riak kecil. Jika kamu tidak bisa membedakan mana riak dan mana arus, kamu akan tenggelam dalam kebingungan."
+> [!info] Ikhtisar
+> Bab ini membahas perbedaan antara Struktur Minor (riak kecil di dalam gelombang besar) dan Struktur Mayor (arus utama market). Kemampuan membedakan dua lapisan ini adalah kunci untuk memiliki ketenangan psikologis dan kejernihan analisis — mengetahui kapan harus tetap memegang bias utama dan kapan market benar-benar mulai berubah.
+
+> [!quote] Analogi
+> "Kesalahan terbesar trader adalah melihat pasar secara datar. Pasar adalah sebuah fraktal; di dalam sebuah gelombang besar, terdapat ribuan riak kecil. Jika kamu tidak bisa membedakan mana riak dan mana arus, kamu akan tenggelam dalam kebingungan."
 
 ## Jangan Semua Patah Struktur Dianggap Sinyal
 
@@ -41,7 +41,7 @@ Kalau disederhanakan:
 
 * ini adalah struktur kecil
 * struktur internal
-* atau “riak” di dalam gelombang besar market
+* atau "riak" di dalam gelombang besar market
 
 Struktur minor biasanya terdiri dari:
 
@@ -62,13 +62,13 @@ Jadi struktur minor itu penting, tetapi bobotnya tidak sebesar struktur mayor.
 
 ## 2. Apa Itu Struktur Mayor?
 
-**Struktur Mayor** adalah cara baca utama yang menentukan arah dominan market. Ini adalah “tulang punggung” dari trend yang sedang berlangsung.
+**Struktur Mayor** adalah cara baca utama yang menentukan arah dominan market. Ini adalah "tulang punggung" dari trend yang sedang berlangsung.
 
 Kalau disederhanakan:
 
 * ini adalah struktur besar
 * arah utama market
-* atau “arus besar” yang lebih penting daripada riak kecil di dalamnya
+* atau "arus besar" yang lebih penting daripada riak kecil di dalamnya
 
 Struktur mayor biasanya dibentuk oleh:
 
@@ -237,7 +237,7 @@ Barulah trader mulai waspada bahwa:
 * market mungkin masuk fase transisi
 * MSS mayor bisa sedang terbentuk
 
-Jadi yang paling penting bukan sekadar “ada break”, tetapi:
+Jadi yang paling penting bukan sekadar "ada break", tetapi:
 **struktur lapisan mana yang sedang berubah?**
 
 ## 10. Hubungan dengan MSS
@@ -374,37 +374,25 @@ Padahal bisa jadi itu hanya sinyal retracement kecil selesai.
 
 Padahal struktur minor lebih dekat ke [[Internal Liquidity]], sedangkan struktur mayor lebih dekat ke [[External Liquidity]].
 
-## 16. Glosarium Bab 9
+> [!note] Glosarium
+> * **Struktur Minor:** Susunan puncak dan lembah kecil di dalam struktur yang lebih besar.
+> * **Struktur Mayor:** Kerangka utama yang menentukan arah dominan market.
+> * **Internal Move:** Pergerakan harga yang terjadi sepenuhnya di dalam range struktur mayor.
+> * **Multi-layered Analysis:** Teknik membaca market dengan membedakan lapisan struktur.
+> * **Noise:** Pergerakan kecil yang tidak banyak berarti bagi struktur utama.
+> * **Major Swing:** Titik balik signifikan yang membentuk struktur utama.
+> * **Minor Swing:** Titik balik kecil di dalam struktur utama.
+> * **Fraktal:** Sifat market yang membuat pola serupa muncul di berbagai skala waktu.
+> * **[[Internal Liquidity]] / [[External Liquidity]]:** liquidity kecil di dalam range vs target besar di luar range.
 
-* **Struktur Minor:** Susunan puncak dan lembah kecil di dalam struktur yang lebih besar.
-* **Struktur Mayor:** Kerangka utama yang menentukan arah dominan market.
-* **Internal Move:** Pergerakan harga yang terjadi sepenuhnya di dalam range struktur mayor.
-* **Multi-layered Analysis:** Teknik membaca market dengan membedakan lapisan struktur.
-* **Noise:** Pergerakan kecil yang tidak banyak berarti bagi struktur utama.
-* **Major Swing:** Titik balik signifikan yang membentuk struktur utama.
-* **Minor Swing:** Titik balik kecil di dalam struktur utama.
-* **Fraktal:** Sifat market yang membuat pola serupa muncul di berbagai skala waktu.
-* **[[Internal Liquidity]] / [[External Liquidity]]:** liquidity kecil di dalam range vs target besar di luar range.
+> [!abstract] Ringkasan
+> * Market tidak bergerak dalam satu garis lurus; ia punya lapisan struktur minor dan mayor.
+> * **Struktur Mayor** adalah kompas arah utama.
+> * **Struktur Minor** adalah alat presisi untuk timing.
+> * Jangan tertipu oleh perubahan minor jika struktur mayor masih utuh.
+> * Struktur minor lebih dekat dengan **[[Internal Liquidity]]**.
+> * Struktur mayor lebih dekat dengan **[[External Liquidity]]**.
+> * Gunakan struktur mayor untuk tahu **ke mana** harga lebih mungkin bergerak, dan struktur minor untuk tahu **kapan** lebih aman masuk.
 
-## 17. Ringkasan Bab
-
-* Market tidak bergerak dalam satu garis lurus; ia punya lapisan struktur minor dan mayor.
-* **Struktur Mayor** adalah kompas arah utama.
-* **Struktur Minor** adalah alat presisi untuk timing.
-* Jangan tertipu oleh perubahan minor jika struktur mayor masih utuh.
-* Struktur minor lebih dekat dengan **[[Internal Liquidity]]**.
-* Struktur mayor lebih dekat dengan **[[External Liquidity]]**.
-* Gunakan struktur mayor untuk tahu **ke mana** harga lebih mungkin bergerak, dan struktur minor untuk tahu **kapan** lebih aman masuk.
-
-## Penutup
-
-Dengan mulai membedakan struktur minor dan mayor, kamu telah naik satu level dalam kematangan analisis. Kamu tidak lagi reaktif terhadap setiap gerakan harga, melainkan menjadi trader yang lebih strategis—mampu melihat gambaran besar di tengah kebisingan market. Dari sinilah pembacaan struktur menjadi jauh lebih stabil dan tidak mudah goyah hanya karena break kecil di timeframe rendah.
-
-## Catatan
-
-*Materi ini adalah fondasi penting sebelum masuk lebih dalam ke pembahasan validitas MSS dan struktur lanjutan. Pastikan kamu benar-benar bisa membedakan mana break yang hanya berarti perubahan kecil, dan mana yang memang mulai menggeser narasi market secara keseluruhan.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[Daftar Materi](../daftar-materi.html)
-[Valid vs Invalid MSS (Menyaring Sinyal Palsu di Tengah Kebisingan Pasar) →](02-valid-vs-invalid-mss-menyaring-sinyal-palsu-di-tengah-kebisingan-pasar.html)
+> [!tip] Pesan Mentor
+> Dengan mulai membedakan struktur minor dan mayor, kamu telah naik satu level dalam kematangan analisis. Kamu tidak lagi reaktif terhadap setiap gerakan harga, melainkan menjadi trader yang lebih strategis—mampu melihat gambaran besar di tengah kebisingan market. Dari sinilah pembacaan struktur menjadi jauh lebih stabil dan tidak mudah goyah hanya karena break kecil di timeframe rendah.

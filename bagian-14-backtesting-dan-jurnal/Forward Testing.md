@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 14 — Backtesting dan Jurnal](index.html)
-
-Bagian 14 — Backtesting dan Jurnal
-
 # [[Forward Testing]]
 
-Jika *Backtesting* adalah simulasi penerbangan di ruang kelas, maka **[[Forward Testing]]** adalah menerbangkan pesawat sungguhan di kondisi cuaca nyata, meskipun masih menggunakan simulator (akun demo) atau pesawat ringan (lot sangat kecil). Banyak trader merasa strategi mereka sudah sempurna saat backtesting, namun hancur berantakan saat dibawa ke dunia nyata. Mengapa? Karena ada satu variabel besar yang tidak ada di backtesting: **Waktu Tunggu (Patience)**.
+> [!info] Ikhtisar
+> Jika *Backtesting* adalah simulasi penerbangan di ruang kelas, maka **[[Forward Testing]]** adalah menerbangkan pesawat sungguhan di kondisi cuaca nyata, meskipun masih menggunakan simulator (akun demo) atau pesawat ringan (lot sangat kecil). Banyak trader merasa strategi mereka sudah sempurna saat backtesting, namun hancur berantakan saat dibawa ke dunia nyata. Mengapa? Karena ada satu variabel besar yang tidak ada di backtesting: **Waktu Tunggu (Patience)**.
 
 Saat backtesting manual, kamu bisa mempercepat waktu (fast forward) jika pasar sedang sepi. Kamu tidak merasakan kebosanan menunggu harga bergerak selama 4 jam. Namun di *live market*, satu candle H4 benar-benar butuh 4 jam untuk terbentuk! Di sinilah [[Forward Testing]] mengambil peran krusial.
 
@@ -45,7 +42,3 @@ Tidak ada angka pasti, namun patokan yang wajar adalah **minimal 20 hingga 50 ka
 ## Kesimpulan
 
 [[Forward Testing]] adalah filter terakhir sebelum kamu terjun ke medan perang sesungguhnya. Proses ini akan menelanjangi semua kelemahanmu: apakah kamu kurang sabar, apakah kamu sering balas dendam, atau apakah kamu sering mengubah aturan di tengah jalan. Jangan buru-buru. *Market* tidak akan lari kemana-mana. Persiapkan senjatamu dengan matang melalui [[Forward Testing]].
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Template Backtesting](../bagian-14-backtesting-dan-jurnal/04-template-backtesting.html)[Daftar Materi](../daftar-materi.html)[Demo Sebelum Live →](../bagian-14-backtesting-dan-jurnal/06-demo-sebelum-live.html)

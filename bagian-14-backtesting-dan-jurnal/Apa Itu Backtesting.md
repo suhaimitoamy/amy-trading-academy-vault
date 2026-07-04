@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 14 — Backtesting dan Jurnal](index.html)
-
-Bagian 14 — Backtesting dan Jurnal
-
 # [[Apa Itu Backtesting]]
 
-Bayangkan kamu adalah seorang pelatih sepak bola yang sedang menyusun strategi untuk pertandingan final. Apakah kamu akan langsung menyuruh pemainmu turun ke lapangan tanpa pernah mencoba strategi tersebut saat latihan? Tentu saja tidak! Kamu pasti akan menguji strategi tersebut, melihat rekaman pertandingan lama, dan menganalisis apakah formasi yang kamu buat benar-benar efektif melawan pola serangan lawan.
+> [!info] Ikhtisar
+> Bayangkan kamu adalah seorang pelatih sepak bola yang sedang menyusun strategi untuk pertandingan final. Apakah kamu akan langsung menyuruh pemainmu turun ke lapangan tanpa pernah mencoba strategi tersebut saat latihan? Tentu saja tidak! Kamu pasti akan menguji strategi tersebut, melihat rekaman pertandingan lama, dan menganalisis apakah formasi yang kamu buat benar-benar efektif melawan pola serangan lawan.
 
 Dalam dunia trading, proses menguji strategi pada data masa lalu itulah yang disebut dengan **Backtesting**. Backtesting adalah jembatan antara sekadar belajar teori dan menjadi trader yang benar-benar berkembang serta mandiri. Tanpa melakukan backtesting, kamu seolah-olah sedang bermain tebak-tebakan di pasar finansial yang keras.
 
@@ -14,7 +11,8 @@ Secara sederhana, backtesting adalah proses pengujian sebuah sistem atau strateg
 
 Banyak trader pemula hanya mengandalkan ingatan atau sekadar "melihat sekilas" pada chart lalu menyimpulkan, *"Oh, kalau ada pola ini, harga pasti naik!"* Ini adalah kesalahan fatal. Memori trader itu sangat subjektif dan seringkali tidak jujur. Saat kita profit, kita merasa strategi kita paling hebat sedunia. Saat kita loss, kita merasa pasar sengaja memanipulasi kita (atau menyalahkan broker). Padahal, yang sebenarnya kita butuhkan adalah **data objektif**.
 
-**Prinsip Penting:** Yang tidak dicatat akan sangat sulit diperbaiki. Yang tidak diukur akan mustahil untuk dikembangkan. Backtesting memberikan angka pasti, bukan sekadar perasaan.
+> [!note]
+> Yang tidak dicatat akan sangat sulit diperbaiki. Yang tidak diukur akan mustahil untuk dikembangkan. Backtesting memberikan angka pasti, bukan sekadar perasaan.
 
 ## Mengapa Backtesting Adalah "Cheat Code" dalam Trading?
 
@@ -38,7 +36,8 @@ Semakin sering kamu melihat setup strategi kamu terbentuk di chart masa lalu, se
 
 Banyak orang gagal melakukan backtesting dengan benar karena mereka bias. Mereka hanya memilih-milih (cherry-picking) contoh-contoh chart di mana strategi mereka bekerja dengan sempurna, dan secara sengaja mengabaikan momen di mana strategi mereka gagal atau terkena Stop Loss.
 
-**Peringatan:** Membohongi diri sendiri saat backtesting adalah cara tercepat untuk menghancurkan akun live kamu.
+> [!warning]
+> Membohongi diri sendiri saat backtesting adalah cara tercepat untuk menghancurkan akun live kamu.
 
 Ketika kamu melakukan backtesting, kamu harus menjadi seorang ilmuwan yang objektif. Ambil data secara berurutan, dari bulan Januari sampai Desember misalnya. Jangan lompati hari-hari di mana pasar sedang jelek. Ikuti aturan (rules) strategimu dengan sangat kaku. Catat hasilnya apa adanya. Di situlah kamu baru bisa melihat apakah strategi tersebut benar-benar memiliki "edge" (keunggulan matematis) atau cuma kebetulan terlihat bagus pada tren tertentu saja.
 
@@ -57,7 +56,3 @@ Jangan hanya mencatat apakah setup itu "Win" atau "Loss". Catatan yang baik haru
 Tujuan utama dari mempelajari [[Apa Itu Backtesting]] bukan untuk membuat kamu sibuk dengan tugas administrasi mencatat angka-angka. Tujuannya adalah untuk mengubahmu dari seorang penjudi yang hanya menebak arah pasar, menjadi seorang pengusaha trading yang mengambil keputusan berdasarkan data statistik yang solid.
 
 Jika data backtesting menunjukkan hasil yang bagus, kamu bisa melangkah ke tahap selanjutnya dengan yakin. Jika datanya buruk, kamu bisa memperbaiki rules tanpa harus kehilangan modal. Jadi, mulai sekarang, berhentilah berasumsi dan mulailah mengumpulkan datamu sendiri!
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Membangun Mental Trader](../bagian-13-psikologi-trading/10-membangun-mental-trader.html)[Daftar Materi](../daftar-materi.html)[Kenapa Backtesting Wajib →](../bagian-14-backtesting-dan-jurnal/02-kenapa-backtesting-wajib.html)

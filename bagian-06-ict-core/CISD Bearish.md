@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 06 — ICT Core](index.html)
-
-Bagian 06 — ICT Core
-
 # [[CISD Bearish]]
 
-Kebalikan dari materi sebelumnya, sekarang kita bahas **[[CISD Bearish]]** (Change in State of Delivery ke arah turun). Ini adalah sinyal peringatan dini bahwa market mungkin sudah mencapai puncaknya (Premium) dan algoritma bersiap untuk mengirim harga turun (Sell Program).
+> [!info] Ikhtisar
+> Kebalikan dari materi sebelumnya, sekarang kita bahas **[[CISD Bearish]]** (Change in State of Delivery ke arah turun). Ini adalah sinyal peringatan dini bahwa market mungkin sudah mencapai puncaknya (Premium) dan algoritma bersiap untuk mengirim harga turun (Sell Program).
 
 ## Syarat Terjadinya [[CISD Bearish]]
 
@@ -31,10 +28,8 @@ Skenario ideal untuk entry setelah melihat [[CISD Bearish]] di Timeframe Kecil (
 * Tempatkan *Sell Limit* di area FVG tersebut dengan Stop Loss (SL) sedikit di atas puncak (High) sebelumnya.
 * Biarkan harga memantul naik sedikit (Retracement) ke FVG untuk menjemput order kamu, lalu menukik turun mencari Liquidity di bawah.
 
-**Peringatan Pemula:** Kesalahan paling umum adalah mencari [[CISD Bearish]] di area *Discount* (harga murah). Kalau tren harian (Daily) sedang sangat Bullish dan harga ada di [[Support]] kuat, jangan mencari setup Sell! Konteks selalu mengalahkan Pola ([[Context is King]]).
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
+> [!warning]
+> Kesalahan paling umum adalah mencari [[CISD Bearish]] di area *Discount* (harga murah). Kalau tren harian (Daily) sedang sangat Bullish dan harga ada di [[Support]] kuat, jangan mencari setup Sell! Konteks selalu mengalahkan Pola ([[Context is King]]).
 
 [← CISD Bullish](../bagian-06-ict-core/06-cisd-bullish.html)
-[Daftar Materi](../daftar-materi.html)
 [MSS yang Valid →](../bagian-06-ict-core/08-mss-yang-valid.html)

@@ -1,12 +1,9 @@
-[Beranda](../index.html) › [Bagian 04 — Liquidity](index.html)
-
-Bagian 04 — Liquidity
-
 # [[Liquidity Pool]]
 
 ![[05-liquidity-pool-1782200461674-1.jpg]]
 
-Di bab-bab sebelumnya, kita sudah membedah likuiditas secara spesifik: [[Buy Side Liquidity]] (BSL) di atas harga, dan [[Sell Side Liquidity]] (SSL) di bawah harga. Kita juga sudah membahas bentuk ekstremnya, yaitu [[Equal High dan Equal Low]]. Sekarang, mari kita satukan konsep-konsep tersebut ke dalam satu istilah payung besar yang sering disebut sebagai **[[Liquidity Pool]]**.
+> [!info] Ikhtisar
+> Di bab-bab sebelumnya, kita sudah membedah likuiditas secara spesifik: [[Buy Side Liquidity]] (BSL) di atas harga, dan [[Sell Side Liquidity]] (SSL) di bawah harga. Kita juga sudah membahas bentuk ekstremnya, yaitu [[Equal High dan Equal Low]]. Sekarang, mari kita satukan konsep-konsep tersebut ke dalam satu istilah payung besar yang sering disebut sebagai **[[Liquidity Pool]]**.
 
 Memahami [[Liquidity Pool]] akan mengubah caramu melihat pergerakan harga. Kamu tidak lagi melihat chart sebagai sekumpulan candle naik dan turun yang acak, melainkan sebagai sebuah peta harta karun di mana "uang" sedang menunggu untuk diambil.
 
@@ -61,8 +58,4 @@ Letakkan Stop Loss-mu di tempat yang tidak logis bagi trader ritel, atau di bela
 
 **Kesimpulan:** Berhentilah memandang chart sebagai sekumpulan pola geometris. Mulailah melihat chart dari kacamata likuiditas: di mana letak uangnya, siapa yang akan disapu, dan ke mana market maker akan memindahkan harga selanjutnya.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Sebelumnya](../bagian-04-liquidity/04-equal-high-equal-low.html)
-[Daftar Materi](../daftar-materi.html)
-[Selanjutnya →](../bagian-04-liquidity/06-liquidity-sweep.html)

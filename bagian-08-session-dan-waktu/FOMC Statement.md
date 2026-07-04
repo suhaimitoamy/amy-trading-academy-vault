@@ -11,7 +11,8 @@ FOMC menyuntikkan volatilitas raksasa. Rilis ini dibagi menjadi dua fase penting
 - **02:00 PM EST**: Rilis Statement & Keputusan Suku Bunga.
 - **02:30 PM EST**: Press Conference oleh Ketua The Fed (Jerome Powell).
 
-Kombinasi dua waktu ini sering menciptakan **Seek and Destroy Profile**—kondisi di mana harga menyapu batas atas (BSL) dan batas bawah (SSL) dalam waktu singkat, menghancurkan *Stop Loss* trader ritel di kedua sisi.
+> [!info] Ikhtisar
+> Kombinasi dua waktu ini sering menciptakan **Seek and Destroy Profile**—kondisi di mana harga menyapu batas atas (BSL) dan batas bawah (SSL) dalam waktu singkat, menghancurkan *Stop Loss* trader ritel di kedua sisi.
 
 ## 3. Bagaimana Cara Menghadapi FOMC?
 ICT sangat menyarankan untuk **TIDAK TRADING** pergerakan awal di jam 02:00 PM EST.

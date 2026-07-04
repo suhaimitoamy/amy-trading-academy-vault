@@ -1,14 +1,9 @@
-[Beranda](../index.html) › [Bagian 17 — FVG Masterclass](index.html)
-
-Bagian 17 — FVG Masterclass
-
 # [[CE FVG, Full Fill, dan Entry Cepat]]
 
-Halo, selamat datang kembali di **Masterclass FVG**. Setelah pada materi sebelumnya kita belajar cara menyaring FVG yang kuat dan membuang yang lemah, pertanyaan terpenting berikutnya yang sering mengganggu pikiran setiap \*trader\* adalah: **"Di bagian mana persisnya dari sebuah FVG saya harus menekan tombol Buy atau Sell?"**
+> [!info] Ikhtisar
+> Halo, selamat datang kembali di **Masterclass FVG**. Setelah pada materi sebelumnya kita belajar cara menyaring FVG yang kuat dan membuang yang lemah, pertanyaan terpenting berikutnya yang sering mengganggu pikiran setiap \*trader\* adalah: **"Di bagian mana persisnya dari sebuah FVG saya harus menekan tombol Buy atau Sell?"**
 
 Jika kamu mengamati \*chart\*, FVG tidak selalu berbentuk garis tipis. FVG sering kali berupa kotak (\*zone\*) yang cukup lebar. Memasang \*entry\* di ujung awal kotak bisa membuat \*stop loss\*-mu terlalu lebar. Menunggu harga mencapai ujung akhir kotak, terkadang justru membuatmu ketinggalan kereta karena harga telanjur terbang. Dilema inilah yang akan kita pecahkan hari ini dengan mempelajari tiga pendekatan eksekusi: **[[CE FVG, Full Fill, dan Entry Cepat]]**.
-
-**Catatan Amy:** Jangan menebak-nebak di mana institusi akan masuk. Pahami kondisi \*market\* (apakah sedang sangat \*trending\* atau sedang bergerak lambat mencari likuiditas) untuk menentukan kedalaman koreksi yang paling masuk akal.
 
 ## Analogi Mengisi Bahan Bakar
 
@@ -38,7 +33,8 @@ Kelemahan dari *Entry Cepat* adalah \*stop loss\* yang harus kamu pasang menjadi
 
 Sering kali, harga akan menembus batas awal FVG, seolah-olah akan melakukan *Full Fill*, namun kemudian harga tiba-tiba tertahan dengan sangat presisi di garis tengah (CE) FVG tersebut. Jarum (\*wick\*) dari \*candle\* sering kali bereaksi tepat di level 50% ini. Ini menandakan bahwa institusi sudah cukup menyerap likuiditas yang tertinggal di area tersebut dan tidak merasa perlu untuk membiarkan harga turun lebih dalam lagi.
 
-**Penting:** Jika \*candle\* ditutup (\*body close\*) melewati level CE FVG, ini adalah sinyal peringatan dini bahwa FVG tersebut mungkin akan gagal (berubah menjadi *Inversion FVG*) atau harga akan mengejar titik likuiditas yang lebih dalam (seperti *Full Fill* atau *[[Order Block]]*).
+> [!warning]
+> Jika \*candle\* ditutup (\*body close\*) melewati level CE FVG, ini adalah sinyal peringatan dini bahwa FVG tersebut mungkin akan gagal (berubah menjadi *Inversion FVG*) atau harga akan mengejar titik likuiditas yang lebih dalam (seperti *Full Fill* atau *[[Order Block]]*).
 
 Menggunakan CE sebagai titik \*entry\* adalah "jalan tengah" yang fantastis. \*Stop loss\* menjadi lebih ketat dibandingkan \*Entry Cepat\*, dan *Risk to Reward Ratio* (RR) yang kamu dapatkan akan jauh lebih memuaskan.
 
@@ -62,8 +58,5 @@ Tidak ada jawaban tunggal yang selalu benar. Semuanya kembali pada profil risiko
 
 Sebagai langkah praktik, pada sesi \*backtest\* berikutnya, cobalah untuk membagi risikomu. Letakkan setengah posisi pada \*Entry Cepat\* dan setengah posisi lagi di \*CE\*. Lihatlah bagaimana pendekatan berlapis (\*scaling in\*) ini membantumu mengatasi tekanan psikologis karena takut ketinggalan (\*FOMO\*) sekaligus tetap menjaga potensi keuntungan yang besar!
 
-Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
-
-[← FVG Kuat vs FVG Lemah](01-fvg-kuat-vs-fvg-lemah.html)
-[Daftar Materi](../daftar-materi.html)
-[Kapan FVG Lebih Kuat dari OB →](03-kapan-fvg-lebih-kuat-dari-ob.html)
+> [!tip] Pesan Mentor
+> Jangan menebak-nebak di mana institusi akan masuk. Pahami kondisi \*market\* (apakah sedang sangat \*trending\* atau sedang bergerak lambat mencari likuiditas) untuk menentukan kedalaman koreksi yang paling masuk akal.

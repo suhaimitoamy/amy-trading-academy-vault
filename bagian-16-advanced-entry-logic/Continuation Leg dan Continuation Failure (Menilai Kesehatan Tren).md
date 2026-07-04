@@ -1,10 +1,10 @@
-[Beranda](../index.html) › [Bagian 16 — Advanced Market Structure Reading](index.html)
-
-Bagian 16 — Advanced Market Structure Reading
-
 # [[Continuation Leg dan Continuation Failure]] (Menilai Kesehatan Tren)]]
 
-**Analogi Amy:** "Masuk ke pasar adalah satu hal, tetapi mengetahui apakah pasar masih punya tenaga untuk melanjutkan perjalanan adalah hal lain. *[[Continuation Leg]]* menunjukkan bahwa delivery masih sehat, sedangkan *[[Continuation Failure]]* memberi peringatan bahwa tenaga market mulai melemah."
+> [!info] Ikhtisar
+> Memahami apakah market masih punya tenaga untuk melanjutkan perjalanan setelah entry. Continuation Leg menunjukkan delivery masih sehat, sedangkan Continuation Failure memberi peringatan bahwa tenaga market mulai melemah.
+
+> [!quote] Analogi
+> "Masuk ke pasar adalah satu hal, tetapi mengetahui apakah pasar masih punya tenaga untuk melanjutkan perjalanan adalah hal lain. *[[Continuation Leg]]* menunjukkan bahwa delivery masih sehat, sedangkan *[[Continuation Failure]]* memberi peringatan bahwa tenaga market mulai melemah."
 
 ## Gerakan Besar Belum Tentu Gerakan Benar
 
@@ -254,41 +254,26 @@ Saat harga selesai retrace, tanyakan:
 
 Kalau jawabannya sebagian besar “ya”, continuation masih sehat. Kalau banyak yang “tidak”, kemungkinan continuation sedang gagal.
 
-## 13. Glosarium Bab 7
+> [!note] Glosarium
+> * **[[Continuation Leg]]**: dorongan lanjutan setelah retracement
+> * **[[Continuation Failure]]**: kegagalan market untuk melanjutkan arah sebelumnya
+> * **Failure Swing**: kegagalan harga membuat struktur baru
+> * **Respecting**: kondisi ketika harga bereaksi sesuai harapan pada area teknis
+> * **Scaling In**: menambah posisi searah pada trade yang sudah berjalan
+> * **Retracement**: koreksi sementara sebelum kelanjutan atau kegagalan
+> * **Delivery**: proses market mengirim harga menuju target liquidity
+> * **[[Draw on Liquidity]]**: target liquidity yang sedang dituju harga
 
-* **[[Continuation Leg]]**: dorongan lanjutan setelah retracement
-* **[[Continuation Failure]]**: kegagalan market untuk melanjutkan arah sebelumnya
-* **Failure Swing**: kegagalan harga membuat struktur baru
-* **Respecting**: kondisi ketika harga bereaksi sesuai harapan pada area teknis
-* **Scaling In**: menambah posisi searah pada trade yang sudah berjalan
-* **Retracement**: koreksi sementara sebelum kelanjutan atau kegagalan
-* **Delivery**: proses market mengirim harga menuju target liquidity
-* **[[Draw on Liquidity]]**: target liquidity yang sedang dituju harga
+> [!abstract] Ringkasan
+> * **[[Continuation Leg]]** adalah bukti bahwa delivery masih sehat setelah retracement.
+> * Retracement yang sehat tidak merusak struktur utama.
+> * **[[Continuation Failure]]** adalah tanda awal bahwa market mulai kehilangan tenaga.
+> * Tanda failure yang umum adalah retracement terlalu dalam, reaksi lemah, dan gagal membuat struktur baru.
+> * Konsep ini sangat penting untuk hold, partial, stop management, dan early exit.
+> * Trader yang bisa membaca continuation tidak hanya tahu kapan masuk, tetapi juga tahu kapan narasi mulai berubah.
 
-## 14. Ringkasan Bab
+> [!warning] Kesalahan Pemula
+> Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
 
-* **[[Continuation Leg]]** adalah bukti bahwa delivery masih sehat setelah retracement.
-* Retracement yang sehat tidak merusak struktur utama.
-* **[[Continuation Failure]]** adalah tanda awal bahwa market mulai kehilangan tenaga.
-* Tanda failure yang umum adalah retracement terlalu dalam, reaksi lemah, dan gagal membuat struktur baru.
-* Konsep ini sangat penting untuk hold, partial, stop management, dan early exit.
-* Trader yang bisa membaca continuation tidak hanya tahu kapan masuk, tetapi juga tahu kapan narasi mulai berubah.
-
-## Penutup
-
-Dengan memahami **[[Continuation Leg]]** dan **[[Continuation Failure]]**, kamu tidak lagi hanya fokus pada entry. Kamu mulai memantau kesehatan pergerakan harga setelah entry terjadi. Ini membuat kamu lebih adaptif, lebih realistis, dan tidak kaku terhadap satu skenario.
-
-Di bab berikutnya, pembahasan akan semakin tajam dengan fokus pada **[[Continuation Failure]] dan Tanda Awal Pembalikan**, agar kamu semakin peka membaca saat market mulai kehilangan arah sebelumnya.
-
-## Catatan
-
-Saat membuka chart, jangan hanya lihat apakah harga sempat bergerak sesuai entry kamu. Lihat juga bagaimana harga bereaksi setelah retracement. Apakah ia memantul dengan tegas, atau justru melemah dan gagal membuat struktur baru? Dari situ kamu akan belajar bahwa arah yang benar saja tidak cukup. Yang lebih penting adalah apakah market masih punya tenaga untuk melanjutkannya.
-
-## Kesalahan Pemula yang Perlu Dihindari
-
-Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← IRL & ERL Advance](07-irl-dan-erl-advance.html)
-[Daftar Materi](../daftar-materi.html)
+> [!tip] Pesan Mentor
+> Saat membuka chart, jangan hanya lihat apakah harga sempat bergerak sesuai entry kamu. Lihat juga bagaimana harga bereaksi setelah retracement. Apakah ia memantul dengan tegas, atau justru melemah dan gagal membuat struktur baru? Dari situ kamu akan belajar bahwa arah yang benar saja tidak cukup. Yang lebih penting adalah apakah market masih punya tenaga untuk melanjutkannya.

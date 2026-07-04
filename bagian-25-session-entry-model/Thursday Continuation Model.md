@@ -1,7 +1,8 @@
 # Thursday Continuation Model
 
 > [!info] Ikhtisar
-> **Thursday Continuation Model** berfokus pada hari Kamis sebagai hari yang melanjutkan tren yang sudah dibangun pada hari-hari sebelumnya (entah itu dari *Tuesday Reversal* atau *Wednesday Reversal*). Ini sering kali merupakan hari dengan probabilitas trading paling tinggi dan paling mudah diprediksi.
+> > [!info] Ikhtisar
+> > **Thursday Continuation Model** berfokus pada hari Kamis sebagai hari yang melanjutkan tren yang sudah dibangun pada hari-hari sebelumnya (entah itu dari *Tuesday Reversal* atau *Wednesday Reversal*). Ini sering kali merupakan hari dengan probabilitas trading paling tinggi dan paling mudah diprediksi.
 
 ### 🧐 Apa itu Thursday Continuation?
 Setelah narasi mingguan terbentuk (titik tertinggi atau terendah minggu ini sudah tercipta di Selasa atau Rabu), algoritma akan bergerak agresif menuju target utamanya (*[[Draw on Liquidity]]*). Hari Kamis bertugas untuk mempercepat laju harga ke target tersebut tanpa banyak basa-basi.

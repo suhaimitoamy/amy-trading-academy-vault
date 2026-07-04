@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 09 — Entry Model](index.html)
-
-Bagian 09 — Entry Model
-
 # [[Entry di Order Block]]
 
-Selain [[Fair Value Gap]] (FVG), zona entry favorit lainnya dalam konsep Smart Money Concepts (SMC) adalah **[[Order Block]] (OB)**. Jika FVG ibarat jalan tol tempat institusi ngebut meninggalkan jejak kecepatan, maka [[Order Block]] adalah "garasi" atau markas tempat Uang Besar (Smart Money) memarkirkan order raksasanya sebelum berangkat.
+> [!info] Ikhtisar
+> Selain [[Fair Value Gap]] (FVG), zona entry favorit lainnya dalam konsep Smart Money Concepts (SMC) adalah **[[Order Block]] (OB)**. Jika FVG ibarat jalan tol tempat institusi ngebut meninggalkan jejak kecepatan, maka [[Order Block]] adalah "garasi" atau markas tempat Uang Besar (Smart Money) memarkirkan order raksasanya sebelum berangkat.
 
 Bayangkan kamu adalah bos grosir besar. Kamu tidak bisa membeli barang dalam jumlah jutaan di harga eceran tertinggi. Kamu harus menekan harga turun dulu, memborong barang dari orang-orang yang panik menjual (retail trader yang terkena Stop Loss), barulah kamu membawa harga naik. Candle terakhir tempat kamu *menekan harga* sebelum membalikkannya itulah yang kita sebut sebagai [[Order Block]].
 
@@ -38,9 +35,3 @@ Ketika harga perlahan kembali (pullback) mendekati OB yang sudah terkonfirmasi, 
 Jangan pernah entry tanpa pengaman. Untuk [[Order Block]], Stop Loss selalu diletakkan tepat di luar ujung ekor (wick) terjauh dari candle OB tersebut. Jangan tempelkan tepat di garis harganya; berikan tambahan sedikit *buffer* (misal 1-2 pips) untuk memberi "ruang napas" dan menghindari pelebaran *spread* mendadak dari broker.
 
 Dengan disiplin menggunakan [[Order Block]] yang valid dan menggabungkannya dengan FVG, kamu kini sedang memancing di kolam yang sama dengan institusi besar, bukan sekadar menebak arah angin.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Entry di FVG](../bagian-09-entry-model/07-entry-di-fvg.html)
-[Daftar Materi](../daftar-materi.html)
-[Entry Setelah CISD →](../bagian-09-entry-model/09-entry-setelah-cisd.html)

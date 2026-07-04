@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced]([[index.html]])
-
-Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced
-
 # [[OHLC dan OLHC]]: Membaca Urutan Pembentukan Candle Harian
 
-**Analogi Amy:** "Dalam trading, memahami arah akhir hari saja tidak cukup. [[OHLC dan OLHC]] membantu kita membaca bagaimana hari itu dibangun: sisi mana yang lebih dulu disapu, kapan manipulasi awal terjadi, dan kapan delivery yang sebenarnya mulai berjalan."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Dalam trading, memahami arah akhir hari saja tidak cukup. [[OHLC dan OLHC]] membantu kita membaca bagaimana hari itu dibangun: sisi mana yang lebih dulu disapu, kapan manipulasi awal terjadi, dan kapan delivery yang sebenarnya mulai berjalan."
 
 ## Market Punya Jam Ramai dan Jam Menipu
 
@@ -409,9 +406,3 @@ Di bab berikutnya, pembahasan bisa ditutup dengan **PDH dan PDL**, dua level liq
 ## Catatan
 
 *Tugas praktik: selama beberapa hari ke depan, amati pembentukan hari pada chart kamu. Catat apakah hari itu lebih dekat ke OHLC atau OLHC. Tandai sesi ketika high atau low harian terbentuk, lalu lihat apakah sebelumnya terjadi sweep yang sesuai dengan bias dan target liquidity hari itu.*
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← AMD dalam Struktur Harian dan Mingguan](03-amd-dalam-struktur-harian-dan-mingguan.html)
-[Daftar Materi](../daftar-materi.html)
-[PDH dan PDL: Level Kunci Liquidity Harian →](05-pdh-dan-pdl-level-kunci-liquidity-harian.html)

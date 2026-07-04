@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 09 — Entry Model](index.html)
-
-Bagian 09 — Entry Model
-
 # [[Entry Setelah Retest]]
 
-Pernahkah kamu buru-buru pencet tombol "Buy" waktu melihat sebuah *candle* hijau panjang tiba-tiba menembus level *[[Resistance|resistance]]* penting? Kamu takut ketinggalan kereta. Tapi begitu kamu *entry*, harganya malah langsung berbalik arah turun, menyentuh *Stop Loss*, dan baru setelah itu harga benar-benar naik meninggalkanku? Selamat, kamu baru saja menjadi korban dari **[[FOMO (Fear Of Missing Out)]]** dan *fake breakout*.
+> [!info] Ikhtisar
+> Pernahkah kamu buru-buru pencet tombol "Buy" waktu melihat sebuah *candle* hijau panjang tiba-tiba menembus level *[[Resistance|resistance]]* penting? Kamu takut ketinggalan kereta. Tapi begitu kamu *entry*, harganya malah langsung berbalik arah turun, menyentuh *Stop Loss*, dan baru setelah itu harga benar-benar naik meninggalkanku? Selamat, kamu baru saja menjadi korban dari **[[FOMO (Fear Of Missing Out)]]** dan *fake breakout*.
 
 Di dunia trading modern, langsung masuk ke pasar saat harga baru saja "jebol" *(breakout)* adalah salah satu cara tercepat untuk kehilangan uang. Smart Money (institusi besar) tahu betul kebiasaan trader retail yang suka mengejar harga. Itulah kenapa kita harus menggunakan pendekatan yang lebih elegan, lebih aman, dan lebih masuk akal secara struktur: **[[Entry Setelah Retest]]**.
 
@@ -57,9 +54,3 @@ Menunggu *retest* memberikan kamu keunggulan matematis dan psikologis yang luar 
 Kedua, **Risk to Reward Ratio (RR) kamu jadi meledak**. Dengan *Stop Loss* yang sempit, target keuntungan (Take Profit) kamu ke arah *[[Liquidity Pool]]* berikutnya akan terlihat sangat jauh secara jarak, sehingga kamu bisa mendapatkan perbandingan risiko dan keuntungan 1:3, 1:5, atau bahkan lebih besar.
 
 Dan yang terpenting, ini melatih psikologimu untuk menjadi seorang *sniper* (penembak jitu). Seorang *sniper* tidak menembak membabi-buta burung yang sedang terbang. Ia menunggu target masuk ke dalam kekerannya, baru ia menarik pelatuk. Di *trading*, zona retest itulah kekeranmu. Tunggu harga datang ke areamu, atau jangan trading sama sekali hari itu!
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Entry Setelah CISD](../bagian-09-entry-model/09-entry-setelah-cisd.html)
-[Daftar Materi](../daftar-materi.html)
-[Stop Loss Berdasarkan Struktur →](../bagian-09-entry-model/11-stop-loss-berdasarkan-struktur.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 22 — Breaker, Mitigation, Rejection Advanced](index.html)
-
-Bagian 22 — Breaker, Mitigation, Rejection Advanced
-
 # [[Breaker Block Valid]]
 
-Selamat datang di materi **[[Breaker Block Valid]]**. Jika di materi dasar kamu sudah belajar tentang [[Order Block]] (OB) sebagai area di mana Smart Money menempatkan pesanan besar mereka, kini saatnya kita membahas saudaranya yang jauh lebih mematikan dan sering disalahpahami oleh banyak trader: **[[Breaker Block]] (BB)**.
+> [!info] Ikhtisar
+> Selamat datang di materi **[[Breaker Block Valid]]**. Jika di materi dasar kamu sudah belajar tentang [[Order Block]] (OB) sebagai area di mana Smart Money menempatkan pesanan besar mereka, kini saatnya kita membahas saudaranya yang jauh lebih mematikan dan sering disalahpahami oleh banyak trader: **[[Breaker Block]] (BB)**.
 
 Secara sederhana, [[Breaker Block]] adalah [[Order Block]] yang gagal. Namun, jangan salah paham. Kegagalan ini bukan karena "analisanya salah", melainkan karena [[Order Block]] tersebut sengaja dijebol oleh institusi sebagai bagian dari manipulasi likuiditas, sebelum akhirnya harga berbalik arah dan mengkonfirmasi struktur yang baru. Ketika harga kembali ke area [[Order Block]] yang gagal tersebut, area itu berubah fungsi menjadi [[Breaker Block]] yang valid dan sangat kuat untuk kita jadikan acuan entry.
 
@@ -13,8 +10,6 @@ Secara sederhana, [[Breaker Block]] adalah [[Order Block]] yang gagal. Namun, ja
 [[Breaker Block]] pada dasarnya adalah konsep [[Order Block]] yang tertembus oleh pergerakan impulsif, lalu harga kembali lagi (retest) ke area tersebut sebelum melanjutkan pergerakan barunya. Mirip dengan konsep *[[Support]] Become [[Resistance]]* (SBR) atau *[[Resistance]] Become [[Support]]* (RBS) pada teknikal analisis klasik, tetapi dengan fondasi logika likuiditas institusional (Smart Money Concepts).
 
 Perbedaan mendasar antara SBR/RBS klasik dengan [[Breaker Block]] terletak pada **narasi likuiditas di belakangnya**. Sebuah [[Breaker Block]] yang valid dan berkategori A+ **harus diawali oleh sebuah manipulasi likuiditas** (stop hunt / sweep). Jika tidak ada likuiditas yang disapu sebelum [[Order Block]] tersebut jebol, maka probabilitasnya sangat rendah dan kita menyebutnya hanya sebagai kegagalan struktur biasa.
-
-**Catatan Amy:** Banyak trader pemula bingung membedakan antara [[Mitigation Block]] dan [[Breaker Block]] karena bentuknya mirip. Kunci utama dari [[Breaker Block]] adalah: **HARUS ADA SWEEP LIQUIDITY** sebelum harga berbalik arah dan menembus [[Order Block]] tersebut. Jika tidak ada sweep liquidity (high/low sebelumnya tidak ditembus sebelum reversal), itu namanya [[Mitigation Block]]. Kita akan bahas [[Mitigation Block]] di materi selanjutnya.
 
 ## Anatomi Bearish [[Breaker Block]]
 
@@ -39,7 +34,8 @@ Kebalikan dari Bearish [[Breaker Block]] adalah **Bullish [[Breaker Block]]**. P
 5. Bearish [[Order Block]] yang tertembus tersebut kini menjadi **Bullish [[Breaker Block]]**.
 6. Saat harga *pullback* turun dan menyentuh kembali Bullish [[Breaker Block]], itu adalah konfirmasi entry Buy kita.
 
-**Penting:** Jangan terburu-buru menganggap setiap level SBR/RBS sebagai [[Breaker Block]]. [[Breaker Block]] yang kuat **wajib** ditembus dengan *Displacement* (candle besar, momentum kuat) yang sering kali menyisakan *[[Fair Value Gap]]* (FVG). Jika OB ditembus dengan candle kecil yang tersendat-sendat, area tersebut tidak valid sebagai [[Breaker Block]] karena tidak ada indikasi campur tangan institusi yang agresif.
+> [!warning]
+> Jangan terburu-buru menganggap setiap level SBR/RBS sebagai [[Breaker Block]]. [[Breaker Block]] yang kuat **wajib** ditembus dengan *Displacement* (candle besar, momentum kuat) yang sering kali menyisakan *[[Fair Value Gap]]* (FVG). Jika OB ditembus dengan candle kecil yang tersendat-sendat, area tersebut tidak valid sebagai [[Breaker Block]] karena tidak ada indikasi campur tangan institusi yang agresif.
 
 ## Kriteria [[Breaker Block]] dengan Probabilitas A+
 
@@ -72,7 +68,5 @@ Sekarang, bagaimana cara kita menerapkannya di chart sesungguhnya? Ikuti rutinit
 
 Memahami [[Breaker Block]] akan membuka matamu terhadap apa yang sering disebut sebagai pergerakan palsu atau "fakeout". Yang selama ini mungkin kamu anggap sebagai indikator yang gagal ([[Order Block]] yang tembus), sebenarnya adalah peluang entry tingkat lanjut yang disiapkan oleh pergerakan Smart Money. Di materi selanjutnya, kita akan membandingkan [[Breaker Block]] dengan saudaranya, yaitu *[[Mitigation Block]]*, dan melihat kapan serta bagaimana *[[Rejection Block]]* bekerja.
 
-Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
-
-[Daftar Materi](../daftar-materi.html)
-[Mitigation dan [[Rejection Block]] →](02-mitigation-dan-rejection-block.html)
+> [!tip] Pesan Mentor
+> Banyak trader pemula bingung membedakan antara [[Mitigation Block]] dan [[Breaker Block]] karena bentuknya mirip. Kunci utama dari [[Breaker Block]] adalah: **HARUS ADA SWEEP LIQUIDITY** sebelum harga berbalik arah dan menembus [[Order Block]] tersebut. Jika tidak ada sweep liquidity (high/low sebelumnya tidak ditembus sebelum reversal), itu namanya [[Mitigation Block]]. Kita akan bahas [[Mitigation Block]] di materi selanjutnya.

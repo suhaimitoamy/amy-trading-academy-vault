@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 06 — ICT Core](index.html)
-
-Bagian 06 — ICT Core
-
 # [[Change in State of Delivery (CISD)]]
 
-Setelah memahami bahwa algoritma itu "mengirimkan harga" ([[Price Delivery]]), pertanyaan selanjutnya adalah: **Kapan pengiriman itu berubah arah?** Di sinilah kita mempelajari salah satu konsep terpenting untuk mengidentifikasi awal mula pembalikan arah, yaitu **[[Change in State of Delivery (CISD)]]**.
+> [!info] Ikhtisar
+> Setelah memahami bahwa algoritma itu "mengirimkan harga" ([[Price Delivery]]), pertanyaan selanjutnya adalah: **Kapan pengiriman itu berubah arah?** Di sinilah kita mempelajari salah satu konsep terpenting untuk mengidentifikasi awal mula pembalikan arah, yaitu **[[Change in State of Delivery (CISD)]]**.
 
 ## Apa Itu CISD?
 
@@ -12,7 +9,8 @@ Secara harfiah, CISD berarti "Perubahan Status Pengiriman". Ini adalah momen kri
 
 Kalau sebelumnya algoritma sedang dalam mode "Sell Program" (mengirim harga ke bawah untuk mencari diskon), lalu tiba-tiba terjadi CISD ke atas, maka algoritma telah berpindah ke "Buy Program" (mengirim harga ke atas untuk mencari premium/BSL).
 
-**Feynman Analogy:** Bayangkan sebuah kereta barang sedang melaju kencang ke Selatan. Tiba-tiba kereta itu direm mendadak di stasiun besar, lalu kepalanya diputar dan mulai melaju ke Utara. CISD adalah "momen tepat saat kepala kereta berhasil diputar dan mulai bergerak ke arah baru".
+> [!quote] Analogi
+> Bayangkan sebuah kereta barang sedang melaju kencang ke Selatan. Tiba-tiba kereta itu direm mendadak di stasiun besar, lalu kepalanya diputar dan mulai melaju ke Utara. CISD adalah "momen tepat saat kepala kereta berhasil diputar dan mulai bergerak ke arah baru".
 
 ## Mendeteksi CISD di Chart
 
@@ -27,7 +25,8 @@ Banyak trader bingung antara CISD dan [[Market Structure Shift]] (MSS) yang akan
 
 **CISD terjadi LEBIH CEPAT daripada MSS.** CISD hanya melihat pecahnya satu atau dua candle spesifik ([[Order Block]]), sedangkan MSS harus menembus Swing High atau Swing Low (Struktur Pasar). Oleh karena itu, CISD adalah tanda-tanda pertama bahwa market ingin berbalik arah, sebelum strukturnya benar-benar bergeser.
 
-**Penting:** Jangan jadikan semua CISD sebagai sinyal Entry! CISD yang valid HANYA terjadi di dalam area **POI HTF (Point of Interest Higher Timeframe)** atau setelah **[[Liquidity Sweep]] (sapuan likuiditas)**. Kalau CISD terjadi di tengah-tengah chart tanpa konteks, itu kemungkinan besar jebakan (fake out).
+> [!warning]
+> Jangan jadikan semua CISD sebagai sinyal Entry! CISD yang valid HANYA terjadi di dalam area **POI HTF (Point of Interest Higher Timeframe)** atau setelah **[[Liquidity Sweep]] (sapuan likuiditas)**. Kalau CISD terjadi di tengah-tengah chart tanpa konteks, itu kemungkinan besar jebakan (fake out).
 
 ## Cara Menggunakan CISD
 
@@ -39,8 +38,5 @@ Banyak trader bingung antara CISD dan [[Market Structure Shift]] (MSS) yang akan
 
 Di bab selanjutnya, kita akan membedah secara spesifik bagaimana bentuk [[CISD Bullish]] dan [[CISD Bearish]] di chart agar kamu lebih mahir mengenalinya.
 
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
 [← Price Delivery](../bagian-06-ict-core/04-price-delivery.html)
-[Daftar Materi](../daftar-materi.html)
 [CISD Bullish →](../bagian-06-ict-core/06-cisd-bullish.html)

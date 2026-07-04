@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 29 — Trade Management Advanced](index.html)
-
-Bagian 29 — Trade Management Advanced
-
 # [[Bedanya Exit Objektif vs Exit Emosional]]
 
-**Analogi Amy:** "Banyak trader fokus belajar entry, tetapi lupa bahwa kualitas trading juga sangat ditentukan oleh **cara keluar dari posisi**. Dua trader bisa punya entry yang sama, tetapi hasil akhirnya berbeda jauh hanya karena satu keluar dengan objektif dan satu lagi keluar dengan emosional. Keluar dari posisi adalah tentang menghormati rencana, bukan menuruti perasaan."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Banyak trader fokus belajar entry, tetapi lupa bahwa kualitas trading juga sangat ditentukan oleh **cara keluar dari posisi**. Dua trader bisa punya entry yang sama, tetapi hasil akhirnya berbeda jauh hanya karena satu keluar dengan objektif dan satu lagi keluar dengan emosional. Keluar dari posisi adalah tentang menghormati rencana, bukan menuruti perasaan."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -81,9 +78,3 @@ Saat kamu mulai bisa membedakan antara *exit* objektif dan *exit* emosional, kua
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Mencari trigger lebih dulu lalu mencari alasan setelah posisi terbuka. Urutan yang sehat adalah validasi dulu, trigger kemudian.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← Kapan Scale Out dan Kapan Hold Full](05-kapan-[[Scale-Out]]-dan-kapan-hold-full.html)
-[Daftar Materi](../daftar-materi.html)
-[Pyramiding dan Scaling In Position: Strategi Agresif yang Terukur →](07-pyramiding-dan-scaling-in-position-strategi-agresif-yang-terukur.html)

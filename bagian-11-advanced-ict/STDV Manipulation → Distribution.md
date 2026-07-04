@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 11 — Advanced ICT](index.html)
-
-Bagian 11 — Advanced ICT
-
 # STDV: Manipulation → Distribution
 
-Di bab sebelumnya kita menggunakan kotak Akumulasi untuk menebak kapan Manipulasi akan berhenti. Nah, setelah manipulasi itu berhenti dan **[[Smart Money Reversal (SMR)]]** terkonfirmasi, pertanyaan besar berikutnya adalah: *"Tren aslinya (Distribusi) ini akan melaju sampai harga berapa?"*
+> [!info] Ikhtisar
+> Di bab sebelumnya kita menggunakan kotak Akumulasi untuk menebak kapan Manipulasi akan berhenti. Nah, setelah manipulasi itu berhenti dan **[[Smart Money Reversal (SMR)]]** terkonfirmasi, pertanyaan besar berikutnya adalah: *"Tren aslinya (Distribusi) ini akan melaju sampai harga berapa?"*
 
 Di sinilah kita menggunakan kaki manipulasi (Manipulation Leg) itu sendiri sebagai alat ukur untuk memproyeksikan target Take Profit (TP).
 
@@ -34,7 +31,3 @@ Level mana yang harus dipilih sebagai TP? Jangan hanya memilih angka secara acak
 2. Kaki Manipulasi digunakan untuk memproyeksikan seberapa jauh Distribusi akan berjalan.
 
 Dengan menguasai dua cara pengukuran STDV ini, kamu tidak perlu lagi menebak-nebak (*guessing*) di mana harus entry dan di mana harus exit. Semua sudah memiliki panduan matematisnya.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← STDV Accumulation → Manipulation](../bagian-11-advanced-ict/07-stdv-accumulation-manipulation.html)[Daftar Materi](../daftar-materi.html)[SMT Divergence →](../bagian-11-advanced-ict/09-smt-divergence.html)

@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 13 — Psikologi Trading](index.html)
-
-Bagian 13 — Psikologi Trading
-
 # [[Overtrade (Transaksi Berlebihan)]]
 
-**Overtrade** atau transaksi yang berlebihan adalah salah satu cara paling cepat dan paling konyol untuk menghabiskan modalmu di market. Mengapa konyol? Karena saat kamu overtrade, kamu tidak hanya dihancurkan oleh pergerakan harga yang berlawanan arah, tapi uangmu juga diam-diam digerogoti sampai habis oleh biaya komisi dan *spread* broker yang terus menumpuk di setiap klik jarimu.
+> [!info] Ikhtisar
+> **Overtrade** atau transaksi yang berlebihan adalah salah satu cara paling cepat dan paling konyol untuk menghabiskan modalmu di market. Mengapa konyol? Karena saat kamu overtrade, kamu tidak hanya dihancurkan oleh pergerakan harga yang berlawanan arah, tapi uangmu juga diam-diam digerogoti sampai habis oleh biaya komisi dan *spread* broker yang terus menumpuk di setiap klik jarimu.
 
 **Analogi Sniper vs Rambo:** Seorang trader profesional beroperasi layaknya seorang penembak jitu (*Sniper*). Sniper bisa berdiam diri tengkurap di atas gedung berjam-jam atau bahkan berhari-hari hanya untuk menunggu satu target yang sempurna muncul di jarak dan kondisi angin yang pas. Satu peluru, satu target.
   
@@ -43,9 +40,3 @@ Jika jari telunjukmu sangat gatal ingin klik, hukuman terbaik adalah berhenti me
 Trading yang benar itu **sangat membosankan**. Tugas utama trader adalah menunggu, menunggu, dan menunggu sampai setup sempurna muncul. Jangan jadikan menatap layar sebagai satu-satunya kegiatanmu di rumah. Kalau *alert* harga belum berbunyi, tutup aplikasi, baca buku, pergi ke *gym*, atau main *game*.
 
 **Realita Profesional:** Sering kali, keputusan *trading* paling brilian dan paling menguntungkan yang bisa kamu ambil dalam satu hari adalah dengan memutuskan untuk **TIDAK MELAKUKAN ENTRY SAMA SEKALI** (*No Trade is a Good Trade*) saat market tidak jelas.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Ingin Selalu Benar](../bagian-13-psikologi-trading/05-ingin-selalu-benar.html)
-[Daftar Materi](../daftar-materi.html)
-[Sabar Menunggu Setup →](../bagian-13-psikologi-trading/07-sabar-menunggu-setup.html)

@@ -17,7 +17,7 @@ Market butuh likuiditas untuk mengeksekusi pesanan besar (Smart Money). Rilis be
 ## 4. Bagaimana Cara Identifikasinya (Set-Up)?
 1. **Identifikasi POI dan Likuiditas:** Sebelum berita, tandai [[Buy Side Liquidity]] (BSL) dan [[Sell Side Liquidity]] (SSL), serta POI ([[Order Block]], FVG) di Timeframe lebih tinggi (HTF).
 2. **Tunggu Rilis Berita:** Jangan entry *sebelum* berita keluar. Biarkan volatilitas awal terjadi (biasanya manipulasi).
-3. **Lihat Reaksi pada Level Kunci:** Apakah rilis berita mendorong harga untuk menembus BSL/SSL secara agresif namun gagal tutup di atas/bawahnya (hanya wick / sumbu)? 
+3. **Lihat Reaksi pada Level Kunci:** Apakah rilis berita mendorong harga untuk menembus BSL/SSL secara agresif namun gagal tutup di atas/bawahnya (hanya wick / sumbu)?
 4. **[[Market Structure Shift]] (MSS):** Setelah manipulasi ([[Turtle Soup]]), tunggu harga berbalik arah dan mematahkan struktur berlawanan di Timeframe lebih rendah (LTF).
 
 ## 5. Kriteria Entry, Invalidasi (SL), dan Target (DOL)

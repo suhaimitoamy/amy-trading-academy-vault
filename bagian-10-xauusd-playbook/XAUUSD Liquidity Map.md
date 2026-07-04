@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 10 — XAUUSD Playbook](index.html)
-
-Bagian 10 — XAUUSD Playbook
-
 # [[XAUUSD Liquidity Map]]
 
-Dalam pasar finansial, harga digerakkan oleh satu hal utama: **Likuiditas (Liquidity)**. Uang pintar (Smart Money) atau institusi besar membutuhkan likuiditas yang sangat masif untuk mengeksekusi pesanan raksasa mereka tanpa membuat harga meloncat terlalu jauh dan merusak harga rata-rata mereka.
+> [!info] Ikhtisar
+> Dalam pasar finansial, harga digerakkan oleh satu hal utama: **Likuiditas (Liquidity)**. Uang pintar (Smart Money) atau institusi besar membutuhkan likuiditas yang sangat masif untuk mengeksekusi pesanan raksasa mereka tanpa membuat harga meloncat terlalu jauh dan merusak harga rata-rata mereka.
 
 Lalu, di mana mereka mencari likuiditas ini? Jawabannya sederhana: **di tempat para trader ritel meletakkan Stop Loss (SL) dan Buy/Sell Stop mereka.** Oleh karena itu, sebelum kamu mulai mencari titik *entry* di Gold, kamu wajib menggambar peta likuiditas (Liquidity Map) di chartmu setiap harinya.
 
@@ -51,8 +48,5 @@ Sebaliknya, bersiaplah mengubah bias pikiranmu untuk mencari *setup Sell*. Karen
 
 Tanpa Liquidity Map, chartmu hanyalah sekumpulan *candlestick* hijau dan merah acak yang bergerak tak tentu arah dan membuatmu pusing. Dengan rutin menggambar garis di area PDH/PDL, batas Sesi Asia, dan area Equal Highs/Lows, kamu tiba-tiba akan bisa membaca "cerita" manipulasi di balik pergerakan harga tersebut.
 
-**Pesan Mentor:** Biasakan diri untuk SELALU menggambar garis-garis likuiditas ini (Liquidity Map) sebelum Sesi New York dimulai. Jangan trading dengan buta huruf; jika kamu tidak tahu di mana likuiditas berada, maka kemungkinan besar kamulah yang akan menjadi likuiditas pasar tersebut!
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← XAUUSD Daily Bias](../bagian-10-xauusd-playbook/04-xauusd-daily-bias.html)[Daftar Materi](../daftar-materi.html)[XAUUSD London Model →](../bagian-10-xauusd-playbook/06-xauusd-london-model.html)
+> [!tip] Pesan Mentor
+> Biasakan diri untuk SELALU menggambar garis-garis likuiditas ini (Liquidity Map) sebelum Sesi New York dimulai. Jangan trading dengan buta huruf; jika kamu tidak tahu di mana likuiditas berada, maka kemungkinan besar kamulah yang akan menjadi likuiditas pasar tersebut!

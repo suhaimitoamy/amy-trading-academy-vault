@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 14 — Backtesting dan Jurnal](index.html)
-
-Bagian 14 — Backtesting dan Jurnal
-
 # [[Jurnal Trading]]
 
-Jika kamu pernah berolahraga dan mencoba menurunkan berat badan, kamu pasti tahu pentingnya mencatat apa saja yang kamu makan setiap hari. Di dunia trading, **[[Jurnal Trading]]** memiliki fungsi yang sama persis. Ini bukan sekadar buku catatan profit dan loss, melainkan cermin paling jujur yang akan merekam semua kebiasaan, emosi, dan kesalahanmu di depan chart.
+> [!info] Ikhtisar
+> Jika kamu pernah berolahraga dan mencoba menurunkan berat badan, kamu pasti tahu pentingnya mencatat apa saja yang kamu makan setiap hari. Di dunia trading, **[[Jurnal Trading]]** memiliki fungsi yang sama persis. Ini bukan sekadar buku catatan profit dan loss, melainkan cermin paling jujur yang akan merekam semua kebiasaan, emosi, dan kesalahanmu di depan chart.
 
 Banyak trader menghindari membuat jurnal karena mereka tidak siap menghadapi kenyataan bahwa mereka sering melanggar aturan (rules) mereka sendiri. Padahal, rahasia untuk berhenti mengulangi kesalahan yang sama adalah dengan menuliskannya dan mengevaluasinya.
 
@@ -34,7 +31,8 @@ Catat apa yang kamu lakukan setelah posisi terbuka. Apakah kamu menggeser Stop L
   
 Contoh: *"Harga hampir kena SL, saya geser SL lebih jauh sedikit. Akhirnya malah kena SL yang lebih besar. Harusnya saya biarkan saja sesuai rencana awal."*
 
-**Peringatan:** Mengubah rencana (SL/TP) setelah posisi terbuka biasanya didorong oleh kepanikan, bukan logika analisa.
+> [!warning]
+> Mengubah rencana (SL/TP) setelah posisi terbuka biasanya didorong oleh kepanikan, bukan logika analisa.
 
 ### 4. Jurnal Gambar (Screenshot) yang Lengkap
 
@@ -54,7 +52,3 @@ Jurnal hanya akan menjadi tumpukan teks jika tidak dianalisis. Cobalah baca ulan
 ## Kesimpulan
 
 Memiliki [[Jurnal Trading]] adalah tanda bahwa kamu menganggap trading sebagai sebuah bisnis serius, bukan sekadar hobi membuang-buang uang. Bisnis yang baik selalu memiliki pembukuan yang jelas. [[Jurnal Trading]] adalah "pembukuan" emosi, logika, dan uangmu. Jika kamu malas mencatat, maka bersiaplah untuk selalu berjalan di tempat dalam karir tradingmu.
-
-Materi ini dirangkum dan disusun ulang dari bahan Materi Trading Amy ZIP serta batch PDF ICT/SMC/XAUUSD yang sudah dikirim.
-
-[← Demo Sebelum Live](../bagian-14-backtesting-dan-jurnal/06-demo-sebelum-live.html)[Daftar Materi](../daftar-materi.html)[Review Mingguan →](../bagian-14-backtesting-dan-jurnal/08-review-mingguan.html)

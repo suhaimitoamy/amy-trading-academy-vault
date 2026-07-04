@@ -1,7 +1,8 @@
 # XAUUSD No Trade Playbook
 
 > [!info] Ikhtisar
-> **XAUUSD No Trade Playbook** adalah panduan keselamatanmu. Bagian ini menjelaskan kondisi kapan kamu **HARUS MENJAUH** dari *chart* Emas. Menyimpan uangmu (*capital preservation*) sama pentingnya dengan menghasilkan uang.
+> > [!info] Ikhtisar
+> > **XAUUSD No Trade Playbook** adalah panduan keselamatanmu. Bagian ini menjelaskan kondisi kapan kamu **HARUS MENJAUH** dari *chart* Emas. Menyimpan uangmu (*capital preservation*) sama pentingnya dengan menghasilkan uang.
 
 ### 🧐 Mengapa Ada "No Trade" Playbook?
 Emas terkenal dengan julukan "Account Destroyer". Saat kondisi algoritmik tidak menguntungkan (*low probability*), pergerakan Emas akan sangat acak, menyapu *Stop Loss* atas bawah berulang kali (choppy / whipsaw).

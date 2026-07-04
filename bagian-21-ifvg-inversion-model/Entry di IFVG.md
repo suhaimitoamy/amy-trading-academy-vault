@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 21 — IFVG / Inversion Model](index.html)
-
-Bagian 21 — IFVG / Inversion Model
-
 # [[Entry di IFVG]]
 
-Selamat datang di materi **[[Entry di IFVG]]**. Pembahasan ini adalah kelanjutan dari pemahaman dasar kita mengenai FVG yang gagal bertransformasi dalam modul **IFVG / Inversion Model**. Setelah Anda mampu mengenali secara tepat dan akurat kapan sebuah [[Fair Value Gap]] (FVG) benar-benar telah tertembus dan sah bertransformasi menjadi Inversion [[Fair Value Gap]] (IFVG), langkah paling vital berikutnya adalah mengeksekusi peluang emas tersebut menjadi sebuah posisi *trading* yang matang dan terukur. Kita akan mengupas tuntas teknik *entry*, konfirmasi, hingga penempatan *Stop Loss* (SL) dan *Take Profit* (TP) dengan prinsip Smart Money Concepts (SMC) & ICT.
+> [!info] Ikhtisar
+> Selamat datang di materi **[[Entry di IFVG]]**. Pembahasan ini adalah kelanjutan dari pemahaman dasar kita mengenai FVG yang gagal bertransformasi dalam modul **IFVG / Inversion Model**. Setelah Anda mampu mengenali secara tepat dan akurat kapan sebuah [[Fair Value Gap]] (FVG) benar-benar telah tertembus dan sah bertransformasi menjadi Inversion [[Fair Value Gap]] (IFVG), langkah paling vital berikutnya adalah mengeksekusi peluang emas tersebut menjadi sebuah posisi *trading* yang matang dan terukur. Kita akan mengupas tuntas teknik *entry*, konfirmasi, hingga penempatan *Stop Loss* (SL) dan *Take Profit* (TP) dengan prinsip Smart Money Concepts (SMC) & ICT.
 
 ## Syarat Mutlak Sebelum Melakukan [[Entry di IFVG]]
 
@@ -34,8 +31,6 @@ Skenario ini terjadi ketika pasar sedang menanjak, meninggalkan banyak jejak **B
 * **Stop Loss:** SL wajib diletakkan dengan aman di atas *Swing High* terakhir yang menjadi asal muasal *Displacement* penyebab hancurnya FVG tersebut. Ini memastikan SL Anda terlindung oleh perlindungan *[[Order Block]]* yang valid di sekitarnya.
 * **Take Profit:** Target rasional Anda adalah *[[Sell Side Liquidity]]* (SSL) terdekat, *Equal Lows* yang menggoda, atau memburu titik keseimbangan diskon (Discount Array) dari kerangka waktu yang lebih besar.
 
-**Catatan Amy:** IFVG adalah zona yang sensitif secara algoritmik. Terkadang harga hanya akan "mencium" atau menyentuh sangat tipis (hanya 1-2 pips) garis terluar dari IFVG (disebut \*kiss of the matrix\* atau \*tap\*) lalu melesat kencang. Jangan berharap harga selalu harus masuk jauh ke dalam pertengahan atau dasar dari area IFVG.
-
 ## Teknik Tingkat Lanjut: Precision Entry di Consequent Encroachment (CE)
 
 Sebuah area FVG (dan demikian juga IFVG) terdiri dari ruang kosong (*gap*) antara *High* dari *candle* pertama dan *Low* dari *candle* ketiga. Terkadang *gap* ini cukup lebar. Jika Anda *entry* tepat di batas awal pintu *gap*, maka jarak *Stop Loss* Anda mungkin harus ditarik agak lebar. Untuk mengakali ini dan mendapatkan *Risk to Reward Ratio* (R:R) yang lebih tajam, para spesialis menggunakan titik **Consequent Encroachment (CE)**.
@@ -44,7 +39,8 @@ Consequent Encroachment adalah garis tengah ukur atau titik tengah persis (50%) 
 
 Hal ini juga teramat berguna jika zona IFVG bersilangan tumpang tindih dengan FVG searah lainnya (misal: *Bullish IFVG bertumpuk dengan regular Bullish FVG yang baru terbentuk*). Titik tengah persimpangan ini adalah magnet paling kuat yang bisa diandalkan dan probabilitasnya mencapai tingkat sangat tinggi.
 
-**Penting:** Ingatlah satu hal: IFVG adalah "Lantai atau Plafon yang pernah hancur, lalu berubah fungsi". Jika harga melakukan *pullback* ke IFVG, namun ternyata harga menembus bablas dan **menutup bodi \*candle\*** di sisi luarnya lagi (gagal mempertahankan status barunya), berarti IFVG tersebut **tidak valid atau gagal total (invalidated)**. Segera \*cut-loss\* secara manual atau biarkan terkena SL awal Anda. Jangan pernah gunakan strategi *hold and hope* (tahan posisi dan berdoa). Jika algoritma memang ingin menggunakan IFVG, harga harus memantul dengan cepat dan tidak akan diam menginap berlama-lama di dalam zona tersebut.
+> [!warning]
+> Ingatlah satu hal: IFVG adalah "Lantai atau Plafon yang pernah hancur, lalu berubah fungsi". Jika harga melakukan *pullback* ke IFVG, namun ternyata harga menembus bablas dan **menutup bodi \*candle\*** di sisi luarnya lagi (gagal mempertahankan status barunya), berarti IFVG tersebut **tidak valid atau gagal total (invalidated)**. Segera \*cut-loss\* secara manual atau biarkan terkena SL awal Anda. Jangan pernah gunakan strategi *hold and hope* (tahan posisi dan berdoa). Jika algoritma memang ingin menggunakan IFVG, harga harus memantul dengan cepat dan tidak akan diam menginap berlama-lama di dalam zona tersebut.
 
 ## Mengapa Entry Pullback Lebih Utama Daripada Breakout?
 
@@ -56,8 +52,5 @@ Oleh sebab itu, mereka sengaja membiarkan harga lemas dan turun kembali ke dalam
 
 Dalam materi puncak di bagian selanjutnya, kita akan memadukan Inversion [[Fair Value Gap]] (IFVG) ini dengan elemen lain yang sangat legendaris dan mematikan dari *price action* institusional, yaitu **[[Breaker Block]]**. Penggabungan kedua konsep ini di lokasi yang sama akan menciptakan satu zona pertemuan (*Confluence*) mutlak yang sering kali disebut-sebut sebagai "Holy Grail" dari keseluruhan sistem *trading* SMC/ICT!
 
-Materi ini disusun berdasarkan standar eksekusi lanjutan Smart Money Concepts (SMC) & Inner Circle Trader (ICT).
-
-[← FVG Gagal Menjadi IFVG](01-fvg-gagal-menjadi-ifvg.html)
-[Daftar Materi](../daftar-materi.html)
-[IFVG + Breaker →](03-ifvg-plus-breaker.html)
+> [!tip] Pesan Mentor
+> IFVG adalah zona yang sensitif secara algoritmik. Terkadang harga hanya akan "mencium" atau menyentuh sangat tipis (hanya 1-2 pips) garis terluar dari IFVG (disebut \*kiss of the matrix\* atau \*tap\*) lalu melesat kencang. Jangan berharap harga selalu harus masuk jauh ke dalam pertengahan atau dasar dari area IFVG.

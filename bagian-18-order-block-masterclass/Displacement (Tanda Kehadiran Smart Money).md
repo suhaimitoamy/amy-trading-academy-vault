@@ -1,10 +1,7 @@
-[Beranda](../index.html) › [Bagian 18 — Advanced Sweep & Delivery Model](index.html)
-
-Bagian 18 — Advanced Sweep & Delivery Model
-
 # [[Displacement (Tanda Kehadiran Smart Money)]]
 
-**Analogi Amy:** "Bukan hanya apakah harga menembus sebuah level, tetapi bagaimana ia menembusnya. *Displacement* adalah tanda visual bahwa harga sedang dipindahkan dengan niat yang jelas."
+> [!info] Ikhtisar
+> **Analogi Amy:** "Bukan hanya apakah harga menembus sebuah level, tetapi bagaimana ia menembusnya. *Displacement* adalah tanda visual bahwa harga sedang dipindahkan dengan niat yang jelas."
 
 ## Jangan Semua Area Dianggap Tempat Entry
 
@@ -251,9 +248,3 @@ Saat membuka chart, cari gerakan paling impulsif dalam sesi terakhir. Perhatikan
 ## Kesalahan Pemula yang Perlu Dihindari
 
 Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
-
-Materi ini disusun ulang dari Materi Trading Amy ZIP dan dirapikan ke gaya [[Amy FX Academy]]. Istilah teknis seperti liquidity, sweep, FVG, OB, IFVG, MSS, CISD, entry, Stop Loss, dan Take Profit tetap dipertahankan.
-
-[← [[Delivery Sequence]] (Memahami Alur Pergerakan Harga)](05-delivery-sequence-memahami-alur-pergerakan-harga.html)
-[Daftar Materi](../daftar-materi.html)
-[Liquidity Run yang Valid vs yang Palsu (Membedakan Momentum dan Manipulasi) →](07-liquidity-run-yang-valid-vs-yang-palsu-membedakan-momentum-dan-manipulasi.html)
