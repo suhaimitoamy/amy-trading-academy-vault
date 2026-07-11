@@ -20,11 +20,11 @@ Pergerakan harga bisa dikonfirmasi memiliki "Sponsor" dari Smart Money jika meme
 
 ## 3. Aplikasi untuk Menghindari Jebakan
 
-Banyak *trader* ritel sering terjebak membeli di sembarang *Fair Value Gap* (FVG) yang mereka lihat, tanpa sadar bahwa FVG tersebut akan gagal dan harga akan terus turun.
+Banyak *trader* ritel sering terjebak membeli di sembarang *[[Fair Value Gap]]* (FVG) yang mereka lihat, tanpa sadar bahwa FVG tersebut akan gagal dan harga akan terus turun.
 
 **Filter Sponsor Institusional:**
-* Sebuah FVG **hanya probabilitas tinggi** jika kelahirannya didukung (*disponsori*) oleh sebuah Order Block baru yang menghancurkan Order Block lama yang berlawanan.
-* Jika tidak ada pertukaran kekuatan antar Order Block ini (hanya FVG kosong yang terbentuk dari berita secara acak), maka FVG tersebut sangat rentan ditembus dan berubah menjadi [[Inversion Fair Value Gap (IFVG) Saat Support Menjadi Resistance|IFVG]].
+* Sebuah FVG **hanya probabilitas tinggi** jika kelahirannya didukung (*disponsori*) oleh sebuah [[Order Block]] baru yang menghancurkan [[Order Block]] lama yang berlawanan.
+* Jika tidak ada pertukaran kekuatan antar [[Order Block]] ini (hanya FVG kosong yang terbentuk dari berita secara acak), maka FVG tersebut sangat rentan ditembus dan berubah menjadi [[Inversion Fair Value Gap (IFVG) Saat Support Menjadi Resistance|IFVG]].
 
 > [!TIP]
 > Selalu tanyakan pada grafik Anda: *"Siapa yang sedang mengendalikan harga saat ini? Apakah dorongan naik ini disponsori oleh OB baru yang menginjak OB lama?"* Jika jawabannya ya, itu adalah level eksekusi dengan *win rate* fantastis.

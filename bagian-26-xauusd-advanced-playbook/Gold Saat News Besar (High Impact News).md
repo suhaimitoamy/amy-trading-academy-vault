@@ -9,7 +9,7 @@ Banyak *retail trader* di luar sana menggunakan strategi "straddle" (memasang *B
 
 Institusi besar membutuhkan likuiditas dalam jumlah masif untuk dapat memasukkan order berskala miliaran dolar ke pasar tanpa menyebabkan \*slippage\* yang parah. Bagaimana cara mereka mendapatkan likuiditas masif ini dalam waktu singkat? Jawabannya: melalui rilis berita ekonomi \*High Impact\*.
 
-Sesaat sebelum rilis berita penting seperti NFP (*Non-Farm Payrolls*), Anda sering kali akan melihat Gold melakukan konsolidasi ketat atau membentuk pola *trendline* yang tampak "rapi". Hal ini disengaja untuk membangun apa yang kita sebut sebagai \*Engineered Liquidity\*. \*Retail trader\* akan meletakkan *Stop Loss* (Buy Stops dan Sell Stops) di sekitar level-level ini.
+Sesaat sebelum rilis berita penting seperti NFP (*Non-Farm Payrolls*), Anda sering kali akan melihat Gold melakukan konsolidasi ketat atau membentuk pola *trendline* yang tampak "rapi". Hal ini disengaja untuk membangun apa yang kita sebut sebagai \*[[Engineered Liquidity]]\*. \*Retail trader\* akan meletakkan *Stop Loss* (Buy Stops dan Sell Stops) di sekitar level-level ini.
 
 Saat berita dirilis, terjadilah ledakan volatilitas. Biasanya, pergerakan pertama dari rilis berita adalah pergerakan **palsu (Fake Move / [[Judas Swing]])** yang dirancang untuk menyapu kumpulan \*Stop Loss\* ini. Setelah likuiditas ini "dimakan" dan \*Smart Money\* mendapatkan pesanan mereka terisi, barulah harga bergerak ke arah yang *sebenarnya*.
 

@@ -34,7 +34,7 @@ Bagi market, itu sangat menarik.
 Area seperti ini berubah menjadi:
 
 * **trendline liquidity**
-* **engineered liquidity**
+* **[[Engineered Liquidity|engineered liquidity]]**
 * **[[Liquidity Pool]]** yang sangat mudah dipetakan
 
 Materi ini akan mengubah cara pandang kamu terhadap pola-pola ritel. Kamu tidak lagi hanya melihat garis tren sebagai alat bantu visual, tetapi juga sebagai tempat di mana order sedang dikumpulkan.
@@ -90,7 +90,7 @@ Di sinilah konsep glosarium seperti berikut mulai terasa relevan:
 Artinya, market tidak hanya menemukan liquidity.  
 Sering kali market juga **membiarkan liquidity dibangun** di tempat-tempat yang sangat obvious.
 
-## 3. Retail Patterns sebagai Engineered Liquidity
+## 3. Retail Patterns sebagai [[Engineered Liquidity]]
 
 Institusi besar tahu persis pola apa saja yang populer di kalangan trader ritel.  
 Mereka tahu banyak trader diajarkan untuk mencari:
@@ -102,11 +102,11 @@ Mereka tahu banyak trader diajarkan untuk mencari:
 * head and shoulders
 * channel breakout
 
-Masalahnya, pola-pola ini sering berubah fungsi menjadi **engineered liquidity**.
+Masalahnya, pola-pola ini sering berubah fungsi menjadi **[[Engineered Liquidity|engineered liquidity]]**.
 
-### Apa itu Engineered Liquidity?
+### Apa itu [[Engineered Liquidity]]?
 
-**Engineered Liquidity** adalah liquidity yang seolah-olah “dirancang” melalui pola harga yang rapi agar trader ritel tertarik masuk.
+**[[Engineered Liquidity]]** adalah liquidity yang seolah-olah “dirancang” melalui pola harga yang rapi agar trader ritel tertarik masuk.
 
 Jadi market bisa membentuk pola yang:
 
@@ -167,7 +167,7 @@ Smart Money melihat:
 * ****Double Bottom**** — **Perspektif Ritel:** Sinyal buy | **Perspektif Smart Money:** EQL / SSL yang siap disapu
 * ****Double Top**** — **Perspektif Ritel:** Sinyal sell | **Perspektif Smart Money:** EQH / BSL yang siap disapu
 * ****Breakout**** — **Perspektif Ritel:** Kesempatan ikut tren | **Perspektif Smart Money:** Sering fase pengambilan order ritel
-* ****Chart Patterns**** — **Perspektif Ritel:** Prediksi arah masa depan | **Perspektif Smart Money:** Sarana membangun engineered liquidity
+* ****Chart Patterns**** — **Perspektif Ritel:** Prediksi arah masa depan | **Perspektif Smart Money:** Sarana membangun [[Engineered Liquidity|engineered liquidity]]
 * ****Sentuhan berulang**** — **Perspektif Ritel:** Bukti level makin kuat | **Perspektif Smart Money:** Tanda order makin menumpuk
 
 Tabel ini sangat penting karena menunjukkan perubahan cara pandang:
@@ -355,7 +355,7 @@ Jawaban itulah yang sering menjadi target harga.
 
 Di sini:
 
-* trendline = engineered liquidity
+* trendline = [[Engineered Liquidity|engineered liquidity]]
 * break = sweep
 * trader yang panic sell = terjebak
 
@@ -388,7 +388,7 @@ Padahal itulah inti dari pembacaan liquidity.
 
 ### 4) Menganggap pola ritel itu netral
 
-Padahal pola-pola itu sering menjadi bagian dari engineered liquidity.
+Padahal pola-pola itu sering menjadi bagian dari [[Engineered Liquidity|engineered liquidity]].
 
 ### 5) Tidak menunggu reaksi setelah sweep
 
@@ -397,7 +397,7 @@ Trader terlalu cepat masuk sebelum market selesai mengambil order.
 ## 15. Glosarium Bab 14
 
 * **Trendline Liquidity:** liquidity yang terkumpul di sepanjang garis tren diagonal.
-* **Engineered Liquidity:** liquidity yang sengaja dibangun melalui pola harga yang rapi.
+* **[[Engineered Liquidity]]:** liquidity yang sengaja dibangun melalui pola harga yang rapi.
 * **Liquidity Trap:** Jebakan liquidity yang membuat trader masuk di posisi yang salah.
 * **Liquidity Fakeout:** Penembusan palsu yang tampak valid kalau dilihat sekilas.
 * **Liquidity Deception:** Ilusi arah yang dibuat untuk menggoda trader.
@@ -416,7 +416,7 @@ Trader terlalu cepat masuk sebelum market selesai mengambil order.
 
 ## Penutup
 
-Dengan memahami **Trendline Liquidity** dan **retail patterns** sebagai bentuk **engineered liquidity**, kamu tidak lagi akan terlalu kagum pada pola-pola yang terlihat indah di chart. Sebaliknya, kamu akan mulai bertanya: **siapa yang sedang dipancing di sini, dan liquidity siapa yang sedang dibangun?** Dari sinilah trader mulai berubah dari kamu pola menjadi kamu niat market.
+Dengan memahami **Trendline Liquidity** dan **retail patterns** sebagai bentuk **[[Engineered Liquidity|engineered liquidity]]**, kamu tidak lagi akan terlalu kagum pada pola-pola yang terlihat indah di chart. Sebaliknya, kamu akan mulai bertanya: **siapa yang sedang dipancing di sini, dan liquidity siapa yang sedang dibangun?** Dari sinilah trader mulai berubah dari kamu pola menjadi kamu niat market.
 
 ## Catatan
 

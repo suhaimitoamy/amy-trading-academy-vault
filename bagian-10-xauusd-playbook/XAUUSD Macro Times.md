@@ -1,7 +1,7 @@
 # [[XAUUSD Macro Times]]
 
 > [!info] Ikhtisar
-> Selain konsep [[Killzone]] yang memiliki durasi berjam-jam, Algoritma juga memiliki "jendela waktu rahasia" yang sangat spesifik dan sempit (berdurasi hanya 20 menit). Jendela waktu ini disebut **ICT Macros**. Di jam-jam ini, probabilitas terjadinya ekspansi harga, pencarian likuiditas (*Stop Hunt*), atau perbalikan tren sangatlah tinggi, terutama pada *pair* dengan volatilitas tinggi seperti XAUUSD (Gold).
+> Selain konsep [[Killzone]] yang memiliki durasi berjam-jam, Algoritma juga memiliki "jendela waktu rahasia" yang sangat spesifik dan sempit (berdurasi hanya 20 menit). Jendela waktu ini disebut **[[ICT Macros]]**. Di jam-jam ini, probabilitas terjadinya ekspansi harga, pencarian likuiditas (*Stop Hunt*), atau perbalikan tren sangatlah tinggi, terutama pada *pair* dengan volatilitas tinggi seperti XAUUSD (Gold).
 
 Semua waktu di bawah ini merujuk pada **Waktu New York (EST/EDT)**.
 
@@ -9,8 +9,8 @@ Semua waktu di bawah ini merujuk pada **Waktu New York (EST/EDT)**.
 
 Berikut adalah beberapa jendela *Macro* yang sering memicu pergerakan agresif pada Gold:
 
-* **02:33 - 03:00 AM (London Session Macro):**
-  * Waktu ini sering memicu pergerakan *Judas Swing* (Ayunan Manipulasi palsu) di sesi London.
+* **02:33 - 03:00 AM ([[London Session]] Macro):**
+  * Waktu ini sering memicu pergerakan *[[Judas Swing]]* (Ayunan Manipulasi palsu) di sesi London.
   * Biasanya digunakan untuk membentuk ujung ekor atas (*High of the Day*) atau ujung ekor bawah (*Low of the Day*) sementara, sebelum tren London yang sebenarnya dimulai.
 * **08:50 - 09:10 AM (New York Pre-Open Macro):**
   * Terjadi tepat sebelum pembukaan bursa saham tradisional New York (NYSE) jam 09:30 AM.

@@ -15,7 +15,7 @@ Cari 3 contoh nyata dan tandai:
 Pilih 1 contoh terbaik dari poin A, lalu jawab:
 
 1. Apa konteks utama sebelum kejadian?
-2. Level liquidity atau PD Array apa yang terlibat?
+2. Level liquidity atau [[PD Array]] apa yang terlibat?
 3. Konfirmasi apa yang muncul setelahnya?
 4. Apakah contoh ini valid atau hanya terlihat jelas setelah kejadian?
 

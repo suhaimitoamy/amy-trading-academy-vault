@@ -20,63 +20,37 @@
             }
           },
           {
-            "id": "586b66bd88b1b61e",
+            "id": "f21fd746ed1120ac",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
-                "file": "bagian-16-advanced-entry-logic/Advanced Entry Logic Masterclass.md",
+                "file": "🗺️ Dashboard Utama.md",
                 "mode": "source",
                 "source": false
               },
+              "pinned": true,
               "icon": "lucide-file",
-              "title": "Advanced Entry Logic Masterclass"
+              "title": "🗺️ Dashboard Utama"
             }
           },
           {
-            "id": "43f52af52598cd7b",
+            "id": "605c2e7e782389be",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "bagian-05-smart-money-concept/Inducement.md",
+                "file": "bagian-04-liquidity/Liquidity Run.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Inducement"
-            }
-          },
-          {
-            "id": "53d776e738c95be6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "bagian-29-backtest-advanced/Membaca Trade yang Gagal.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Membaca Trade yang Gagal"
-            }
-          },
-          {
-            "id": "f0c3869e16c8aed5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "bagian-07-bias-dan-top-down/Bias Bukan Ramalan.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Bias Bukan Ramalan"
+              "title": "Liquidity Run"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -104,7 +78,7 @@
         "state": {
           "type": "search",
           "state": {
-            "query": "Ote",
+            "query": "XAUUSD Scalping M15, M5, M1",
             "matchingCase": false,
             "explainSearch": false,
             "collapseAll": false,
@@ -200,7 +174,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "bagian-16-advanced-entry-logic/Inducement vs. Break of Structure (BOS).md",
+            "file": "00-kurikulum-mulai-dari-sini/00-KURIKULUM-MULAI-DARI-SINI.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -223,35 +197,39 @@
       "bases:Buat basis baru": false
     }
   },
-  "active": "f0c3869e16c8aed5",
+  "active": "605c2e7e782389be",
   "lastOpenFiles": [
-    "bagian-06-ict-core/FVG sebagai Entry Area.md",
-    "bagian-29-backtest-advanced/Target dan Partial Take Profit Mengelola Hasil Secara Objektif.md",
-    "bagian-04-liquidity/External Liquidity.md",
-    "bagian-17-fvg-masterclass/Draw on Liquidity.md",
-    "bagian-17-fvg-masterclass/Liquidity Void vs Volume Imbalance vs FVG.md",
-    "bagian-09-entry-model/Market Structure Shift.md",
+    "00-kurikulum-mulai-dari-sini/00-KURIKULUM-MULAI-DARI-SINI.md",
+    "bagian-02-membaca-chart/Key Levels.md",
+    "bagian-04-liquidity/Liquidity Run.md",
+    "bagian-04-liquidity/Liquidity Grab.md",
+    "bagian-04-liquidity/Liquidity Sweep.md",
+    "bagian-04-liquidity/Latihan - Sweep.md",
     "bagian-04-liquidity/Liquidity Pool.md",
-    "bagian-14-backtesting-dan-jurnal/Cara Memasukkan Screenshot di Jurnal.md",
-    "bagian-02-membaca-chart/Bullish Candle dan Bearish Candle.md",
-    "bagian-19-liquidity-masterclass/Checklist Kekuatan POI.md",
-    "Jurnal Harian/Buku Jurnal Utama.md",
-    "bagian-06-ict-core/Change in State of Delivery (CISD).md",
+    "bagian-04-liquidity/Engineered Liquidity.md",
+    "bagian-04-liquidity/External Liquidity.md",
+    "bagian-07-bias-dan-top-down/Daily Open dan Weekly Open Bias.md",
+    "bagian-36-psikologi-ict-lanjutan/Takut Cut Loss (Membiarkan Rugi Membengkak).md",
+    "bagian-36-psikologi-ict-lanjutan/Sabar Menunggu Setup.md",
+    "bagian-36-psikologi-ict-lanjutan/Revenge Trading (Balas Dendam ke Market).md",
+    "bagian-36-psikologi-ict-lanjutan/Penyakit Ego Ingin Selalu Benar.md",
+    "bagian-36-psikologi-ict-lanjutan/Overtrade (Transaksi Berlebihan).md",
+    "bagian-36-psikologi-ict-lanjutan/Menerima Loss (Seni Kalah Secara Terhormat).md",
+    "bagian-36-psikologi-ict-lanjutan/Membangun Mental Trader (Menjadi Profesional Sejati).md",
+    "bagian-36-psikologi-ict-lanjutan/Kenapa Trader Gagal.md",
+    "bagian-36-psikologi-ict-lanjutan/FOMO (Fear Of Missing Out).md",
+    "bagian-36-psikologi-ict-lanjutan/Disiplin Eksekusi (Mengeksekusi Plan Tanpa Ragu).md",
+    "bagian-26-xauusd-advanced-playbook/Studi Kasus 1 - XAUUSD London Killzone.md",
+    "bagian-26-xauusd-advanced-playbook/Gold-Silver Divergence (SMT XAUUSD vs XAGUSD).md",
+    "bagian-26-xauusd-advanced-playbook/Framework XAUUSD Konteks Bias, Korelasi, dan Eksekusi.md",
+    "bagian-26-xauusd-advanced-playbook/Gap di XAUUSD.md",
+    "bagian-18-order-block-masterclass/A+ OB Setup.md",
+    "bagian-18-order-block-masterclass/Order Block yang High Probability.md",
+    "compile_for_notebook.py",
+    "check_topics.py",
+    "update_dashboard.py",
+    "check_dashboard.py",
     "images/hq720.jpg",
-    "bagian-06-ict-core/Apa Itu ICT.md",
-    "bagian-26-xauusd-advanced-playbook/FOMC Day ICT Playbook.md",
-    "bagian-26-xauusd-advanced-playbook/CPI dan NFP Day ICT Playbook.md",
-    "bagian-16-advanced-entry-logic/One Shot One Kill (OSOK) Model.md",
-    "bagian-16-advanced-entry-logic/IOFED (Institutional Order Flow Entry Drill).md",
-    "bagian-08-session-dan-waktu/20-Minute Macro Cycle.md",
-    "bagian-08-session-dan-waktu/90-Minute Cycle ICT.md",
-    "bagian-18-order-block-masterclass/Last Down Candle vs Last Opposing Candle.md",
-    "bagian-18-order-block-masterclass/Wick Order Block vs Body Order Block (Rejection Block).md",
-    "bagian-31-ict-advanced-concepts/Redelivered Rebalanced Price Range (RDRB).md",
-    "bagian-17-fvg-masterclass/Reclaimed Fair Value Gap.md",
-    "bagian-17-fvg-masterclass/BISI (Buyside Imbalance) dan SIBI (Sellside Inefficiency).md",
-    "bagian-19-liquidity-masterclass/Relative Equal Highs vs Engineered Highs.md",
-    "bagian-19-liquidity-masterclass/Internal Sweep Sebelum External Run.md",
     "images/file_00000000ab5c720698c6cc085dfc28b6.png",
     "images/ICT-OTE-illustration.webp",
     "Jurnal Harian/Cheat sheet",

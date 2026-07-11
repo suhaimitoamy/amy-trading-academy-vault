@@ -7,10 +7,10 @@ Jangan pernah melompat mencari posisi (Buy/Sell) sebelum menyelesaikan Langkah 1
 
 ## Langkah 1: Pre-Market (Fase Observasi)
 
-Lakukan ini sebelum jam Trading/Killzone dimulai.
+Lakukan ini sebelum jam Trading/[[Killzone]] dimulai.
 - [ ] **Cek Kalender Ekonomi:** Buka ForexFactory / kalender serupa. Adakah berita "Merah" (High Impact) seperti NFP, CPI, atau FOMC hari ini? Jika ya, catat jam rilisnya. Jangan pernah menaruh *entry limit order* buta tepat saat rilis berita.
-- [ ] **Tentukan [[XAUUSD Daily Bias]]:** Buka chart *Daily* (D1). Analisis ke mana arah utama harga hari ini. Apakah algoritma sedang menuju *Buy Side Liquidity* (BSL) di atas atau *Sell Side Liquidity* (SSL) di bawah?
-- [ ] **Proyeksi Target Ekstrem (Opsional):** Jika Gold sedang menembus *All-Time High* tanpa riwayat resistensi di kiri, gunakan proyeksi [[Standard Deviation (STDV)]] (level -1.0, -2.0, -2.5) dari ayunan *Judas Swing* sebelumnya sebagai panduan target rasional.
+- [ ] **Tentukan [[XAUUSD Daily Bias]]:** Buka chart *Daily* (D1). Analisis ke mana arah utama harga hari ini. Apakah algoritma sedang menuju *[[Buy Side Liquidity]]* (BSL) di atas atau *[[Sell Side Liquidity]]* (SSL) di bawah?
+- [ ] **Proyeksi Target Ekstrem (Opsional):** Jika Gold sedang menembus *All-Time High* tanpa riwayat resistensi di kiri, gunakan proyeksi [[Standard Deviation (STDV)]] (level -1.0, -2.0, -2.5) dari ayunan *[[Judas Swing]]* sebelumnya sebagai panduan target rasional.
 
 ## Langkah 2: Menandai Medan Perang (H1 / M15)
 
@@ -27,10 +27,10 @@ Turun ke *Timeframe* Menengah (H1 dan M15).
 ## Langkah 4: Fase Eksekusi Presisi (LTF M5 / M1)
 
 Ketika harga masuk ke zona POI yang sudah ditandai pada Langkah 2, pada rentang waktu yang ditentukan di Langkah 3, turun ke *Timeframe* M5 atau M1.
-- [ ] **Tunggu *Liquidity Sweep*:** Jangan masuk posisi saat harga menyentuh OB/FVG pertama kali. Biarkan algoritma memancing trader retail (membentuk *fakeout* atau *sweep*).
+- [ ] **Tunggu *[[Liquidity Sweep]]*:** Jangan masuk posisi saat harga menyentuh OB/FVG pertama kali. Biarkan algoritma memancing trader retail (membentuk *fakeout* atau *sweep*).
 - [ ] **Cari Model Andalan:** Tunggu konfirmasi baku. Gunakan SATU model eksekusi andalan secara disiplin (misalnya hanya mau eksekusi jika [[ICT 2022 Mentorship Model]] atau [[Unicorn Model]] terbentuk dengan jelas).
 - [ ] **Eksekusi dan Pasang Risiko:** Tarik pelatuk tanpa ragu. Pasang Stop Loss di balik struktur terakhir. Jangan pernah mengambil risiko lebih dari 1-2% dari modal (Disiplin!).
-- [ ] **Tinggalkan (Aturan 1 Peluru):** Jika harga menyentuh Stop Loss atau target profit tercapai, selesai untuk hari itu. Jika sampai sesi Killzone habis model andalanmu **tidak muncul**, matikan layar. Esok pasar masih buka.
+- [ ] **Tinggalkan (Aturan 1 Peluru):** Jika harga menyentuh Stop Loss atau target profit tercapai, selesai untuk hari itu. Jika sampai sesi [[Killzone]] habis model andalanmu **tidak muncul**, matikan layar. Esok pasar masih buka.
 
 > [!TIP] Aturan Emas
-> *“Jangan mencoba menjadi pahlawan yang ingin memakai semua model. Fokus pada satu setup (misal: Unicorn Setup), di satu pair (Gold), pada satu jam spesifik (New York Killzone). Titik.”*
+> *“Jangan mencoba menjadi pahlawan yang ingin memakai semua model. Fokus pada satu setup (misal: Unicorn Setup), di satu pair (Gold), pada satu jam spesifik (New York [[Killzone]]). Titik.”*

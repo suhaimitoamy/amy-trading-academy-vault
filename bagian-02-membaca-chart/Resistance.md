@@ -27,4 +27,4 @@ Semakin banyak trader ritel melihat "Resistance yang sangat kuat" (karena harga 
 - **Invalidasi:** Jika algoritma menembus (dan tutup body candle di atas) Bearish [[PD Array]] kunci dengan momentum/displacement, berarti algoritma sedang menuju ke likuiditas (BSL) yang jauh lebih tinggi.
 
 > [!tip] Pesan Mentor
-> "Trendline Resistance" yang sangat rapi bukanlah batas tren, melainkan rute likuiditas (*Engineered Liquidity*). Algoritma dengan sengaja menyusun puncak-puncak yang rapi menurun untuk memupuk Stop Loss ritel di atasnya. Jangan Sell di sentuhan ketiga/keempat trendline, jadikan itu sebagai Target ([[Draw on Liquidity]]) untuk Buy!
+> "Trendline Resistance" yang sangat rapi bukanlah batas tren, melainkan rute likuiditas (*[[Engineered Liquidity]]*). Algoritma dengan sengaja menyusun puncak-puncak yang rapi menurun untuk memupuk Stop Loss ritel di atasnya. Jangan Sell di sentuhan ketiga/keempat trendline, jadikan itu sebagai Target ([[Draw on Liquidity]]) untuk Buy!

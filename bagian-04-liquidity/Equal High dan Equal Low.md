@@ -32,7 +32,7 @@ Dalam praktiknya di chart nyata, dua puncak atau lembah tidak harus sejajar semp
 
 ## Bagaimana Algoritma Melihat EQH dan EQL?
 
-Dalam konsep ICT, EQH dan EQL adalah bentuk likuiditas yang **direkayasa (engineered liquidity)**. Smart Money sering kali secara sengaja menciptakan pantulan pertama (Swing High pertama) dan pantulan kedua di level yang sama. Tujuannya adalah untuk "memancing" ritel masuk ke pasar. Mereka memberi ilusi bahwa level tersebut adalah benteng pertahanan, agar trader ritel bersedia mempertaruhkan uangnya di sana.
+Dalam konsep ICT, EQH dan EQL adalah bentuk likuiditas yang **direkayasa ([[Engineered Liquidity|engineered liquidity]])**. Smart Money sering kali secara sengaja menciptakan pantulan pertama (Swing High pertama) dan pantulan kedua di level yang sama. Tujuannya adalah untuk "memancing" ritel masuk ke pasar. Mereka memberi ilusi bahwa level tersebut adalah benteng pertahanan, agar trader ritel bersedia mempertaruhkan uangnya di sana.
 
 Semakin rapi bentuk Equal High atau Equal Low, semakin besar kemungkinan itu adalah jebakan yang dibuat untuk menjaring likuiditas.
 

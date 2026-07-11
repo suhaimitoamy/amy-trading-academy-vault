@@ -1,4 +1,4 @@
-# Roadmap Kurikulum Lengkap — ICT/SMC Trading (Amy FX Academy)
+# Roadmap Kurikulum Lengkap — ICT/SMC Trading ([[Amy FX Academy]])
 
 Urutan ini disusun otomatis dari struktur breadcrumb & link navigasi asli tiap file materi di project kamu (35 Bagian, ~500+ file). Pakai checklist ini buat nandain progress — centang tiap topik setelah kamu baca **dan** praktik di chart, bukan cuma dibaca doang.
 
@@ -196,6 +196,7 @@ Urutan ini disusun otomatis dari struktur breadcrumb & link navigasi asli tiap f
 - [ ] [[Disiplin Eksekusi (Mengeksekusi Plan Tanpa Ragu)]]
 - [ ] [[Menerima Loss (Seni Kalah Secara Terhormat)]]
 - [ ] [[Membangun Mental Trader (Menjadi Profesional Sejati)]]
+- [ ] [[Jurnal Harian/MOC_Trauma_Recovery_2026-06-08|📌 MOC: Trauma & Recovery — 2026-06-08 (The MC Day)]]
 
 ## Bagian 14 — Backtesting dan Jurnal
 
@@ -369,7 +370,7 @@ Urutan ini disusun otomatis dari struktur breadcrumb & link navigasi asli tiap f
 - [ ] [[Checklist Session Advanced]]
 - [ ] 🆕 [[Advanced Imbalances (BPR dan VI)]]
 
-## Bagian 22 — Daily Bias & Weekly Profile Advanced
+## Bagian 22 — Daily Bias & [[Weekly Profile]] Advanced
 
 - [ ] [[Daily Bias dan Timeframe Alignment]]
 - [ ] [[Weekly Profile Lanjutan]]
@@ -429,7 +430,7 @@ Urutan ini disusun otomatis dari struktur breadcrumb & link navigasi asli tiap f
 - [ ] [[Gap di XAUUSD]]
 - [ ] [[Checklist Opening Gap]]
 
-## Bagian 25 — Turtle Soup & Smart Money Reversal
+## Bagian 25 — [[Turtle Soup]] & Smart Money Reversal
 
 - [ ] [[SMR (Smart Money Reversal) Model (Seni Menangkap Puncak dan Lembah)]]
 - [ ] [[Turtle Soup Lanjutan]]
@@ -453,7 +454,7 @@ Urutan ini disusun otomatis dari struktur breadcrumb & link navigasi asli tiap f
 - [ ] 🆕 [[Tuesday High-Low Raid]]
 - [ ] 🆕 [[Wednesday Reversal Model]]
 
-## Bagian 26 — OTE & Standard Deviation Targeting
+## Bagian 26 — [[OTE]] & Standard Deviation Targeting
 
 - [ ] [[OTE sebagai Area, Bukan Sinyal]]
 - [ ] [[OTE Optimal Trade Entry Menemukan Titik Masuk Paling Efisien|OTE: Optimal Trade Entry — Menemukan Titik Masuk Paling Efisien]]

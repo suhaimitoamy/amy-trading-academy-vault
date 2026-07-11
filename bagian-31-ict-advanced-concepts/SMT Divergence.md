@@ -56,7 +56,7 @@ SMT yang layak diperhatikan biasanya muncul di:
 ## SOP Belajar SMT
 
 1. Tentukan bias HTF.
-2. Tandai draw on liquidity utama.
+2. Tandai [[Draw on Liquidity|draw on liquidity]] utama.
 3. Pilih aset pembanding yang relevan.
 4. Tunggu harga masuk ke area penting.
 5. Bandingkan high/low antar-aset.
@@ -67,7 +67,7 @@ SMT yang layak diperhatikan biasanya muncul di:
 
 1. Mencari SMT di semua tempat.
 2. Mengabaikan HTF.
-3. Menganggap SMT sebagai trigger entry tunggal.
+3. Menganggap SMT sebagai [[Trigger Entry|trigger entry]] tunggal.
 4. Salah memilih aset pembanding.
 5. Memaksakan narasi karena sudah ingin entry.
 

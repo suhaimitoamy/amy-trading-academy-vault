@@ -21,7 +21,7 @@ Hari pergerakan harga tidak terbentuk secara acak. ICT memetakan beberapa pola p
 ### Standard Trend Profile (Buy/Sell Day)
 - Jika bias dari *[[IPDA]] 20-day* adalah **Bullish**, maka model hari standar adalah: Harga dibuka (Midnight NY), harga turun tipis memburu stoploss awal pagi (membentuk *Low of the Day* di sesi London - [[Killzones dan True Day Open]]), lalu berekspansi memanjang naik sisa hari, dan ditutup di dekat harga tertingginya.
 
-### Seek and Destroy Profile
+### [[Seek and Destroy Profile]]
 - Ini adalah kondisi "Hari Penghancur". Profil ini sering muncul sebelum berita besar rilis (seperti NFP) atau di tengah konsolidasi HTF.
 - Karakteristik: Harga akan naik membobol *[[Buy Side Liquidity]]*, lalu seketika berbalik turun menghancurkan *[[Sell Side Liquidity]]*, lalu naik lagi.
 - *Rule:* Jika Anda mendeteksi profil ini (harga hanya naik-turun kencang tanpa arah menembus batas), **JANGAN TRADE**. Profil ini diprogram algoritma untuk melikuidasi *trader* ritel dari kedua sisi, tak peduli Anda Buy atau Sell.

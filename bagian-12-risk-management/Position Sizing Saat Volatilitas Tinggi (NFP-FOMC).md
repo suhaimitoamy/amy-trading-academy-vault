@@ -29,7 +29,7 @@ Trader ICT profesional sangat sadar akan risiko likuiditas ini. Untuk melindungi
 Banyak guru (*mentor*) SMC di internet memamerkan tangkapan layar profit gila-gilaan saat 1 menit berita NFP keluar. Ketahuilah bahwa itu sebagian besar adalah **Judi Murni (Gambling)** atau akun Demo.
 
 Bagi institusi, memiliki modal tunai di akun (*Cash*) tanpa masuk posisi apa pun adalah sebuah keputusan perdagangan (*A Position*).
-Di hari-hari dengan volatilitas membunuh (FOMC), biarkan mesin algoritma IPDA saling membantai selama 15 menit pertama. Biarkan mereka menciptakan *Fair Value Gap* dan *Market Structure Shift* baru yang bersih. Setelah volatilitas mereda kembali ke kondisi normal, barulah Anda masuk pasar dengan *Position Sizing* standar 1% Anda tanpa takut disapu *slippage*.
+Di hari-hari dengan volatilitas membunuh (FOMC), biarkan mesin algoritma [[IPDA]] saling membantai selama 15 menit pertama. Biarkan mereka menciptakan *[[Fair Value Gap]]* dan *[[Market Structure Shift]]* baru yang bersih. Setelah volatilitas mereda kembali ke kondisi normal, barulah Anda masuk pasar dengan *Position Sizing* standar 1% Anda tanpa takut disapu *slippage*.
 
 > [!WARNING]
 > Manajemen Risiko bukanlah tentang seberapa berani Anda mengambil peluang, melainkan tentang **seberapa lama Anda bisa bertahan hidup** ( *Survivability* ) di dalam permainan ini. Mengurangi lot saat badai adalah tanda kedewasaan absolut seorang *trader*.

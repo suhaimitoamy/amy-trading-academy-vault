@@ -1,7 +1,7 @@
 # [[Valid vs Invalid MSS (Menyaring Sinyal Palsu di Tengah Kebisingan Pasar)]]
 
 > [!info] Ikhtisar
-> Bab ini membahas cara membedakan MSS yang valid (didukung sweep, displacement, dan follow-through) dari MSS yang lemah atau palsu. Tidak semua penembusan level adalah perubahan struktur yang sejati — kemampuan menyaring kualitas MSS adalah pembeda antara trader profesional dan trader ritel.
+> Bab ini membahas cara membedakan [[MSS yang Valid|MSS yang valid]] (didukung sweep, displacement, dan follow-through) dari MSS yang lemah atau palsu. Tidak semua penembusan level adalah perubahan struktur yang sejati — kemampuan menyaring kualitas MSS adalah pembeda antara trader profesional dan trader ritel.
 
 > [!quote] Analogi
 > "Pasar sering kali memberikan harapan palsu melalui penembusan level yang terlihat meyakinkan namun tidak memiliki fondasi. Kemampuan untuk membedakan antara pergeseran struktur yang sejati dan jebakan liquidity adalah pembeda antara trader profesional dan trader ritel."

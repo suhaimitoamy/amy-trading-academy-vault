@@ -1,0 +1,9 @@
+# Jurnal_Trading_Hari_15_XAUUSD.docx
+
+**Sumber file:** `Jurnal_Trading_Hari_15_XAUUSD.docx`
+
+
+JURNAL TRADING – HARI KE-15 (XAUUSD)
+Instrumen: XAUUSDAkun: CentHari Trading: Ke-15Modal Awal Hari Ini: 3.000 USCSisa Modal: 2.500 USCHasil Hari Ini: -500 USCKerugian Akumulatif 2 Minggu: -1.500 USC==================================================RINGKASAN KEJADIAN==================================================- Pagi hari profit +115 USC, lalu naik ke +200 USC- Muncul rasa percaya diri berlebihan- Mulai trading terus-menerus demi recovery- Mengikuti sinyal TikTok- Menggunakan lot 0.1- Loss besar 200–500 USC per trade- Overtrading + revenge trading==================================================KESALAHAN UTAMA==================================================1. Revenge trading sadar2. Overtrading tanpa setup valid3. Lot tidak sesuai kesiapan mental4. Menggantungkan kebutuhan hidup pada akun kecil5. Melanggar money management sendiri==================================================KESIMPULAN OBJEKTIF==================================================Kerugian bukan karena market atau strategi,tetapi karena emosi, ambisi, dan disiplin yang runtuh.
+RULE ENTRY YANG BENAR (WAJIB)
+1. BIAS HTF (WAJIB)- Tentukan arah di H1 / M15- Tidak counter trend tanpa alasan struktural kuat2. KONDISI ENTRY (SEMUA HARUS ADA)- Liquidity sweep (high/low jelas)- MSS (Market Structure Shift)- Area valid (OB / Demand / Supply)- Entry hanya setelah CLOSE candle (wick tidak valid)3. TF EKSEKUSI- Entry di M1 / M5- Tidak entry di tengah candle- Tidak entry karena takut ketinggalan4. STOP LOSS & TP- SL WAJIB sebelum entry- Risk minimal 1:2- Tidak geser SL- Tidak close cepat karena takut5. BATASAN HARIAN- Max loss: 100 USC- Max trade: 3- Kena limit = STOP TRADING6. LARANGAN MUTLAK- Tidak revenge trading- Tidak ikut sinyal TikTok- Tidak entry saat emosi

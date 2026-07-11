@@ -1,7 +1,7 @@
 # [[False Displacement]] dan Cara Membedakannya (Menghindari Jebakan Momentum)
 
 > [!info] Ikhtisar
-> Tidak semua pergerakan impulsif adalah displacement yang valid. False Displacement terlihat kuat tetapi tidak memiliki kelanjutan, dan sering menjadi jebakan bagi trader yang masuk tanpa konfirmasi. Bab ini mengajarkan cara membedakan dorongan yang merupakan bagian dari Delivery dengan dorongan yang hanya jebakan.
+> Tidak semua pergerakan impulsif adalah displacement yang valid. [[False Displacement]] terlihat kuat tetapi tidak memiliki kelanjutan, dan sering menjadi jebakan bagi trader yang masuk tanpa konfirmasi. Bab ini mengajarkan cara membedakan dorongan yang merupakan bagian dari Delivery dengan dorongan yang hanya jebakan.
 
 > [!quote] Analogi
 > "Tidak semua ledakan harga adalah awal dari sebuah perjalanan. Kadang, itu hanya gerakan cepat untuk menarik perhatian sebelum market bergerak ke arah sebaliknya."
@@ -239,4 +239,4 @@ Menghindari [[False Displacement|false displacement]] berarti juga menghindari F
 > Menganggap setiap candle kuat setelah break level sebagai breakout valid. Tunggu reaksi setelah liquidity diambil.
 
 > [!tip] Pesan Mentor
-> Perhatikan chart kamu. Cari satu candle besar yang langsung diikuti reversal. Bandingkan dengan candle besar yang benar-benar berlanjut. Dari situ kamu akan melihat bahwa tidak semua momentum memiliki kualitas yang sama. Memahami False Displacement membuat kamu tidak lagi bereaksi terhadap setiap pergerakan cepat — kamu mulai membaca apakah pergerakan tersebut benar-benar memiliki fungsi dalam market atau hanya jebakan sementara.
+> Perhatikan chart kamu. Cari satu candle besar yang langsung diikuti reversal. Bandingkan dengan candle besar yang benar-benar berlanjut. Dari situ kamu akan melihat bahwa tidak semua momentum memiliki kualitas yang sama. Memahami [[False Displacement]] membuat kamu tidak lagi bereaksi terhadap setiap pergerakan cepat — kamu mulai membaca apakah pergerakan tersebut benar-benar memiliki fungsi dalam market atau hanya jebakan sementara.

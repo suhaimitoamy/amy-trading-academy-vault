@@ -13,7 +13,7 @@
 
 Emas adalah aset "*Zero-Yielding*". Jika Anda menyimpan emas batangan di brankas selama 10 tahun, emas itu tidak akan beranak menjadi lebih banyak. Ia tidak membayarkan kupon bulanan atau dividen.
 
-Oleh karena itu, algoritma institusi makro (penggerak *Draw on Liquidity* bulanan dan kuartalan) melihat emas melalui lensa "Biaya Peluang" (*Opportunity Cost*):
+Oleh karena itu, algoritma institusi makro (penggerak *[[Draw on Liquidity]]* bulanan dan kuartalan) melihat emas melalui lensa "Biaya Peluang" (*Opportunity Cost*):
 *   **Jika Suku Bunga Riil AS TINGGI (Positif):** Bank sentral dan institusi besar akan memilih menaruh uang mereka di Obligasi Pemerintah AS (US Treasury) yang memberikan garansi bunga tinggi dan bebas risiko. Kenapa menahan Emas yang tidak berbunga? Akibatnya, institusi menjual Emas. **Bias Jangka Panjang XAUUSD = BEARISH.**
 *   **Jika Suku Bunga Riil AS RENDAH (atau Negatif):** Jika inflasi sangat tinggi (menelan habis suku bunga The Fed), maka memegang obligasi AS justru membuat institusi merugi secara nilai riil. Dalam kondisi ini, mereka akan membuang dolar/obligasi dan memborong Emas sebagai pelindung nilai. **Bias Jangka Panjang XAUUSD = BULLISH.**
 

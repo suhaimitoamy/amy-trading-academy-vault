@@ -1,7 +1,7 @@
 # [[RTH vs ETH (Waktu Trading Klasik)]]
 
 > [!info] Ikhtisar
-> Dalam kalender waktu operasi bursa dunia, algoritma IPDA (Interbank Price Delivery Algorithm) memisahkan pengiriman harganya berdasarkan jam aktif. Dua zona besar ini dikenal dengan **Regular Trading Hours (RTH)** dan **Electronic Trading Hours (ETH)**. Membedakan kapan harus memakai grafik RTH atau ETH adalah pondasi utama terutama jika Anda bertrading Instrumen Indeks (US30, SPX, NAS100) maupun emas (XAUUSD).
+> Dalam kalender waktu operasi bursa dunia, algoritma [[IPDA]] (Interbank [[Price Delivery]] Algorithm) memisahkan pengiriman harganya berdasarkan jam aktif. Dua zona besar ini dikenal dengan **Regular Trading Hours (RTH)** dan **Electronic Trading Hours (ETH)**. Membedakan kapan harus memakai grafik RTH atau ETH adalah pondasi utama terutama jika Anda bertrading Instrumen Indeks (US30, SPX, NAS100) maupun emas (XAUUSD).
 
 ## 1. Electronic Trading Hours (ETH)
 
@@ -14,7 +14,7 @@
 *   **Definisi:** Ini adalah jam operasi fisik bursa saham Amerika Serikat (Wall Street). Di jam inilah volume terbesar (dari institusi dan reksa dana) membanjiri pasar.
 *   **Waktu Open:** Pukul **09:30 AM EST (Pagi Waktu New York)**.
 *   **Waktu Close:** Pukul **16:00 PM EST (Sore Waktu New York)**.
-*   **Fungsi:** Pada 09:30 AM EST, algoritma secara brutal menginjeksikan likuiditas baru yang sering kali menciptakan pergerakan sangat kejam yang kita sebut **Judas Swing New York**. Titik *Open* RTH (09:30) menjadi batas filter sekunder algoritma selain ETH.
+*   **Fungsi:** Pada 09:30 AM EST, algoritma secara brutal menginjeksikan likuiditas baru yang sering kali menciptakan pergerakan sangat kejam yang kita sebut **[[Judas Swing]] New York**. Titik *Open* RTH (09:30) menjadi batas filter sekunder algoritma selain ETH.
 
 ## 3. Kegunaan Memisahkan RTH dan ETH
 

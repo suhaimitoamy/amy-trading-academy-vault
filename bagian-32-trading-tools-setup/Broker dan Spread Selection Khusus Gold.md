@@ -1,7 +1,7 @@
 # [[Broker dan Spread Selection Khusus Gold]]
 
 > [!info] Ikhtisar
-> XAUUSD adalah salah satu instrumen dengan volatilitas dan likuiditas tertinggi di dunia. Namun, karena ini adalah komoditas logam mulia (bukan pasangan uang murni), biaya transaksinya jauh lebih rumit. Memilih broker yang salah untuk bertrading *Gold* dengan metode ICT (terutama saat menggunakan OTE 1-Menit) adalah bunuh diri finansial.
+> XAUUSD adalah salah satu instrumen dengan volatilitas dan likuiditas tertinggi di dunia. Namun, karena ini adalah komoditas logam mulia (bukan pasangan uang murni), biaya transaksinya jauh lebih rumit. Memilih broker yang salah untuk bertrading *Gold* dengan metode ICT (terutama saat menggunakan [[OTE]] 1-Menit) adalah bunuh diri finansial.
 
 ## 1. Masalah Spread di Gold
 

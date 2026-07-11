@@ -1,9 +1,9 @@
 # [[Liquidity Void vs Volume Imbalance vs FVG]]
 
 > [!info] Ikhtisar
-> Ketiga *PD Array* ini mendeskripsikan kondisi ketidakseimbangan harga, namun ketiganya berbeda secara anatomi. Trader sering menyamaratakan ketiganya sebagai "Gap", padahal algoritma IPDA merespons masing-masing dengan kecepatan (Velocity) yang sangat berbeda.
+> Ketiga *[[PD Array]]* ini mendeskripsikan kondisi ketidakseimbangan harga, namun ketiganya berbeda secara anatomi. Trader sering menyamaratakan ketiganya sebagai "Gap", padahal algoritma [[IPDA]] merespons masing-masing dengan kecepatan (Velocity) yang sangat berbeda.
 
-## 1. Fair Value Gap (FVG)
+## 1. [[Fair Value Gap]] (FVG)
 *   **Anatomi:** Terdiri dari 3 *candle*. Terjadi kekosongan *body* harga di antara ekor (*wick*) *candle* pertama dan ekor *candle* ketiga.
 *   **Sifat Algoritma:** Ini adalah area **Entry Point** (Zona Diskon/Premium). Algoritma menggunakan FVG sebagai titik pijakan untuk melontarkan harga kembali ke arah tren.
 *   **Respons Harga:** Harga biasanya akan bereaksi seketika saat menyentuh FVG, terutama jika menyentuh titik *Consequent Encroachment* (50%).
@@ -15,8 +15,8 @@
 
 ## 3. Liquidity Void (LV)
 *   **Anatomi:** Sehamparan pergerakan harga satu arah (satu warna *candle*, misal hijau semua) yang sangat panjang, bisa terdiri dari 4, 5, atau lebih *candle* *Displacement* berjejer tanpa ada *candle* warna berlawanan sama sekali.
-*   **Sifat Algoritma:** Ini adalah area di mana pengiriman harga (Price Delivery) terjadi terlalu cepat (biasanya saat berita NFP/FOMC) sehingga tidak ada perdagangan dua arah yang sehat.
-*   **Respons Harga:** Berbeda dengan FVG (sebagai pijakan masuk), LV berfungsi sebagai **Draw on Liquidity (Target Akhir)**. IPDA akan secara bertahap merangkak lambat (Retracement) untuk mengisi kehampaan *Void* ini secara perlahan.
+*   **Sifat Algoritma:** Ini adalah area di mana pengiriman harga ([[Price Delivery]]) terjadi terlalu cepat (biasanya saat berita NFP/FOMC) sehingga tidak ada perdagangan dua arah yang sehat.
+*   **Respons Harga:** Berbeda dengan FVG (sebagai pijakan masuk), LV berfungsi sebagai **[[Draw on Liquidity]] (Target Akhir)**. [[IPDA]] akan secara bertahap merangkak lambat (Retracement) untuk mengisi kehampaan *Void* ini secara perlahan.
 
 > [!CAUTION] Perbedaan Eksekusi
 > *   **FVG:** Letakkan *Limit Order* untuk ikut tren.

@@ -13,7 +13,7 @@
 
 *   **Definisi:** Gap yang sangat eksplosif dan menandakan **dimulainya tren baru** yang kuat. Sering terjadi setelah harga berhasil keluar dari fase konsolidasi panjang (keluar dari kotak *Accumulation*).
 *   **Ciri-Ciri:**
-    *   Meninggalkan area *Support/Resistance* kunci.
+    *   Meninggalkan area *[[Support]]/[[Resistance]]* kunci.
     *   Biasanya diiringi dengan volume yang besar atau berita High Impact.
     *   **PENTING:** Breakaway Gap *sangat jarang diisi penuh* dalam waktu dekat. Sebagian besar area Gap ini dibiarkan terbuka oleh algoritma (menjadi *Liquidity Void* yang kuat) dan hanya disentuh sebagian (biasanya sampai *Consequent Encroachment* / 50%) sebelum harga melesat lagi.
 *   **Fungsi Trading:** Sinyal konfirmasi terkuat untuk mengikuti arah *breakout*. Jika Anda melihat Breakaway Gap, jangan pernah mencoba *Counter Trend* (melawan tren)!
@@ -22,7 +22,7 @@
 
 *   **Definisi:** Gap yang terjadi tepat di **tengah-tengah tren yang sedang berlangsung kuat**. Dinamakan *Measuring* (pengukur) karena bisa digunakan untuk memproyeksikan sejauh mana tren ini akan terus berjalan.
 *   **Ciri-Ciri:**
-    *   Terjadi jauh setelah harga keluar dari area konsolidasi, tapi sebelum mencapai target likuiditas utama (Draw on Liquidity).
+    *   Terjadi jauh setelah harga keluar dari area konsolidasi, tapi sebelum mencapai target likuiditas utama ([[Draw on Liquidity]]).
     *   Sama seperti Breakaway, Measuring Gap sering kali tidak ditutup penuh. Harga hanya menari-nari di permukaannya sebelum melanjutkan *rally* atau penurunan.
 *   **Fungsi Trading:** Cara terbaik memproyeksikan target. Ukur jarak dari awal tren ke Measuring Gap. Proyeksikan jarak yang sama dari Measuring Gap ke depan. Itu adalah area di mana tren kemungkinan akan berakhir (lihat konsep *Symmetrical Price Swings*).
 
@@ -36,4 +36,4 @@
 *   **Fungsi Trading:** Sinyal *Reversal* yang fantastis. Jika Gap besar terjadi di area Premium/Discount ekstrem lalu langsung hancur, bersiaplah untuk mencari posisi berlawanan arah.
 
 > [!TIP]
-> Bagaimana membedakan Breakaway Gap dari Exhaustion Gap di awal? Anda tidak bisa tahu 100% saat itu baru terbentuk. Anda harus melihat reaksi harga ( *Price Delivery* ) setelahnya. Jika Gap dihormati dan tidak tertutup penuh, itu *Breakaway/Measuring*. Jika langsung tertutup penuh dan ditelan oleh *candle* berlawanan, itu *Exhaustion*.
+> Bagaimana membedakan Breakaway Gap dari Exhaustion Gap di awal? Anda tidak bisa tahu 100% saat itu baru terbentuk. Anda harus melihat reaksi harga ( *[[Price Delivery]]* ) setelahnya. Jika Gap dihormati dan tidak tertutup penuh, itu *Breakaway/Measuring*. Jika langsung tertutup penuh dan ditelan oleh *candle* berlawanan, itu *Exhaustion*.

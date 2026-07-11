@@ -1,7 +1,7 @@
 # [[XAUUSD Institutional Pricing]]
 
 > [!info] Ikhtisar
-> Bank dan institusi raksasa tidak pernah menaruh pesanan bernilai jutaan dolar di harga yang acak atau berantakan (misalnya 1987.32). Mereka selalu menggunakan level **harga bulat** yang disebut *Institutional Pricing*. Di pair khusus seperti Gold (XAUUSD), pergerakan sangat menghormati angka-angka bulat ini sebagai tembok pertahanan (Support/Resistance alami).
+> Bank dan institusi raksasa tidak pernah menaruh pesanan bernilai jutaan dolar di harga yang acak atau berantakan (misalnya 1987.32). Mereka selalu menggunakan level **harga bulat** yang disebut *Institutional Pricing*. Di pair khusus seperti Gold (XAUUSD), pergerakan sangat menghormati angka-angka bulat ini sebagai tembok pertahanan ([[Support]]/[[Resistance]] alami).
 
 ## 1. Empat Level Kuadran Institusi di Gold
 

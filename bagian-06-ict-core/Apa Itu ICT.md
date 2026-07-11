@@ -36,5 +36,5 @@ Karena kita harus memprogram ulang cara berpikir kita. Dulu mungkin kamu senang 
 
 Di bab-bab selanjutnya, kita akan membedah konsep-konsep ini pelan-pelan. Mulai dari Context (Konteks), memahami kerangka waktu besar (HTF), hingga pola konfirmasi entry seperti CISD dan MSS. Nikmati prosesnya, jangan terburu-buru.
 
-[← Propulsion Block](../bagian-05-smart-money-concept/13-propulsion-block.html)
+[← Propulsion Block](../bagian-05-ict-foundations/13-propulsion-block.html)
 [Context is King →](../bagian-06-ict-core/02-context-is-king.html)

@@ -11,7 +11,7 @@
 
 - Weekly bias:
 - Daily bias:
-- Draw on liquidity:
+- [[Draw on Liquidity|Draw on liquidity]]:
 - Premium / Discount:
 - Screenshot HTF:
 

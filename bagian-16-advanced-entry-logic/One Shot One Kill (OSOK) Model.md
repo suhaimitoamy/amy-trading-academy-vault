@@ -10,7 +10,7 @@ Target Anda adalah menangkap ekspansi/badan (*Body*) dari *candle* mingguan ters
 
 **Profil Klasik OSOK (Contoh Bullish Week):**
 1.  **Minggu & Senin:** Harga bergerak *sideways* (Konsolidasi) menciptakan *Asian Range* makro.
-2.  **Selasa (atau Rabu):** Harga sengaja dijatuhkan ke bawah menembus titik terendah hari Senin. Ini adalah fase **Manipulasi (Judas Swing Mingguan)**. Tujuannya adalah menciptakan titik terendah absolut untuk minggu tersebut (*Low of the Week*).
+2.  **Selasa (atau Rabu):** Harga sengaja dijatuhkan ke bawah menembus titik terendah hari Senin. Ini adalah fase **Manipulasi ([[Judas Swing]] Mingguan)**. Tujuannya adalah menciptakan titik terendah absolut untuk minggu tersebut (*Low of the Week*).
 3.  **Kamis:** Harga berekspansi ke atas dengan liar (Fase Distribusi Utama).
 4.  **Jumat:** Harga mencapai target *Old High* dan ditutup (Penutupan *candle* mingguan).
 
@@ -20,8 +20,8 @@ Anda HANYA perlu masuk pasar SATU KALI dalam seminggu.
 
 *   **Pemicu Waktu:** Biarkan hari Senin berlalu. Jangan sentuh *TradingView* Anda pada hari Senin.
 *   **Zona Kematian (Selasa/Rabu):** Pada hari Selasa (atau Rabu pagi sesi London), perhatikan apakah harga jatuh menembus *Low* hari Senin. Jika ya, turun ke *Timeframe* M15.
-*   **The Shot (Tembakan):** Begitu harga di M15 membentuk *Market Structure Shift* (MSS) kembali naik menembus Puncak Harian masa lalu, tinggalkan *Buy Limit* di FVG tersebut. Letakkan SL di bawah titik terendah Selasa tersebut.
-*   **The Hold (Sabar):** Jangan tutup posisi Anda pada Selasa sore! Tahan (*Hold*) posisi tersebut melintasi hari Rabu dan Kamis. Anda sedang menunggangi badan (*body*) dari lilin mingguan. Take Profit (TP) diletakkan di *Liquidity Pool* besar (Puncak Minggu Lalu / *Previous Week High*).
+*   **The Shot (Tembakan):** Begitu harga di M15 membentuk *[[Market Structure Shift]]* (MSS) kembali naik menembus Puncak Harian masa lalu, tinggalkan *Buy Limit* di FVG tersebut. Letakkan SL di bawah titik terendah Selasa tersebut.
+*   **The Hold (Sabar):** Jangan tutup posisi Anda pada Selasa sore! Tahan (*Hold*) posisi tersebut melintasi hari Rabu dan Kamis. Anda sedang menunggangi badan (*body*) dari lilin mingguan. Take Profit (TP) diletakkan di *[[Liquidity Pool]]* besar (Puncak Minggu Lalu / *Previous Week High*).
 
 ## 3. Filter Kegagalan OSOK
 

@@ -1,4 +1,4 @@
-# Latihan - BSL dan SSL
+# Latihan - [[BSL dan SSL]]
 
 > [!info] Ikhtisar
 > ## A. Identifikasi

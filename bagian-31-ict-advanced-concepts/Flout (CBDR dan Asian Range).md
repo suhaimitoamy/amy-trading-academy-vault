@@ -1,7 +1,7 @@
 # [[Flout (CBDR dan Asian Range)]]
 
 > [!info] Ikhtisar
-> **Flout** adalah konsep pemetaan *Daily Range* tingkat lanjut dalam IPDA yang menggabungkan dua kotak konsolidasi awal hari: **[[CBDR]] (Central Bank Dealers Range)** dan **Asian Range**. Dengan menggabungkan keduanya, kita mendapatkan sebuah "kotak flout" yang menjadi dasar proyeksi deviasi standar (STDV) paling akurat untuk mengukur ujung dari pergerakan *Judas Swing* di sesi London.
+> **Flout** adalah konsep pemetaan *Daily Range* tingkat lanjut dalam [[IPDA]] yang menggabungkan dua kotak konsolidasi awal hari: **[[CBDR]] (Central Bank Dealers Range)** dan **Asian Range**. Dengan menggabungkan keduanya, kita mendapatkan sebuah "kotak flout" yang menjadi dasar proyeksi deviasi standar (STDV) paling akurat untuk mengukur ujung dari pergerakan *[[Judas Swing]]* di sesi London.
 
 ## 1. Anatomi Flout
 
@@ -16,9 +16,9 @@ Rentang waktu untuk menentukan Flout:
 
 ## 2. Fungsi Utama Flout (Proyeksi London)
 
-Dalam fase [[Power of Three (PO3)]] (AMD), kita tahu bahwa algoritma biasanya akan melakukan Manipulasi (*Judas Swing*) ke arah yang berlawanan dari *Daily Bias* sebelum tren asli dimulai.
+Dalam fase [[Power of Three (PO3)]] (AMD), kita tahu bahwa algoritma biasanya akan melakukan Manipulasi (*[[Judas Swing]]*) ke arah yang berlawanan dari *Daily Bias* sebelum tren asli dimulai.
 
-Pertanyaannya: **Sampai harga berapa Judas Swing ini akan berhenti sebelum berbalik?**
+Pertanyaannya: **Sampai harga berapa [[Judas Swing]] ini akan berhenti sebelum berbalik?**
 
 Inilah kegunaan Flout:
 1. Jika bias harian Anda adalah **Bullish**, maka algoritma akan melakukan Manipulasi *turun* di sesi London.

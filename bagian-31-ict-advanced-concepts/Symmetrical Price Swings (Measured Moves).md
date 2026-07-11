@@ -1,7 +1,7 @@
 # [[Symmetrical Price Swings (Measured Moves)]]
 
 > [!info] Ikhtisar
-> **Symmetrical Price Swings** (Ayunan Harga Simetris) adalah konsep matematis dari algoritma pengiriman harga (IPDA). Dalam kondisi pasar tertentu, algoritma tidak memindahkan harga secara acak, melainkan menggunakan pengulangan ayunan ( *measured moves*) di mana jarak pergerakan dari titik A ke titik B akan direplikasi secara identik (100% simetris) menjadi pergerakan dari titik C ke titik D.
+> **Symmetrical Price Swings** (Ayunan Harga Simetris) adalah konsep matematis dari algoritma pengiriman harga ([[IPDA]]). Dalam kondisi pasar tertentu, algoritma tidak memindahkan harga secara acak, melainkan menggunakan pengulangan ayunan ( *measured moves*) di mana jarak pergerakan dari titik A ke titik B akan direplikasi secara identik (100% simetris) menjadi pergerakan dari titik C ke titik D.
 
 ## 1. Dasar Pemikiran Algoritma
 
@@ -26,7 +26,7 @@ Anda tidak perlu menghitung pip secara manual. Gunakan alat Fibonacci Retracemen
 1. Atur pengaturan Fibonacci Anda untuk menampilkan level **0, 1**, dan **-1**.
 2. Tarik Fibonacci dari ujung ayunan dorongan (titik B) mundur ke awal dorongan (titik A). (Gunakan ekor ke ekor / *wick to wick*).
 3. Anda akan melihat level **-1** muncul di bagian atas (untuk tren naik) atau bagian bawah (untuk tren turun).
-4. Jarak dari level 0 ke level -1 adalah jarak 100% dari ayunan sebelumnya. Namun, karena titik awal ayunan kedua (titik C) mungkin berada di level 50% atau 62% OTE, Anda harus memindahkan/menyesuaikan kotak ukuran (atau menggunakan alat *Trend-Based Fib Extension*) dari titik C untuk memproyeksikan jarak 100% (1.0) penuh ke target D.
+4. Jarak dari level 0 ke level -1 adalah jarak 100% dari ayunan sebelumnya. Namun, karena titik awal ayunan kedua (titik C) mungkin berada di level 50% atau 62% [[OTE]], Anda harus memindahkan/menyesuaikan kotak ukuran (atau menggunakan alat *Trend-Based Fib Extension*) dari titik C untuk memproyeksikan jarak 100% (1.0) penuh ke target D.
 
 > [!WARNING]
 > Konsep ini berbeda dengan [[Standard Deviation Projections]]. STDV mengukur "rentang konsolidasi/manipulasi awal" yang diproyeksikan secara kelipatan (misal -2.0, -2.5). Sedangkan Symmetrical Swings mengukur "ayunan dorongan tren utuh" yang diproyeksikan 1 banding 1.

@@ -20,7 +20,7 @@ Buat *favorite toolbar* untuk alat gambar yang sering digunakan:
 2. **Horizontal Ray**: Untuk menandai level penting seperti PDH/PDL (Previous Day High/Low).
 3. **Rectangle**: Untuk menggambar [[Order Block]] (OB) dan [[Fair Value Gap]] (FVG).
    - *Tips*: Simpan template warna berbeda (misal: FVG Biru untuk Bullish, FVG Merah untuk Bearish).
-4. **Fibonacci Retracement**: Setting hanya level 0, 0.5 (Equilibrium), 1, dan level OTE (0.62, 0.705, 0.79).
+4. **Fibonacci Retracement**: Setting hanya level 0, 0.5 (Equilibrium), 1, dan level [[OTE]] (0.62, 0.705, 0.79).
 5. **Text Tool**: Untuk memberikan anotasi CHoCH, MSS, BOS, atau IDM.
 
 ## 4. Pengaturan Zona Waktu (Timezone)

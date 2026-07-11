@@ -17,13 +17,13 @@ Jika Anda berencana masuk posisi *Sell* pada XAUUSD, Anda harus memastikan tidak
 ## 3. Manipulasi Algoritma Saat Krisis
 
 Jangan pernah berpikir bahwa *"Oh, karena sedang ada perang, saya bisa Buy Emas sembarangan sekarang juga."*
-Algoritma IPDA justru menggunakan berita kepanikan (*Fear*) ini sebagai alat untuk memanipulasi ritel (*Engineered Liquidity*).
+Algoritma [[IPDA]] justru menggunakan berita kepanikan (*Fear*) ini sebagai alat untuk memanipulasi ritel (*[[Engineered Liquidity]]*).
 
 1.  Berita krisis pecah.
 2.  Emas melesat dengan liar, menciptakan lilin-lilin hijau yang besar.
 3.  Trader ritel FOMO (Takut Ketinggalan) dan mulai klik *Buy* di pucuk (*Premium* yang ekstrem).
-4.  IPDA kemudian memotong arah dengan agresif ke bawah (*Judas Swing / Protraction*), melibas semua *Stop Loss* ritel tersebut, mengisi *Fair Value Gap* yang terbentuk saat kepanikan awal.
-5.  Baru setelah likuiditas tersapu bersih dan harga kembali ke level *Discount*, IPDA benar-benar meneruskan pengiriman harga ke arah tren makronya.
+4.  [[IPDA]] kemudian memotong arah dengan agresif ke bawah (*[[Judas Swing]] / Protraction*), melibas semua *Stop Loss* ritel tersebut, mengisi *[[Fair Value Gap]]* yang terbentuk saat kepanikan awal.
+5.  Baru setelah likuiditas tersapu bersih dan harga kembali ke level *Discount*, [[IPDA]] benar-benar meneruskan pengiriman harga ke arah tren makronya.
 
 > [!CAUTION] The "Sell the Fact" Trap
 > Waspadai anomali **Buy the Rumor, Sell the Fact**! Emas sering kali naik tajam (rally) *menjelang* krisis atau selama ketegangan meningkat. NAMUN, begitu rudal benar-benar diluncurkan, atau begitu berita buruk telah diumumkan secara resmi (kejadian telah *"Priced In"*), Emas sering kali dibanting turun dengan brutal. Algoritma menggunakan euforia berita resmi sebagai likuiditas Beli raksasa untuk membuang (Distribusi) barang mereka di harga pucuk.

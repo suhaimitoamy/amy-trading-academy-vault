@@ -3,7 +3,7 @@
 > [!info] Ikhtisar
 > Trading di Prop Firm **bukan** tentang menggandakan akun Anda, melainkan tentang **mengamankan modal** dan lulus evaluasi secara konsisten.
 
-## 1. Risk Per Trade Harus Sangat Kecil
+## 1. [[Risk per Trade|Risk Per Trade]] Harus Sangat Kecil
 Di akun personal, merisikokan 2% per trade mungkin wajar. Di Prop Firm, itu bunuh diri (karena Daily Limit seringkali hanya 5%).
 - **Saran Risk**: **0.25% hingga maksimal 0.5%** per trade.
 - Jika Anda memiliki 0.5% risk dan menargetkan RR 1:2 atau 1:3, butuh 5-7 kemenangan untuk lulus fase pertama. Ini sangat bisa dicapai.

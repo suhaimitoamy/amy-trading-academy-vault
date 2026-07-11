@@ -1,7 +1,7 @@
 # [[Seek and Destroy Profile]]
 
 > [!info] Ikhtisar
-> **Seek and Destroy** adalah salah satu dari Profil Harian (*Daily Profile*) algoritmik ICT yang paling berbahaya bagi keselamatan modal *trader*. Alih-alih memiliki arah (ekspansi) yang jelas, profil ini dirancang khusus oleh IPDA untuk "mencari dan menghancurkan" likuiditas di kedua sisi (atas dan bawah). Ini adalah lingkungan pasar *High Resistance Liquidity Run* murni.
+> **Seek and Destroy** adalah salah satu dari Profil Harian (*Daily Profile*) algoritmik ICT yang paling berbahaya bagi keselamatan modal *trader*. Alih-alih memiliki arah (ekspansi) yang jelas, profil ini dirancang khusus oleh [[IPDA]] untuk "mencari dan menghancurkan" likuiditas di kedua sisi (atas dan bawah). Ini adalah lingkungan pasar *High [[Resistance]] [[Liquidity Run]]* murni.
 
 ## 1. Anatomi Profil "Chop"
 
@@ -16,17 +16,17 @@ Hasil akhirnya, pada penghujung hari, grafik terlihat seperti alat musik Akordio
 
 ## 2. Kenapa Algoritma Melakukan Ini?
 
-Algoritma sedang tidak diprogram untuk mengirim harga ( *Price Delivery* ) ke level Premium atau Discount yang jauh pada hari itu. Tujuan algoritma di hari-hari tersebut HANYA untuk membersihkan (*purge*) sisa-sisa *Stop Loss* dari rentang pergerakan sebelumnya (konsolidasi tinggi).
+Algoritma sedang tidak diprogram untuk mengirim harga ( *[[Price Delivery]]* ) ke level Premium atau Discount yang jauh pada hari itu. Tujuan algoritma di hari-hari tersebut HANYA untuk membersihkan (*purge*) sisa-sisa *Stop Loss* dari rentang pergerakan sebelumnya (konsolidasi tinggi).
 
 Hal ini biasa terjadi pada:
 *   Hari-hari menjelang berita *High Impact* (Misalnya hari Selasa/Rabu sebelum Non-Farm Payroll di hari Jumat). Algoritma menahan harga dalam kotak, menghukum *buyer* maupun *seller* yang mencoba mendahului masuk ke dalam pasar.
-*   Saat target *Draw on Liquidity* mingguan sudah tercapai lebih awal (misalnya di hari Rabu), maka Kamis dan Jumat berpotensi menjadi *Seek and Destroy*.
+*   Saat target *[[Draw on Liquidity]]* mingguan sudah tercapai lebih awal (misalnya di hari Rabu), maka Kamis dan Jumat berpotensi menjadi *Seek and Destroy*.
 
 ## 3. Tanda Peringatan Dini
 
-Sangat sulit mendeteksi *Seek and Destroy* di pagi hari. Namun, tanda paling awal adalah **kegagalan kelanjutan arah (Continuation Failure) yang ekstrem**.
+Sangat sulit mendeteksi *Seek and Destroy* di pagi hari. Namun, tanda paling awal adalah **kegagalan kelanjutan arah ([[Continuation Failure]]) yang ekstrem**.
 
-Jika Anda melihat sesi London menyapu likuiditas Asia lalu bergerak membentuk struktur yang tampak rapi ke arah tren... NAMUN pada saat sesi New York, alih-alih memberikan OTE (*Optimal Trade Entry*) untuk melanjutkan tren London, New York justru turun brutal menghancurkan level terendah/tertinggi London tanpa ampun. Itulah tanda Anda sedang terjebak di mode *Seek and Destroy*.
+Jika Anda melihat sesi London menyapu likuiditas Asia lalu bergerak membentuk struktur yang tampak rapi ke arah tren... NAMUN pada saat sesi New York, alih-alih memberikan [[OTE]] (*[[Optimal Trade Entry]]*) untuk melanjutkan tren London, New York justru turun brutal menghancurkan level terendah/tertinggi London tanpa ampun. Itulah tanda Anda sedang terjebak di mode *Seek and Destroy*.
 
 ## 4. Cara Bertrading di Lingkungan Ini (Rule of Thumb)
 

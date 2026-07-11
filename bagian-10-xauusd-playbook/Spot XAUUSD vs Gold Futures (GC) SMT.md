@@ -17,7 +17,7 @@ Sama seperti Anda membandingkan XAUUSD dengan DXY, Anda membandingkan **XAUUSD d
 1. Anda melihat harga XAUUSD (Spot) menembus *Asian High* (mencetak *Higher High*). Anda mungkin berpikir ini saatnya masuk *Breakout* atau mencari setup pembalikan.
 2. Anda segera melihat *chart* **GC1!** di jendela *TradingView* di sebelahnya.
 3. Ternyata, pada grafik GC1!, harganya **gagal** menembus *Asian High* (mencetak *Lower High*).
-4. **Kesimpulan:** Penembusan pada XAUUSD Spot adalah SMT Divergence. Penembusan itu palsu dan murni hasil dari kebiasaan broker ritel memburu SL (*Stop Hunt*). Karena uang sungguhan (GC) tidak ikut naik, Anda **yakin 100%** untuk mengambil posisi *Sell* (Reversal) di XAUUSD.
+4. **Kesimpulan:** Penembusan pada XAUUSD Spot adalah [[SMT Divergence]]. Penembusan itu palsu dan murni hasil dari kebiasaan broker ritel memburu SL (*Stop Hunt*). Karena uang sungguhan (GC) tidak ikut naik, Anda **yakin 100%** untuk mengambil posisi *Sell* (Reversal) di XAUUSD.
 
 ## 3. Eksekusi Harian
 

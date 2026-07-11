@@ -1,7 +1,7 @@
 # [[Continuation Leg dan Continuation Failure]] (Menilai Kesehatan Tren)]]
 
 > [!info] Ikhtisar
-> Memahami apakah market masih punya tenaga untuk melanjutkan perjalanan setelah entry. Continuation Leg menunjukkan delivery masih sehat, sedangkan Continuation Failure memberi peringatan bahwa tenaga market mulai melemah.
+> Memahami apakah market masih punya tenaga untuk melanjutkan perjalanan setelah entry. [[Continuation Leg]] menunjukkan delivery masih sehat, sedangkan [[Continuation Failure]] memberi peringatan bahwa tenaga market mulai melemah.
 
 > [!quote] Analogi
 > "Masuk ke pasar adalah satu hal, tetapi mengetahui apakah pasar masih punya tenaga untuk melanjutkan perjalanan adalah hal lain. *[[Continuation Leg]]* menunjukkan bahwa delivery masih sehat, sedangkan *[[Continuation Failure]]* memberi peringatan bahwa tenaga market mulai melemah."

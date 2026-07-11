@@ -34,7 +34,7 @@ Keseragaman inilah yang menciptakan kantong-kantong (pools) likuiditas yang sang
 Berdasarkan pembahasan kita sejauh ini, berikut adalah lokasi-lokasi favorit di mana [[Liquidity Pool]] terbentuk:
 
 1. **Old Highs dan Old Lows:** Puncak dan lembah yang sangat mencolok di chart. Semakin jelas terlihat, semakin banyak order bersarang di atas/di bawahnya.
-2. **[[Equal Highs dan Equal Lows]] (Double Top/Bottom):** Seperti yang kita bahas di bab sebelumnya, ini adalah [[Liquidity Pool]] yang sangat masif (engineered liquidity).
+2. **[[Equal Highs dan Equal Lows]] (Double Top/Bottom):** Seperti yang kita bahas di bab sebelumnya, ini adalah [[Liquidity Pool]] yang sangat masif ([[Engineered Liquidity|engineered liquidity]]).
 3. **Trendline Liquidity:** Ini adalah pola favorit trader ritel. Setiap kali harga menyentuh garis miring (trendline) untuk yang ketiga atau keempat kalinya, ritel akan entry dan meletakkan SL di luar garis tersebut. Ini menciptakan [[Liquidity Pool]] yang membentang miring sepanjang trendline. Smart Money sering kali menembus (menghancurkan) trendline ini untuk menyapu bersih kolam likuiditas tersebut.
 4. **Session Boundaries:** Titik tertinggi dan terendah pada sesi trading utama (terutama High dan Low sesi Asia).
 

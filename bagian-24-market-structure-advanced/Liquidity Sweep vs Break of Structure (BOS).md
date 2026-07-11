@@ -1,9 +1,9 @@
 # [[Liquidity Sweep vs Break of Structure (BOS)]]
 
 > [!info] Ikhtisar
-> Mimpi buruk paling klasik bagi *trader* ritel dan SMC pemula adalah "Jebakan Breakout". Mereka melihat sebuah level *High* ditembus (BOS), mereka langsung *Buy*, namun harga seketika runtuh (*Fakeout*). Konsep IPDA membedakan dengan tegas antara **BOS** (Penembusan Struktur Sejati) dengan **Liquidity Sweep** (Penyapuan Likuiditas) melalui metode pembacaan *body candle*.
+> Mimpi buruk paling klasik bagi *trader* ritel dan SMC pemula adalah "Jebakan Breakout". Mereka melihat sebuah level *High* ditembus (BOS), mereka langsung *Buy*, namun harga seketika runtuh (*Fakeout*). Konsep [[IPDA]] membedakan dengan tegas antara **BOS** (Penembusan Struktur Sejati) dengan **[[Liquidity Sweep]]** (Penyapuan Likuiditas) melalui metode pembacaan *body candle*.
 
-## 1. Liquidity Sweep (Mencari Bensin)
+## 1. [[Liquidity Sweep]] (Mencari Bensin)
 
 *   **Tujuan:** Algoritma hanya ingin memburu *Stop Loss* (*Buy Stop/Sell Stop*) yang tersembunyi di balik puncak atau lembah (*Old High/Old Low*). Ia TIDAK berniat melanjutkan harga ke arah penembusan tersebut.
 *   **Karakteristik Visual (Ciri Khas):**
@@ -23,7 +23,7 @@
 
 ## 3. Aturan Konfirmasi "The Wait" (Menunggu)
 
-Cara teraman untuk terhindar dari *Liquidity Sweep* yang menyamar sebagai BOS adalah jangan pernah menebak apa yang sedang dilakukan *candle* yang sedang berjalan (*running candle*).
+Cara teraman untuk terhindar dari *[[Liquidity Sweep]]* yang menyamar sebagai BOS adalah jangan pernah menebak apa yang sedang dilakukan *candle* yang sedang berjalan (*running candle*).
 
 1.  **Jika harga sedang menembus level penting, angkat tangan Anda dari mouse.**
 2.  Tunggu hingga bel waktu *candle* tersebut berbunyi (misal di M15, tunggu sampai penutupan menit ke-15).

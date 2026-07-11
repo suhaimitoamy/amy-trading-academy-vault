@@ -25,8 +25,8 @@ Indikator CC ini **Bukan** alat eksekusi Buy/Sell, melainkan filter "Lampu Merah
 
 *   **Lampu Hijau (Normal Condition):** Jika garis CC berada jauh di bawah nol (misal **-0.8 atau -0.9**), ini berarti Dolar dan Emas sedang sinkron menari bersama. Ini adalah kondisi di mana pola-pola SMC (OB, FVG, *Sweep*) akan bekerja dengan akurasi 90%. Anda aman untuk bertrading.
 *   **Lampu Merah (Warning/Divergence):** TIBA-TIBA, Anda melihat garis CC naik mendekati angka **0** (misal -0.2), atau bahkan menyeberang menjadi **Positif (+0.3)**. Ini berarti terjadi anomali makro (Emas naik, dan DXY juga ikut naik secara bersamaan).
-    *   **Apa artinya?** Algoritma IPDA sedang dimanipulasi oleh intervensi non-standar (misalnya Bank Sentral sedang panik memborong dolar dan emas bersamaan karena krisis, atau ada institusi raksasa yang melakukan *hedging* tertutup).
-    *   **Tindakan Anda:** Jangan sentuh XAUUSD! Dalam kondisi CC yang rusak (mendekati 0 atau positif), semua *Order Block* dan FVG Anda akan ditembus algoritma tanpa ampun. Algoritma teknikal telah dimatikan sementara oleh *Order Flow* panik.
+    *   **Apa artinya?** Algoritma [[IPDA]] sedang dimanipulasi oleh intervensi non-standar (misalnya Bank Sentral sedang panik memborong dolar dan emas bersamaan karena krisis, atau ada institusi raksasa yang melakukan *hedging* tertutup).
+    *   **Tindakan Anda:** Jangan sentuh XAUUSD! Dalam kondisi CC yang rusak (mendekati 0 atau positif), semua *[[Order Block]]* dan FVG Anda akan ditembus algoritma tanpa ampun. Algoritma teknikal telah dimatikan sementara oleh *Order Flow* panik.
 
 > [!CAUTION]
 > Mengetahui KAPAN harus tidak bertrading sama pentingnya dengan mengetahui KAPAN harus *entry*. Menggunakan *Correlation Coefficient* akan menyelamatkan Anda dari berhari-hari *Stop Out* beruntun saat pasar XAUUSD sedang diputus korelasinya oleh penguasa dunia.

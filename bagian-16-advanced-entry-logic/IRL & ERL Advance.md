@@ -1,7 +1,7 @@
 # IRL & ERL Advance
 
 > [!info] Ikhtisar
-> Pasar bergerak dari liquidity internal ke liquidity eksternal, lalu kembali lagi ke internal untuk menyeimbangkan diri. Bab ini membahas IRL dan ERL secara advance — bukan sekadar singkatan, tetapi cara membaca siklus distribusi harga di dalam dealing range secara lebih presisi.
+> Pasar bergerak dari liquidity internal ke liquidity eksternal, lalu kembali lagi ke internal untuk menyeimbangkan diri. Bab ini membahas IRL dan ERL secara advance — bukan sekadar singkatan, tetapi cara membaca siklus distribusi harga di dalam [[Dealing Range|dealing range]] secara lebih presisi.
 
 > [!quote] Analogi
 > "Pasar tidak hanya bergerak dari atas ke bawah atau dari bawah ke atas. Ia bergerak dari liquidity internal ke liquidity eksternal, lalu kembali lagi ke internal untuk menyeimbangkan diri. Siapa pun yang memahami tarian ini tidak lagi melihat chart sebagai kumpulan candle, tetapi sebagai proses distribusi harga yang sangat terstruktur."

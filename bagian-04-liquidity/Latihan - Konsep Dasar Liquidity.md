@@ -1,14 +1,14 @@
-# Latihan - Konsep Dasar Liquidity
+# Latihan - [[Konsep Dasar Liquidity]]
 
 > [!info] Ikhtisar
 > ## A. Identifikasi
 
-Buka XAUUSD H1. Cari 3 contoh perpindahan harga dari external liquidity ke internal liquidity.
+Buka XAUUSD H1. Cari 3 contoh perpindahan harga dari [[External Liquidity|external liquidity]] ke [[Internal Liquidity|internal liquidity]].
 
 Tandai:
-- External liquidity awal.
-- Internal liquidity yang dikunjungi.
-- External liquidity berikutnya.
+- [[External Liquidity|External liquidity]] awal.
+- [[Internal Liquidity|Internal liquidity]] yang dikunjungi.
+- [[External Liquidity|External liquidity]] berikutnya.
 
 ## B. Studi Kasus Mini
 
@@ -19,8 +19,8 @@ Pilih 1 contoh dan jawab:
 
 ## C. Kuis Konsep
 
-- Apa beda liquidity dengan support/resistance tradisional?
-- Apa beda internal liquidity dan external liquidity?
+- Apa beda liquidity dengan [[Support|support]]/[[Resistance|resistance]] tradisional?
+- Apa beda [[Internal Liquidity|internal liquidity]] dan [[External Liquidity|external liquidity]]?
 - Kenapa liquidity disebut bahan bakar market?
 
 ## D. Refleksi Jurnal

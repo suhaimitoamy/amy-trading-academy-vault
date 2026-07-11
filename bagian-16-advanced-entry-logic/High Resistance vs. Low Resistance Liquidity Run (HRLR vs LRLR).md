@@ -1,7 +1,7 @@
 # High [[Resistance]] vs. Low [[Resistance]] [[Liquidity Run]] (HRLR vs LRLR)
 
 > [!info] Ikhtisar
-> Memahami ke mana harga akan pergi (Draw on Liquidity) adalah langkah pertama, tetapi memahami bagaimana harga akan sampai ke sana adalah langkah berikutnya yang tidak kalah penting. LRLR (Low Resistance Liquidity Run) adalah jalur bersih dan cepat, sementara HRLR (High Resistance Liquidity Run) adalah jalur berat dan penuh hambatan.
+> Memahami ke mana harga akan pergi ([[Draw on Liquidity]]) adalah langkah pertama, tetapi memahami bagaimana harga akan sampai ke sana adalah langkah berikutnya yang tidak kalah penting. LRLR (Low [[Resistance]] [[Liquidity Run]]) adalah jalur bersih dan cepat, sementara HRLR (High [[Resistance]] [[Liquidity Run]]) adalah jalur berat dan penuh hambatan.
 
 > [!quote] Analogi
 > "Tidak semua pergerakan harga diciptakan sama. Ada yang bergerak seperti pisau panas menembus mentega, ada yang seperti mendaki gunung yang terjal. Memahami hambatan di jalur harga adalah kunci untuk memprediksi kecepatan dan kualitas sebuah setup."

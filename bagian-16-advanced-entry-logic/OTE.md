@@ -49,7 +49,7 @@ Pasar tidak bergerak dalam satu garis lurus. Setelah dorongan/ekspansi, harga ak
 - **Invalidasi (SL)**: Stop Loss diletakkan di bawah/atas titik awal tarikan Fib (level 1.0/100%), atau beberapa pips di luarnya.
 - **Target (DOL)**:
   - TP 1: Level 0% (High/Low yang baru terbentuk).
-  - TP 2 & 3: Ekstensi Fibonacci di level -27% atau -62%, atau liquidity pool berikutnya.
+  - TP 2 & 3: Ekstensi Fibonacci di level -27% atau -62%, atau [[Liquidity Pool|liquidity pool]] berikutnya.
 
 ## Contoh Konkret (XAU/Gold)
 
@@ -59,7 +59,7 @@ Pasar tidak bergerak dalam satu garis lurus. Setelah dorongan/ekspansi, harga ak
    - 62% = **2319**
    - 70.5% = **2314.7**
    - 79% = **2310.5**
-4. **Cari Confluence:** Kalau di area 2314 ada Bullish FVG atau Order Block, area itu jadi sangat kuat.
+4. **Cari Confluence:** Kalau di area 2314 ada Bullish FVG atau [[Order Block]], area itu jadi sangat kuat.
 5. **Turun ke LTF (M5/M1):** Tunggu CHoCH kecil di area itu sebagai trigger.
 6. **Eksekusi:** Buy Limit di 2315, SL di bawah 2300, target 2350+.
 
@@ -75,7 +75,7 @@ OTE gampang disalahgunakan kalau ditarik di setiap pullback. Berikut sinyal supa
 
 **Checklist cepat sebelum entry di OTE:**
 - [ ] Context HTF jelas (bukan cuma pola kecil di LTF)?
-- [ ] Draw on Liquidity sudah ditentukan?
+- [ ] [[Draw on Liquidity]] sudah ditentukan?
 - [ ] POI di dalam zona OTE masih fresh?
 - [ ] Ada sweep/displacement/MSS/CISD yang mendukung di LTF?
 - [ ] Entry tidak terlalu jauh dari zona terbaik (bukan chase)?

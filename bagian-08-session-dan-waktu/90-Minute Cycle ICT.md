@@ -1,7 +1,7 @@
 # [[90-Minute Cycle ICT]]
 
 > [!info] Ikhtisar
-> Inilah detak jantung *Intraday* IPDA sesungguhnya. Harga tidak bergerak secara acak. Selain mengacu pada Sesi (*Asia/London/NY*), algoritma membagi hari perdagangan menjadi blok-blok waktu berdurasi presisi 90 Menit (Satu Setengah Jam). Memahami siklus ini memungkinkan Anda menebak KAPAN sebuah tren mikroskopis ( *swing* ) akan berakhir dan berbalik arah.
+> Inilah detak jantung *Intraday* [[IPDA]] sesungguhnya. Harga tidak bergerak secara acak. Selain mengacu pada Sesi (*Asia/London/NY*), algoritma membagi hari perdagangan menjadi blok-blok waktu berdurasi presisi 90 Menit (Satu Setengah Jam). Memahami siklus ini memungkinkan Anda menebak KAPAN sebuah tren mikroskopis ( *swing* ) akan berakhir dan berbalik arah.
 
 ## 1. Konsep "Kotak Waktu" (Time Boxes)
 
@@ -9,7 +9,7 @@ Dalam siklus 90-Menit, setiap satu setengah jam (sejak pergantian hari NY Midnig
 
 Siklus ini berjalan secara konsisten:
 *   Pukul **00:00 - 01:30** EST
-*   Pukul **01:30 - 03:00** EST (Puncak Manipulasi London Killzone)
+*   Pukul **01:30 - 03:00** EST (Puncak Manipulasi London [[Killzone]])
 *   Pukul **03:00 - 04:30** EST
 *   Pukul **04:30 - 06:00** EST
 *   ...dan seterusnya.
@@ -26,7 +26,7 @@ Mengetahui kapan siklus 90-menit ini berakhir adalah **senjata pamungkas** untuk
 ## 3. Sinkronisasi dengan Macro Times
 
 Siklus 90-Menit ini sangat mematikan jika Anda gabungkan dengan jendela algoritma pembuka sesi utama.
-Blok 90-Menit yang dimulai pukul **08:30 EST (New York Open & News)** hingga **10:00 EST** adalah jendela di mana IPDA akan menetapkan "High" atau "Low" harian dari sesi New York. Jika pergerakan satu arah terjadi pada rentang ini, pastikan Anda berada di kereta tersebut, karena tepat setelah pukul 10:00 (pergantian blok), harga biasanya akan berbalik arah mencari likuiditas ( *Retracement* ).
+Blok 90-Menit yang dimulai pukul **08:30 EST (New York Open & News)** hingga **10:00 EST** adalah jendela di mana [[IPDA]] akan menetapkan "High" atau "Low" harian dari sesi New York. Jika pergerakan satu arah terjadi pada rentang ini, pastikan Anda berada di kereta tersebut, karena tepat setelah pukul 10:00 (pergantian blok), harga biasanya akan berbalik arah mencari likuiditas ( *Retracement* ).
 
 > [!WARNING]
-> JANGAN PERNAH membuka posisi perdagangan kelanjutan tren ( *Continuation Entry* ) 5 atau 10 menit sebelum garis vertikal batas akhir siklus 90-Menit tercapai. Jika Anda terlambat, tunggu blok 90-Menit berikutnya dimulai (berikan waktu 15 menit awal blok baru untuk IPDA membuat *Fake Out* likuiditas) lalu bertrading di arah yang sesungguhnya. Waktu adalah Izin ( *Time is the Permission* ).
+> JANGAN PERNAH membuka posisi perdagangan kelanjutan tren ( *Continuation Entry* ) 5 atau 10 menit sebelum garis vertikal batas akhir siklus 90-Menit tercapai. Jika Anda terlambat, tunggu blok 90-Menit berikutnya dimulai (berikan waktu 15 menit awal blok baru untuk [[IPDA]] membuat *Fake Out* likuiditas) lalu bertrading di arah yang sesungguhnya. Waktu adalah Izin ( *Time is the Permission* ).
